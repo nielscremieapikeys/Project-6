@@ -7,3 +7,5 @@
 - Issues #2–#10 behandelen branchsync plus inhoudelijke blockers; per afdeling prototype/studie vrijgegeven. Definitieve interface- en gebruikersreview blijven open. Zie issuecomments voor actuele syncstatus.
 - CONCURRENCY R2 voorkomt blokkering bij louter coördinatordocumentatie.
 - Geen actieve modelgeometrie of goedkeuringsregister gewijzigd; geen Higgsfield-publicatie.
+
+- R1/R2 intake: 10 specialistische PR's #11–#20 ontvangen, alle mapscopecontroles geslaagd; #14 draft. Eerste bronreview en onafhankelijke ankervergelijking opgeslagen in REVIEW_INTAKE_R1_R2.md. Alle PR's van commentaar voorzien, geen merge of nieuwe approval. R2.1 afstemming noodzakelijk.
