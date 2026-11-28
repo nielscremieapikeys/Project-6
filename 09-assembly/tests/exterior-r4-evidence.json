@@ -1,0 +1,254 @@
+{
+  "main": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "front": "991b06ebe39546166e5e10a76c296e9538bf9941",
+  "sources": {
+    "01-front/parts/001.js": {
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+      "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+    },
+    "01-front/parts/002.js": {
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5",
+      "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+    },
+    "01-front/parts/003-r3.js": {
+      "blob": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+      "sha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab"
+    },
+    "01-front/parts/003-approved.js": {
+      "blob": "7d0e3698d659bf4d5f93294be37071b2fba11111",
+      "sha256": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa"
+    },
+    "01-front/parts/003-variants.js": {
+      "blob": "f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+      "sha256": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91"
+    },
+    "01-front/parts/003.js": {
+      "blob": "6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+      "sha256": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c"
+    },
+    "01-front/parts/005.js": {
+      "blob": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+      "sha256": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677"
+    },
+    "01-front/parts/corner-revision.js": {
+      "blob": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+      "sha256": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+    },
+    "01-front/parts/004.js": {
+      "blob": "40b86755f5d1772256801170dda44a76bbe25820",
+      "sha256": "dbe3cd3f3509ff9886d9fb7d7898278f8dfd0bba43f98dc82608275224312617"
+    },
+    "01-front/parts/005-r2.js": {
+      "blob": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+      "sha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741"
+    },
+    "01-front/parts/004-r2.js": {
+      "blob": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+      "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7"
+    },
+    "01-front/parts/mirror.js": {
+      "blob": "88e3562d0dae9b9d45ccb56f0f7a8e9b84ac55b9",
+      "sha256": "99bbe830485364c5e6e7ae0a1c88bd7bdba8e56fb1bdb76ba9dce04811a04ba5"
+    },
+    "01-front/parts/006.js": {
+      "blob": "94fcc6b151b844b32f962552b013eeb76775caee",
+      "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1"
+    }
+  },
+  "expectedGeometry": {
+    "001": "321c494a7763806df4280b65405d38bd0da29854ac543eef44407a3e124d03e0",
+    "002": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+    "003-r3": "a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c",
+    "004": "c8e4abacb515c742d4ff4f20d8cacb5c5bc3cc88275add01c5bdb10b2401ba14",
+    "004-r2": "dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953",
+    "005-r2": "b85309b57e4adda14508adf1827852ae6fa88b188b3572ae5cf9b46eb333ec84",
+    "006": "8182ae3e6c65709dcba7010d4dd87f517563460d8ffc10acd9e55d788c2cf2d5"
+  },
+  "checks": [
+    "002 source immutable",
+    "002 exact exterior triangles",
+    "002 no collision/activation",
+    "002 open exterior not solid",
+    "003-r3 source immutable",
+    "003-r3 exact exterior triangles",
+    "003-r3 no collision/activation",
+    "003-r3 open exterior not solid",
+    "004 source immutable",
+    "004 exact exterior triangles",
+    "004 no collision/activation",
+    "004 open exterior not solid",
+    "004-r2 source immutable",
+    "004-r2 exact exterior triangles",
+    "004-r2 no collision/activation",
+    "004-r2 open exterior not solid",
+    "005-r2 source immutable",
+    "005-r2 exact exterior triangles",
+    "005-r2 no collision/activation",
+    "005-r2 open exterior not solid",
+    "006 source immutable",
+    "006 exact exterior triangles",
+    "006 no collision/activation",
+    "006 open exterior not solid",
+    "002/003-r3 full strict count reproduced",
+    "002/003-r3 exterior strict count",
+    "003-r3/005-r2 full strict count reproduced",
+    "003-r3/005-r2 exterior strict count",
+    "004/006 full strict count reproduced",
+    "004/006 exterior strict count",
+    "002/004-r2 full strict count reproduced",
+    "002/004-r2 exterior strict count",
+    "004-r2/006 full strict count reproduced",
+    "004-r2/006 exterior strict count",
+    "unknown 001 layout",
+    "wrong hash",
+    "wrong stride"
+  ],
+  "measurements": {
+    "meshes": {
+      "002": {
+        "fullTriangles": 8032,
+        "exteriorTriangles": 3840,
+        "excludedTriangles": 4192,
+        "sourceSha256": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+        "exteriorSha256": "3368bd079ca584c540aa7972569b26c5a2addfb6b64ff57848d9be9f02878daf",
+        "counts": {
+          "outer": 3840,
+          "inner": 3840,
+          "wall-v0": 96,
+          "wall-v1": 96,
+          "wall-u0": 80,
+          "wall-u1": 80
+        },
+        "topology": {
+          "boundaryEdges": 176,
+          "nonManifoldEdges": 0
+        }
+      },
+      "003-r3": {
+        "fullTriangles": 9896,
+        "exteriorTriangles": 4704,
+        "excludedTriangles": 5192,
+        "sourceSha256": "a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c",
+        "exteriorSha256": "a068f75129a88be961e4de78a7520001546b57ef3d1e201561e4b778b266c770",
+        "counts": {
+          "outer": 4704,
+          "inner": 4704,
+          "wall-v0": 196,
+          "wall-v1": 196,
+          "wall-u0": 48,
+          "wall-u1": 48
+        },
+        "topology": {
+          "boundaryEdges": 244,
+          "nonManifoldEdges": 0
+        }
+      },
+      "004": {
+        "fullTriangles": 3328,
+        "exteriorTriangles": 1536,
+        "excludedTriangles": 1792,
+        "sourceSha256": "c8e4abacb515c742d4ff4f20d8cacb5c5bc3cc88275add01c5bdb10b2401ba14",
+        "exteriorSha256": "9951ff8cb9a9d1f929681df36d3df2317f737002beb0074022f1e46509da0f03",
+        "counts": {
+          "outer": 1536,
+          "inner": 1536,
+          "wall-v0": 96,
+          "wall-v1": 96,
+          "wall-u0": 32,
+          "wall-u1": 32
+        },
+        "topology": {
+          "boundaryEdges": 128,
+          "nonManifoldEdges": 0
+        }
+      },
+      "004-r2": {
+        "fullTriangles": 9896,
+        "exteriorTriangles": 4704,
+        "excludedTriangles": 5192,
+        "sourceSha256": "dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953",
+        "exteriorSha256": "10e35b0044930ae0c9e330f73c9a279f5b0a540e25e22b27680598bbaa9ed0de",
+        "counts": {
+          "outer": 4704,
+          "inner": 4704,
+          "wall-v0": 196,
+          "wall-v1": 196,
+          "wall-u0": 48,
+          "wall-u1": 48
+        },
+        "topology": {
+          "boundaryEdges": 244,
+          "nonManifoldEdges": 0
+        }
+      },
+      "005-r2": {
+        "fullTriangles": 14648,
+        "exteriorTriangles": 7056,
+        "excludedTriangles": 7592,
+        "sourceSha256": "b85309b57e4adda14508adf1827852ae6fa88b188b3572ae5cf9b46eb333ec84",
+        "exteriorSha256": "0e9c069d232c1b8735ff641efe31613c9405cf591f25f6699568b353c6a50675",
+        "counts": {
+          "outer": 7056,
+          "inner": 7056,
+          "wall-v0": 196,
+          "wall-v1": 196,
+          "wall-u0": 72,
+          "wall-u1": 72
+        },
+        "topology": {
+          "boundaryEdges": 268,
+          "nonManifoldEdges": 0
+        }
+      },
+      "006": {
+        "fullTriangles": 14648,
+        "exteriorTriangles": 7056,
+        "excludedTriangles": 7592,
+        "sourceSha256": "8182ae3e6c65709dcba7010d4dd87f517563460d8ffc10acd9e55d788c2cf2d5",
+        "exteriorSha256": "5a98c58f7a078d577dfb564382d307da106e79105d1a6e3d3f0f40dbfd3a32d2",
+        "counts": {
+          "outer": 7056,
+          "inner": 7056,
+          "wall-v0": 196,
+          "wall-v1": 196,
+          "wall-u0": 72,
+          "wall-u1": 72
+        },
+        "topology": {
+          "boundaryEdges": 268,
+          "nonManifoldEdges": 0
+        }
+      }
+    },
+    "pairs": {
+      "002/003-r3": {
+        "fullStrictPairs": 105,
+        "exteriorStrictPairs": 0,
+        "solidClearance": "not-established"
+      },
+      "003-r3/005-r2": {
+        "fullStrictPairs": 707,
+        "exteriorStrictPairs": 0,
+        "solidClearance": "not-established"
+      },
+      "004/006": {
+        "fullStrictPairs": 517,
+        "exteriorStrictPairs": 0,
+        "solidClearance": "not-established"
+      },
+      "002/004-r2": {
+        "fullStrictPairs": 105,
+        "exteriorStrictPairs": 0,
+        "solidClearance": "not-established"
+      },
+      "004-r2/006": {
+        "fullStrictPairs": 707,
+        "exteriorStrictPairs": 0,
+        "solidClearance": "not-established"
+      }
+    },
+    "collisionStatus": "blocked-no-approved-collision-model",
+    "limits": "strict edge crossing only; no coplanar, containment, watertightness or clearance waiver"
+  },
+  "execution": "Isolated V8 JavaScript, exact pinned front source bodies, static import/export adapter; native Node test supplied, not executed here."
+}
