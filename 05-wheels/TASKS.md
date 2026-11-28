@@ -3,7 +3,7 @@ Verantwoordelijkheid: 095–112. Branch: `parts/05-wheels`.
 Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast als blokkade; vraag de coördinator om bevestiging.
 | Part | Taak | Status |
 |---|---|---|
-| 095 | Voorste velgrand | R1-kandidaat gebouwd; review en definitieve IF-07 maten open |
+| 095 | Voorste velgrand | R1-geometrie behouden; R2 integratietests uitgevoerd; definitieve IF-07 maten open |
 | 096 | Voorste velgnaaf | Nog te doen |
 | 097 | Voorste velgspaak | Nog te doen |
 | 098 | Complete voorvelg | Nog te doen |

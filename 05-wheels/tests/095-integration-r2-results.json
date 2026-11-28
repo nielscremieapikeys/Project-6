@@ -1,0 +1,66 @@
+{
+  "node": "v22.16.0",
+  "r1Assertions": 28,
+  "r2Assertions": 24,
+  "exitCode": 0,
+  "geometrySha256": {
+    "left": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec",
+    "right": "f75d461258151ea70da615c581236d4eb737c09dc4766cd19282df8e8d7ff068"
+  },
+  "sourceSha256": {
+    "rim": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb",
+    "animation": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56",
+    "side": "d34d72a7058d5e16ee9f98372dd5b89b95be8680ff5ab7f0ec83ca6b7697e3b0",
+    "rear": "7597ee3c5a491c3406dd423a72f724675bd14c29e870bc0a45e3fe54d429a16e"
+  },
+  "testSha256": "b117a41addc7b258021c86530d78907e566410e016cad71b32819b78d233468c",
+  "animationPerSide": {
+    "checks": 61440,
+    "maxPositionM": 7.445123588745989e-8,
+    "maxNormalLengthError": 3.6982464091117606e-8,
+    "maxRadiusDriftM": 2.220446049250313e-16,
+    "maxRoundtripM": 2.2887833992611187e-16
+  },
+  "body": {
+    "027A": {
+      "triangles": 4640,
+      "rimAxisGapsM": [
+        0,
+        0.10100001096725464,
+        0.0710000991821289
+      ],
+      "nominalTireAxisGapsM": [
+        0,
+        0.036999995231628446,
+        0.0070000429153442845
+      ]
+    },
+    "027B": {
+      "triangles": 4640,
+      "rimAxisGapsM": [
+        0,
+        0.10100001096725464,
+        0.0710000991821289
+      ],
+      "nominalTireAxisGapsM": [
+        0,
+        0.036999995231628446,
+        0.0070000429153442845
+      ]
+    },
+    "057": {
+      "triangles": 1536,
+      "rimAxisGapsM": [
+        0,
+        0.156000018119812,
+        1.75600004196167
+      ],
+      "nominalTireAxisGapsM": [
+        0,
+        0.09200000238418582,
+        1.6919999856948853
+      ]
+    }
+  },
+  "limitations": "AABB separation proves static non-overlap only for pinned shoulder candidates. No actual arch, hub, brake, tire mesh or dynamic steer/suspension; no WebGL."
+}

@@ -1,0 +1,50 @@
+{
+  "part": "095",
+  "revision": "R2 interface proposal, geometry R1 unchanged",
+  "status": "proposed-not-approved",
+  "sourceMain": "6935add687bb14f035bc51cadfe1a18b515ba248",
+  "geometryCommit": "a6571c600b3f0aafd2f30d3a1802dfaf7fc83709",
+  "units": "m",
+  "coordinateContract": {
+    "vehicle": "part.pivots[side] and no translation",
+    "local": "zero pivot and add part.pivots[side] exactly once; geometry already mirrored",
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "rollingRadius": 0.359,
+    "caliper": "steering/suspension only"
+  },
+  "profile": {
+    "outerDiameter": 0.59,
+    "outwardFace": 0.115,
+    "axialDepth": 0.04,
+    "radialDepth": 0.019,
+    "beadSeatStudy": {
+      "diameter": 0.57,
+      "status": "datum only; not actual seat surface or standard tire size"
+    },
+    "spokeLanding": {
+      "radius": 0.276,
+      "outwardAxialInterval": [
+        0.081,
+        0.1078
+      ],
+      "source": "profile vertices 1 and 2",
+      "status": "candidate interface datum; no spoke built"
+    },
+    "mountFaceStudy": {
+      "outwardX": 0.025,
+      "assumedFullRimCenterline": 0,
+      "conditionalET": 0.025,
+      "status": "hypothesis for future hub/width studies; not a measured offset"
+    },
+    "finalBeadSeat": null,
+    "finalOffset": null,
+    "finalRimWidth": null,
+    "hub": null,
+    "brakeClearance": null,
+    "archClearance": null
+  }
+}
