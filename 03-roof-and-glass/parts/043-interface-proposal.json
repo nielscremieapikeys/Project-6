@@ -1,0 +1,116 @@
+{
+  "part": "043",
+  "status": "proposed-not-final",
+  "sourceCommit": "ef9b4f5f277a0f40941997a4d655317e0bd47212",
+  "reviewedMain": "f4cea6b6939c526f22db79b388c31fae72b561f4",
+  "sourceHoodBlob": "9785e9adfc301ba801b337052e106eebf75518c5",
+  "interface": "IF-03/R1",
+  "units": "m",
+  "axes": "X left negative; Y up; Z forward negative",
+  "datum": {
+    "curve": "[-.58+1.16*t,.657,-1.48]",
+    "status": "technically confirmed",
+    "t": [
+      0,
+      1
+    ]
+  },
+  "A": {
+    "type": "direct G0 only if selected",
+    "anchors": {
+      "lowerLeft": [
+        -0.58,
+        0.657,
+        -1.48
+      ],
+      "lowerRight": [
+        0.58,
+        0.657,
+        -1.48
+      ],
+      "upperLeft": [
+        -0.46,
+        1.1,
+        -0.45
+      ],
+      "upperRight": [
+        0.46,
+        1.1,
+        -0.45
+      ],
+      "upperCenter": [
+        0,
+        1.145,
+        -0.51
+      ]
+    }
+  },
+  "B": {
+    "type": "cowl offset study only",
+    "offsetY": "0.022+0.008*(1-q*q)",
+    "offsetZ": "0.070+0.010*(1-q*q)",
+    "q": "2*t-1",
+    "anchors": {
+      "lowerLeft": [
+        -0.58,
+        0.679,
+        -1.41
+      ],
+      "lowerRight": [
+        0.58,
+        0.679,
+        -1.41
+      ],
+      "upperLeft": [
+        -0.46,
+        1.1,
+        -0.45
+      ],
+      "upperRight": [
+        0.46,
+        1.1,
+        -0.45
+      ],
+      "upperCenter": [
+        0,
+        1.145,
+        -0.51
+      ]
+    }
+  },
+  "assumptions": {
+    "upperCornerHalfWidth": 0.46,
+    "upperCornerY": 1.1,
+    "upperCornerZ": -0.45,
+    "upperCenterY": 1.145,
+    "upperCenterZ": -0.51,
+    "pillarMidBow": {
+      "outwardX": 0.012,
+      "Y": 0.01,
+      "Z": 0.015
+    },
+    "roofEnvelopeY": 1.172,
+    "debugRibbonWidth": 0.004,
+    "allExceptDatum": "design parameters, not calibrated source measurements"
+  },
+  "tolerance": {
+    "analyticM": 1e-9,
+    "proposedMeshG0M": 0.00025,
+    "physicalGap": null
+  },
+  "dependencies": [
+    "IF-03 direct/cowl choice",
+    "IF-04 door and sideglass",
+    "IF-06 rear deck",
+    "IF-08 cabin clearance",
+    "IF-10 glass material"
+  ],
+  "notAuthorized": [
+    "final 043",
+    "044 glass",
+    "045/046 pillars",
+    "cowl mesh",
+    "merge",
+    "deployment"
+  ]
+}

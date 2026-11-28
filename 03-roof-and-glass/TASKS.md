@@ -1,9 +1,9 @@
 # Taken — Dak en glas
 Verantwoordelijkheid: 043–056. Branch: `parts/03-roof-and-glass`.
-Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast als blokkade; vraag de coördinator om bevestiging.
+Start geen definitieve geometrie met onbekende aansluitpunten. R1 geeft alleen 043 A/B contourstudies vrij.
 | Part | Taak | Status |
 |---|---|---|
-| 043 | Voorruitcontour | Nog te doen |
+| 043 | Voorruitcontour | R1 A/B kandidaten geleverd; review/keuze vereist |
 | 044 | Voorruitoppervlak | Nog te doen |
 | 045 | Linker A-stijl | Nog te doen |
 | 046 | Rechter A-stijl | Nog te doen |
