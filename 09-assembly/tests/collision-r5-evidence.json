@@ -1,0 +1,293 @@
+{
+  "node": "v22.22.1",
+  "v8": "12.4.254.21-node.35",
+  "front": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+  "sourcePins": {
+    "01-front/parts/001.js": {
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+      "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+    },
+    "01-front/parts/002.js": {
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5",
+      "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+    },
+    "01-front/parts/003-r3.js": {
+      "blob": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+      "sha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab"
+    },
+    "01-front/parts/003-approved.js": {
+      "blob": "7d0e3698d659bf4d5f93294be37071b2fba11111",
+      "sha256": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa"
+    },
+    "01-front/parts/003-variants.js": {
+      "blob": "f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+      "sha256": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91"
+    },
+    "01-front/parts/003.js": {
+      "blob": "6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+      "sha256": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c"
+    },
+    "01-front/parts/005.js": {
+      "blob": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+      "sha256": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677"
+    },
+    "01-front/parts/corner-revision.js": {
+      "blob": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+      "sha256": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+    },
+    "01-front/parts/004.js": {
+      "blob": "40b86755f5d1772256801170dda44a76bbe25820",
+      "sha256": "dbe3cd3f3509ff9886d9fb7d7898278f8dfd0bba43f98dc82608275224312617"
+    },
+    "01-front/parts/005-r2.js": {
+      "blob": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+      "sha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741"
+    },
+    "01-front/parts/004-r2.js": {
+      "blob": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+      "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7"
+    },
+    "01-front/parts/mirror.js": {
+      "blob": "88e3562d0dae9b9d45ccb56f0f7a8e9b84ac55b9",
+      "sha256": "99bbe830485364c5e6e7ae0a1c88bd7bdba8e56fb1bdb76ba9dce04811a04ba5"
+    },
+    "01-front/parts/006.js": {
+      "blob": "94fcc6b151b844b32f962552b013eeb76775caee",
+      "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1"
+    },
+    "01-front/parts/if01-miter-r4.js": {
+      "blob": "8959eea1f1fe16550624913135714f63850d315a",
+      "sha256": "f4f1a73841f3a4d3772d9d649ba854e506b3ac683c74d428625caa6b3fddcdde"
+    }
+  },
+  "checks": [
+    "source pin 01-front/parts/001.js",
+    "source pin 01-front/parts/002.js",
+    "source pin 01-front/parts/003-r3.js",
+    "source pin 01-front/parts/003-approved.js",
+    "source pin 01-front/parts/003-variants.js",
+    "source pin 01-front/parts/003.js",
+    "source pin 01-front/parts/005.js",
+    "source pin 01-front/parts/corner-revision.js",
+    "source pin 01-front/parts/004.js",
+    "source pin 01-front/parts/005-r2.js",
+    "source pin 01-front/parts/004-r2.js",
+    "source pin 01-front/parts/mirror.js",
+    "source pin 01-front/parts/006.js",
+    "source pin 01-front/parts/if01-miter-r4.js",
+    "002 source immutable",
+    "002 exact exterior triangles",
+    "002 no collision/activation",
+    "002 open exterior not solid",
+    "003-r3 source immutable",
+    "003-r3 exact exterior triangles",
+    "003-r3 no collision/activation",
+    "003-r3 open exterior not solid",
+    "004 source immutable",
+    "004 exact exterior triangles",
+    "004 no collision/activation",
+    "004 open exterior not solid",
+    "004-r2 source immutable",
+    "004-r2 exact exterior triangles",
+    "004-r2 no collision/activation",
+    "004-r2 open exterior not solid",
+    "005-r2 source immutable",
+    "005-r2 exact exterior triangles",
+    "005-r2 no collision/activation",
+    "005-r2 open exterior not solid",
+    "006 source immutable",
+    "006 exact exterior triangles",
+    "006 no collision/activation",
+    "006 open exterior not solid",
+    "002/003-r3 full strict count reproduced",
+    "002/003-r3 exterior strict count",
+    "003-r3/005-r2 full strict count reproduced",
+    "003-r3/005-r2 exterior strict count",
+    "004/006 full strict count reproduced",
+    "004/006 exterior strict count",
+    "002/004-r2 full strict count reproduced",
+    "002/004-r2 exterior strict count",
+    "004-r2/006 full strict count reproduced",
+    "004-r2/006 exterior strict count",
+    "unknown 001 layout",
+    "wrong hash",
+    "wrong stride",
+    "005-r2 R4 miter raw hash",
+    "005-r2 exact original exterior",
+    "005-r2 original full bytes unchanged",
+    "006 R4 miter raw hash",
+    "006 exact original exterior",
+    "006 original full bytes unchanged",
+    "002 review only, independent proxy",
+    "002 proxy encloses all vertices",
+    "002 no render alias accepted as collision",
+    "003-r3 review only, independent proxy",
+    "003-r3 proxy encloses all vertices",
+    "003-r3 no render alias accepted as collision",
+    "004 review only, independent proxy",
+    "004 proxy encloses all vertices",
+    "004 no render alias accepted as collision",
+    "004-r2 review only, independent proxy",
+    "004-r2 proxy encloses all vertices",
+    "004-r2 no render alias accepted as collision",
+    "005-r2 review only, independent proxy",
+    "005-r2 proxy encloses all vertices",
+    "005-r2 no render alias accepted as collision",
+    "006 review only, independent proxy",
+    "006 proxy encloses all vertices",
+    "006 no render alias accepted as collision",
+    "all original shell pairs remain broadphase candidates"
+  ],
+  "strict": {
+    "002/003-r3": {
+      "fullStrictPairs": 105,
+      "exteriorStrictPairs": 0,
+      "solidClearance": "not-established"
+    },
+    "003-r3/005-r2": {
+      "fullStrictPairs": 707,
+      "exteriorStrictPairs": 0,
+      "solidClearance": "not-established"
+    },
+    "004/006": {
+      "fullStrictPairs": 517,
+      "exteriorStrictPairs": 0,
+      "solidClearance": "not-established"
+    },
+    "002/004-r2": {
+      "fullStrictPairs": 105,
+      "exteriorStrictPairs": 0,
+      "solidClearance": "not-established"
+    },
+    "004-r2/006": {
+      "fullStrictPairs": 707,
+      "exteriorStrictPairs": 0,
+      "solidClearance": "not-established"
+    }
+  },
+  "miters": {
+    "005-r2": {
+      "raw": "596f00c6ca7d9708b090bf5e58896f1f7f986589b0f36d1d685d597a692b1684",
+      "exterior": "0e9c069d232c1b8735ff641efe31613c9405cf591f25f6699568b353c6a50675",
+      "triangles": 14648
+    },
+    "006": {
+      "raw": "a7e824466d03f820b9275689571c824434eae03a29b18fed6d81f537ce54bf00",
+      "exterior": "5a98c58f7a078d577dfb564382d307da106e79105d1a6e3d3f0f40dbfd3a32d2",
+      "triangles": 14648
+    }
+  },
+  "proxies": {
+    "002": {
+      "kind": "source-bound-AABB-broadphase-study",
+      "sourceSha256": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+      "min": [
+        -0.6200000047683716,
+        0.48399999737739563,
+        -2.190000057220459
+      ],
+      "max": [
+        0.6200000047683716,
+        0.6570000052452087,
+        -1.4800000190734863
+      ],
+      "collisionGeometry": null,
+      "physicalClearance": null,
+      "productionReady": false
+    },
+    "003-r3": {
+      "kind": "source-bound-AABB-broadphase-study",
+      "sourceSha256": "a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c",
+      "min": [
+        -0.9900000095367432,
+        0.46799999475479126,
+        -2.234999895095825
+      ],
+      "max": [
+        -0.5799999833106995,
+        0.7419999837875366,
+        -1.4800000190734863
+      ],
+      "collisionGeometry": null,
+      "physicalClearance": null,
+      "productionReady": false
+    },
+    "004": {
+      "kind": "source-bound-AABB-broadphase-study",
+      "sourceSha256": "c8e4abacb515c742d4ff4f20d8cacb5c5bc3cc88275add01c5bdb10b2401ba14",
+      "min": [
+        0.5799999833106995,
+        0.48399999737739563,
+        -2.190000057220459
+      ],
+      "max": [
+        0.9900000095367432,
+        0.7419999837875366,
+        -1.4800000190734863
+      ],
+      "collisionGeometry": null,
+      "physicalClearance": null,
+      "productionReady": false
+    },
+    "004-r2": {
+      "kind": "source-bound-AABB-broadphase-study",
+      "sourceSha256": "dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953",
+      "min": [
+        0.5799999833106995,
+        0.46799999475479126,
+        -2.234999895095825
+      ],
+      "max": [
+        0.9900000095367432,
+        0.7419999837875366,
+        -1.4800000190734863
+      ],
+      "collisionGeometry": null,
+      "physicalClearance": null,
+      "productionReady": false
+    },
+    "005-r2": {
+      "kind": "source-bound-AABB-broadphase-study",
+      "sourceSha256": "b85309b57e4adda14508adf1827852ae6fa88b188b3572ae5cf9b46eb333ec84",
+      "min": [
+        -0.996999979019165,
+        0.1899999976158142,
+        -2.235018253326416
+      ],
+      "max": [
+        -0.6460000276565552,
+        0.7419999837875366,
+        -1.600000023841858
+      ],
+      "collisionGeometry": null,
+      "physicalClearance": null,
+      "productionReady": false
+    },
+    "006": {
+      "kind": "source-bound-AABB-broadphase-study",
+      "sourceSha256": "8182ae3e6c65709dcba7010d4dd87f517563460d8ffc10acd9e55d788c2cf2d5",
+      "min": [
+        0.6460000276565552,
+        0.1899999976158142,
+        -2.235018253326416
+      ],
+      "max": [
+        0.996999979019165,
+        0.7419999837875366,
+        -1.600000023841858
+      ],
+      "collisionGeometry": null,
+      "physicalClearance": null,
+      "productionReady": false
+    }
+  },
+  "broadphase": {
+    "002/003-r3": true,
+    "003-r3/005-r2": true,
+    "004/006": true,
+    "002/004-r2": true,
+    "004-r2/006": true
+  },
+  "productionReady": false,
+  "limits": "AABB broadphase only, no solid collision model, coplanar, containment or physical clearance waiver"
+}
