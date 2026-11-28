@@ -9,3 +9,6 @@ Actual 027 versus Shared belt gap A 154.453–215.310 mm / B 154.453–228.079 m
 
 ## R3
 R3: two incompatible contract families remain; owner consensus required. No actual 044 glass, cowl, 045/046 shell, seal/split, hinge/sweep or cabin clearance. No physical seam acceptance; native Node replay and WebGL pending.
+
+## R4
+044: physical glass thickness/tint/seal, B cowl, actual door/side/roof inner surfaces, hinge/sweep and headroom unknown. 043 contract-family decision still open. Native Node replay/WebGL not run this turn; no physical clearance claim.

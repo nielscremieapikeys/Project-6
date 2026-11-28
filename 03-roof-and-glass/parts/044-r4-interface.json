@@ -1,0 +1,72 @@
+{
+  "part": "044",
+  "revision": 1,
+  "status": "candidate-not-reviewed",
+  "userApproval": false,
+  "technicalRelease": false,
+  "variantSelected": null,
+  "activation": false,
+  "mainReviewed": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "sourceContour": {
+    "ref": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+    "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+    "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+    "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+  },
+  "coordinates": "vehicle m, X left negative, Y up, Z forward negative",
+  "surface": {
+    "u": "lower to upper",
+    "v": "left to right",
+    "method": "bilinear interpolation of actual straight 043-r2 corners, 24 mm sine crown along outward base normal, exact source edge functions",
+    "crownM": 0.024,
+    "thicknessM": null,
+    "sealGapM": null,
+    "segments": {
+      "u": 64,
+      "v": 320
+    }
+  },
+  "IF03": {
+    "A": "exact 002 rear datum; physical joint unconfirmed",
+    "B": "same 043-r2 B lower edge, 25 mm Y and 100 mm Z offset, no cowl model"
+  },
+  "IF04": {
+    "family": "straight 043-r2 / 027-r21 / Shared R3",
+    "leftBelt": "actual 027-r21.glassBoundary(t), common A/B",
+    "rightBelt": "reflected test only until 028 is available",
+    "frontGuide": "actual 043-r2.sideGuide(A|B,L|R,t); only G0 endpoint",
+    "roofGuide": "Shared R2 roofSideFront endpoint at K0, proposal only",
+    "fixedMovingSplit": null,
+    "hinge": null,
+    "sealGapM": null,
+    "glassThicknessM": null,
+    "clearanceM": null
+  },
+  "IF08": {
+    "actualRoofInner": null,
+    "headroom": null,
+    "reason": "044 windshield midsurface is not cabin roof inner surface"
+  },
+  "IF10": {
+    "id": "044-windshield-preview",
+    "optIn": true,
+    "legacyTone": -0.14,
+    "defaultTone": 1,
+    "productionBinding": null,
+    "physicalTransmission": null,
+    "physicalThicknessM": null,
+    "physicalTint": null,
+    "previewBlend": true,
+    "previewDepthWrite": false,
+    "previewDepthTest": true,
+    "previewDoubleSided": false
+  },
+  "excluded": [
+    "043 R1 alternative changed",
+    "cowl surface",
+    "045/046 solid pillars",
+    "047/048 side glass models",
+    "final glazing thickness",
+    "production material binding"
+  ]
+}

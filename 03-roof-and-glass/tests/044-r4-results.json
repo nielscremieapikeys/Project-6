@@ -1,0 +1,120 @@
+{
+  "status": "PASS_STUDY_ONLY",
+  "assertions": 820775,
+  "variants": {
+    "A": {
+      "boundaryResidualM": {
+        "lower": 0,
+        "upper": 0,
+        "left": 0,
+        "right": 0
+      },
+      "hoodGapM": [
+        0,
+        1.1102230246251565e-16
+      ],
+      "triangles": 40960,
+      "uniqueVertices": 20865,
+      "boundaryEdges": 768,
+      "nonmanifoldEdges": 0,
+      "areaM2": 1.1952002699346511,
+      "minTriangleAreaM2": 0.00002783188030787812,
+      "maxUnitNormalError": 3.32229999067124e-8,
+      "minNormalFaceDot": 0.99999382047549,
+      "boundsM": [
+        [
+          -0.5799999833106995,
+          0.6570000052452087,
+          -1.4800000190734863
+        ],
+        [
+          0.5799999833106995,
+          1.100000023841858,
+          -0.5
+        ]
+      ],
+      "maxDerivativeNormalDifference": 2.686075324854675e-11,
+      "minSampledXZJacobianUnscaled": 1.0387999999917972e-10,
+      "maxMirrorErrorM": 2.482534153247273e-16,
+      "maxCrownM": 0.023999999999999983,
+      "minLongitudinalSampleStepM": 0.014827424155224644,
+      "meshEdgeStationsWithCornerDuplicates": 772,
+      "contourCenterlineStations": 256,
+      "commonActualHoodStations": 41,
+      "clayGeometrySha256": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+      "previewGeometrySha256": "5b5eaa73be39ca46e7f3bfb054e57a21990976d4db3300a1606e99a591447116",
+      "legacyTone": -0.14000000059604645
+    },
+    "B": {
+      "boundaryResidualM": {
+        "lower": 0,
+        "upper": 0,
+        "left": 0,
+        "right": 0
+      },
+      "hoodGapM": [
+        0.1030776406404416,
+        0.1030776406404416
+      ],
+      "triangles": 40960,
+      "uniqueVertices": 20865,
+      "boundaryEdges": 768,
+      "nonmanifoldEdges": 0,
+      "areaM2": 1.0828282651131067,
+      "minTriangleAreaM2": 0.000025211782904444893,
+      "maxUnitNormalError": 3.296216899428828e-8,
+      "minNormalFaceDot": 0.9999938182957524,
+      "boundsM": [
+        [
+          -0.5799999833106995,
+          0.6819999814033508,
+          -1.3799999952316284
+        ],
+        [
+          0.5799999833106995,
+          1.100000023841858,
+          -0.5
+        ]
+      ],
+      "maxDerivativeNormalDifference": 2.5246271293832877e-11,
+      "minSampledXZJacobianUnscaled": 9.327999999890316e-11,
+      "maxMirrorErrorM": 2.2887833992611187e-16,
+      "maxCrownM": 0.02399999999999999,
+      "minLongitudinalSampleStepM": 0.01324473231891532,
+      "meshEdgeStationsWithCornerDuplicates": 772,
+      "contourCenterlineStations": 256,
+      "commonActualHoodStations": 0,
+      "clayGeometrySha256": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+      "previewGeometrySha256": "7fcd984b0268a60305450bf1270f7be800d052d99208813e55cd045da8c6b13d",
+      "legacyTone": -0.14000000059604645
+    }
+  },
+  "interfaces": {
+    "A": {
+      "actual027BeltToSharedMaxM": 0,
+      "sideGuideEndpointMaxM": 0,
+      "topToProposedRoofGuideMaxM": 0,
+      "actual027BeltMeshStationsAcrossAB": 258,
+      "upperCornerDifferenceFromR1M": 0.0860232526704263,
+      "physicalSeamAccepted": false
+    },
+    "B": {
+      "actual027BeltToSharedMaxM": 0,
+      "sideGuideEndpointMaxM": 0,
+      "topToProposedRoofGuideMaxM": 0,
+      "actual027BeltMeshStationsAcrossAB": 258,
+      "upperCornerDifferenceFromR1M": 0.0860232526704263,
+      "physicalSeamAccepted": false
+    }
+  },
+  "limitations": [
+    "Open midsurface, no shell thickness or physical clearance.",
+    "Actual 027 left strip; right is reflected diagnostic, not 028.",
+    "Opt-in tone is legacy technical preview, no WebGL or calibrated transmission.",
+    "No final selection or user approval."
+  ],
+  "sourceSha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69",
+  "testSha256": "05af7cb3fcee5dd7374a64ff333d4999a3a038d62846c90d1908df0b379211b0",
+  "runtime": "V8 exact fetched source functions, ESM syntax adapted; native Node replay provided but not run in this turn; full pinned JSON read",
+  "hashEncoding": "SHA256 little-endian Float32 array including tone"
+}

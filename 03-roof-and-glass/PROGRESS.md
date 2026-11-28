@@ -9,3 +9,6 @@ PR #17: corrected new candidate, 10 Node test groups, actual 002 and 027 sources
 
 ## R3
 R3: definitive user approval of pinned 043 A/B recorded centrally; no new approval requested. Cross-family diagnostics and IF-04 proposal delivered; technical lock not granted.
+
+## R4
+044 R4: A/B midsurface candidates delivered, separate from preserved user-approved 043; no approval transfer, no variant selected.

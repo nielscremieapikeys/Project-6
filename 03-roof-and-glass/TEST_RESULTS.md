@@ -81,3 +81,6 @@ SVG generated from same 043 curves (three orthographic projections). No actual g
 
 ## R3
 R3: 6210 assertions in V8 on exact source function bodies, full pinned JSON; ESM syntax adapted, native Node replay not run here. 41 hood stations, 129 belt stations; 4 debug ribbons 512 triangles each. See tests/043-r3-results.json for full diagnostic matrix. No continuous collision proof.
+
+## R4
+044 R4: 820775 assertions in V8 on actual source functions with full JSON. Four exact boundaries per variant; 40,960 triangles each; mesh topology/normals/opt-in regression, 256/256 043 centerline stations, A 41/41 actual common hood stations, B 0/41 by design; actual 027 belt and Shared endpoints. SHA256 and native replay in tests/044-r4-*; no full repo/renderer execution.

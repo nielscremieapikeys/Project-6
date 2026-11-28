@@ -22,3 +22,6 @@ R2.1: 043 new review-only candidate and cross-PR tests delivered, pending owner 
 
 ## R3
 R3: 043 user-approved reviewed snapshot remains unchanged; technical interface proposal and cross-source diagnostics delivered. No final variant, technical lock or new part.
+
+## R4
+R4: 044 A/B candidate surfaces delivered for coordinator review. 043 approval unchanged; 044 not user-reviewed or active; no 045–056 model started.

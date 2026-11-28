@@ -1,0 +1,62 @@
+{
+  "nose": {
+    "ref": "a8e92d031c35927de93f768430dc96f48f84b41a",
+    "path": "01-front/parts/001.js",
+    "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+    "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+  },
+  "hood": {
+    "ref": "a8e92d031c35927de93f768430dc96f48f84b41a",
+    "path": "01-front/parts/002.js",
+    "blob": "9785e9adfc301ba801b337052e106eebf75518c5",
+    "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+  },
+  "r1": {
+    "ref": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+    "path": "03-roof-and-glass/parts/043-study.mjs",
+    "blob": "c708eaca9c25836b5dbd5c876b929e821246a6f6",
+    "sha256": "97b2b97cee8da7da7ae2a3f4bee560695cfa7a442e85cc9655e731b55d0914d4"
+  },
+  "roof": {
+    "ref": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+    "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+    "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+    "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+  },
+  "side": {
+    "ref": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+    "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+  },
+  "sideIF": {
+    "ref": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+    "path": "02-side-and-doors/IF04-R3-PROPOSAL.json",
+    "blob": "957eb3044ab870def8afced739df256b794c76af",
+    "sha256": "51ab2bcacd9cfd993429c92d68c14dcbf915857745f9682dbc4b179075a7486c"
+  },
+  "sharedIF": {
+    "ref": "aa4ea804591690a0f5ea6941f809ddb605c409ca",
+    "path": "shared/INTERFACE_PROPOSALS_R3.json",
+    "blob": "c1e3293198d8d7307596e87ffe01d0eaffd2df1c",
+    "sha256": "56ca774202a5b5e643ee7600575d22052866b8ebe9517bd7d19fe765aaf9ace2"
+  },
+  "sharedR2": {
+    "ref": "aa4ea804591690a0f5ea6941f809ddb605c409ca",
+    "path": "shared/INTERFACE_PROPOSALS_R2.json",
+    "blob": "b112b891a708fb1715402a13741c32e1a56c3feb",
+    "sha256": "109f7d3b11e4fceb516fb037e756d00fefc5a1319cff26689473bf383f5a4984"
+  },
+  "evalR2": {
+    "ref": "aa4ea804591690a0f5ea6941f809ddb605c409ca",
+    "path": "shared/prototypes/interface-r2.mjs",
+    "blob": "60fce6c371ec9c51b277a7614e490ffbb8b704f0",
+    "sha256": "f4b5f33afc1717a75c93c99a04cb589612766d7037b4883f63dd0ab567b03745"
+  },
+  "shader": {
+    "ref": "a8e92d031c35927de93f768430dc96f48f84b41a",
+    "path": "shared/baseline/roadster-material.js",
+    "blob": "73f0f2293336d3d5336e32ebed6dfb00ab4b0c52",
+    "sha256": "5224335f65a67891fb05a62b32c6038c75b793ddbd0dc52070a4a1c55417bcdc"
+  }
+}
