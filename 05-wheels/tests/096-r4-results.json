@@ -1,0 +1,738 @@
+{
+  "execution": "V8 exact source function bodies evaluated after import/export mapping, SHA256 computed on mesh bytes; native Node wrapper supplied but not run this turn",
+  "main": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "base": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+  "pins": {
+    "rim": {
+      "ref": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+    },
+    "anim": {
+      "ref": "0da653db7a63cc5ea460b3d0e40016699e2a56b6",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+    },
+    "nose": {
+      "ref": "a8e92d031c35927de93f768430dc96f48f84b41a",
+      "path": "01-front/parts/001.js",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+    },
+    "hood": {
+      "ref": "a8e92d031c35927de93f768430dc96f48f84b41a",
+      "path": "01-front/parts/002.js",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5"
+    },
+    "shared": {
+      "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+      "path": "shared/INTERFACE_PROPOSALS_R2_1.json",
+      "blob": "5865f99a3cbb832b40948597fcb61a46c6aa33e8"
+    }
+  },
+  "sourceSHA256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341",
+  "testSHA256": "d4052ee21320d36d315539343317d067dfa2d3a86679907015c84f328dac0b5a",
+  "result": {
+    "hub": {
+      "left": {
+        "triangles": 13056,
+        "vertices": 39168,
+        "sha256": "8118297f942c6ea204f752cb64e06a658ea57cfe6f9f786eaea40a824f78dc2b",
+        "rmin": 0.0219999991296181,
+        "rmax": 0.09000000357627869,
+        "xmin": -0.03999999910593033,
+        "xmax": 0.02500000037252903,
+        "nerr": 4.1351953861124e-8,
+        "mindot": 0.9999664822468732,
+        "minArea": 0.0000015237628659782343,
+        "volume": 0.0012075211145537595,
+        "edges": 19584,
+        "animation": {
+          "vertices": 156672,
+          "maxError": 5.551115123125783e-17,
+          "maxNormal": 4.1351953861124e-8
+        }
+      },
+      "right": {
+        "triangles": 13056,
+        "vertices": 39168,
+        "sha256": "46b52e7713570dce2ad6c4fa808044ad96eac7ac3587827aeeb1b1ed187b2b73",
+        "rmin": 0.0219999991296181,
+        "rmax": 0.09000000357627869,
+        "xmin": -0.03999999910593033,
+        "xmax": 0.02500000037252903,
+        "nerr": 4.1351953861124e-8,
+        "mindot": 0.9999664822468732,
+        "minArea": 0.0000015237628659782343,
+        "volume": 0.0012075211145537595,
+        "edges": 19584,
+        "animation": {
+          "vertices": 156672,
+          "maxError": 5.551115123125783e-17,
+          "maxNormal": 4.1351953861124e-8
+        }
+      }
+    },
+    "hoodProxy": [
+      {
+        "side": "left",
+        "deg": -30,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.03532399192293055
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.20155693649268264
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31737673847149606
+        }
+      },
+      {
+        "side": "left",
+        "deg": -30,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.0009284002136329961
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.17894990803632105
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2778807022597935
+        }
+      },
+      {
+        "side": "left",
+        "deg": -30,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 27,
+          "insideVertexOccurrences": 42,
+          "lowerBoundM": 0
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.16081825293766583
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.24122976013893552
+        }
+      },
+      {
+        "side": "left",
+        "deg": -15,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.053039264408041215
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.25646452706919215
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3183724718854518
+        }
+      },
+      {
+        "side": "left",
+        "deg": -15,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.032360557855622245
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2408616743852958
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.28007663794765614
+        }
+      },
+      {
+        "side": "left",
+        "deg": -15,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.018336312098217466
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.22930400557813546
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.24527295537699456
+        }
+      },
+      {
+        "side": "left",
+        "deg": 0,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.09954599096054306
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3101965960215299
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3216651778964273
+        }
+      },
+      {
+        "side": "left",
+        "deg": 0,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.09530331143201184
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3034792243980373
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.28466540803141227
+        }
+      },
+      {
+        "side": "left",
+        "deg": 0,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.09292305762214373
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.29992520011039336
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.251712329744423
+        }
+      },
+      {
+        "side": "left",
+        "deg": 15,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11735110434721285
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.32307182355604325
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.32298846218177873
+        }
+      },
+      {
+        "side": "left",
+        "deg": 15,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11735110434721285
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31985110434721287
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2865958585521273
+        }
+      },
+      {
+        "side": "left",
+        "deg": 15,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11735110434721285
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31985110434721287
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2541960426591659
+        }
+      },
+      {
+        "side": "left",
+        "deg": 30,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11051599387944444
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3167323193365815
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3215747494004728
+        }
+      },
+      {
+        "side": "left",
+        "deg": 30,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11051599387944444
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31301599387944445
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.284206924880275
+        }
+      },
+      {
+        "side": "left",
+        "deg": 30,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11051599387944444
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31301599387944445
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2511984799610657
+        }
+      },
+      {
+        "side": "right",
+        "deg": -30,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11051599387944444
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3167323193365815
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3215747494004728
+        }
+      },
+      {
+        "side": "right",
+        "deg": -30,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11051599387944444
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31301599387944445
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.284206924880275
+        }
+      },
+      {
+        "side": "right",
+        "deg": -30,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11051599387944444
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31301599387944445
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2511984799610657
+        }
+      },
+      {
+        "side": "right",
+        "deg": -15,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11735110434721285
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.32306823134917273
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3229310541222411
+        }
+      },
+      {
+        "side": "right",
+        "deg": -15,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11735110434721285
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31985110434721287
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2865608131721522
+        }
+      },
+      {
+        "side": "right",
+        "deg": -15,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.11735110434721285
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31985110434721287
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2541809390362769
+        }
+      },
+      {
+        "side": "right",
+        "deg": 0,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.09954599096054306
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3101965960215299
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3216651778964273
+        }
+      },
+      {
+        "side": "right",
+        "deg": 0,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.09530331143201184
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3034792243980373
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.28466540803141227
+        }
+      },
+      {
+        "side": "right",
+        "deg": 0,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.09292305762214373
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.29992520011039336
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.251712329744423
+        }
+      },
+      {
+        "side": "right",
+        "deg": 15,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.053039264408041215
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.25646452706919215
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.3183724718854518
+        }
+      },
+      {
+        "side": "right",
+        "deg": 15,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.032360557855622245
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2408616743852958
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.28007663794765614
+        }
+      },
+      {
+        "side": "right",
+        "deg": 15,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.018336312098217466
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.22930400557813546
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.24527295537699456
+        }
+      },
+      {
+        "side": "right",
+        "deg": 30,
+        "dy": -0.05,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.03532399192293055
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.20155693649268264
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.31737673847149606
+        }
+      },
+      {
+        "side": "right",
+        "deg": 30,
+        "dy": 0,
+        "tire": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.0009284002136329961
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.17894990803632105
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.2778807022597935
+        }
+      },
+      {
+        "side": "right",
+        "deg": 30,
+        "dy": 0.05,
+        "tire": {
+          "possibleTriangles": 28,
+          "insideVertexOccurrences": 42,
+          "lowerBoundM": 0
+        },
+        "rimConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.16081825293766583
+        },
+        "hubConservativeSolid": {
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "lowerBoundM": 0.24122976013893552
+        }
+      }
+    ],
+    "packaging": {
+      "rimInnerRadius": 0.276,
+      "hubOuterRadius": 0.09,
+      "radialGap": 0.18600000000000003,
+      "discHypothesis": {
+        "radius": 0.17,
+        "outwardX": [
+          -0.055,
+          -0.025
+        ]
+      },
+      "caliperHypothesis": {
+        "radius": 0.205,
+        "outwardX": [
+          -0.075,
+          0.005
+        ]
+      },
+      "hubDiscAxialOverlap": 0.015,
+      "hubCaliperAxialOverlap": 0.045,
+      "hubBrakeStatus": "overlapping hypothetical bounding packages; no actual brake shape or bore, no clearance claim",
+      "spokeHubDatum": {
+        "radius": 0.09,
+        "outwardX": [
+          -0.01465,
+          0.012
+        ]
+      },
+      "spokeRimDatum": {
+        "radius": 0.276,
+        "outwardX": [
+          0.081,
+          0.1078
+        ]
+      },
+      "actualSpoke": null,
+      "actualVehicleMount": null,
+      "actualBrake": null,
+      "actualTire": null,
+      "actualArch": null,
+      "actualSteeringAxis": null,
+      "actualTravel": null,
+      "actualOffset": null,
+      "beadSeatDatum": 0.57
+    },
+    "checks": 32,
+    "approved095": {
+      "left": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec",
+      "right": "f75d461258151ea70da615c581236d4eb737c09dc4766cd19282df8e8d7ff068"
+    },
+    "hoodSummary": {
+      "hoodTriangles": 8032,
+      "hoodSha256": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+      "states": 30,
+      "tireWitnessStates": 2,
+      "rimMinConservativeLowerBoundM": 0.16081825293766583,
+      "hubMinConservativeLowerBoundM": 0.24122976013893552,
+      "rimUnresolved": 0,
+      "hubUnresolved": 0
+    }
+  }
+}

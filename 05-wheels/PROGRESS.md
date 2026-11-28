@@ -5,3 +5,5 @@
 - R2: Node R1 28/28 en integratie 24/24 op exacte externe prototypes; interfacevoorstel en afstemming via PR #11/#15/#18/#19/#20; #14 blijft draft.
 
 - R3: 095 definitief door gebruiker goedgekeurd op fe016753fdedd7a8a1da264e36050325280cf6bd; onveranderd. 34 nieuwe V8 assertions, werkelijke 139/027/057 en Shared R2.1. Hypothetische package/sweep, geen finale lock. PR #14 draft.
+
+- R4: lokale 096-kandidaat gebouwd; 095 byte-identiek en user-approved. 32 V8 assertions; exact 002-proxywitnesses gereproduceerd. Geen 097–112 gestart, PR #14 draft.

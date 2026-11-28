@@ -1,0 +1,80 @@
+{
+  "part": "096",
+  "revision": 1,
+  "status": "candidate-not-approved",
+  "sourceMain": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "approved095Head": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+  "defaults": {
+    "outerRadius": 0.09,
+    "boreRadius": 0.022,
+    "inboardX": -0.04,
+    "outboardX": 0.025,
+    "segments": 384
+  },
+  "coordinateSpace": "local only, side mirror already applied, spin +X, translation only via 139 study; no vehicle mount",
+  "interfaces": {
+    "spokeHubDatum": {
+      "r": 0.09,
+      "outwardX": [
+        -0.01465,
+        0.012
+      ]
+    },
+    "spokeRimDatum": {
+      "r": 0.276,
+      "outwardX": [
+        0.081,
+        0.1078
+      ]
+    },
+    "spokeGeometry": null,
+    "beadSeatDatum": 0.57,
+    "beadSeatActual": null,
+    "fullRimWidth": null,
+    "offset": null,
+    "mountingFace": null,
+    "fasteners": null,
+    "bearing": null,
+    "brakeActual": null,
+    "tireActual": null,
+    "arch019020": null,
+    "kingpin": null,
+    "steeringLimits": null,
+    "suspensionTravel": null,
+    "camber": null
+  },
+  "hypotheses": {
+    "disc": {
+      "r": 0.17,
+      "outwardX": [
+        -0.055,
+        -0.025
+      ]
+    },
+    "caliper": {
+      "outerR": 0.205,
+      "outwardX": [
+        -0.075,
+        0.005
+      ]
+    },
+    "proxyGrid": {
+      "steerDeg": [
+        -30,
+        -15,
+        0,
+        15,
+        30
+      ],
+      "heaveM": [
+        -0.05,
+        0,
+        0.05
+      ],
+      "radius": 0.359,
+      "width": 0.255,
+      "axisAtNominalCenter": true
+    }
+  },
+  "note": "Hub/brake bounding volumes overlap axially, no physical clearance. The central bore is a visual design, not measured axle/fastener geometry."
+}
