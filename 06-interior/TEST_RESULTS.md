@@ -32,3 +32,6 @@
 
 ## R3
 5043 assertions geslaagd in V8 op exacte gepinde modulebron (ES export syntax aangepast voor isolaat) en R3-functies. Reproduceerbare Node wrapper tests/113-r3-cross.mjs nog niet in Node/CI uitgevoerd. Zie tests/113-r3-results.json voor exacte resultaten en beperkingen.
+
+## R4
+114: 22,024 isolated cross-PR diagnostic assertions PASS; Node 22.16.0 native local 16/16 PASS after identifying runtime-specific raw Float32 hash mismatch and verifying matching 1e-6 canonical fingerprint. Full native cross-PR wrapper not run; source hashes and outputs pinned. See tests/114-r4-results.json and tests/114-r4-native-results.json.

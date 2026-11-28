@@ -1,0 +1,959 @@
+{
+  "status": "PASS_DIAGNOSTICS_ONLY",
+  "assertions": 22024,
+  "seat": {
+    "min": [
+      -0.24400000274181366,
+      0.0016093750018626451,
+      -0.3100000023841858
+    ],
+    "max": [
+      0.24400000274181366,
+      0.699999988079071,
+      0.35606250166893005
+    ],
+    "triangles": 4640,
+    "vertices": 13920,
+    "sha256LE": "2be257e010f74f2b1b1a98b17fe901b9213f0414f1ad8f9e1d8acc8fa6d21cb4",
+    "componentVerticalGapMm": 9.625,
+    "components": {
+      "cushion": {
+        "min": [
+          -0.24400000274181366,
+          0.0016093750018626451,
+          -0.3100000023841858
+        ],
+        "max": [
+          0.24400000274181366,
+          0.16837500035762787,
+          0.25999999046325684
+        ],
+        "triangles": 2320,
+        "vertices": 6960,
+        "volumeM3": 0.03182513607774212,
+        "minTriangleAreaM2": 0.000020748723306693845,
+        "maxNormalError": 4.0781956700541855e-8,
+        "minNormalDot": 0.78743442599582,
+        "sha256LE": "8543bbab64f99af87c4acd2815a7ffa8c9fddc4d829234d9425bcdd9daabb51b"
+      },
+      "back": {
+        "min": [
+          -0.23800000548362732,
+          0.17800000309944153,
+          0.17599999904632568
+        ],
+        "max": [
+          0.23800000548362732,
+          0.699999988079071,
+          0.35606250166893005
+        ],
+        "triangles": 2320,
+        "vertices": 6960,
+        "volumeM3": 0.017946118495114887,
+        "minTriangleAreaM2": 0.000009454542513508766,
+        "maxNormalError": 3.845473206531835e-8,
+        "minNormalDot": 0.57686085412534,
+        "sha256LE": "3ccb2e9bf4536a532f9dacebf32f404b698ddb24a3a098ed90279179fb37ab25"
+      }
+    }
+  },
+  "floors": {
+    "R1-A": {
+      "triangles": 36,
+      "sha256LE": "c80cf8cd01f1977b35bb441022bc8b7df50072bfd946aa89e1cff3d222bd25bd",
+      "floorMin": [
+        -0.7200000286102295,
+        0.2549999952316284,
+        -1.0199999809265137
+      ],
+      "floorMax": [
+        0.7200000286102295,
+        0.30000001192092896,
+        1.0399999618530273
+      ],
+      "baseIntrusionMm": 0,
+      "trials": [
+        {
+          "id": "P1",
+          "translation": [
+            -0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          "seatMin": [
+            -0.5940000027418136,
+            0.325,
+            -0.4300000023841858
+          ],
+          "seatMax": [
+            -0.10599999725818632,
+            1.0233906130772084,
+            0.23606250166893006
+          ],
+          "floorTopMaxM": 0.3,
+          "floorFootprintEdgeGapMm": 126,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 56.6094,
+          "mockSillBoxGapMm": 166,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": true,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                103,
+                -203.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -475.3917,
+                -367.2114,
+                68.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                103,
+                -203.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -475.3192,
+                -342.2113,
+                68.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        },
+        {
+          "id": "P2",
+          "translation": [
+            -0.38,
+            0.32339062499813737,
+            0.16
+          ],
+          "seatMin": [
+            -0.6240000027418137,
+            0.325,
+            -0.1500000023841858
+          ],
+          "seatMax": [
+            -0.13599999725818634,
+            1.0233906130772084,
+            0.5160625016689301
+          ],
+          "floorTopMaxM": 0.3,
+          "floorFootprintEdgeGapMm": 52.8237,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 56.6094,
+          "mockSillBoxGapMm": 136,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": true,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                73,
+                -203.3906,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -445.3917,
+                -367.2114,
+                348.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                73,
+                -203.3906,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -445.3192,
+                -342.2113,
+                348.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        }
+      ]
+    },
+    "R3-A-retain": {
+      "triangles": 52,
+      "sha256LE": "68f1b089795171c678245592e45a5acd376f22eb4f241f9cd3edb283c2d266d5",
+      "floorMin": [
+        -0.699999988079071,
+        0.2549999952316284,
+        -1
+      ],
+      "floorMax": [
+        0.699999988079071,
+        0.30000001192092896,
+        0.949999988079071
+      ],
+      "baseIntrusionMm": 0,
+      "trials": [
+        {
+          "id": "P1",
+          "translation": [
+            -0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          "seatMin": [
+            -0.5940000027418136,
+            0.325,
+            -0.4300000023841858
+          ],
+          "seatMax": [
+            -0.10599999725818632,
+            1.0233906130772084,
+            0.23606250166893006
+          ],
+          "floorTopMaxM": 0.3,
+          "floorFootprintEdgeGapMm": 106,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 56.6094,
+          "mockSillBoxGapMm": 166,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": true,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                103,
+                -203.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -475.3917,
+                -367.2114,
+                68.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                103,
+                -203.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -475.3192,
+                -342.2113,
+                68.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        },
+        {
+          "id": "P2",
+          "translation": [
+            -0.38,
+            0.32339062499813737,
+            0.16
+          ],
+          "seatMin": [
+            -0.6240000027418137,
+            0.325,
+            -0.1500000023841858
+          ],
+          "seatMax": [
+            -0.13599999725818634,
+            1.0233906130772084,
+            0.5160625016689301
+          ],
+          "floorTopMaxM": 0.3,
+          "floorFootprintEdgeGapMm": 52.8237,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 56.6094,
+          "mockSillBoxGapMm": 136,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": true,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                73,
+                -203.3906,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -445.3917,
+                -367.2114,
+                348.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                73,
+                -203.3906,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -445.3192,
+                -342.2113,
+                348.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        }
+      ]
+    },
+    "R3-A-r2-top": {
+      "triangles": 52,
+      "sha256LE": "dbe42f84bf76790639fa9623e797fc38cf11d787d076445f34c1e2abfa4e5e0e",
+      "floorMin": [
+        -0.699999988079071,
+        0.1850000023841858,
+        -1
+      ],
+      "floorMax": [
+        0.699999988079071,
+        0.23000000417232513,
+        0.949999988079071
+      ],
+      "baseIntrusionMm": 45,
+      "trials": [
+        {
+          "id": "P1",
+          "translation": [
+            -0.35,
+            0.25339062499813736,
+            -0.12
+          ],
+          "seatMin": [
+            -0.5940000027418136,
+            0.255,
+            -0.4300000023841858
+          ],
+          "seatMax": [
+            -0.10599999725818632,
+            0.9533906130772084,
+            0.23606250166893006
+          ],
+          "floorTopMaxM": 0.23,
+          "floorFootprintEdgeGapMm": 106,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 126.6094,
+          "mockSillBoxGapMm": 166,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": false,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                103,
+                -133.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -475.3917,
+                -297.2114,
+                68.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                103,
+                -133.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -475.3192,
+                -272.2113,
+                68.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        },
+        {
+          "id": "P2",
+          "translation": [
+            -0.38,
+            0.25339062499813736,
+            0.16
+          ],
+          "seatMin": [
+            -0.6240000027418137,
+            0.255,
+            -0.1500000023841858
+          ],
+          "seatMax": [
+            -0.13599999725818634,
+            0.9533906130772084,
+            0.5160625016689301
+          ],
+          "floorTopMaxM": 0.23,
+          "floorFootprintEdgeGapMm": 52.8237,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 126.6094,
+          "mockSillBoxGapMm": 136,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": false,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                73,
+                -133.3906,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -445.3917,
+                -297.2114,
+                348.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                73,
+                -133.3906,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -445.3192,
+                -272.2113,
+                348.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        }
+      ]
+    },
+    "R1-B": {
+      "triangles": 36,
+      "sha256LE": "60d3e05c845c8db3ec2fb78515d5b963355bf0498bea1be95ac7ac67ce6529c9",
+      "floorMin": [
+        -0.699999988079071,
+        0.24500000476837158,
+        -1.0199999809265137
+      ],
+      "floorMax": [
+        0.699999988079071,
+        0.38999998569488525,
+        1.0399999618530273
+      ],
+      "baseIntrusionMm": 0,
+      "trials": [
+        {
+          "id": "P1",
+          "translation": [
+            -0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          "seatMin": [
+            -0.5940000027418136,
+            0.325,
+            -0.4300000023841858
+          ],
+          "seatMax": [
+            -0.10599999725818632,
+            1.0233906130772084,
+            0.23606250166893006
+          ],
+          "floorTopMaxM": 0.3,
+          "floorFootprintEdgeGapMm": 106,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 56.6094,
+          "mockSillBoxGapMm": 166,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": true,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                103,
+                -203.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -475.3917,
+                -367.2114,
+                68.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                103,
+                -203.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -475.3192,
+                -342.2113,
+                68.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        },
+        {
+          "id": "P2",
+          "translation": [
+            -0.38,
+            0.33999687516503035,
+            0.16
+          ],
+          "seatMin": [
+            -0.6240000027418137,
+            0.341606250166893,
+            -0.1500000023841858
+          ],
+          "seatMax": [
+            -0.13599999725818634,
+            1.0399968632441015,
+            0.5160625016689301
+          ],
+          "floorTopMaxM": 0.316606250166893,
+          "floorFootprintEdgeGapMm": 32.8237,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 40.0031,
+          "mockSillBoxGapMm": 136,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": true,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                73,
+                -219.9969,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -445.3917,
+                -383.8176,
+                348.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                73,
+                -219.9969,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -445.3192,
+                -358.8176,
+                348.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        }
+      ]
+    },
+    "R3-B-retain": {
+      "triangles": 36,
+      "sha256LE": "89c58a2eab0722bbdf8594692738d2e72e8a7ccdfa8e3ca521e9e975135fc6b1",
+      "floorMin": [
+        -0.699999988079071,
+        0.24500000476837158,
+        -1
+      ],
+      "floorMax": [
+        0.699999988079071,
+        0.371052622795105,
+        0.949999988079071
+      ],
+      "baseIntrusionMm": 0,
+      "trials": [
+        {
+          "id": "P1",
+          "translation": [
+            -0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          "seatMin": [
+            -0.5940000027418136,
+            0.325,
+            -0.4300000023841858
+          ],
+          "seatMax": [
+            -0.10599999725818632,
+            1.0233906130772084,
+            0.23606250166893006
+          ],
+          "floorTopMaxM": 0.3,
+          "floorFootprintEdgeGapMm": 106,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 56.6094,
+          "mockSillBoxGapMm": 166,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": true,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                103,
+                -203.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -475.3917,
+                -367.2114,
+                68.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                103,
+                -203.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -475.3192,
+                -342.2113,
+                68.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        },
+        {
+          "id": "P2",
+          "translation": [
+            -0.38,
+            0.33999687516503035,
+            0.16
+          ],
+          "seatMin": [
+            -0.6240000027418137,
+            0.341606250166893,
+            -0.1500000023841858
+          ],
+          "seatMax": [
+            -0.13599999725818634,
+            1.0399968632441015,
+            0.5160625016689301
+          ],
+          "floorTopMaxM": 0.316606250166893,
+          "floorFootprintEdgeGapMm": 32.8237,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 40.0031,
+          "mockSillBoxGapMm": 136,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": true,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                73,
+                -219.9969,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -445.3917,
+                -383.8176,
+                348.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                73,
+                -219.9969,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -445.3192,
+                -358.8176,
+                348.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        }
+      ]
+    },
+    "R3-B-r2-top": {
+      "triangles": 36,
+      "sha256LE": "a2de0d99c5020c1809ee8d4fb7cd3dc99df1d182ab36084dd1874ae21aaffb2f",
+      "floorMin": [
+        -0.699999988079071,
+        0.16500000655651093,
+        -1
+      ],
+      "floorMax": [
+        0.699999988079071,
+        0.2357894778251648,
+        0.949999988079071
+      ],
+      "baseIntrusionMm": 65,
+      "trials": [
+        {
+          "id": "P1",
+          "translation": [
+            -0.35,
+            0.24339062499813735,
+            -0.12
+          ],
+          "seatMin": [
+            -0.5940000027418136,
+            0.245,
+            -0.4300000023841858
+          ],
+          "seatMax": [
+            -0.10599999725818632,
+            0.9433906130772084,
+            0.23606250166893006
+          ],
+          "floorTopMaxM": 0.22,
+          "floorFootprintEdgeGapMm": 106,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 136.6094,
+          "mockSillBoxGapMm": 166,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": false,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                103,
+                -123.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -475.3917,
+                -287.2114,
+                68.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                103,
+                -123.3906,
+                -1280
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -475.3192,
+                -262.2113,
+                68.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        },
+        {
+          "id": "P2",
+          "translation": [
+            -0.38,
+            0.24708090281300246,
+            0.16
+          ],
+          "seatMin": [
+            -0.6240000027418137,
+            0.2486902778148651,
+            -0.1500000023841858
+          ],
+          "seatMax": [
+            -0.13599999725818634,
+            0.9470808908920735,
+            0.5160625016689301
+          ],
+          "floorTopMaxM": 0.2236902778148651,
+          "floorFootprintEdgeGapMm": 32.8237,
+          "floorGapExactLowerBoundMm": 25,
+          "minSampledRayGapMm": 25,
+          "maxActualTopResidualMm": 0,
+          "mockCeilingAboveSeatMm": 132.9191,
+          "mockSillBoxGapMm": 136,
+          "seatInsideMockBox": true,
+          "wholeFloorAndSeatInsideMockBox": false,
+          "ownerMeshAabbSeparation": {
+            "side-A": {
+              "axisGapMm": [
+                73,
+                -127.0809,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-A": {
+              "axisGapMm": [
+                -445.3917,
+                -290.9016,
+                348.1762
+              ],
+              "separatedByAabb": true
+            },
+            "side-B": {
+              "axisGapMm": [
+                73,
+                -127.0809,
+                -1000
+              ],
+              "separatedByAabb": true
+            },
+            "roof-B": {
+              "axisGapMm": [
+                -445.3192,
+                -265.9016,
+                348.1762
+              ],
+              "separatedByAabb": true
+            }
+          }
+        }
+      ]
+    }
+  },
+  "owners": [
+    {
+      "id": "side-A",
+      "triangles": 6704,
+      "min": [
+        -0.9700000286102295,
+        0.8199999928474426,
+        -1.0499999523162842
+      ],
+      "max": [
+        -0.6970000267028809,
+        0.9511166214942932,
+        0.8500000238418579
+      ],
+      "sha256LE": "c1b6732214a2f158bb4cf64e649f04723d82748cebecec94b4b1d5875a133013"
+    },
+    {
+      "id": "roof-A",
+      "triangles": 512,
+      "min": [
+        -0.5813916921615601,
+        0.6561792492866516,
+        -1.4818238019943237
+      ],
+      "max": [
+        0.5813916921615601,
+        1.100820779800415,
+        -0.4981761574745178
+      ],
+      "sha256LE": "526e4a1534b8f98baf384cf1683dc5bb151504b8d8d2fd0981a1c16b7b3f3bfa"
+    },
+    {
+      "id": "side-B",
+      "triangles": 6704,
+      "min": [
+        -0.9941818714141846,
+        0.8199999928474426,
+        -1.0499999523162842
+      ],
+      "max": [
+        -0.6970000267028809,
+        0.9511166214942932,
+        0.8500000238418579
+      ],
+      "sha256LE": "e82bc15e433ab18697f98639db031666977464046214f39f2f99bf4f0d3bb4c4"
+    },
+    {
+      "id": "roof-B",
+      "triangles": 512,
+      "min": [
+        -0.5813191533088684,
+        0.6811792850494385,
+        -1.3818238973617554
+      ],
+      "max": [
+        0.5813191533088684,
+        1.100820779800415,
+        -0.4981761574745178
+      ],
+      "sha256LE": "1369312d4e6165f6c4fe597969ded3180c0a73ccd9df1079d44155e0fc59fe97"
+    }
+  ],
+  "limitations": "No selected vehicle placement, rail, headrest, occupant, true sill/roof/headroom, full door or dynamic clearance. AABB separation only for actual high 027 shoulder and 043 contour ribbons. R2-top floors retain mock base conflicts."
+}

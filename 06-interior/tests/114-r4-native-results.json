@@ -1,0 +1,31 @@
+{
+  "node": "v22.16.0",
+  "checks": 16,
+  "sourceSha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf",
+  "output": {
+    "cushion": {
+      "triangles": 2320,
+      "rawSha256": "4e5c35be79041b06643a8ead07d27343b1bcc3208e4a769d066784446f7eac82",
+      "canonicalSha256": "62511d550eeccd6896d52afc97fc711ca3d05771aa7da85faa6db23fc6c1cb24",
+      "maxNormalError": 4.0781956700541855e-8
+    },
+    "back": {
+      "triangles": 2320,
+      "rawSha256": "3ccb2e9bf4536a532f9dacebf32f404b698ddb24a3a098ed90279179fb37ab25",
+      "canonicalSha256": "8751443f7dd6439a81cefec99253e00d1852a271f06041a7904dface8fae4b6a",
+      "maxNormalError": 3.845473206531835e-8
+    },
+    "all": {
+      "triangles": 4640,
+      "rawSha256": "151f146d749bd07905818b8681124097ffdd409912bbf9e0974ad0017aa91e13",
+      "canonicalSha256": "ac392ff5ee93083914db7d827abc88e5ee6f684fe69c0b5f6065eb1b94dd8f96",
+      "maxNormalError": 4.0781956700541855e-8
+    }
+  },
+  "isolatedV8RawSha256": {
+    "cushion": "8543bbab64f99af87c4acd2815a7ffa8c9fddc4d829234d9425bcdd9daabb51b",
+    "back": "3ccb2e9bf4536a532f9dacebf32f404b698ddb24a3a098ed90279179fb37ab25",
+    "all": "2be257e010f74f2b1b1a98b17fe901b9213f0414f1ad8f9e1d8acc8fa6d21cb4"
+  },
+  "note": "Initial raw hash equality failed on Node 22.16.0 for cushion/combined; both runtimes have identical reported bounds/volumes/normal metrics and all values share the same quantized int32 LE hash at 1e-6 resolution. No raw bitwise equality claim. Native local model test uses exact SHA256-verified source copy; full cross-PR Node wrapper not executed here."
+}

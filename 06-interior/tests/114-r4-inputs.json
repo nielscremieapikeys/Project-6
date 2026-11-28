@@ -1,0 +1,56 @@
+{
+  "floor1": {
+    "ref": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+    "path": "06-interior/parts/113-r1.js",
+    "sha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+    "exports": [
+      "variants",
+      "geometry"
+    ],
+    "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c"
+  },
+  "floor3": {
+    "ref": "823e18bec989d22176a39aa0cdecf0ab1c0c2a48",
+    "path": "06-interior/parts/113-r3.js",
+    "sha": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c",
+    "exports": [
+      "candidate",
+      "geometry",
+      "interpolate"
+    ],
+    "sha256": "23105d6f95140293422f7faaeb76a003f9b559e53b3dbbaa6813912bfc3c9294"
+  },
+  "side": {
+    "ref": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "sha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+    "exports": [
+      "surface",
+      "geometry",
+      "glassBoundary"
+    ],
+    "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+  },
+  "roof": {
+    "ref": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+    "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+    "sha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+    "exports": [
+      "geometry",
+      "lower",
+      "upper",
+      "pillar"
+    ],
+    "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+  },
+  "shared": {
+    "ref": "aa4ea804591690a0f5ea6941f809ddb605c409ca",
+    "path": "shared/INTERFACE_PROPOSALS_R3.json",
+    "sha": "c1e3293198d8d7307596e87ffe01d0eaffd2df1c",
+    "sha256": "56ca774202a5b5e643ee7600575d22052866b8ebe9517bd7d19fe765aaf9ace2"
+  },
+  "model": {
+    "path": "06-interior/parts/114-r4.js",
+    "sha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf"
+  }
+}
