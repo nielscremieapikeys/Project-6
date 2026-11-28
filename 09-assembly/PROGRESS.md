@@ -5,3 +5,5 @@ Parallel R3 follow-up: five PR heads advanced; nine previously reviewed source f
 
 ## R4
 196 executed V8 assertions across sequential pinned snapshots. Seven of eight released IDs available and validated as studies: 028/044/058/096/114/129/140; 007 not published at front pin 991b06e. 057/113 technical revisions separate, no approval transfer. 13 unique user-approved, five active; original manifest unchanged. Exterior-only study independently reproduces strict shell counts, no collision model approved. No merge, no production binding.
+
+Final R4 observation supersedes earlier absent-007 entries: 007 at d12fee30a56c90f3fddbf6956f8150ebd114061c, both variants tested; all eight released study IDs now source-pinned, 221 R4 checks passed across snapshots. Review-only; no new approval/activation.

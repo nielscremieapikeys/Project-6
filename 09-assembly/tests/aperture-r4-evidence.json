@@ -1,0 +1,127 @@
+{
+  "main": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "front": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+  "checks": [
+    "001 source mesh before study",
+    "002 source mesh before study",
+    "003-r3 source mesh before study",
+    "005-r2 source mesh before study",
+    "A finite geometry buffer",
+    "A finite normals and no degenerate facets",
+    "A closed contour",
+    "A diagnostic offset exactly 1.5 mm",
+    "B finite geometry buffer",
+    "B finite normals and no degenerate facets",
+    "B closed contour",
+    "B diagnostic offset exactly 1.5 mm",
+    "007 no cut depth or lamp dimension",
+    "007 no activation or inherited approval",
+    "explicit A/B required",
+    "001 source mesh after study",
+    "002 source mesh after study",
+    "003-r3 source mesh after study",
+    "005-r2 source mesh after study"
+  ],
+  "gateChecks": [
+    "all eight source pins present, none active",
+    "007 no approval",
+    "007 no collision alias",
+    "007 source hash",
+    "007 mesh hash",
+    "007 dependency omitted"
+  ],
+  "pins": {
+    "007-r1.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/007-r1.js",
+      "blobSha": "e7d1cbfee9fc568af15f1cab6a01f9d52af00675",
+      "sha256": "a09f78a0949d6e828e9348d362f21ab99ccc0b003b2362c7ce572d14d37081a0"
+    },
+    "001.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/001.js",
+      "blobSha": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+      "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+    },
+    "003-r3.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/003-r3.js",
+      "blobSha": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+      "sha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab"
+    },
+    "002.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/002.js",
+      "blobSha": "9785e9adfc301ba801b337052e106eebf75518c5",
+      "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+    },
+    "corner-revision.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/corner-revision.js",
+      "blobSha": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+      "sha256": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+    },
+    "003-approved.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/003-approved.js",
+      "blobSha": "7d0e3698d659bf4d5f93294be37071b2fba11111",
+      "sha256": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa"
+    },
+    "003-variants.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/003-variants.js",
+      "blobSha": "f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+      "sha256": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91"
+    },
+    "003.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/003.js",
+      "blobSha": "6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+      "sha256": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c"
+    },
+    "005-r2.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/005-r2.js",
+      "blobSha": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+      "sha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741"
+    },
+    "005.js": {
+      "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "path": "01-front/parts/005.js",
+      "blobSha": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+      "sha256": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677"
+    }
+  },
+  "metrics": {
+    "A": {
+      "maxOffsetErrorM": 1.1622647289044608e-16,
+      "triangles": 384
+    },
+    "B": {
+      "maxOffsetErrorM": 1.1839487723541708e-16,
+      "triangles": 384
+    }
+  },
+  "meshes": [
+    {
+      "variant": "A",
+      "triangles": 384,
+      "sha256": "4fcf4bcc2361d7a995e37201f480a17fc20a0f3dbfdde998fdfa46fef6679457",
+      "maxNormalError": 3.045770258225389e-8,
+      "degenerate": 0
+    },
+    {
+      "variant": "B",
+      "triangles": 384,
+      "sha256": "29abfe8913a634f95200e7287f3acab596ba39a60bcb76f3809d6570f1c8404e",
+      "maxNormalError": 3.1927578358903475e-8,
+      "degenerate": 0
+    }
+  ],
+  "scope": {
+    "pr": 19,
+    "files": 32,
+    "inScope": true
+  },
+  "execution": "V8 pinned source bodies; ESM adapter; no Node or GPU; no physical aperture cut."
+}
