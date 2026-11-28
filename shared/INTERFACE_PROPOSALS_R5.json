@@ -112,7 +112,12 @@
       "minPhysicalThickness": null,
       "allowedPenetration": null,
       "contactTolerance": null,
-      "008": "reflect 007 A/B debug guide, offset 1.5mm diagnostic; no panel cut"
+      "008": "reflect 007 A/B debug guide, offset 1.5mm diagnostic; no panel cut",
+      "new008Evidence": {
+        "file": "tests/interface-r5-008-results.json",
+        "status": "diagnostic ribbon only",
+        "checks": 5
+      }
     },
     "IF-04": {
       "owners": [
@@ -468,6 +473,12 @@
       "blob": "31930e5221f7b10e1492cdd0262ecae74b40309b",
       "sha256": "9a06c99856aa4850e410468b8431ddd774996cc1f7283039bbd73b9770177cbf"
     },
-    "otherSix": "not present at follow-up inventory"
+    "otherSix": "Remaining studies checked separately; historical first follow-up snapshot retained in report.",
+    "008": {
+      "commit": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+      "path": "01-front/parts/008-r1.js",
+      "blob": "0acbba35377afeb49a62a295cb99e96e417fb082",
+      "sourceSha256": "8a8d9f5f4b960aee590e4faf2bf008299a2c83dcd0da4852132e5d9435b7a55e"
+    }
   }
 }
