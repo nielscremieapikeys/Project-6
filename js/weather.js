@@ -65,6 +65,15 @@ export class Environment {
     this.rain = this.makeRain();
     scene.add(this.rain);
 
+    this.streetLights = [];
+    for (let i = 0; i < 10; i++) {
+      const pl = new THREE.PointLight(0xffc27a, 0, 36, 1.7);
+      pl.visible = false;
+      scene.add(pl);
+      this.streetLights.push(pl);
+    }
+    this.lampTimer = 0;
+
     this.scene.fog = new THREE.FogExp2(0xa8c4dc, 0.000075);
   }
 
@@ -161,9 +170,12 @@ export class Environment {
     const azim = Math.cos(sunAngle);
     const sunDir = new THREE.Vector3(azim * 0.6, elev, azim * 0.8 + 0.25).normalize();
 
+    const warm = 1 - THREE.MathUtils.clamp(Math.abs(elev) * 2.6, 0, 1);
     this.sky.material.uniforms.sunPosition.value.copy(sunDir);
     this.envSky.material.uniforms.sunPosition.value.copy(sunDir);
     this.sky.material.uniforms.rayleigh.value = 1.2 + Math.max(0, 1 - Math.abs(elev) * 4) * 2.2;
+    this.sky.material.uniforms.mieCoefficient.value = 0.004 + warm * 0.017;
+    this.envSky.material.uniforms.mieCoefficient.value = 0.004 + warm * 0.02;
 
     const dayFactor = THREE.MathUtils.smoothstep(elev, -0.06, 0.14);
     const night = 1 - dayFactor;
@@ -173,7 +185,7 @@ export class Environment {
     this.sun.position.copy(sunDir).multiplyScalar(380).add(playerPos);
     this.sun.target.position.copy(playerPos);
     this.sun.intensity = Math.max(0, elev) * 3.2 * this.cur.sunDim;
-    this.sun.color.setHSL(0.09 + 0.045 * THREE.MathUtils.clamp(elev * 2, 0, 1), 0.55, 0.55);
+    this.sun.color.setHSL(0.018 + 0.075 * THREE.MathUtils.clamp(elev * 2.2, 0, 1), 0.52 + warm * 0.33, 0.52);
     this.sun.visible = elev > -0.05 && this.cur.sunDim > 0.3;
     this.moon.position.copy(playerPos).add(new THREE.Vector3(-sunDir.x * 300, Math.max(120, -elev * 300), -sunDir.z * 300));
     this.moon.target.position.copy(playerPos);
@@ -205,10 +217,28 @@ export class Environment {
     }
 
     const fogColor = new THREE.Color().setHSL(0.58, 0.35, THREE.MathUtils.lerp(0.08, 0.62, dayFactor));
+    fogColor.lerp(new THREE.Color(0xe0a273), warm * 0.5);
     if (this.scene.fog) {
       this.scene.fog.density = this.cur.fog * (1 + night * 0.5);
       this.scene.fog.color.lerp(fogColor, Math.min(1, dt * 2));
     }
+
+    this.lampTimer -= dt;
+    if (this.lampTimer <= 0) {
+      this.lampTimer = 1.0;
+      const lamps = this.world.lampPositions;
+      if (lamps.length) {
+        const near = lamps
+          .map(l => ({ l, d: (l.x - playerPos.x) ** 2 + (l.z - playerPos.z) ** 2 }))
+          .sort((a, b) => a.d - b.d)
+          .slice(0, this.streetLights.length);
+        this.streetLights.forEach((pl, i) => {
+          if (i < near.length) { pl.position.copy(near[i].l); pl.visible = true; }
+          else pl.visible = false;
+        });
+      }
+    }
+    for (const pl of this.streetLights) pl.intensity = pl.visible ? night * 110 : 0;
 
     this.world.setNight(night);
     const wet = THREE.MathUtils.clamp(this.cur.rain * 1.4, 0, 1);

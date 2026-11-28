@@ -102,6 +102,7 @@ export class Player {
   enterVehicle(v) {
     this.vehicle = v;
     v.isPlayer = true;
+    if (v.doorOpenT !== undefined) v.doorOpenT = 1.4;
     this.mode = v.kind === 'boat' ? 'boat' : v.kind === 'heli' ? 'heli' : 'vehicle';
     this.mesh.visible = false;
     v.setLights(this.mode === 'heli' ? true : this.headlightsNeeded);
@@ -112,6 +113,7 @@ export class Player {
     const v = this.vehicle;
     if (!v) return;
     v.isPlayer = false;
+    if (v.doorOpenT !== undefined) v.doorOpenT = 1.4;
     if (v.kind !== 'heli' && v.kind !== 'boat') {
       if (Math.abs(v.speed) > 14) { v.speed *= 0.3; }
     }

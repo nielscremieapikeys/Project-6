@@ -73,6 +73,8 @@ export class World {
     this.pending = [];
     this.night = 0; this.wet = 0;
     this.time = 0;
+    this.lampPositions = [];
+    this.tlPhase = 0;
     this.buildMaterials();
     this.buildGround();
     this.buildWater();
@@ -81,34 +83,41 @@ export class World {
   buildMaterials() {
     const T = this.T;
     const M = {};
-    M.roadV = new THREE.MeshStandardMaterial({ map: T.roadLaneV, roughness: 0.92, metalness: 0 });
-    M.roadH = new THREE.MeshStandardMaterial({ map: T.roadLaneH, roughness: 0.92, metalness: 0 });
-    M.asphalt = new THREE.MeshStandardMaterial({ map: T.asphalt, roughness: 0.94, metalness: 0 });
-    M.sidewalk = new THREE.MeshStandardMaterial({ map: T.sidewalk, roughness: 0.85 });
-    M.towerA = new THREE.MeshStandardMaterial({ map: T.facadeTowerA, emissiveMap: T.facadeTowerA_lit, emissive: 0xffffff, emissiveIntensity: 0, roughness: 0.28, metalness: 0.55, envMapIntensity: 1.1 });
-    M.towerB = new THREE.MeshStandardMaterial({ map: T.facadeTowerB, emissiveMap: T.facadeTowerB_lit, emissive: 0xffffff, emissiveIntensity: 0, roughness: 0.32, metalness: 0.5, envMapIntensity: 1.1 });
-    M.office = new THREE.MeshStandardMaterial({ map: T.facadeOffice, roughness: 0.6, metalness: 0.2 });
-    M.shop = new THREE.MeshStandardMaterial({ map: T.facadeShop, roughness: 0.7 });
-    M.house = new THREE.MeshStandardMaterial({ map: T.houseWall, roughness: 0.8 });
-    M.roofTiles = new THREE.MeshStandardMaterial({ map: T.roofTiles, roughness: 0.85 });
-    M.roofFlat = new THREE.MeshStandardMaterial({ color: 0x565a5e, roughness: 0.95 });
-    M.metal = new THREE.MeshStandardMaterial({ color: 0x9aa2a8, roughness: 0.4, metalness: 0.8 });
-    M.darkMetal = new THREE.MeshStandardMaterial({ color: 0x3a4046, roughness: 0.5, metalness: 0.7 });
-    M.containerR = new THREE.MeshStandardMaterial({ color: 0xb03a30, roughness: 0.55, metalness: 0.4 });
-    M.containerB = new THREE.MeshStandardMaterial({ color: 0x2e5e9e, roughness: 0.55, metalness: 0.4 });
-    M.containerG = new THREE.MeshStandardMaterial({ color: 0x3a7a4a, roughness: 0.55, metalness: 0.4 });
-    M.trunk = new THREE.MeshStandardMaterial({ color: 0x7a5b3a, roughness: 0.9 });
-    M.leaf = new THREE.MeshStandardMaterial({ map: T.palmLeaf, transparent: true, alphaTest: 0.4, side: THREE.DoubleSide, roughness: 0.8 });
-    M.treeLeaf = new THREE.MeshStandardMaterial({ color: 0x3e6b2e, roughness: 0.9 });
+    M.roadV = new THREE.MeshStandardMaterial({ map: T.roadLaneV, normalMap: T.roadLaneVN, roughness: 0.92, metalness: 0 });
+    M.roadH = new THREE.MeshStandardMaterial({ map: T.roadLaneH, normalMap: T.roadLaneHN, roughness: 0.92, metalness: 0 });
+    M.asphalt = new THREE.MeshStandardMaterial({ map: T.asphalt, normalMap: T.asphaltN, roughness: 0.94, metalness: 0 });
+    M.crosswalk = new THREE.MeshStandardMaterial({ map: T.crosswalk, normalMap: T.crosswalkN, roughness: 0.9 });
+    M.sidewalk = new THREE.MeshStandardMaterial({ map: T.sidewalk, normalMap: T.sidewalkN, roughness: 0.85 });
+    M.towerA = new THREE.MeshStandardMaterial({ map: T.facadeTowerA, normalMap: T.facadeTowerAN, emissiveMap: T.facadeTowerA_lit, emissive: 0xffffff, emissiveIntensity: 0, roughness: 0.22, metalness: 0.6, envMapIntensity: 1.4 });
+    M.towerB = new THREE.MeshStandardMaterial({ map: T.facadeTowerB, normalMap: T.facadeTowerBN, emissiveMap: T.facadeTowerB_lit, emissive: 0xffffff, emissiveIntensity: 0, roughness: 0.26, metalness: 0.55, envMapIntensity: 1.4 });
+    M.office = new THREE.MeshStandardMaterial({ map: T.facadeOffice, normalMap: T.facadeOfficeN, roughness: 0.55, metalness: 0.25, envMapIntensity: 1.1 });
+    M.shop = new THREE.MeshStandardMaterial({ map: T.facadeShop, roughness: 0.65 });
+    M.house = new THREE.MeshStandardMaterial({ map: T.houseWall, normalMap: T.houseWallN, roughness: 0.8 });
+    M.roofTiles = new THREE.MeshStandardMaterial({ map: T.roofTiles, normalMap: T.roofTilesN, roughness: 0.85 });
+    M.roofFlat = new THREE.MeshStandardMaterial({ map: T.concrete, normalMap: T.concreteN, color: 0x9a9a9e, roughness: 0.95 });
+    M.metal = new THREE.MeshStandardMaterial({ color: 0x9aa2a8, roughness: 0.35, metalness: 0.85, envMapIntensity: 1.3 });
+    M.darkMetal = new THREE.MeshStandardMaterial({ color: 0x3a4046, roughness: 0.45, metalness: 0.75 });
+    M.containerR = new THREE.MeshStandardMaterial({ color: 0xb03a30, map: T.container, normalMap: T.containerN, roughness: 0.55, metalness: 0.45 });
+    M.containerB = new THREE.MeshStandardMaterial({ color: 0x2e5e9e, map: T.container, normalMap: T.containerN, roughness: 0.55, metalness: 0.45 });
+    M.containerG = new THREE.MeshStandardMaterial({ color: 0x3a7a4a, map: T.container, normalMap: T.containerN, roughness: 0.55, metalness: 0.45 });
+    M.trunk = new THREE.MeshStandardMaterial({ color: 0x7a5b3a, roughness: 0.92 });
+    M.leaf = new THREE.MeshStandardMaterial({ map: T.palmLeaf, transparent: true, alphaTest: 0.4, side: THREE.DoubleSide, roughness: 0.75 });
+    M.treeLeaf = new THREE.MeshStandardMaterial({ color: 0x3e6b2e, roughness: 0.85 });
+    M.grassTuft = new THREE.MeshStandardMaterial({ map: T.grassTuft, transparent: true, alphaTest: 0.35, side: THREE.DoubleSide, roughness: 0.9 });
     M.lamp = new THREE.MeshStandardMaterial({ color: 0x2a2a2a, emissive: 0xffddaa, emissiveIntensity: 0 });
-    M.glassDark = new THREE.MeshStandardMaterial({ color: 0x18222e, roughness: 0.08, metalness: 0.9, envMapIntensity: 1.6 });
-    M.wood = new THREE.MeshStandardMaterial({ color: 0x8a6a44, roughness: 0.85 });
+    M.tlRed = new THREE.MeshStandardMaterial({ color: 0x220808, emissive: 0xff2020, emissiveIntensity: 2 });
+    M.tlGreen = new THREE.MeshStandardMaterial({ color: 0x082208, emissive: 0x20ff40, emissiveIntensity: 0.15 });
+    M.tlDark = new THREE.MeshStandardMaterial({ color: 0x14161a, roughness: 0.5, metalness: 0.6 });
+    M.glassDark = new THREE.MeshStandardMaterial({ color: 0x18222e, roughness: 0.06, metalness: 0.9, envMapIntensity: 2.0 });
+    M.wood = new THREE.MeshStandardMaterial({ map: T.wood, roughness: 0.85 });
     M.red = new THREE.MeshStandardMaterial({ color: 0xb03030, roughness: 0.6 });
     M.white = new THREE.MeshStandardMaterial({ color: 0xf0f0f0, roughness: 0.4 });
     M.billboards = T.billboards.map(t => new THREE.MeshStandardMaterial({ map: t, emissiveMap: t, emissive: 0xffffff, emissiveIntensity: 0.12, roughness: 0.5 }));
+    M.neons = T.neons.map(t => new THREE.MeshStandardMaterial({ map: t, emissiveMap: t, emissive: 0xffffff, emissiveIntensity: 0.4, transparent: true, roughness: 0.4 }));
     this.M = M;
     this.windowMats = [M.towerA, M.towerB];
     this.roadMats = [M.roadV, M.roadH, M.asphalt];
+    this.neonMats = M.neons;
 
     const windPatch = (mat, strength) => {
       mat.onBeforeCompile = (shader) => {
@@ -130,6 +139,7 @@ export class World {
     };
     windPatch(M.leaf, 0.5);
     windPatch(M.treeLeaf, 0.16);
+    windPatch(M.grassTuft, 0.22);
   }
 
   buildGround() {
@@ -217,9 +227,13 @@ export class World {
       }
     }
     if (this.water) this.water.material.uniforms.time.value += dt * 0.6;
-    for (const m of [this.M.leaf, this.M.treeLeaf]) {
+    for (const m of [this.M.leaf, this.M.treeLeaf, this.M.grassTuft]) {
       if (m.userData.shader) m.userData.shader.uniforms.uTime.value = this.time;
     }
+    this.tlPhase += dt;
+    const red = (this.tlPhase * 0.18) % 1 < 0.5;
+    this.M.tlRed.emissiveIntensity = red ? 2.4 : 0.12;
+    this.M.tlGreen.emissiveIntensity = red ? 0.12 : 2.4;
   }
 
   buildChunk(cx, cz) {
@@ -302,6 +316,41 @@ export class World {
       g.rotateX(-Math.PI / 2);
       g.translate(lx - x0, 0.023, lz - z0);
       push(M.asphalt, g);
+      const wV = (lx % 800 === 0) ? AVE_W : ROAD_W;
+      const wH = (lz % 800 === 0) ? AVE_W : ROAD_W;
+      for (const s of [-1, 1]) {
+        const cw = new THREE.PlaneGeometry(wV, 3.2);
+        cw.rotateX(-Math.PI / 2);
+        const cuv = cw.attributes.uv;
+        for (let i = 0; i < cuv.count; i++) cuv.setX(i, cuv.getX(i) * (wV / 3.2));
+        cw.translate(lx - x0, 0.032, lz + s * (wH / 2 + 2.4) - z0);
+        push(M.crosswalk, cw);
+        const ch = new THREE.PlaneGeometry(3.2, wH);
+        ch.rotateX(-Math.PI / 2);
+        const chuv = ch.attributes.uv;
+        for (let i = 0; i < chuv.count; i++) chuv.setY(i, chuv.getY(i) * (wH / 3.2));
+        ch.translate(lx + s * (wV / 2 + 2.4) - x0, 0.032, lz - z0);
+        push(M.crosswalk, ch);
+      }
+      const px = lx + wV / 2 + 2.0, pz = lz + wH / 2 + 2.0;
+      const pole = new THREE.CylinderGeometry(0.11, 0.16, 6.6, 8);
+      pole.translate(px - x0, 3.3, pz - z0);
+      push(M.darkMetal, pole);
+      const armLen = wV / 2 + 2.2;
+      const arm = new THREE.BoxGeometry(armLen, 0.13, 0.13);
+      arm.translate(px - armLen / 2 - x0, 6.3, pz - z0);
+      push(M.darkMetal, arm);
+      const hx = px - armLen + 0.2;
+      const housing = new THREE.BoxGeometry(0.34, 1.05, 0.3);
+      housing.translate(hx - x0, 5.75, pz - z0);
+      push(M.tlDark, housing);
+      const lr = new THREE.BoxGeometry(0.2, 0.24, 0.06);
+      lr.translate(hx - x0, 6.05, pz - 0.18 - z0);
+      push(M.tlRed, lr);
+      const lg = new THREE.BoxGeometry(0.2, 0.24, 0.06);
+      lg.translate(hx - x0, 5.5, pz - 0.18 - z0);
+      push(M.tlGreen, lg);
+      col(px, pz, 0.6, 0.6, 6.6);
     }
     for (const lx of X_LINES) for (const lz of Z_LINES) {
       if (lx + 100 < x0 || lx + 100 > x0 + CHUNK || lz + 100 < z0 || lz + 100 > z0 + CHUNK) continue;
@@ -328,10 +377,10 @@ export class World {
     if (d === 'swamp') { this.swampBlock(bx, bz, x0, z0, push, col, R); return; }
     if (d === 'park') { this.parkBlock(bx, bz, x0, z0, push, col, R); return; }
 
+    const roadSideX = bx > ROAD_DOMAIN.xMax ? null : bx - 100 < ROAD_DOMAIN.xMin ? null : bx - 100;
     for (let i = 0; i < 2; i++) {
-      const sx = bx - 40 + i * 40, sz = bz;
+      const sx = bx - 88 + i * 176, sz = bz - 88;
       if (districtAt(sx, sz) !== d) continue;
-      const lx = ((sx / 200) | 0) * 200;
       const pg = addBoxUV(new THREE.BoxGeometry(1.2, 7.6, 0.5), 1, 1, 1, 4);
       pg.translate(sx - x0, 3.8, sz - z0);
       push(M.darkMetal, pg);
@@ -339,6 +388,18 @@ export class World {
       push(M.darkMetal, ag);
       const hg = new THREE.BoxGeometry(0.9, 0.22, 0.4); hg.translate(sx + 1.8 - x0, 7.4, sz - z0);
       push(M.lamp, hg);
+      if (this.lampPositions.length < 4000) this.lampPositions.push(new THREE.Vector3(sx + 1.8, 7.3, sz));
+      if (roadSideX !== null) {
+        const sx2 = sx, sz2 = bz + 88;
+        const pg2 = addBoxUV(new THREE.BoxGeometry(1.2, 7.6, 0.5), 1, 1, 1, 4);
+        pg2.translate(sx2 - x0, 3.8, sz2 - z0);
+        push(M.darkMetal, pg2);
+        const ag2 = new THREE.BoxGeometry(2.4, 0.16, 0.5); ag2.translate(sx2 - 0.9 - x0, 7.5, sz2 - z0);
+        push(M.darkMetal, ag2);
+        const hg2 = new THREE.BoxGeometry(0.9, 0.22, 0.4); hg2.translate(sx2 - 1.8 - x0, 7.4, sz2 - z0);
+        push(M.lamp, hg2);
+        if (this.lampPositions.length < 4000) this.lampPositions.push(new THREE.Vector3(sx2 - 1.8, 7.3, sz2));
+      }
     }
 
     if (d === 'downtown') {
@@ -365,6 +426,22 @@ export class World {
           push(M.metal, ac);
         }
         col(x, z, w, dep, h);
+        if (h > 24) {
+          const shop = addBoxUV(new THREE.BoxGeometry(w + 0.5, 4.6, dep + 0.5), w, 4.6, dep, 6);
+          shop.translate(x - x0, 2.3, z - z0);
+          push(M.shop, shop);
+          const awn = new THREE.BoxGeometry(w * 0.8, 0.18, 1.6);
+          awn.translate(x - x0, 4.9, z + dep / 2 + 0.7 - z0);
+          push(R() < 0.5 ? M.red : M.darkMetal, awn);
+          if (R() < 0.6) {
+            const side = R() < 0.5 ? 1 : -1;
+            const nm = M.neons[(R() * M.neons.length) | 0];
+            const np = new THREE.PlaneGeometry(Math.min(9, w * 0.45), 2.2);
+            np.rotateY(side > 0 ? Math.PI / 2 : -Math.PI / 2);
+            np.translate(x + side * (w / 2 + 0.62) - x0, 6.4, z + (R() - 0.5) * dep * 0.4 - z0);
+            push(nm, np);
+          }
+        }
         if (i === 0 && bx > -400 && bx < 100 && bz > -400 && bz < 200 && R() < 0.7) {
           const bbMat = M.billboards[(R() * M.billboards.length) | 0];
           const pole = new THREE.BoxGeometry(0.8, 10, 0.8); pole.translate(x - x0, h + 8, z - z0);
@@ -389,6 +466,24 @@ export class World {
         const cap = new THREE.BoxGeometry(w + 1, 1.2, dep + 1); cap.translate(x - x0, h + 0.6, z - z0);
         push(M.roofFlat, cap);
         col(x, z, w, dep, h);
+        if (h <= 30) {
+          const awn = new THREE.BoxGeometry(w * 0.7, 0.16, 1.4);
+          awn.translate(x - x0, 3.4, z + dep / 2 + 0.6 - z0);
+          push(R() < 0.5 ? M.red : M.darkMetal, awn);
+          if (R() < 0.45) {
+            const nm = M.neons[(R() * M.neons.length) | 0];
+            const np = new THREE.PlaneGeometry(Math.min(7, w * 0.5), 1.8);
+            np.translate(x - x0, 5.6, z + dep / 2 + 0.65 - z0);
+            push(nm, np);
+          }
+        } else if (R() < 0.4) {
+          const side = R() < 0.5 ? 1 : -1;
+          const nm = M.neons[(R() * M.neons.length) | 0];
+          const np = new THREE.PlaneGeometry(Math.min(8, w * 0.45), 2);
+          np.rotateY(side > 0 ? Math.PI / 2 : -Math.PI / 2);
+          np.translate(x + side * (w / 2 + 0.6) - x0, 5.4, z - z0);
+          push(nm, np);
+        }
         if (R() < 0.35) {
           const bbMat = M.billboards[(R() * M.billboards.length) | 0];
           const pole = new THREE.BoxGeometry(0.7, 8, 0.7); pole.translate(x - x0, h + 5, z - z0);
@@ -419,6 +514,7 @@ export class World {
         col(x, z, w, dep, h + 4);
         for (let t = 0; t < 2; t++) if (R() < 0.7) this.tree(x + (R() - 0.5) * 60, z + 30 + R() * 20, x0, z0, push, R);
       }
+      this.grassTufts(bx, bz, x0, z0, push, R, 10);
       if (R() < 0.6) parked.push({ x: bx + 88, z: bz - 60 + R() * 120, heading: Math.PI });
     } else if (d === 'industrial') {
       const w = 70 + R() * 60, dep = 50 + R() * 40, h = 12 + R() * 8;
@@ -458,14 +554,19 @@ export class World {
       push(M.trunk, s);
     }
     const topX = x + lean * h, topZ = z + leanZ * h;
-    for (let f = 0; f < 7; f++) {
-      const fr = new THREE.PlaneGeometry(4.6, 1.5, 4, 1);
+    for (let f = 0; f < 9; f++) {
+      const fr = new THREE.PlaneGeometry(4.2 + R() * 1.4, 1.4, 4, 1);
       fr.translate(2.3, 0, 0);
-      fr.rotateZ((f / 7) * Math.PI * 2 * 0.9 + R() * 0.4);
-      fr.rotateY(R() * Math.PI * 2);
-      fr.rotateX(-0.4 - R() * 0.5);
-      fr.translate(topX - x0, h - 0.2, topZ - z0);
+      fr.rotateZ(-0.35 - R() * 0.5);
+      fr.rotateY((f / 9) * Math.PI * 2 + R() * 0.35);
+      fr.rotateX(-0.25 - R() * 0.55);
+      fr.translate(topX - x0, h - 0.15, topZ - z0);
       push(M.leaf, fr);
+    }
+    for (let c = 0; c < 3; c++) {
+      const cn = new THREE.SphereGeometry(0.17, 8, 6);
+      cn.translate(topX + (c - 1) * 0.24 - x0, h - 0.5, topZ + ((c * 7) % 3 - 1) * 0.2 - z0);
+      push(M.trunk, cn);
     }
   }
 
@@ -570,6 +671,22 @@ export class World {
       if (R() < 0.5) this.tree(x, z, x0, z0, push, R);
       else this.palm(x, z, x0, z0, push, R);
     }
+    this.grassTufts(bx, bz, x0, z0, push, R, 30);
+  }
+
+  grassTufts(bx, bz, x0, z0, push, R, n) {
+    for (let i = 0; i < n; i++) {
+      const gx = bx + (R() - 0.5) * 180, gz = bz + (R() - 0.5) * 180;
+      const gh = groundHeight(gx, gz);
+      const s = 0.8 + R() * 0.7;
+      for (let c = 0; c < 2; c++) {
+        const tg = new THREE.PlaneGeometry(s, s * 0.7);
+        tg.translate(0, s * 0.35, 0);
+        tg.rotateY(R() * Math.PI + c * Math.PI / 2);
+        tg.translate(gx - x0, gh, gz - z0);
+        push(this.M.grassTuft, tg);
+      }
+    }
   }
 
   buildBeach(cx, cz, push, col) {
@@ -632,6 +749,7 @@ export class World {
     for (const m of this.windowMats) m.emissiveIntensity = f * 1.15;
     this.M.lamp.emissiveIntensity = f * 2.4;
     for (const b of this.M.billboards) b.emissiveIntensity = 0.12 + f * 1.3;
+    for (const n of this.neonMats) n.emissiveIntensity = 0.4 + f * 2.4;
   }
   setWet(w) {
     this.wet = w;

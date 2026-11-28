@@ -4,13 +4,16 @@ const SKINS = [0xe2b294, 0xc98d63, 0x8a5a3a, 0xf0c8a8, 0x6e4428];
 const SHIRTS = [0xd0d4da, 0x2a4a7a, 0x8a1e2a, 0x3a6a3e, 0xe0a030, 0x555a66, 0xe8e0d0, 0x7a3a7a];
 const PANTS = [0x2a3038, 0x4a4238, 0x3a4a6a, 0x6a6a6a, 0x8a8478];
 const HAIRS = [0x1a1208, 0x3a2410, 0x6a4a28, 0x0a0a0a, 0x9a8a70];
+const STYLES = ['crop', 'long', 'curly', 'buzz'];
 
 function pick(a) { return a[(Math.random() * a.length) | 0]; }
 
 export function buildHumanoid(scale = 1) {
   const g = new THREE.Group();
-  const skin = new THREE.MeshStandardMaterial({ color: pick(SKINS), roughness: 0.6 });
+  const skin = new THREE.MeshStandardMaterial({ color: pick(SKINS), roughness: 0.55 });
   const shirt = new THREE.MeshStandardMaterial({ color: pick(SHIRTS), roughness: 0.8 });
+  const twoTone = Math.random() < 0.45;
+  const jacket = twoTone ? new THREE.MeshStandardMaterial({ color: pick(SHIRTS), roughness: 0.75 }) : shirt;
   const pants = new THREE.MeshStandardMaterial({ color: pick(PANTS), roughness: 0.85 });
   const hair = new THREE.MeshStandardMaterial({ color: pick(HAIRS), roughness: 0.9 });
   const dark = new THREE.MeshStandardMaterial({ color: 0x181818, roughness: 0.7 });
@@ -26,14 +29,48 @@ export function buildHumanoid(scale = 1) {
   const skull = new THREE.Mesh(new THREE.SphereGeometry(0.13, 14, 12), skin);
   skull.scale.set(0.9, 1.05, 0.95);
   skull.position.y = 0.1;
+  const jaw = new THREE.Mesh(new THREE.SphereGeometry(0.09, 10, 8), skin);
+  jaw.scale.set(0.85, 0.6, 0.9);
+  jaw.position.set(0, 0.045, 0.03);
+  const earGeo = new THREE.SphereGeometry(0.03, 6, 5);
+  const earL = new THREE.Mesh(earGeo, skin);
+  earL.scale.set(0.5, 1, 0.7); earL.position.set(-0.115, 0.1, 0);
+  const earR = new THREE.Mesh(earGeo, skin);
+  earR.scale.set(0.5, 1, 0.7); earR.position.set(0.115, 0.1, 0);
+  const style = pick(STYLES);
   const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.135, 14, 10, 0, Math.PI * 2, 0, Math.PI / 1.7), hair);
   hairCap.position.y = 0.12;
+  head.add(hairCap);
+  if (style === 'long') {
+    const back = new THREE.Mesh(new THREE.SphereGeometry(0.125, 10, 8, 0, Math.PI * 2, Math.PI * 0.35, Math.PI * 0.5), hair);
+    back.scale.set(1, 1.6, 0.8);
+    back.position.set(0, 0.04, -0.04);
+    head.add(back);
+  } else if (style === 'curly') {
+    for (let c = 0; c < 4; c++) {
+      const curl = new THREE.Mesh(new THREE.SphereGeometry(0.055, 8, 6), hair);
+      curl.position.set((c - 1.5) * 0.07, 0.2 + (c % 2) * 0.03, -0.02 + (c > 1 ? 0.05 : -0.02));
+      head.add(curl);
+    }
+  } else if (style === 'buzz') {
+    hairCap.scale.set(1.02, 0.55, 1.02);
+    hairCap.position.y = 0.14;
+  }
   const eyeL = new THREE.Mesh(new THREE.SphereGeometry(0.018, 6, 6), dark);
   eyeL.position.set(-0.045, 0.1, 0.115);
   const eyeR = eyeL.clone(); eyeR.position.x = 0.045;
   const nose = new THREE.Mesh(new THREE.ConeGeometry(0.02, 0.05, 6), skin);
   nose.rotation.x = Math.PI / 2; nose.position.set(0, 0.07, 0.13);
-  head.add(skull, hairCap, eyeL, eyeR, nose);
+  head.add(jaw, earL, earR, eyeL, eyeR, nose);
+  if (Math.random() < 0.3) {
+    const shades = new THREE.MeshStandardMaterial({ color: 0x0a0a0c, roughness: 0.15, metalness: 0.6, envMapIntensity: 1.6 });
+    const bar = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.035, 0.03), shades);
+    bar.position.set(0, 0.1, 0.125);
+    const templeL = new THREE.Mesh(new THREE.BoxGeometry(0.01, 0.01, 0.1), shades);
+    templeL.position.set(-0.08, 0.11, 0.06);
+    const templeR = templeL.clone(); templeR.position.x = 0.08;
+    head.add(bar, templeL, templeR);
+  }
   head.position.y = 1.56;
 
   const mkLimb = (mat, len, thick, isLeg) => {
@@ -47,15 +84,20 @@ export function buildHumanoid(scale = 1) {
     pivot.add(end);
     return pivot;
   };
-  const lArm = mkLimb(shirt, 0.58, 0.055, false);
+  const lArm = mkLimb(jacket, 0.58, 0.055, false);
   lArm.position.set(-0.27, 1.44, 0);
-  const rArm = mkLimb(shirt, 0.58, 0.055, false);
+  const rArm = mkLimb(jacket, 0.58, 0.055, false);
   rArm.position.set(0.27, 1.44, 0);
   const lLeg = mkLimb(pants, 0.82, 0.08, true);
   lLeg.position.set(-0.11, 0.82, 0);
   const rLeg = mkLimb(pants, 0.82, 0.08, true);
   rLeg.position.set(0.11, 0.82, 0);
 
+  if (twoTone) {
+    const panel = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.4, 0.27), jacket);
+    panel.position.y = 1.3;
+    g.add(panel);
+  }
   g.add(torso, hip, neck, head, lArm, rArm, lLeg, rLeg);
   g.traverse(o => { if (o.isMesh) o.castShadow = true; });
   g.scale.setScalar(scale);

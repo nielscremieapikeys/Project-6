@@ -4,11 +4,13 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { SSAOPass } from 'three/addons/postprocessing/SSAOPass.js';
+import { SMAAPass } from 'three/addons/postprocessing/SMAAPass.js';
 
 import { buildTextures } from './textures.js';
 import { World, SPAWN, MARINA_SPOTS, groundHeight } from './world.js';
 import { Environment } from './weather.js';
-import { Traffic, Vehicle } from './vehicles.js';
+import { Traffic, Vehicle, setVehicleTextures } from './vehicles.js';
 import { Pedestrians } from './npc.js';
 import { Player } from './player.js';
 import { UI } from './ui.js';
@@ -17,10 +19,10 @@ import { AudioSys } from './audio.js';
 const $ = id => document.getElementById(id);
 
 const QUALITY = {
-  low: { pixelRatio: 0.75, shadows: false, shadowSize: 1024, drawDist: 950, traffic: 8, peds: 10, bloom: false },
-  medium: { pixelRatio: 1, shadows: true, shadowSize: 1024, drawDist: 1300, traffic: 13, peds: 16, bloom: true },
-  high: { pixelRatio: 1, shadows: true, shadowSize: 2048, drawDist: 1750, traffic: 20, peds: 24, bloom: true },
-  ultra: { pixelRatio: Math.min(window.devicePixelRatio, 2), shadows: true, shadowSize: 4096, drawDist: 2300, traffic: 28, peds: 30, bloom: true },
+  low: { pixelRatio: 0.75, shadows: false, shadowSize: 1024, drawDist: 950, traffic: 8, peds: 10, bloom: false, ssao: false, smaa: false },
+  medium: { pixelRatio: 1, shadows: true, shadowSize: 1024, drawDist: 1300, traffic: 13, peds: 16, bloom: true, ssao: false, smaa: false },
+  high: { pixelRatio: 1, shadows: true, shadowSize: 2048, drawDist: 1750, traffic: 20, peds: 24, bloom: true, ssao: false, smaa: true },
+  ultra: { pixelRatio: Math.min(window.devicePixelRatio, 2), shadows: true, shadowSize: 4096, drawDist: 2300, traffic: 28, peds: 30, bloom: true, ssao: true, smaa: true },
 };
 
 const game = {
@@ -43,8 +45,15 @@ const camera = new THREE.PerspectiveCamera(66, window.innerWidth / window.innerH
 camera.position.set(SPAWN.x + 6, 3, SPAWN.z + 8);
 
 const composer = new EffectComposer(renderer);
-composer.addPass(new RenderPass(scene, camera));
-const bloomPass = new UnrealBloomPass(new THREE.Vector2(window.innerWidth, window.innerHeight), 0.32, 0.5, 0.9);
+const renderPass = new RenderPass(scene, camera);
+composer.addPass(renderPass);
+const ssaoPass = new SSAOPass(scene, camera, window.innerWidth, window.innerHeight);
+ssaoPass.kernelRadius = 14;
+ssaoPass.minDistance = 0.0018;
+ssaoPass.maxDistance = 0.14;
+ssaoPass.enabled = false;
+composer.addPass(ssaoPass);
+const bloomPass = new UnrealBloomPass(new THREE.Vector2(window.innerWidth, window.innerHeight), 0.26, 0.55, 0.92);
 composer.addPass(bloomPass);
 composer.addPass(new OutputPass());
 const vignette = new ShaderPass({
@@ -59,11 +68,15 @@ const vignette = new ShaderPass({
     }`,
 });
 composer.addPass(vignette);
+const smaaPass = new SMAAPass(window.innerWidth, window.innerHeight);
+smaaPass.enabled = false;
+composer.addPass(smaaPass);
 
 const T = buildTextures();
+setVehicleTextures(T);
 const world = new World(scene, T);
 const env = new Environment(scene, renderer, world);
-const traffic = new Traffic(scene, world, QUALITY.high.traffic);
+const traffic = new Traffic(scene, world, QUALITY.high.traffic, T);
 const peds = new Pedestrians(scene, world);
 const player = new Player(scene, camera);
 const audio = new AudioSys();
@@ -87,6 +100,9 @@ function applyQuality(name) {
   traffic.maxCount = q.traffic;
   peds.maxPeds = q.peds;
   bloomPass.enabled = q.bloom;
+  ssaoPass.enabled = q.ssao;
+  renderPass.enabled = !q.ssao;
+  smaaPass.enabled = q.smaa;
   $('quality-select').value = name;
 }
 game.setQuality = applyQuality;
@@ -175,6 +191,33 @@ document.addEventListener('pointerlockchange', () => {
 let crashFlash = 0;
 traffic.playerVehicles = [];
 
+const headLights = [];
+for (const s of [-1, 1]) {
+  const sl = new THREE.SpotLight(0xfff0d4, 0, 55, 0.5, 0.5, 1.3);
+  sl.visible = false;
+  scene.add(sl, sl.target);
+  headLights.push(sl);
+}
+
+function updateHeadLights() {
+  const v = player.vehicle;
+  const show = !!v && v.lightsOn && v.kind !== 'boat' && v.kind !== 'heli';
+  for (let i = 0; i < 2; i++) {
+    const sl = headLights[i];
+    sl.visible = show;
+    if (!show) continue;
+    const s = i === 0 ? -1 : 1;
+    const f = v.forward;
+    const sideX = f.z * s, sideZ = -f.x * s;
+    sl.position.set(
+      v.pos.x + f.x * v.K.L * 0.46 + sideX * v.K.W * 0.3,
+      v.pos.y + 0.72,
+      v.pos.z + f.z * v.K.L * 0.46 + sideZ * v.K.W * 0.3);
+    sl.target.position.set(v.pos.x + f.x * 26, v.pos.y + 0.15, v.pos.z + f.z * 26);
+    sl.intensity = 260;
+  }
+}
+
 function spawnSpecialVehicles() {
   for (const s of MARINA_SPOTS) {
     const boat = new Vehicle('boat', s.x, s.z, Math.PI / 2);
@@ -223,6 +266,7 @@ function animate() {
     peds.update(dt, player.pos, player.vehicle, info.night, game.quality);
 
     if (env.headlightsNeeded() !== player.headlightsNeeded) player.setHeadlights(env.headlightsNeeded());
+    updateHeadLights();
 
     const veh = player.vehicle;
     audio.engine(veh ? Math.abs(veh.speed) : 0, veh ? veh.kind : null, dt);

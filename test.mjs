@@ -18,7 +18,7 @@ if (typeof globalThis.document === 'undefined') {
 }
 
 const { World, SPAWN, groundHeight, isWater, districtAt } = await import('./js/world.js');
-const { Vehicle, Traffic } = await import('./js/vehicles.js');
+const { Vehicle, Traffic, setVehicleTextures } = await import('./js/vehicles.js');
 const { Pedestrians } = await import('./js/npc.js');
 const { Player } = await import('./js/player.js');
 const { buildTextures } = await import('./js/textures.js');
@@ -28,6 +28,7 @@ const ok = (cond, msg) => { if (cond) console.log('  PASS', msg); else { failure
 
 const scene = new THREE.Scene();
 const T = buildTextures();
+setVehicleTextures(T);
 const world = new World(scene, T);
 
 console.log('== world generation ==');
@@ -143,6 +144,30 @@ heli.setLights(true);
 heli.pos.y = 0;
 heli.sync(1 / 60, 0, false);
 ok(heli.rotor && heli.headMat.emissiveIntensity > 0, 'heli rotors + lights');
+
+console.log('== graphics upgrade ==');
+const usedMats = new Set();
+scene.traverse(o => { if (o.isMesh && o.material) usedMats.add(o.material); });
+ok(world.M.crosswalk && [...usedMats].includes(world.M.crosswalk), 'crosswalks rendered at intersections');
+ok([...usedMats].includes(world.M.tlRed) && [...usedMats].includes(world.M.tlGreen), 'traffic lights placed');
+ok([...usedMats].includes(world.M.neons[0]) || [...usedMats].includes(world.M.neons[1]), 'neon signs on buildings');
+ok([...usedMats].includes(world.M.grassTuft), 'grass tufts placed');
+ok(world.lampPositions.length > 100, `streetlamp positions collected (${world.lampPositions.length})`);
+const sedan = new Vehicle('sedan', 0, 0, 0);
+scene.add(sedan.mesh);
+ok(sedan.doorL && sedan.doorR && sedan.doorL !== sedan.doorR, 'car has hinged doors');
+ok(sedan.bodyMat.clearcoat > 0, 'clearcoat paint');
+sedan.doorOpenT = 1.4;
+sedan.sync(1 / 60, 0, false);
+sedan.sync(1 / 60, 0, false);
+ok(sedan.doorOpenT < 1.4 && sedan.doorL.rotation.y > 0, 'door animates open then closes');
+let tri2 = 0;
+sedan.mesh.traverse(o => { if (o.isMesh) tri2 += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3; });
+ok(tri2 > 15000, `car model is high-detail (${Math.round(tri2)} tris)`);
+world.setNight(1);
+ok(world.neonMats.every(n => n.emissiveIntensity > 1), 'neons glow at night');
+world.setNight(0);
+ok(world.M.tlRed.emissiveIntensity > 0 && world.M.tlGreen.emissiveIntensity > 0, 'traffic light cycling active');
 
 console.log('== streaming ==');
 for (let i = 0; i < 60; i++) world.update(1 / 60, new THREE.Vector3(1000 * i / 60, 0, 0), camera, 1300);
