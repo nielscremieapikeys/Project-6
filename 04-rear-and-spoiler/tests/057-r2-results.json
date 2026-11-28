@@ -1,0 +1,130 @@
+{
+  "assertions": 24337,
+  "baseline": {
+    "old057ToSharedR_M": 0.23790754506740636,
+    "old027ToSharedR_M": 0.19868316486305523,
+    "old027ToOld057_M": 0.4140953996363639,
+    "oldZOverlapM": 0.4049999999999999
+  },
+  "seam": {
+    "sharedR2_A": {
+      "maxGapM": 0.2946234885408832,
+      "minGapM": 0.19851256435802744,
+      "maxLongitudinalTangentAngleDeg": 7.51930836208196,
+      "exactShared027OuterSkinVertices": 0,
+      "expected027EdgeVertices": 9,
+      "sideTriangles": 4640
+    },
+    "sideR1_A": {
+      "maxGapM": 1.5700924586837752e-16,
+      "minGapM": 0,
+      "maxLongitudinalTangentAngleDeg": 0.0002523227924333395,
+      "exactShared027OuterSkinVertices": 9,
+      "expected027EdgeVertices": 9,
+      "sideTriangles": 4640
+    },
+    "sharedR2_B": {
+      "maxGapM": 0.2946234885408832,
+      "minGapM": 0.19851256435802744,
+      "maxLongitudinalTangentAngleDeg": 7.519302469681982,
+      "exactShared027OuterSkinVertices": 0,
+      "expected027EdgeVertices": 9,
+      "sideTriangles": 4640
+    },
+    "sideR1_B": {
+      "maxGapM": 1.5700924586837752e-16,
+      "minGapM": 0,
+      "maxLongitudinalTangentAngleDeg": 0.00024290990607126755,
+      "exactShared027OuterSkinVertices": 9,
+      "expected027EdgeVertices": 9,
+      "sideTriangles": 4640
+    }
+  },
+  "shared": {
+    "outerErrorM": 2.482534153247273e-16,
+    "rearGlassBeltErrorM": 3.8459253727671276e-16,
+    "longitudinalTangentAngleDeg": 0.000008588670248217643
+  },
+  "rear": {
+    "center": [
+      -0.815,
+      0.386,
+      1.478
+    ],
+    "radius": 0.386,
+    "width": 0.29,
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "min": [
+      -0.96,
+      0,
+      1.092
+    ],
+    "max": [
+      -0.6699999999999999,
+      0.772,
+      1.8639999999999999
+    ]
+  },
+  "diagnostics": {
+    "sharedR2": {
+      "triangles": 8000,
+      "vertexRecords": 24000,
+      "boundaryEdges": 314,
+      "bounds": {
+        "min": [
+          -0.9708086252212524,
+          0.7799999713897705,
+          0.8500000238418579
+        ],
+        "max": [
+          -0.5179182291030884,
+          0.9399999976158142,
+          2.0999999046325684
+        ]
+      },
+      "minArea": 0.00004321643233826897,
+      "minNY": 0.9748854041099548,
+      "maxNormalError": 3.0593442779114355e-8,
+      "continuousVerticalLowerBoundM": 0.008000000000000007,
+      "minSampledCylinderDistanceM": 0.07690067739195483,
+      "minVertexCylinderDistanceM": 0.07690197835508578,
+      "minSampledVerticalGapWithinWheelZM": 0.03774736323124994,
+      "samples": 33033
+    },
+    "sideR1": {
+      "triangles": 8000,
+      "vertexRecords": 24000,
+      "boundaryEdges": 314,
+      "bounds": {
+        "min": [
+          -0.9611636400222778,
+          0.7799999713897705,
+          1.0449999570846558
+        ],
+        "max": [
+          -0.5179182291030884,
+          0.8858045339584351,
+          2.0999999046325684
+        ]
+      },
+      "minArea": 0.000005790656262722296,
+      "minNY": 0.9338971376419067,
+      "maxNormalError": 3.236407264406438e-8,
+      "continuousVerticalLowerBoundM": 0.008000000000000007,
+      "minSampledCylinderDistanceM": 0.07060767405964086,
+      "minVertexCylinderDistanceM": 0.07060789284598484,
+      "minSampledVerticalGapWithinWheelZM": 0.0371815555704037,
+      "samples": 33033
+    }
+  },
+  "limitations": [
+    "R1 side-compatible alternative is not compatible with Shared R station; Shared-compatible candidate is not a real seam with 027 R1.",
+    "027 is a closed shell and 057 open skin; matching exterior vertices do not prove watertightness or shell collision.",
+    "No actual 049/052/055 or 105/112, no dynamic sweep; actual Shared cylinder only.",
+    "No 058, no activation."
+  ]
+}

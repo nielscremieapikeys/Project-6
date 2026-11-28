@@ -1,0 +1,49 @@
+[
+  {
+    "name": "side",
+    "pr": 18,
+    "ref": "93ee5db4625ae4bd60a87a39bffdc65a14c96775",
+    "path": "02-side-and-doors/parts/027-candidate.js",
+    "sha": "6b6fd4b97521603c518066549df7a38ef6a81a18",
+    "exports": [
+      "part",
+      "variants",
+      "shoulder",
+      "surface",
+      "geometry"
+    ]
+  },
+  {
+    "name": "shared",
+    "pr": 20,
+    "ref": "9fce6d103abb36bf3959f610d1777bbf2595f01b",
+    "path": "shared/prototypes/interface-r2.mjs",
+    "sha": "ca18e29b0e2db636c872af49086d6dd39b366f17",
+    "exports": [
+      "evalCurve",
+      "tangent",
+      "line",
+      "tire"
+    ]
+  },
+  {
+    "name": "data",
+    "pr": 20,
+    "ref": "9fce6d103abb36bf3959f610d1777bbf2595f01b",
+    "path": "shared/INTERFACE_PROPOSALS_R2.json",
+    "sha": "b112b891a708fb1715402a13741c32e1a56c3feb"
+  },
+  {
+    "name": "old",
+    "pr": 15,
+    "ref": "e1e6966bab8c122b2a91115e11dcdd235192e8f2",
+    "path": "04-rear-and-spoiler/parts/057-candidate.js",
+    "sha": "4557d7e0a564ec1745228cb2542ff7117b54e64c",
+    "exports": [
+      "part",
+      "controls",
+      "surface",
+      "geometry"
+    ]
+  }
+]
