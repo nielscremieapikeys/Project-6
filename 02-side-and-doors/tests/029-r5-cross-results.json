@@ -1,0 +1,106 @@
+{
+  "checks": 8018,
+  "variants": {
+    "A": {
+      "doorBounds": {
+        "min": [
+          -0.9700000286102295,
+          0.23999999463558197,
+          -1.0499999523162842
+        ],
+        "max": [
+          -0.8600000143051147,
+          0.8799999952316284,
+          0.8500000238418579
+        ]
+      },
+      "actual044": {
+        "A": {
+          "actual044PillarBoundaryG0M": 0,
+          "guideG0M": 0,
+          "beltRootG0M": 0,
+          "disjointXBoundsGapM": 0.2800000309944153
+        },
+        "B": {
+          "actual044PillarBoundaryG0M": 0,
+          "guideG0M": 0,
+          "beltRootG0M": 0,
+          "disjointXBoundsGapM": 0.2800000309944153
+        }
+      },
+      "actual057058": [
+        {
+          "side": "L",
+          "actualSkinNodes": 13,
+          "actualInnerCapNodesOnRearSkin": 0,
+          "proposedReturnMatches": 13,
+          "analyticG0M": 1.1102230246251565e-16,
+          "existingDirectionalOffsetM": 0.0030000000000000027
+        },
+        {
+          "side": "R",
+          "actualSkinNodes": 13,
+          "actualInnerCapNodesOnRearSkin": 0,
+          "proposedReturnMatches": 13,
+          "analyticG0M": 1.1102230246251565e-16,
+          "existingDirectionalOffsetM": 0.0030000000000000027
+        }
+      ],
+      "upperG0M": 0,
+      "doorRearBoundaryZ": 0.8499999999999999,
+      "rearSkinStartZ": 0.85,
+      "actual045": "not published at pinned baseline"
+    },
+    "B": {
+      "doorBounds": {
+        "min": [
+          -0.9941818714141846,
+          0.23999999463558197,
+          -1.0499999523162842
+        ],
+        "max": [
+          -0.8600000143051147,
+          0.8799999952316284,
+          0.8500000238418579
+        ]
+      },
+      "actual044": {
+        "A": {
+          "actual044PillarBoundaryG0M": 0,
+          "guideG0M": 0,
+          "beltRootG0M": 0,
+          "disjointXBoundsGapM": 0.2800000309944153
+        },
+        "B": {
+          "actual044PillarBoundaryG0M": 0,
+          "guideG0M": 0,
+          "beltRootG0M": 0,
+          "disjointXBoundsGapM": 0.2800000309944153
+        }
+      },
+      "actual057058": [
+        {
+          "side": "L",
+          "actualSkinNodes": 13,
+          "actualInnerCapNodesOnRearSkin": 0,
+          "proposedReturnMatches": 13,
+          "analyticG0M": 1.1102230246251565e-16,
+          "existingDirectionalOffsetM": 0.0030000000000000027
+        },
+        {
+          "side": "R",
+          "actualSkinNodes": 13,
+          "actualInnerCapNodesOnRearSkin": 0,
+          "proposedReturnMatches": 13,
+          "analyticG0M": 1.1102230246251565e-16,
+          "existingDirectionalOffsetM": 0.0030000000000000027
+        }
+      ],
+      "upperG0M": 0,
+      "doorRearBoundaryZ": 0.8499999999999999,
+      "rearSkinStartZ": 0.85,
+      "actual045": "not published at pinned baseline"
+    }
+  },
+  "limitations": "AABB separation of door and 044 only; skin/endcap vertices not solid collision proof. 045 absent, no full shell or physical join; longitudinal 029/057 station contact not actual 059 mating panel."
+}

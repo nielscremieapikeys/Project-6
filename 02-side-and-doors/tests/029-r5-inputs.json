@@ -1,0 +1,49 @@
+{
+  "left": {
+    "ref": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "exports": "part,surface,geometry,glassBoundary,normal",
+    "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+  },
+  "right": {
+    "ref": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+    "path": "02-side-and-doors/parts/028-r1.js",
+    "exports": "part,surface,geometry,glassBoundary",
+    "blob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83"
+  },
+  "rear": {
+    "ref": "42d66fad437d40bd38b4cbb618425990025948d2",
+    "path": "04-rear-and-spoiler/parts/057-r2.js",
+    "exports": "surface,geometry,gridU",
+    "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+  },
+  "tech": {
+    "ref": "42d66fad437d40bd38b4cbb618425990025948d2",
+    "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+    "exports": "surface,geometry,normal",
+    "blob": "feea6172d018d2e18aed8bd15727a4e45461edbc"
+  },
+  "rearRight": {
+    "ref": "42d66fad437d40bd38b4cbb618425990025948d2",
+    "path": "04-rear-and-spoiler/parts/058-r4.js",
+    "exports": "surface,geometry",
+    "blob": "2721b701e842a0838b352c6df5525b6a7b4af0bf"
+  },
+  "roof": {
+    "ref": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+    "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+    "exports": "surface,sideGuide,pillar,lower,upper,geometry",
+    "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+  },
+  "glass": {
+    "ref": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+    "path": "03-roof-and-glass/parts/044-r4.mjs",
+    "exports": "surface,geometry,sideGuide",
+    "blob": "81ed42535e96be58665b22d750ce294ae757dadf"
+  },
+  "shared": {
+    "ref": "ef9fda19f511c22f0bc04d527c4b1adb1f35dc0f",
+    "path": "shared/INTERFACE_PROPOSALS_R2.json",
+    "blob": "b112b891a708fb1715402a13741c32e1a56c3feb"
+  }
+}

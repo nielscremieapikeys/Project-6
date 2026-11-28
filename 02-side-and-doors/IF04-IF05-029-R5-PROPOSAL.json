@@ -1,0 +1,56 @@
+{
+  "status": "proposed-only",
+  "units": "m",
+  "part": "029",
+  "variantSelected": null,
+  "upper": "027-r21.surface(t,0,k) exact 129 mesh stations",
+  "glassBelt": "027-r21.glassBoundary(t) reference, not duplicated surface",
+  "lower": {
+    "points": [
+      [
+        -0.86,
+        0.24,
+        -1.05
+      ],
+      [
+        -0.86,
+        0.24,
+        0.85
+      ]
+    ],
+    "status": "Shared R2 provisional; actual 033 absent"
+  },
+  "crownM": {
+    "A": 0.012,
+    "B": 0.025
+  },
+  "frontRearStations": "027 source z bounds; vertical edges study only",
+  "IF04": {
+    "actual044": "pillar boundary and sideGuide validated; no glass seal",
+    "actual045": null,
+    "actual047": null,
+    "sealGapM": null,
+    "glassThicknessM": null,
+    "panelThicknessM": null,
+    "movingFixedSplit": null,
+    "hinge": null
+  },
+  "IF05": {
+    "actualExterior": "057/058 R3 13/13, inner cap 0/13",
+    "returnEdge": "rear surface(0,v) offset +.003 X left/-.003 X right reproduces existing 027/028 directional cap edge only",
+    "returnThickness": "3mm existing directional offset not physical normal thickness; matching reference only",
+    "jointOptions": [
+      "separate rear return with designated one wall owner and explicit gap",
+      "separate non-active trim/miter candidate after wall profile and gap agreed"
+    ],
+    "physicalGapM": null,
+    "physicalThicknessM": null,
+    "endcapOwnership": null,
+    "approved": false
+  },
+  "IF08": {
+    "actualSill": null,
+    "headroom": null,
+    "doorSweep": null
+  }
+}
