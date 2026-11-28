@@ -1,0 +1,72 @@
+{
+  "main": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "checks": [
+    "sharedR2/reviewed-source exact reflection and winding",
+    "sharedR2/reviewed-source original unchanged",
+    "sharedR2/reviewed-source finite unit normals",
+    "sharedR2/r3-technical exact reflection and winding",
+    "sharedR2/r3-technical original unchanged",
+    "sharedR2/r3-technical finite unit normals",
+    "sideR1/reviewed-source exact reflection and winding",
+    "sideR1/reviewed-source original unchanged",
+    "sideR1/reviewed-source finite unit normals",
+    "sideR1/r3-technical exact reflection and winding",
+    "sideR1/r3-technical original unchanged",
+    "sideR1/r3-technical finite unit normals",
+    "058 no activation or selection",
+    "129 unregistered fallback",
+    "129 actual 058 review binding",
+    "129 cloned binding rejected",
+    "129 replaced buffer fallback",
+    "129 mutated buffer fallback",
+    "129 invalidation persists",
+    "test mesh restored",
+    "129 rim fallback",
+    "129 finite dark parameters",
+    "review registry no production",
+    "139 independent wheel motion",
+    "139 caliper not rotating",
+    "095/139 left pivot and inverse",
+    "095/139 right pivot and inverse"
+  ],
+  "gateChecks": [
+    "058/129 inventory valid and six unpublished",
+    "no approval transfer",
+    "no binding",
+    "source hash",
+    "mesh hash",
+    "dependency scope",
+    "missing variant"
+  ],
+  "meshes": {
+    "sharedR2/reviewed-source": {
+      "triangles": 8000,
+      "sha256": "140c2f8231a166be1c989bc733282908eff429d32dd87040f76d4d802fa6f56a",
+      "maxNormalError": 3.058504904895898e-8
+    },
+    "sharedR2/r3-technical": {
+      "triangles": 3000,
+      "sha256": "c0db6d02e5217fcb8ee535a36ab77a5294c1176e4ef6e299951ef90d01e621c1",
+      "maxNormalError": 3.024296180154096e-8
+    },
+    "sideR1/reviewed-source": {
+      "triangles": 8000,
+      "sha256": "b93b557a8bbaf50cd5514708014ac559238e921a1a3f7ac5e3fc8ba28c004bb3",
+      "maxNormalError": 3.218063127086168e-8
+    },
+    "sideR1/r3-technical": {
+      "triangles": 2000,
+      "sha256": "6be3aefe889fdd1893aa0d7037fd8180b3351a8e06527b03835a1e7fa607a359",
+      "maxNormalError": 3.210715193713298e-8
+    }
+  },
+  "measurements": {
+    "material": "synthetic review-only zone proof; no production provenance or GPU",
+    "animation": {
+      "left": -2.785515320334262,
+      "right": 2.785515320334262,
+      "productionBinding": false
+    }
+  },
+  "execution": "V8 actual pinned source bodies with static import/export adaptation; Node ESM and GPU not executed."
+}
