@@ -1,0 +1,127 @@
+{
+  "node": "v22.22.1",
+  "v8": "12.4.254.21-node.35",
+  "checks": [
+    "pin 130 07-materials/parts/130-glass.mjs",
+    "pin 141 08-animations/parts/141.mjs",
+    "pin 141 08-animations/parts/139.mjs",
+    "pin 044 03-roof-and-glass/parts/044-r4.mjs",
+    "pin 044 03-roof-and-glass/parts/043-study-r2.mjs",
+    "pin 095 05-wheels/parts/095.js",
+    "pin 096 05-wheels/parts/096-r4.js",
+    "A actual 044 preview accepted",
+    "A no registry fallback",
+    "A wrong zone fallback",
+    "A clay tone rejected",
+    "A changed buffer rejected",
+    "B actual 044 preview accepted",
+    "B no registry fallback",
+    "B wrong zone fallback",
+    "B clay tone rejected",
+    "B changed buffer rejected",
+    "glass optical unknowns remain null",
+    "explicit mock steering angle",
+    "caliper no spin",
+    "spin axis +X",
+    "actual finite rim/hub buffer",
+    "actual finite rim/hub buffer",
+    "local translation once",
+    "normal length preserved",
+    "invalid angle rejected"
+  ],
+  "sources": {
+    "130": [
+      {
+        "path": "07-materials/parts/130-glass.mjs",
+        "blobSha": "384d5ddf0452284907d843d527d2afa81b73448f",
+        "sha256": "420fe65103561332a52343ca0c709b113853181dda0fdbe8e605113921def348"
+      }
+    ],
+    "141": [
+      {
+        "path": "08-animations/parts/141.mjs",
+        "blobSha": "238eb39d30b2206883594720f513ef29fb5e6c4e",
+        "sha256": "11e83326a4bb3de431285eb13addcf844fb5afda66d451b7331bfcdea4005cae"
+      },
+      {
+        "path": "08-animations/parts/139.mjs",
+        "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+        "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+      }
+    ],
+    "044": [
+      {
+        "path": "03-roof-and-glass/parts/044-r4.mjs",
+        "blobSha": "81ed42535e96be58665b22d750ce294ae757dadf",
+        "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+      },
+      {
+        "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+        "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+        "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+      }
+    ],
+    "095": [
+      {
+        "path": "05-wheels/parts/095.js",
+        "blobSha": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+        "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+      }
+    ],
+    "096": [
+      {
+        "path": "05-wheels/parts/096-r4.js",
+        "blobSha": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+        "sha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341"
+      }
+    ]
+  },
+  "glassResults": {
+    "A": {
+      "raw": "5b5eaa73be39ca46e7f3bfb054e57a21990976d4db3300a1606e99a591447116",
+      "clayRaw": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+      "triangles": 40960
+    },
+    "B": {
+      "raw": "7fcd984b0268a60305450bf1270f7be800d052d99208813e55cd045da8c6b13d",
+      "clayRaw": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+      "triangles": 40960
+    }
+  },
+  "steer": {
+    "rimTriangles": 4096,
+    "hubTriangles": 13056,
+    "maxError": 2.220446049250313e-16,
+    "normalError": 4.440892098500626e-16,
+    "config": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "pivot": [
+        -0.815,
+        0.359,
+        -1.45
+      ],
+      "center": [
+        -0.815,
+        0.359,
+        -1.45
+      ],
+      "travelAxis": [
+        0,
+        1,
+        0
+      ],
+      "minAngleRad": -0.3,
+      "maxAngleRad": 0.3,
+      "minTravelM": -0.05,
+      "maxTravelM": 0.05,
+      "rateRadPerSecond": 1
+    },
+    "productionBinding": false
+  },
+  "productionReady": false,
+  "limits": "registry synthetic, CPU only; steering and travel ranges are hypotheses; no physical wheel clearance or GPU proof"
+}

@@ -1,0 +1,60 @@
+{
+  "130": {
+    "ref": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+    "path": "07-materials/parts/130-glass.mjs",
+    "files": [
+      {
+        "path": "07-materials/parts/130-glass.mjs",
+        "blobSha": "384d5ddf0452284907d843d527d2afa81b73448f"
+      }
+    ]
+  },
+  "141": {
+    "ref": "71852341c125b897051eaf7ecf856413618d8043",
+    "path": "08-animations/parts/141.mjs",
+    "files": [
+      {
+        "path": "08-animations/parts/141.mjs",
+        "blobSha": "238eb39d30b2206883594720f513ef29fb5e6c4e"
+      },
+      {
+        "path": "08-animations/parts/139.mjs",
+        "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+      }
+    ]
+  },
+  "044": {
+    "ref": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+    "path": "03-roof-and-glass/parts/044-r4.mjs",
+    "files": [
+      {
+        "path": "03-roof-and-glass/parts/044-r4.mjs",
+        "blobSha": "81ed42535e96be58665b22d750ce294ae757dadf"
+      },
+      {
+        "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+        "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+      }
+    ]
+  },
+  "095": {
+    "ref": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+    "path": "05-wheels/parts/095.js",
+    "files": [
+      {
+        "path": "05-wheels/parts/095.js",
+        "blobSha": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+      }
+    ]
+  },
+  "096": {
+    "ref": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+    "path": "05-wheels/parts/096-r4.js",
+    "files": [
+      {
+        "path": "05-wheels/parts/096-r4.js",
+        "blobSha": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4"
+      }
+    ]
+  }
+}
