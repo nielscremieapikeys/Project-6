@@ -21,8 +21,8 @@ const $ = id => document.getElementById(id);
 const QUALITY = {
   low: { pixelRatio: 0.75, shadows: false, shadowSize: 1024, drawDist: 950, traffic: 8, peds: 10, bloom: false, ssao: false, smaa: false },
   medium: { pixelRatio: 1, shadows: true, shadowSize: 1024, drawDist: 1300, traffic: 13, peds: 16, bloom: true, ssao: false, smaa: false },
-  high: { pixelRatio: 1, shadows: true, shadowSize: 2048, drawDist: 1750, traffic: 20, peds: 24, bloom: true, ssao: true, smaa: true },
-  ultra: { pixelRatio: Math.min(window.devicePixelRatio, 2), shadows: true, shadowSize: 4096, drawDist: 2300, traffic: 28, peds: 30, bloom: true, ssao: true, smaa: true },
+  high: { pixelRatio: 1, shadows: true, shadowSize: 2048, drawDist: 1750, traffic: 20, peds: 24, bloom: true, ssao: false, smaa: true },
+  ultra: { pixelRatio: Math.min(window.devicePixelRatio, 2), shadows: true, shadowSize: 4096, drawDist: 2300, traffic: 28, peds: 30, bloom: true, ssao: false, smaa: true },
 };
 
 const game = {
@@ -261,21 +261,23 @@ const cubeRT = new THREE.WebGLCubeRenderTarget(256, { generateMipmaps: true, min
 const cubeCam = new THREE.CubeCamera(0.5, 1500, cubeRT);
 scene.add(cubeCam);
 let cubeFrames = 0;
+let cubeBroken = false;
 function updateCubeReflections() {
   cubeFrames++;
-  if (cubeFrames % 3 !== 0) return;
+  if (cubeFrames % 3 !== 0 || cubeBroken) return;
   try {
     cubeCam.position.set(player.pos.x, player.pos.y + 1.4, player.pos.z);
     const hidden = [player.mesh, player.vehicle ? player.vehicle.mesh : null].filter(Boolean);
     hidden.forEach(m => { m.visible = false; });
     cubeCam.update(renderer, scene);
+    renderer.setRenderTarget(null);
     hidden.forEach(m => { m.visible = true; });
     if (player.vehicle && player.vehicle.bodyMat) player.vehicle.bodyMat.envMap = cubeRT.texture;
     if (world.M.puddle.envMap !== cubeRT.texture) {
       world.M.puddle.envMap = cubeRT.texture;
       world.M.glassDark.envMap = cubeRT.texture;
     }
-  } catch (e) { /* WebGL-fout tijdens capture overslaan */ }
+  } catch (e) { cubeBroken = true; }
 }
 
 const coneGeo = new THREE.CylinderGeometry(0.14, 1.7, 6.4, 14, 1, true);
