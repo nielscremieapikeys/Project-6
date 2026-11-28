@@ -21,7 +21,7 @@ const $ = id => document.getElementById(id);
 const QUALITY = {
   low: { pixelRatio: 0.75, shadows: false, shadowSize: 1024, drawDist: 950, traffic: 8, peds: 10, bloom: false, ssao: false, smaa: false },
   medium: { pixelRatio: 1, shadows: true, shadowSize: 1024, drawDist: 1300, traffic: 13, peds: 16, bloom: true, ssao: false, smaa: false },
-  high: { pixelRatio: 1, shadows: true, shadowSize: 2048, drawDist: 1750, traffic: 20, peds: 24, bloom: true, ssao: false, smaa: true },
+  high: { pixelRatio: 1, shadows: true, shadowSize: 2048, drawDist: 1750, traffic: 20, peds: 24, bloom: true, ssao: true, smaa: true },
   ultra: { pixelRatio: Math.min(window.devicePixelRatio, 2), shadows: true, shadowSize: 4096, drawDist: 2300, traffic: 28, peds: 30, bloom: true, ssao: true, smaa: true },
 };
 
@@ -105,6 +105,27 @@ const godrays = new ShaderPass({
     }`,
 });
 composer.addPass(godrays);
+const droplets = new ShaderPass({
+  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uStrength: { value: 0 }, uAspect: { value: 1.8 } },
+  vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float uTime; uniform float uStrength; uniform float uAspect; varying vec2 vUv;
+    float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+    void main(){
+      vec2 uv = vUv;
+      if (uStrength > 0.001) {
+        vec2 scale = vec2(26.0 * uAspect, 26.0);
+        vec2 cell = uv * scale + vec2(0.0, uTime * 0.5);
+        vec2 id = floor(cell); vec2 f = fract(cell) - 0.5;
+        vec2 off = (vec2(hash(id + 3.1), hash(id + 7.7)) - 0.5) * 0.6;
+        float drop = smoothstep(0.14, 0.0, length(f - off)) * step(0.7, hash(id));
+        uv += normalize(f + 1e-4) * drop * 0.014 * uStrength;
+        float streak = hash(floor(vec2(uv.x * 80.0, uv.y * 6.0 - uTime * 1.6)));
+        uv.y += smoothstep(0.982, 1.0, streak) * 0.007 * uStrength;
+      }
+      gl_FragColor = texture2D(tDiffuse, uv);
+    }`,
+});
+composer.addPass(droplets);
 const smaaPass = new SMAAPass(window.innerWidth, window.innerHeight);
 smaaPass.enabled = false;
 composer.addPass(smaaPass);
@@ -236,6 +257,37 @@ for (const s of [-1, 1]) {
   headLights.push(sl);
 }
 
+const cubeRT = new THREE.WebGLCubeRenderTarget(256, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
+const cubeCam = new THREE.CubeCamera(0.5, 1500, cubeRT);
+scene.add(cubeCam);
+let cubeFrames = 0;
+function updateCubeReflections() {
+  cubeFrames++;
+  if (cubeFrames % 3 !== 0) return;
+  try {
+    cubeCam.position.set(player.pos.x, player.pos.y + 1.4, player.pos.z);
+    const hidden = [player.mesh, player.vehicle ? player.vehicle.mesh : null].filter(Boolean);
+    hidden.forEach(m => { m.visible = false; });
+    cubeCam.update(renderer, scene);
+    hidden.forEach(m => { m.visible = true; });
+    if (player.vehicle && player.vehicle.bodyMat) player.vehicle.bodyMat.envMap = cubeRT.texture;
+    if (world.M.puddle.envMap !== cubeRT.texture) {
+      world.M.puddle.envMap = cubeRT.texture;
+      world.M.glassDark.envMap = cubeRT.texture;
+    }
+  } catch (e) { /* WebGL-fout tijdens capture overslaan */ }
+}
+
+const coneGeo = new THREE.CylinderGeometry(0.14, 1.7, 6.4, 14, 1, true);
+coneGeo.translate(0, -3.2, 0);
+const coneMat = new THREE.MeshBasicMaterial({ color: 0xfff0d4, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false });
+const beamCones = [-1, 1].map(() => {
+  const m = new THREE.Mesh(coneGeo, coneMat);
+  m.visible = false;
+  scene.add(m);
+  return m;
+});
+
 function updateHeadLights() {
   const v = player.vehicle;
   const show = !!v && v.lightsOn && v.kind !== 'boat' && v.kind !== 'heli';
@@ -253,6 +305,22 @@ function updateHeadLights() {
     sl.target.position.set(v.pos.x + f.x * 26, v.pos.y + 0.15, v.pos.z + f.z * 26);
     sl.intensity = 260;
   }
+  const nightF = Math.max(0, env.night || 0);
+  const down = new THREE.Vector3(0, -1, 0);
+  for (let i = 0; i < 2; i++) {
+    const cone = beamCones[i];
+    cone.visible = show && nightF > 0.05;
+    if (!cone.visible) continue;
+    const s = i === 0 ? -1 : 1;
+    const sideX = f.z * s, sideZ = -f.x * s;
+    cone.position.set(
+      v.pos.x + f.x * v.K.L * 0.46 + sideX * v.K.W * 0.3,
+      v.pos.y + 0.72,
+      v.pos.z + f.z * v.K.L * 0.46 + sideZ * v.K.W * 0.3);
+    const dir = new THREE.Vector3(f.x, -0.16, f.z).normalize();
+    cone.quaternion.setFromUnitVectors(down, dir);
+  }
+  coneMat.opacity = show ? nightF * 0.12 : 0;
 }
 
 function spawnSpecialVehicles() {
@@ -318,6 +386,10 @@ function animate() {
       godrays.uniforms.uStrength.value = (!behind && onScreen) ? (env.godrayStrength || 0) : 0;
     } else godrays.uniforms.uStrength.value = 0;
     if (player.vehicle && typeof player.vehicle.setWet === 'function') player.vehicle.setWet(world.wet);
+    updateCubeReflections();
+    droplets.uniforms.uTime.value = elapsed;
+    droplets.uniforms.uStrength.value = Math.min(1, (info.rainRate || 0) * 1.3) * 0.8;
+    droplets.uniforms.uAspect.value = camera.aspect;
 
     const veh = player.vehicle;
     audio.engine(veh ? Math.abs(veh.speed) : 0, veh ? veh.kind : null, dt);

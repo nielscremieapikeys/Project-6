@@ -46,7 +46,7 @@ function cr(p, t) {
 }
 
 function loft(ctrl, L, radial, T, texWorldLen) {
-  const M = 72;
+  const M = 88;
   const pos = [], uv = [], idx = [];
   const zs = ctrl.map(c => c[0] * L);
   const zMin = Math.min(...zs), zMax = Math.max(...zs);
@@ -98,11 +98,11 @@ function cyl(rt, rb, h, seg, mat, x, y, z, rx = 0, ry = 0, rz = 0) {
 function buildWheel(T, r, w, steer, colorSeed) {
   const steerG = new THREE.Group();
   const spinG = new THREE.Group();
-  const tire = cyl(r, r, w, 30, tireMat, 0, 0, 0, 0, 0, Math.PI / 2);
-  const sidewall = cyl(r * 0.99, r * 0.99, w * 0.92, 30, new THREE.MeshStandardMaterial({ color: 0x101010, roughness: 0.98 }), 0, 0, 0, 0, 0, Math.PI / 2);
+  const tire = cyl(r, r, w, 38, tireMat, 0, 0, 0, 0, 0, Math.PI / 2);
+  const sidewall = cyl(r * 0.99, r * 0.99, w * 0.92, 38, new THREE.MeshStandardMaterial({ color: 0x101010, roughness: 0.98 }), 0, 0, 0, 0, 0, Math.PI / 2);
   spinG.add(tire, sidewall);
   const rimR = r * 0.62;
-  const dish = cyl(rimR, rimR * 0.9, w * 0.55, 26, rimMat, 0, 0, 0, 0, 0, Math.PI / 2);
+  const dish = cyl(rimR, rimR * 0.9, w * 0.55, 32, rimMat, 0, 0, 0, 0, 0, Math.PI / 2);
   spinG.add(dish);
   const spokes = 5 + ((colorSeed | 0) % 3) * 2;
   for (let i = 0; i < spokes; i++) {
@@ -114,7 +114,7 @@ function buildWheel(T, r, w, steer, colorSeed) {
   }
   const cap = cyl(rimR * 0.22, rimR * 0.22, w * 0.62, 10, chromeMat, 0, 0, 0, 0, 0, Math.PI / 2);
   spinG.add(cap);
-  const disc = cyl(r * 0.52, r * 0.52, w * 0.18, 24, new THREE.MeshStandardMaterial({ color: 0x6a6d72, roughness: 0.35, metalness: 0.9 }), 0, 0, 0, 0, 0, Math.PI / 2);
+  const disc = cyl(r * 0.52, r * 0.52, w * 0.18, 32, new THREE.MeshStandardMaterial({ color: 0x6a6d72, roughness: 0.35, metalness: 0.9 }), 0, 0, 0, 0, 0, Math.PI / 2);
   const caliper = box(w * 0.16, r * 0.5, r * 0.34, new THREE.MeshStandardMaterial({ color: 0xb02818, roughness: 0.4, metalness: 0.5 }), 0, r * 0.42, 0);
   steerG.add(spinG, disc, caliper);
   return { steerG, spinG };
@@ -221,7 +221,8 @@ export function buildVehicleMesh(kind, colorHex, T = null) {
   let rotor = null, tailRotor = null;
   let doorL = null, doorR = null;
   let glows = null;
-  const radial = 80;
+  let features = null;
+  const radial = 96;
 
   const addWheel = (x, z, steer) => {
     const { steerG, spinG } = buildWheel(T, K.wheelR, kind === 'bike' ? 0.16 : 0.28, steer, colorHex);
@@ -327,7 +328,7 @@ export function buildVehicleMesh(kind, colorHex, T = null) {
       steerG.position.set(0, 0.34, z);
       g.add(steerG);
       wheels.push(spinG);
-      if (steer) steerWheels.push(steerG);
+      if (z > 0) steerWheels.push(steerG);
     }
   } else if (kind === 'truck') {
     const cab = new THREE.Mesh(loft([[1.55, 0.36, 1.9, 0.55, 3.2], [1.3, 0.47, 2.55, 0.45, 3.6], [0.9, 0.48, 3.0, 0.45, 3.8], [0.0, 0.48, 3.05, 0.45, 3.9], [-1.55, 0.48, 2.9, 0.5, 3.9]], 3.1, radial, T, 3.1), paint);
@@ -419,7 +420,9 @@ export function buildVehicleMesh(kind, colorHex, T = null) {
       const wingL = box(0.04, 0.16, 0.2, carbonMat, -K.W * 0.32, prof.belt + 0.1, -K.L / 2 + 0.15);
       const wingR = wingL.clone(); wingR.position.x = K.W * 0.32;
       bodyG.add(wing, wingL, wingR);
+      for (let i = -2; i <= 2; i++) bodyG.add(box(0.035, 0.17, 0.24, carbonMat, i * K.W * 0.15, 0.25, -K.L / 2 - 0.01));
     }
+    features = { exhaust: true, splitter: !!splitter, wing: kind === 'super' || kind === 'sports', diffuser: kind === 'super' || kind === 'sports' };
     const doorH = Math.max(0.45, prof.belt - 0.62);
     const doorLen = K.L * 0.34;
     for (const s of [-1, 1]) {
@@ -454,7 +457,7 @@ export function buildVehicleMesh(kind, colorHex, T = null) {
     glows = { headGlowMat, tailGlowMat };
   }
   g.traverse(o => { if (o.isMesh) { o.castShadow = true; } });
-  return { group: g, bodyG, wheels, steerWheels, headMat, tailMat, rotor, tailRotor, bodyMat: paint, doorL, doorR, indLMat: indLMatV, indRMat: indRMatV, glows };
+  return { group: g, bodyG, wheels, steerWheels, headMat, tailMat, rotor, tailRotor, bodyMat: paint, doorL, doorR, indLMat: indLMatV, indRMat: indRMatV, glows, features };
 }
 
 export class Vehicle {
@@ -477,6 +480,7 @@ export class Vehicle {
     this.indLMat = built.indLMat || indLMat;
     this.indRMat = built.indRMat || indRMat;
     this.glows = built.glows;
+    this.features = built.features || null;
     this.pos = new THREE.Vector3(x, 0, z);
     this.heading = heading;
     this.speed = 0;
