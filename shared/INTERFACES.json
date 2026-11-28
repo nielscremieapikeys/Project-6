@@ -1,0 +1,47 @@
+{
+  "status": "voorlopig, import vereist",
+  "interfaces": [
+    {
+      "parts": [
+        "001",
+        "002"
+      ],
+      "edge": "hoodConnection",
+      "left": [
+        -0.62,
+        0.488,
+        -2.19
+      ],
+      "right": [
+        0.62,
+        0.488,
+        -2.19
+      ],
+      "note": "bestaande aansluiting uit chat"
+    },
+    {
+      "parts": [
+        "002",
+        "003",
+        "004"
+      ],
+      "edge": "hood sides",
+      "status": "verifieer actuele revisies en randcurves"
+    },
+    {
+      "parts": [
+        "003",
+        "005"
+      ],
+      "status": "correctie A; importeer werkelijke surface-functies"
+    },
+    {
+      "parts": [
+        "004",
+        "006"
+      ],
+      "status": "gespiegelde correctie; verifieer actief"
+    }
+  ],
+  "unknown": "Alle overige interfaces moeten met coördinator worden vastgesteld."
+}

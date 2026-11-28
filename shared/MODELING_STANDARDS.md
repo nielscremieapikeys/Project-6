@@ -1,0 +1,3 @@
+# Modelleerstandaard
+
+Gebruik afzonderlijke procedurale ES-modules met export `part`, `geometry()` en indien relevant `surface(u,v)`. Bestaande vertexbuffer: Float32Array, zeven waarden per vertex (x,y,z,nx,ny,nz,tone), drie vertices per driehoek. Controleer dit tegen de bron vóór import. Werk in meters, gemeenschappelijke voertuigcoördinaten. Geen losse opvulling van naden zonder toestemming. Bewaar revisies, bewijsfoto’s en tests. Gebruik afzonderlijke draaipunten voor bewegende objecten. Geen fictieve fabrieksmaten als feiten. Voor materiaal- en animatiemodules stemt de coördinator afzonderlijke API-contracten af.

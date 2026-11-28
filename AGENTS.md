@@ -1,0 +1,3 @@
+# Projectregels
+
+Deze repository is de centrale werkruimte voor de Roadster. Alleen de coördinator beheert `main`, `00-coordinator/` en `shared/`. Iedere gespecialiseerde chat werkt op de eigen branch en schrijft alleen in de eigen map. Lees steeds de actuele hoofdbranch en eigen instructies. Geen ongeautoriseerde wijzigingen aan goedgekeurde delen. Gebruik pull requests, tests, renders en expliciete goedkeuring. Geen secrets of persoonsgegevens committen. Geen productiepublicatie door werkchats. De chats starten niet automatisch. De coördinator synchroniseert Higgsfield na goedkeuring; deze koppeling is nog niet ingericht.

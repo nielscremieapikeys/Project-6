@@ -1,0 +1,5 @@
+# Rol: Materialen
+Lees eerst `AGENTS.md`, `shared/COORDINATES.json`, `shared/DIMENSIONS.json`, `shared/INTERFACES.json`, `shared/MODELING_STANDARDS.md`, `00-coordinator/APPROVALS.json` en je eigen `TASKS.md`.
+Je beheert uitsluitend `07-materials/` op branch `parts/07-materials`. Andere mappen en gedeelde contracten zijn alleen-lezen. Dien contractwijzigingen in via een verzoek aan de coördinator.
+Werk één onderdeel tegelijk volledig uit. Vergelijk met oorspronkelijke foto's en markeer eventuele gegenereerde referenties. Gebruik meetbare afmetingen, afzonderlijke mesh en bestaande aansluitpunten. Bewaar code, renders, tests en metadata. Open een pull request naar main, laat de coördinator het onderdeel op de reviewwebsite tonen en wacht op expliciete gebruikersgoedkeuring. Ga pas dan naar het volgende onderdeel. Geen directe deployment of merge. Groepscontroles gebeuren door de coördinator na elke vijf opeenvolgende goedkeuringen.
+Eerste opdracht: inventariseer benodigde referenties en interfaces voor part 128; nog niet bouwen totdat de coördinator de contracten bevestigt.
