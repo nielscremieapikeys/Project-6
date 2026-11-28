@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "interface": "IF-12/R1 study inventory R2",
+  "sourceMain": "6935add687bb14f035bc51cadfe1a18b515ba248",
+  "baselineManifestSha256": "cdf344941ea02eeacfeb721470ab4da290def63342b57bc5ba07028a32fbf37d",
+  "studies": [
+    {
+      "id": "027",
+      "pr": 18,
+      "commit": "93ee5db4625ae4bd60a87a39bffdc65a14c96775",
+      "path": "02-side-and-doors/parts/027-candidate.js",
+      "type": "geometry",
+      "blobSha": "6b6fd4b97521603c518066549df7a38ef6a81a18",
+      "sha256": "d34d72a7058d5e16ee9f98372dd5b89b95be8680ff5ab7f0ec83ca6b7697e3b0",
+      "status": "study-not-active"
+    },
+    {
+      "id": "043",
+      "pr": 17,
+      "commit": "78299f76d87a74c9fd76867a340af00eca7e7899",
+      "path": "03-roof-and-glass/parts/043-study.mjs",
+      "type": "debug-contour",
+      "blobSha": "c708eaca9c25836b5dbd5c876b929e821246a6f6",
+      "sha256": "97b2b97cee8da7da7ae2a3f4bee560695cfa7a442e85cc9655e731b55d0914d4",
+      "status": "study-not-active"
+    },
+    {
+      "id": "057",
+      "pr": 15,
+      "commit": "e1e6966bab8c122b2a91115e11dcdd235192e8f2",
+      "path": "04-rear-and-spoiler/parts/057-candidate.js",
+      "type": "open-surface",
+      "blobSha": "4557d7e0a564ec1745228cb2542ff7117b54e64c",
+      "sha256": "7597ee3c5a491c3406dd423a72f724675bd14c29e870bc0a45e3fe54d429a16e",
+      "status": "study-not-active"
+    },
+    {
+      "id": "095",
+      "pr": 14,
+      "commit": "a6571c600b3f0aafd2f30d3a1802dfaf7fc83709",
+      "path": "05-wheels/parts/095.js",
+      "type": "geometry",
+      "blobSha": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb",
+      "status": "study-not-active"
+    },
+    {
+      "id": "113",
+      "pr": 13,
+      "commit": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "path": "06-interior/parts/113-r1.js",
+      "type": "geometry",
+      "blobSha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+      "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c",
+      "status": "study-not-active"
+    },
+    {
+      "id": "128",
+      "pr": 12,
+      "commit": "3482ffc3b5f06e388829da080b6774d766526d8e",
+      "path": "07-materials/parts/128-silver.mjs",
+      "type": "material-adapter",
+      "blobSha": "1ea49b55d6003434745a2db44935209384327449",
+      "sha256": "05de78439f567735dc5d1f60d03ba5ced8dba0a2bad6798b38fcb929914746e8",
+      "status": "study-not-active"
+    },
+    {
+      "id": "139",
+      "pr": 11,
+      "commit": "748d1d14b1654e53ae0d967aae729999bce7e42b",
+      "path": "08-animations/parts/139.mjs",
+      "type": "animation-controller",
+      "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+      "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56",
+      "status": "study-not-active"
+    }
+  ]
+}

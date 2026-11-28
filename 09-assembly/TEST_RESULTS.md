@@ -21,3 +21,6 @@ Executed pure validator/test functions in isolated JS against actual GitHub sour
 - PASS nonfinite
 
 Reproduce with node 09-assembly/tests/manifest.test.mjs. Node suite not executed in Node/Actions in this session; actual mesh geometry, seams and render not tested. Mock buffer only. No production permission.
+
+## R2 — 6935add687bb14f035bc51cadfe1a18b515ba248
+91 checks passed in V8: 19 R1 regressions, 34 schema/parser, 7 study provenance/gates, 31 actual prototype checks. Evidence: tests/schema-r2-evidence.json and tests/studies-r2-evidence.json. Actual standalone source executed after removing export syntax only; no Node ESM/Actions execution. Reproduce: node 09-assembly/tests/manifest.test.mjs; node 09-assembly/tests/schema-r2.test.mjs; node 09-assembly/tests/studies.test.mjs /absolute/read-only/snapshot-root (each source under commit directory, hash checked before import). No production assembly, photo render, seam or sweep validation.

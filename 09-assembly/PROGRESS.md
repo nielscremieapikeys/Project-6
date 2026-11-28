@@ -1,2 +1,2 @@
 # PROGRESS
-R1 manifest/validator prototype delivered for review; baseline ef9b4f5f277a0f40941997a4d655317e0bd47212. Five active, 145 without approval, two candidates. No definitive assembly. Issue #7.
+R1 and R2 corrections on PR #16; main review baseline 6935add687bb14f035bc51cadfe1a18b515ba248. Manifest unchanged; five active, 145 lack approval, two front candidates, seven separate non-active studies. 91 checks executed in V8. Issue #7 remains open. No final assembly.

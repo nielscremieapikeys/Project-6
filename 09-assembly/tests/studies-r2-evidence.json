@@ -1,0 +1,191 @@
+{
+  "main": "6935add687bb14f035bc51cadfe1a18b515ba248",
+  "head": "2dd9403c497d38f596b221b0eb4cd7fcbd0eeef9",
+  "manifestBlob": "7d4a651e644093f3f2acba86aee1f693c99d0f6e",
+  "studyPassed": [
+    "seven pinned study sources verified; zero active",
+    "duplicate study",
+    "missing study",
+    "study activation",
+    "study path traversal",
+    "study hash mismatch",
+    "missing external source"
+  ],
+  "actualTests": [
+    "027 actual module ID",
+    "043 actual module ID",
+    "057 actual module ID",
+    "095 actual module ID",
+    "113 actual module ID",
+    "027-A real mesh finite stride",
+    "027-A real normals",
+    "027-B real mesh finite stride",
+    "027-B real normals",
+    "043-A real mesh finite stride",
+    "043-A real normals",
+    "043-B real mesh finite stride",
+    "043-B real normals",
+    "057 real mesh finite stride",
+    "057 real normals",
+    "095-vehicle real mesh finite stride",
+    "095-vehicle real normals",
+    "095-local real mesh finite stride",
+    "095-local real normals",
+    "113-A real mesh finite stride",
+    "113-A real normals",
+    "113-B real mesh finite stride",
+    "113-B real normals",
+    "095 vehicle/local actual mesh offset once",
+    "139 actual pivot matches 095",
+    "139 real forward rotation sign",
+    "095/139 real mesh vertex round trip",
+    "139 caliper separate",
+    "128 actual rim stays legacy despite paint request",
+    "027/057 endpoints not falsely joined",
+    "043 A follows actual datum"
+  ],
+  "observed": {
+    "027-A": {
+      "triangles": 4640,
+      "min": [
+        -0.9549999833106995,
+        0.7549999952316284,
+        -1.0449999570846558
+      ],
+      "max": [
+        -0.8651077151298523,
+        0.8629999756813049,
+        1.0449999570846558
+      ],
+      "maxNormalError": 3.057610997725391e-8,
+      "geometrySha256": "b9bd8212bd4956f2a57f59faae1e96f5e7540c52fabb93037b95a599fab06817"
+    },
+    "027-B": {
+      "triangles": 4640,
+      "min": [
+        -0.9549999833106995,
+        0.7549999952316284,
+        -1.0449999570846558
+      ],
+      "max": [
+        -0.8786834478378296,
+        0.8629999756813049,
+        1.0449999570846558
+      ],
+      "maxNormalError": 3.065390652423616e-8,
+      "geometrySha256": "7b8c92f3f5597c853b3b1219b6028bcf69fbc27e7a1b2a8010ab6c6d7e249b6c"
+    },
+    "043-A": {
+      "triangles": 512,
+      "min": [
+        -0.5814771056175232,
+        0.6561792492866516,
+        -1.4818238019943237
+      ],
+      "max": [
+        0.5814771056175232,
+        1.1458207368850708,
+        -0.44860032200813293
+      ],
+      "maxNormalError": 3.278993121469398e-8,
+      "geometrySha256": "433ec8de8017a7c4cc06d67c1e7d0076104d5448df67680eeec88324f0d6e995"
+    },
+    "043-B": {
+      "triangles": 512,
+      "min": [
+        -0.5814024806022644,
+        0.6784148812294006,
+        -1.4113003015518188
+      ],
+      "max": [
+        0.5814024806022644,
+        1.1458207368850708,
+        -0.44855380058288574
+      ],
+      "maxNormalError": 3.165239870206449e-8,
+      "geometrySha256": "c911ff76d654a6c59f64e98b3f36140b034c9b3f73e0c054abc535a432eb6f5d"
+    },
+    "057": {
+      "triangles": 1536,
+      "min": [
+        -0.9624829292297363,
+        0.8100000023841858,
+        0.6399999856948853
+      ],
+      "max": [
+        -0.6299999952316284,
+        0.9085620045661926,
+        2.140000104904175
+      ],
+      "maxNormalError": 3.04635372483375e-8,
+      "geometrySha256": "4b78efcfd6fbc748d233162a49c23201ea13bafcd4efa904e4388cb012b601fe"
+    },
+    "095-vehicle": {
+      "triangles": 4096,
+      "min": [
+        -0.9300000071525574,
+        0.06400000303983688,
+        -1.7059999704360962
+      ],
+      "max": [
+        -0.8899999856948853,
+        0.6539999842643738,
+        -1.1160000562667847
+      ],
+      "maxNormalError": 3.6982463980095304e-8,
+      "geometrySha256": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec"
+    },
+    "095-local": {
+      "triangles": 4096,
+      "min": [
+        -0.11500000208616257,
+        -0.29499998688697815,
+        -0.29499998688697815
+      ],
+      "max": [
+        -0.07500000298023224,
+        0.29499998688697815,
+        0.29499998688697815
+      ],
+      "maxNormalError": 3.6982463980095304e-8,
+      "geometrySha256": "ad64c7abafe313f5c4a6286e8878b391cf0279e71a2bc2b2b80ceff313061d67"
+    },
+    "113-A": {
+      "triangles": 36,
+      "min": [
+        -0.7200000286102295,
+        0.2549999952316284,
+        -1.0199999809265137
+      ],
+      "max": [
+        0.7200000286102295,
+        0.30000001192092896,
+        1.0399999618530273
+      ],
+      "maxNormalError": 1.3953330491034421e-8,
+      "geometrySha256": "c80cf8cd01f1977b35bb441022bc8b7df50072bfd946aa89e1cff3d222bd25bd"
+    },
+    "113-B": {
+      "triangles": 36,
+      "min": [
+        -0.699999988079071,
+        0.24500000476837158,
+        -1.0199999809265137
+      ],
+      "max": [
+        0.699999988079071,
+        0.38999998569488525,
+        1.0399999618530273
+      ],
+      "maxNormalError": 1.3953330491034421e-8,
+      "geometrySha256": "60d3e05c845c8db3ec2fb78515d5b963355bf0498bea1be95ac7ac67ce6529c9"
+    },
+    "cross": {
+      "endpointDistanceM": 0.4140953996363639,
+      "stationsDiffer": true,
+      "rimLocalOffsetMaxM": 7.29560851731037e-8,
+      "forwardSpinRadPerM": -2.785515320334262
+    }
+  },
+  "execution": "V8 isolate exact pinned standalone source, export syntax removed only; not Node ESM/Actions"
+}
