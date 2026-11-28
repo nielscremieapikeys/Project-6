@@ -330,6 +330,7 @@ function spawnSpecialVehicles() {
 let elapsed = 0;
 const clock = new THREE.Clock();
 let footAcc = 0, saveAcc = 0, eventAcc = 20, fpsAcc = 0, fpsFrames = 0;
+let lowFpsWarned = false, lowFpsStreak = 0;
 
 let fatalShown = false;
 function showFatal(e) {
@@ -352,7 +353,19 @@ function animate() {
 function frame(dt) {
   elapsed += dt;
   fpsAcc += dt; fpsFrames++;
-  if (fpsAcc > 0.5) { $('fps-counter').textContent = `${Math.round(fpsFrames / fpsAcc)} fps · chunks ${world.chunks.size}`; fpsAcc = 0; fpsFrames = 0; }
+  if (fpsAcc > 0.5) {
+    const fps = Math.round(fpsFrames / fpsAcc);
+    const col = fps >= 50 ? '#9fe8a0' : fps >= 28 ? '#ffd479' : '#ff7b6b';
+    $('fps-counter').innerHTML = `<b style="color:${col}">${fps}</b> fps · chunks ${world.chunks.size}`;
+    if (game.started && !game.paused && !lowFpsWarned && fps < 25) {
+      lowFpsStreak++;
+      if (lowFpsStreak >= 4) {
+        lowFpsWarned = true;
+        ui.notify('⚠️ Lage FPS — open je telefoon (Tab) en zet Grafiek op Gemiddeld of Laag');
+      }
+    } else if (fps >= 25) lowFpsStreak = 0;
+    fpsAcc = 0; fpsFrames = 0;
+  }
 
   if (game.started && !game.paused) {
     const input = collectInput();
