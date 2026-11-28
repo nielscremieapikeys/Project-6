@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {vertexShader,fragmentShader} from '../../shared/baseline/roadster-material.js';
+import {material} from '../parts/128-silver.mjs';
+import {resolveDraw} from '../parts/128-binding-r2.mjs';
+const root=new URL('../../',import.meta.url),out=process.argv[2];if(!out)throw Error('output directory required');mkdirSync(out,{recursive:true});
+const pins=JSON.parse(readFileSync(new URL('./128-r3-pins.json',import.meta.url),'utf8'));
+const sha256=b=>createHash('sha256').update(b).digest('hex');
+const blob=b=>createHash('sha1').update(`blob ${b.length}\0`).update(b).digest('hex');
+let checks=0;const check=(x,msg)=>{assert.ok(x,msg);checks++};
+for(const [path,hash] of Object.entries(pins.blobs))check(blob(readFileSync(new URL(path,root)))===hash,path);
+const entries=[['001','001.js','active'],['002','002.js','active'],['003','003-r3.js','active'],['004','004.js','active'],['005','005-r2.js','active'],['004-r2','004-r2.js','user-approved-not-active'],['006','006.js','user-approved-not-active'],['095','../../05-wheels/parts/095.js','user-approved-not-active']];
+const meshes=[];const modules={};
+for(const [id,file,status] of entries){const path=file.startsWith('..')?'05-wheels/parts/095.js':'01-front/parts/'+file;const mod=await import(new URL(path,root));modules[id]=mod;const vertices=mod.geometry(),bytes=Buffer.from(vertices.buffer,vertices.byteOffset,vertices.byteLength),before=sha256(bytes);const draw={vertices};const paint=id!=='095',binding=Object.freeze({enabled:true,prevalidated:true,zone:paint?'silver-paint':'rim',materialId:material.materialId,sourceId:id,vertices});const registry=new WeakMap([[draw,binding]]);const route=resolveDraw(draw,binding,registry).path;check(route===(paint?'candidate':'legacy'),id+' route');check(resolveDraw(draw,binding).path==='legacy',id+' missing registry');check(resolveDraw(draw,{...binding},registry).path==='legacy',id+' forged binding');draw.wire=true;check(resolveDraw(draw,binding,registry).path==='legacy',id+' debug');delete draw.wire;check(sha256(bytes)===before,id+' unchanged');const geometryLock=pins.geometry[id]?{expected:pins.geometry[id],match:before===pins.geometry[id]}:null;if(geometryLock)check(geometryLock.match,id+' geometry lock');check(vertices.length%21===0,id+' stride');let min=Infinity,max=0;const tones=new Set();for(let i=0;i<vertices.length;i+=7){const n=Math.hypot(vertices[i+3],vertices[i+4],vertices[i+5]);min=Math.min(min,n);max=Math.max(max,n);tones.add(vertices[i+6]);}check(Math.abs(min-1)<1e-5&&Math.abs(max-1)<1e-5,id+' unit normals');meshes.push({id,status,route,triangles:vertices.length/21,sha256:before,geometryLock,normalLength:[min,max],tones:[...tones].sort((a,b)=>a-b)});writeFileSync(out+'/'+id+'.bin',bytes);}
+// Analytic exterior normal angles; not a shell-intersection or tessellation test.
+const sub=(a,b)=>a.map((v,i)=>v-b[i]),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],norm=v=>v.map(x=>x/Math.hypot(...v));
+function normal(s,u,v){const h=1e-5;return norm(cross(sub(s(u,Math.min(1,v+h)),s(u,Math.max(0,v-h))),sub(s(Math.min(1,u+h),v),s(Math.max(0,u-h),v))))}
+const seams=[];for(const [a,b,fa,fb] of [['002','003',t=>[t,0],t=>[.06+.94*t,0]],['003','005',t=>[t,1],t=>[t,0]],['002','004',t=>[t,1],t=>[t,0]],['002','004-r2',t=>[t,1],t=>[.06+.94*t,0]],['004-r2','006',t=>[t,1],t=>[t,0]]]){let gap=0,angle=0;for(let i=0;i<=1000;i++){const t=i/1000,p=fa(t),q=fb(t),s=modules[a].surface,r=modules[b].surface;gap=Math.max(gap,Math.hypot(...sub(s(...p),r(...q))));const n=normal(s,...p),m=normal(r,...q),dot=n.reduce((acc,x,j)=>acc+x*m[j],0);angle=Math.max(angle,Math.acos(Math.min(1,Math.abs(dot)))*180/Math.PI);}seams.push({a,b,samples:1001,maxGapM:gap,maxUnorientedNormalAngleDeg:angle});}
+function replace(s,a,b){check(s.split(a).length===2,'shader anchor');return s.replace(a,b)}
+let candidate=replace(fragmentShader,'vec3 base=vec3(.56,.58,.60);float metal=.40,rough=.29,coat=.70,alpha=1.;','vec3 base=vec3(.58,.60,.62);float metal=.65,rough=.28,coat=.75,alpha=1.;');candidate=replace(candidate,'col+=env(r,.09)*fresnel(nv,vec3(.04))*coat*.70;','col*=1.-coat*fresnel(nv,vec3(.04));\n col+=env(r,.12)*fresnel(nv,vec3(.04))*coat*.70;');
+const result={checks,sourceCount:Object.keys(pins.blobs).length,meshes,seams,vertexShader,fragmentShader,candidate};writeFileSync(out+'/inputs.json',JSON.stringify(result));console.log(JSON.stringify({checks,meshes,seams},null,2));

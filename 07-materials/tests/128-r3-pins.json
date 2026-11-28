@@ -1,0 +1,26 @@
+{
+ "main":"1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+ "reviewedMaterial":"534bcfa58dced3a7bd69273fd726958ff4bf4d62",
+ "reviewedFront":"e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+ "reviewedWheel":"fe016753fdedd7a8a1da264e36050325280cf6bd",
+ "blobs":{
+ "01-front/parts/001.js":"b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+ "01-front/parts/002.js":"9785e9adfc301ba801b337052e106eebf75518c5",
+ "01-front/parts/003.js":"6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+ "01-front/parts/003-variants.js":"f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+ "01-front/parts/003-approved.js":"7d0e3698d659bf4d5f93294be37071b2fba11111",
+ "01-front/parts/003-r3.js":"bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+ "01-front/parts/004.js":"40b86755f5d1772256801170dda44a76bbe25820",
+ "01-front/parts/005.js":"2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+ "01-front/parts/005-r2.js":"7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+ "01-front/parts/corner-revision.js":"0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+ "01-front/parts/004-r2.js":"e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+ "01-front/parts/006.js":"94fcc6b151b844b32f962552b013eeb76775caee",
+ "01-front/parts/mirror.js":"88e3562d0dae9b9d45ccb56f0f7a8e9b84ac55b9",
+ "05-wheels/parts/095.js":"92ef1883562fcfbb90cadf9f9dea20f81b271392",
+ "shared/baseline/roadster-material.js":"73f0f2293336d3d5336e32ebed6dfb00ab4b0c52",
+ "07-materials/parts/128-silver.mjs":"1ea49b55d6003434745a2db44935209384327449",
+ "07-materials/parts/128-binding-r2.mjs":"910714b5c23ee11eb21e2d7a9494fcd17d82b51f"
+ },
+ "geometry":{"003":"a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c","004":"c8e4abacb515c742d4ff4f20d8cacb5c5bc3cc88275add01c5bdb10b2401ba14","005":"b85309b57e4adda14508adf1827852ae6fa88b188b3572ae5cf9b46eb333ec84","004-r2":"dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953"}
+}

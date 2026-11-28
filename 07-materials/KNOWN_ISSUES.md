@@ -7,3 +7,6 @@
 
 ## R2 update
 Native GLES baseline comparison complete within tested scope. Browser WebGL still unavailable. External registry owner/zone provenance and immutable-buffer invalidation to be agreed with assembly; actual production integration, full-car visual review, seam validation and hardware performance remain open.
+
+## R3
+128 user-approved snapshot no longer awaits duplicate visual approval. Production renderer/zone binding, immutable-buffer invalidation, full shell geometry and calibrated light/exposure, browser WebGL/hardware performance remain open. Native GLES R3 reference comparisons passed. No next definitive part authorized.

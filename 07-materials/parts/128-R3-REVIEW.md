@@ -1,0 +1,21 @@
+# 128 — R3 technical validation, user-approved snapshot unchanged
+
+Read main 1c0275af10c0f7c89e5ba82f0b784a8be621fd83 (USER_APPROVALS_R1.json, WORK_RELEASE_R3.md, JOINT_REVIEW_R1_R21.md, CONCURRENCY.md, PROGRESS.md, WORK_RELEASE_R1.md). Latest coordinator PR #12 feedback read. Approval is definitive for reviewed head 534bcfa58dced3a7bd69273fd726958ff4bf4d62, revisitable, not technical release/activation. 13/150 unique user-approved and 5 active locked globally. No variant selection, no new visible material revision, no duplicate user approval request. The main-only additions concern coordinator instructions, registry and review gate; independent read-only material validation uses pinned dependencies, no merge.
+
+## Reproduction
+Stage the exact files at repository-relative paths in a temporary read-only source tree, using main for active front/baseline, #19 reviewed head e432fcce3ea7633d3fb44773670ce21a5a65ac0f for 004-r2/006/mirror, #14 reviewed head fe016753fdedd7a8a1da264e36050325280cf6bd for 095, own approved snapshot for material modules and R2 GLES helper. See tests/128-r3-pins.json for all 17 source blob IDs and 4 registered geometry SHA256. Node 22.16.0:
+```
+node 07-materials/tests/128-r3-export.mjs /tmp/p6proof3
+python 07-materials/tests/128-r3-gles.py /tmp/p6proof3
+```
+Python requires Linux Mesa EGL, NumPy and Pillow (test only). R3 uses pinned R2 helper prefix, guarded hash, explicit depth+alpha framebuffer, two locally compiled shader programs. No new production dependencies. Full JSON and two PNG contact sheets (12 comparisons, 640x400 each panel) generated in output directory; compact actual metrics committed as tests/128-r3-results.json. Reduced quantized studio preview in renders/128-r3-active-preview.svg.
+
+79/79 Node checks (17 exact source blobs, 8 actual mesh bindings/immutability/normal checks, 4 geometry lock comparisons, 2 shader anchors); 16/16 native GLES pair comparisons, 32 render draws of groups, including four exact fallback pairs. All coverage masks identical within each pair. Active group 001/002/003-r3/004-r1/005-r2 = 35,924 triangles. Review study 001/002/003-r3/004-r2/005-r2/006 = 57,140 triangles, NOT activated. 095 tested separately. Normal lengths deviate from 1 by at most 4.131e-8. Source 005 local first run had an incorrectly transcribed short pin; corrected against exact registered 64-character hash, all 4 pass on rerun, no source changes.
+
+Same geometry/camera/lighting per pair, exact baseline fragment and vertex source, isolated R2 candidate changes only at two guarded string anchors. Baseline tone multiplication and tonemap retained. Studio/outdoor lighting values 0/1; orthographic oblique, top and grazing camera; identity transforms, depth cleared each pass. Metrics use visible alpha=255 pixels, 8-bit tone-mapped RGB, Rec.709 coefficients on display values (not physical luminance); near-white means any RGB >=254. Active candidate mean displayed brightness lower by 2.64–17.57 counts, not proof of photographic accuracy; local highlights sometimes increase (oblique studio 15→20 near-white pixels). Full groups are incomplete front geometry, not a full vehicle. No real ray tracing. Color calibrated photography/exposure and hardware/browser WebGL remain open. Current reference uncalibrated, no exact paint claim. Software GLES is not a production GPU benchmark.
+
+## Seam diagnostic
+Five pairs, 1001 analytic samples each. Max G0 4.44e-16 m, max unoriented normal angle 17.488° at hood/diagonal and 30.881° at diagonal/cheek (including candidate mirror). This is an analytic exterior curve/normal calculation, not full tessellated shell/intersection proof. Tone .82 versus 1 also persists across adjacent zones. Reflections can reveal folds and shell artifacts; materials must not hide them. Front's strict shell crossing gate remains unresolved by this study, under 01-front ownership. No mesh or material-value changes.
+
+## Gate
+R3 released comparison complete. Proposed technical next gate: coordinator/assembly confirms zone provenance/registry ownership and buffer invalidation; actual production browser WebGL binding and regression, shell-resolution front review, full car calibration and performance. No new user approval required for unchanged 128 snapshot. No 129, no activation, no main or Higgsfield changes.

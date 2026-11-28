@@ -1,0 +1,320 @@
+{
+  "format": "Compact transcription of executed R3 report; regenerate full JSON with runner",
+  "nodeVersion": "22.16.0",
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+  "nodeChecks": 79,
+  "sourceCount": 17,
+  "registeredGeometryHashesMatched": 4,
+  "resolution": [
+    640,
+    400
+  ],
+  "maxNormalLengthDeviation": 4.130656416911904e-8,
+  "meshes": [
+    {
+      "id": "001",
+      "triangles": 20,
+      "sha256": "321c494a7763806df4280b65405d38bd0da29854ac543eef44407a3e124d03e0",
+      "status": "active",
+      "route": "candidate"
+    },
+    {
+      "id": "002",
+      "triangles": 8032,
+      "sha256": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+      "status": "active",
+      "route": "candidate"
+    },
+    {
+      "id": "003",
+      "triangles": 9896,
+      "sha256": "a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c",
+      "status": "active",
+      "route": "candidate"
+    },
+    {
+      "id": "004",
+      "triangles": 3328,
+      "sha256": "c8e4abacb515c742d4ff4f20d8cacb5c5bc3cc88275add01c5bdb10b2401ba14",
+      "status": "active",
+      "route": "candidate"
+    },
+    {
+      "id": "005",
+      "triangles": 14648,
+      "sha256": "b85309b57e4adda14508adf1827852ae6fa88b188b3572ae5cf9b46eb333ec84",
+      "status": "active",
+      "route": "candidate"
+    },
+    {
+      "id": "004-r2",
+      "triangles": 9896,
+      "sha256": "dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953",
+      "status": "user-approved-not-active",
+      "route": "candidate"
+    },
+    {
+      "id": "006",
+      "triangles": 14648,
+      "sha256": "8182ae3e6c65709dcba7010d4dd87f517563460d8ffc10acd9e55d788c2cf2d5",
+      "status": "user-approved-not-active",
+      "route": "candidate"
+    },
+    {
+      "id": "095",
+      "triangles": 4096,
+      "sha256": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec",
+      "status": "user-approved-not-active",
+      "route": "legacy"
+    }
+  ],
+  "seams": [
+    {
+      "a": "002",
+      "b": "003",
+      "samples": 1001,
+      "maxGapM": 4.440892098500626e-16,
+      "maxUnorientedNormalAngleDeg": 17.488156571138333
+    },
+    {
+      "a": "003",
+      "b": "005",
+      "samples": 1001,
+      "maxGapM": 0,
+      "maxUnorientedNormalAngleDeg": 30.881169598428134
+    },
+    {
+      "a": "002",
+      "b": "004",
+      "samples": 1001,
+      "maxGapM": 0,
+      "maxUnorientedNormalAngleDeg": 17.48815657110654
+    },
+    {
+      "a": "002",
+      "b": "004-r2",
+      "samples": 1001,
+      "maxGapM": 4.440892098500626e-16,
+      "maxUnorientedNormalAngleDeg": 17.48815657114515
+    },
+    {
+      "a": "004-r2",
+      "b": "006",
+      "samples": 1001,
+      "maxGapM": 0,
+      "maxUnorientedNormalAngleDeg": 30.881169598428134
+    }
+  ],
+  "comparisons": [
+    {
+      "group": "active",
+      "view": "oblique",
+      "light": 0,
+      "covered": 80047,
+      "changed": 77820,
+      "meanAbsRGB": 15.3687,
+      "meanLumaLegacy": 224.6386,
+      "meanLumaCandidate": 209.1361,
+      "maxChannelDelta": 41,
+      "nearWhiteLegacy": 15,
+      "nearWhiteCandidate": 20
+    },
+    {
+      "group": "active",
+      "view": "oblique",
+      "light": 1,
+      "covered": 80047,
+      "changed": 80014,
+      "meanAbsRGB": 13.8234,
+      "meanLumaLegacy": 211.8014,
+      "meanLumaCandidate": 197.6546,
+      "maxChannelDelta": 53,
+      "nearWhiteLegacy": 16,
+      "nearWhiteCandidate": 22
+    },
+    {
+      "group": "active",
+      "view": "top",
+      "light": 0,
+      "covered": 109614,
+      "changed": 70465,
+      "meanAbsRGB": 2.9404,
+      "meanLumaLegacy": 239.2546,
+      "meanLumaCandidate": 236.6119,
+      "maxChannelDelta": 81,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    },
+    {
+      "group": "active",
+      "view": "top",
+      "light": 1,
+      "covered": 109614,
+      "changed": 108149,
+      "meanAbsRGB": 5.3903,
+      "meanLumaLegacy": 225.2505,
+      "meanLumaCandidate": 220.3214,
+      "maxChannelDelta": 111,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    },
+    {
+      "group": "active",
+      "view": "grazing",
+      "light": 0,
+      "covered": 47085,
+      "changed": 46794,
+      "meanAbsRGB": 17.5075,
+      "meanLumaLegacy": 224.3094,
+      "meanLumaCandidate": 206.7392,
+      "maxChannelDelta": 76,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    },
+    {
+      "group": "active",
+      "view": "grazing",
+      "light": 1,
+      "covered": 47085,
+      "changed": 46934,
+      "meanAbsRGB": 16.159,
+      "meanLumaLegacy": 212.0596,
+      "meanLumaCandidate": 195.4631,
+      "maxChannelDelta": 98,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    },
+    {
+      "group": "review-study",
+      "view": "oblique",
+      "light": 0,
+      "covered": 87761,
+      "changed": 83667,
+      "meanAbsRGB": 15.3317,
+      "meanLumaLegacy": 223.6717,
+      "meanLumaCandidate": 208.2403,
+      "maxChannelDelta": 76,
+      "nearWhiteLegacy": 15,
+      "nearWhiteCandidate": 20
+    },
+    {
+      "group": "review-study",
+      "view": "oblique",
+      "light": 1,
+      "covered": 87761,
+      "changed": 87520,
+      "meanAbsRGB": 14.4111,
+      "meanLumaLegacy": 210.3971,
+      "meanLumaCandidate": 195.7564,
+      "maxChannelDelta": 105,
+      "nearWhiteLegacy": 16,
+      "nearWhiteCandidate": 22
+    },
+    {
+      "group": "review-study",
+      "view": "top",
+      "light": 0,
+      "covered": 119096,
+      "changed": 79955,
+      "meanAbsRGB": 4.258,
+      "meanLumaLegacy": 237.6623,
+      "meanLumaCandidate": 233.676,
+      "maxChannelDelta": 81,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    },
+    {
+      "group": "review-study",
+      "view": "top",
+      "light": 1,
+      "covered": 119096,
+      "changed": 117624,
+      "meanAbsRGB": 7.0186,
+      "meanLumaLegacy": 223.036,
+      "meanLumaCandidate": 216.4325,
+      "maxChannelDelta": 111,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    },
+    {
+      "group": "review-study",
+      "view": "grazing",
+      "light": 0,
+      "covered": 60818,
+      "changed": 60486,
+      "meanAbsRGB": 18.0646,
+      "meanLumaLegacy": 216.9795,
+      "meanLumaCandidate": 199.0708,
+      "maxChannelDelta": 76,
+      "nearWhiteLegacy": 5,
+      "nearWhiteCandidate": 7
+    },
+    {
+      "group": "review-study",
+      "view": "grazing",
+      "light": 1,
+      "covered": 60818,
+      "changed": 60528,
+      "meanAbsRGB": 16.8511,
+      "meanLumaLegacy": 204.2079,
+      "meanLumaCandidate": 186.9294,
+      "maxChannelDelta": 98,
+      "nearWhiteLegacy": 3,
+      "nearWhiteCandidate": 6
+    },
+    {
+      "group": "rim-fallback",
+      "view": "oblique",
+      "light": 0,
+      "covered": 16518,
+      "changed": 0,
+      "meanAbsRGB": 0,
+      "meanLumaLegacy": 151.8564,
+      "meanLumaCandidate": 151.8564,
+      "maxChannelDelta": 0,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    },
+    {
+      "group": "rim-fallback",
+      "view": "oblique",
+      "light": 1,
+      "covered": 16518,
+      "changed": 0,
+      "meanAbsRGB": 0,
+      "meanLumaLegacy": 122.8023,
+      "meanLumaCandidate": 122.8023,
+      "maxChannelDelta": 0,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    },
+    {
+      "group": "wire-fallback",
+      "view": "oblique",
+      "light": 0,
+      "covered": 80047,
+      "changed": 0,
+      "meanAbsRGB": 0,
+      "meanLumaLegacy": 39.596,
+      "meanLumaCandidate": 39.596,
+      "maxChannelDelta": 0,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    },
+    {
+      "group": "clay-fallback",
+      "view": "oblique",
+      "light": 0,
+      "covered": 80047,
+      "changed": 0,
+      "meanAbsRGB": 0,
+      "meanLumaLegacy": 234.3401,
+      "meanLumaCandidate": 234.3401,
+      "maxChannelDelta": 0,
+      "nearWhiteLegacy": 0,
+      "nearWhiteCandidate": 0
+    }
+  ],
+  "limitations": "Native software GLES; no browser WebGL, hardware FPS, complete shell or photo calibration claim."
+}

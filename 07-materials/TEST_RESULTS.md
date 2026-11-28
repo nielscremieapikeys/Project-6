@@ -44,3 +44,6 @@ Executed 39 numerical JS checks against the exact function bodies emitted in the
 
 ## R2 actual execution
 Node v22.16.0: 38 assertions, all passed, 4 real meshes. Native EGL/Mesa llvmpipe: 552 CPU/GLSL comparisons, maximum 1/255 for both paths against tolerance 2/255; 8 mesh-light comparisons, all passed; wheel fallback 0 changed pixels. Exact source Git blobs verified. Browser context unavailable; no browser conformance or hardware FPS result. See tests/128-r2-results.json and parts/128-R2-REVIEW.md. R1 historical results retained.
+
+## R3
+79/79 Node checks, 17 exact source blobs, 4 registered geometry hashes match, 8 unchanged buffers; 16/16 native GLES comparison pairs, 4 zero-difference fallback pairs. 5 analytic seam pairs x 1001 samples; maximum G0 4.44e-16 m, maximum unoriented normal angle 30.881°. See tests/128-r3-results.json. Browser and hardware tests not performed; no full shell clearance claim. Prior results preserved.
