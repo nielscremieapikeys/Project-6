@@ -1,9 +1,9 @@
 # Taken — Interieur
 Verantwoordelijkheid: 113–127. Branch: `parts/06-interior`.
-Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast als blokkade; vraag de coördinator om bevestiging.
+R1-vrijgave staat voorlopige studies toe; geen definitieve geometrie met onbekende aansluitpunten.
 | Part | Taak | Status |
 |---|---|---|
-| 113 | Interieurvloer | Nog te doen |
+| 113 | Interieurvloer | R1 prototype A/B, review vereist; definitief geblokkeerd |
 | 114 | Bestuurdersstoel | Nog te doen |
 | 115 | Passagiersstoel | Nog te doen |
 | 116 | Hoofdsteunen | Nog te doen |
