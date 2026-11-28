@@ -1,0 +1,149 @@
+{
+  "status": "PASS_DIAGNOSTIC_ONLY",
+  "assertions": 23,
+  "seams": [
+    {
+      "variant": "A",
+      "rightTriangles": 6704,
+      "exact": 13,
+      "sideVertices": 13,
+      "rearVertices": 13,
+      "g0M": 1.1102230246251565e-16
+    },
+    {
+      "variant": "B",
+      "rightTriangles": 6704,
+      "exact": 13,
+      "sideVertices": 13,
+      "rearVertices": 13,
+      "g0M": 1.1102230246251565e-16
+    }
+  ],
+  "hub": [
+    {
+      "side": "left",
+      "triangles": 13056,
+      "outwardX": [
+        -0.03999999910593033,
+        0.02500000037252903
+      ],
+      "radial": [
+        0.0219999991296181,
+        0.09000000357627869
+      ]
+    },
+    {
+      "side": "right",
+      "triangles": 13056,
+      "outwardX": [
+        -0.03999999910593033,
+        0.02500000037252903
+      ],
+      "radial": [
+        0.0219999991296181,
+        0.09000000357627869
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "fps": 30,
+      "leftAngle": -2.5906735751295336,
+      "rightAngle": 1.036269430051814
+    },
+    {
+      "fps": 60,
+      "leftAngle": -2.5906735751295336,
+      "rightAngle": 1.0362694300518143
+    },
+    {
+      "fps": 144,
+      "leftAngle": -2.5906735751295313,
+      "rightAngle": 1.0362694300518134
+    }
+  ],
+  "materials": [
+    {
+      "descriptor": "black_paint",
+      "paintParams": {
+        "partId": "129",
+        "materialId": "black_paint",
+        "interfaceId": "IF-10",
+        "version": "0.1.0",
+        "status": "candidate-not-user-reviewed",
+        "colorSpace": "linear-sRGB",
+        "baseColor": [
+          0.025,
+          0.028,
+          0.032
+        ],
+        "metallic": 0.25,
+        "roughness": 0.32,
+        "clearcoat": 0.8,
+        "clearcoatRoughness": 0.12,
+        "opacity": 1,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "f0": [
+          0.03625,
+          0.037,
+          0.038
+        ]
+      },
+      "actualPaintTriangles": 6704,
+      "negativeCases": 3
+    }
+  ],
+  "limits": "No physical shell, actual hub mount, rear tire or WebGL acceptance.",
+  "pins": {
+    "side": {
+      "commit": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+    },
+    "right": {
+      "commit": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "path": "02-side-and-doors/parts/028-r1.js",
+      "blob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83"
+    },
+    "rear": {
+      "commit": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+    },
+    "technical": {
+      "commit": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+      "blob": "feea6172d018d2e18aed8bd15727a4e45461edbc"
+    },
+    "rightRear": {
+      "commit": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "path": "04-rear-and-spoiler/parts/058-r4.js",
+      "blob": "2721b701e842a0838b352c6df5525b6a7b4af0bf"
+    },
+    "hub": {
+      "commit": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "path": "05-wheels/parts/096-r4.js",
+      "blob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4"
+    },
+    "black": {
+      "commit": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+      "path": "07-materials/parts/129-black.mjs",
+      "blob": "7432d55c40d29bbcbb33ce8086d1432fb93d18e9"
+    },
+    "spin": {
+      "commit": "a66f293206310b7b85442340bc10a0575055758e",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+    },
+    "rearSpin": {
+      "commit": "a66f293206310b7b85442340bc10a0575055758e",
+      "path": "08-animations/parts/140.mjs",
+      "blob": "ec13b29e14bac90408a6961cb21f8491c1736b5e"
+    }
+  },
+  "execution": "V8 actual fetched functions; ESM wrappers adapted"
+}
