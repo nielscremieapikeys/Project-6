@@ -90,3 +90,6 @@ R3: 6210 assertions in V8 on exact source function bodies, full pinned JSON; ESM
 
 ## R5
 Native v22.22.1, 12312 assertions, exact source pins and raw hashes; second native replay reproduced them. Secondary V8 raw and quantized comparison in JSON. 65/65 044 shared vertices and A 41/41 hood stations, B 103.078 mm. Open skin separating-plane tests and actual side/hood bounds; no solid clearance.
+
+## R5 actual 029 addendum
+Native v22.22.1: 7 groups; 129/129 upper stations and exact rootGuide-to-belt reference, disjoint actual open skin AABBs, no physical clearance. See 045-r5-029-results.json.

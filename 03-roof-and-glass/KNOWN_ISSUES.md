@@ -18,3 +18,6 @@ R3: two incompatible contract families remain; owner consensus required. No actu
 
 ## R5
 Physical pillar thickness, seal/cowl, door/side glass mating, roof inner/headroom and production material binding unknown. 029/047/130 absent at initial pins. Native and secondary V8 hashes reported separately; no production release.
+
+## R5 actual 029 addendum
+029 available and tested as open skin only. Physical door, seal, hinge/sweep, 047 and cowl still unknown.

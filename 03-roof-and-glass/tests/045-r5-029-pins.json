@@ -1,0 +1,44 @@
+{
+  "roof": {
+    "ref": "8a8860ca0e2ea808e9ba42827e398e8d51e42667",
+    "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+    "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+    "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+  },
+  "glass": {
+    "ref": "8a8860ca0e2ea808e9ba42827e398e8d51e42667",
+    "path": "03-roof-and-glass/parts/044-r4.mjs",
+    "blob": "81ed42535e96be58665b22d750ce294ae757dadf",
+    "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+  },
+  "pillar": {
+    "ref": "8a8860ca0e2ea808e9ba42827e398e8d51e42667",
+    "path": "03-roof-and-glass/parts/045-r5.mjs",
+    "blob": "31930e5221f7b10e1492cdd0262ecae74b40309b",
+    "sha256": "9a06c99856aa4850e410468b8431ddd774996cc1f7283039bbd73b9770177cbf"
+  },
+  "left": {
+    "ref": "14f1a44c9e26be7e2156f936f33280cfbe9af4f7",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+    "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+  },
+  "door": {
+    "ref": "14f1a44c9e26be7e2156f936f33280cfbe9af4f7",
+    "path": "02-side-and-doors/parts/029-r1.js",
+    "blob": "56cdf3e2ee2e6d3847006445a5d87992dd6b2a2b",
+    "sha256": "0480dc211188480bcdf988ff2c1f959fc6a6575bc4bb016b75904ffd77d17570"
+  },
+  "proposal": {
+    "ref": "14f1a44c9e26be7e2156f936f33280cfbe9af4f7",
+    "path": "02-side-and-doors/IF04-IF05-029-R5-PROPOSAL.json",
+    "blob": "85ce730d660a2eb711af7543661942d5f912a7c6",
+    "sha256": "37ac2bf215f82d5c8f4e63ea278389b15fff6762a6f03cb3d904af38f896f2d3"
+  },
+  "prior": {
+    "ref": "8a8860ca0e2ea808e9ba42827e398e8d51e42667",
+    "path": "03-roof-and-glass/tests/045-r5-results.json",
+    "blob": "dc3a2d6247f7d3e3642f5062c095b909a292c048",
+    "sha256": "fdf1ee93b0bd315e5d4ac0fb19fe3cb6a73d289cc120d206afa92411c2759a13"
+  }
+}

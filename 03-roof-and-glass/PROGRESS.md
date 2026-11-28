@@ -18,3 +18,6 @@ Actual 028 now independently tested as read-only; no change to 044.
 
 ## R5
 043/044 reviewed snapshots preserved; 045 A/B local skin delivered, no approval transfer.
+
+## R5 actual 029 addendum
+Actual 029 native cross-check delivered; no 045 model change.
