@@ -523,9 +523,9 @@
       ],
       "priority": "P1",
       "type": "proposed transform API",
-      "next": "139 front wheel center pivots from IF-07 for study, axis +X (local); wheel roll positive about +X moves toward -Z at no-slip; steering parent +Y, per-wheel steer sign/angle to validate; parent then pivot-local rotation; seconds/radians/meters",
+      "next": "139 front wheel center pivots from IF-07 for study, axle +X (local); wheel rolling forward along -Z uses negative angular velocity about +X at no-slip; steering parent +Y, per-wheel steer sign/angle to validate; parent then pivot-local rotation; seconds/radians/meters",
       "formula": "P = R*(p-pivot)+pivot+translation (baseline shader); normals N=R*n for rigid transforms",
-      "test": "zero state identity; unit axes; inverse round trip; mirror winding and no collisions over approved motion limits",
+      "test": "zero state identity; unit axes; inverse round trip; mirror winding and no collisions over approved motion limits; at forward velocity -Z, verify contact-point world velocity zero for omega=-speed/r about +X",
       "uncertainty": "door/spoiler pivots, suspension ranges and parent hierarchy require review"
     },
     {
