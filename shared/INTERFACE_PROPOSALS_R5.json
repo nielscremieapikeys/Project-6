@@ -385,7 +385,7 @@
       "runtimeComparison": {
         "114": {
           "rawEqual": false,
-          "quantizedEqual": false,
+          "quantizedEqual": true,
           "meaning": "ordered 7 channels round *1e6 int32 LE; supplemental only"
         },
         "028-A": {

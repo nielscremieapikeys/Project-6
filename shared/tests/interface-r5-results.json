@@ -430,7 +430,7 @@
     "meshes": {
       "114": {
         "rawSha256": "151f146d749bd07905818b8681124097ffdd409912bbf9e0974ad0017aa91e13",
-        "quantizedSha256": "ac392ff5ee93083914db7d827abc88e5e6f684fe69c0b5f6065eb1b94dd8f96",
+        "quantizedSha256": "ac392ff5ee93083914db7d827abc88e5ee6f684fe69c0b5f6065eb1b94dd8f96",
         "triangles": 4640,
         "normalMax": 4.0781956700541855e-8
       },
@@ -454,7 +454,7 @@
   "comparison": {
     "114": {
       "rawEqual": false,
-      "quantizedEqual": false,
+      "quantizedEqual": true,
       "meaning": "ordered 7 channels round *1e6 int32 LE; supplemental only"
     },
     "028-A": {
