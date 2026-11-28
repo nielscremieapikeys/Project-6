@@ -75,3 +75,6 @@ Baseline `ef9b4f5f277a0f40941997a4d655317e0bd47212` / IF-03 R1. Prior six photo 
 ```
 
 SVG generated from same 043 curves (three orthographic projections). No actual glass surface or render pipeline tested.
+
+## R2.1 actual Node run
+10/10 groups completed, see tests/043-r2-results.json; exact source imports 001/002/Shared evaluator/027, reduced exact field extraction from pinned Shared JSON. 41/41 real hood mesh datum stations, not shared ribbon vertices. 027 seam checks explicitly rejected both. Source/test SHA256 recorded. No full repo test or WebGL claim.

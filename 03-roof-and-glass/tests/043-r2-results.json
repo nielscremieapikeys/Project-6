@@ -1,0 +1,71 @@
+{
+  "checks": [
+    "nonactive candidate",
+    "actual 002 import, 1001 samples and Shared hoodA/B/top",
+    "actual 002 float32 edge at 41 tessellation stations",
+    "A endpoints, K0 and G0 on both sides; mirror and roof envelope",
+    "A debug ribbon finite and normal/winding",
+    "B endpoints, K0 and G0 on both sides; mirror and roof envelope",
+    "B debug ribbon finite and normal/winding",
+    "actual 027 A at 1001 common Z stations (diagnostic, not a passing seam)",
+    "actual 027 B at 1001 common Z stations (diagnostic, not a passing seam)",
+    "invalid inputs rejected"
+  ],
+  "hashes": {
+    "nose": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+    "hood": "9785e9adfc301ba801b337052e106eebf75518c5",
+    "shared": "ca18e29b0e2db636c872af49086d6dd39b366f17",
+    "data": "68800980244e425ec6b7d79ef652eb7861ce807b",
+    "side": "6b6fd4b97521603c518066549df7a38ef6a81a18"
+  },
+  "extractedSharedJson": true,
+  "metrics": {
+    "hoodAMaxM": 1.1102230246251565e-16,
+    "hoodBMaxM": 0,
+    "topMaxM": 0,
+    "hoodMeshDatumMatches": 41,
+    "A": {
+      "triangles": 512,
+      "minAreaM2": 0.000019265684344544648
+    },
+    "B": {
+      "triangles": 512,
+      "minAreaM2": 0.00001577623379337841
+    },
+    "027A": {
+      "overlapZ": [
+        -1.045,
+        0.8499999999999999
+      ],
+      "minM": 0.15445322160931252,
+      "maxM": 0.2153096333077575,
+      "seamAccepted": false
+    },
+    "027B": {
+      "overlapZ": [
+        -1.045,
+        0.8499999999999999
+      ],
+      "minM": 0.15445322160931252,
+      "maxM": 0.22807864449413046,
+      "seamAccepted": false
+    }
+  },
+  "passed": 10,
+  "node": "v22.16.0",
+  "pins": {
+    "reviewedMain": "6935add687bb14f035bc51cadfe1a18b515ba248",
+    "ownR1": "78299f76d87a74c9fd76867a340af00eca7e7899",
+    "shared": {
+      "commit": "9fce6d103abb36bf3959f610d1777bbf2595f01b",
+      "sourceBlob": "ca18e29b0e2db636c872af49086d6dd39b366f17",
+      "dataBlob": "b112b891a708fb1715402a13741c32e1a56c3feb"
+    },
+    "side": {
+      "commit": "93ee5db4625ae4bd60a87a39bffdc65a14c96775",
+      "sourceBlob": "6b6fd4b97521603c518066549df7a38ef6a81a18"
+    },
+    "testedCandidateSha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9",
+    "testedTestSha256": "65191e0104a773d9120cd1ac91f283b29d8f167a7bf01de097c5eeffb079a769"
+  }
+}

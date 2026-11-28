@@ -3,3 +3,6 @@
 R1: 043 A/B contour candidates and provisional anchors prepared for review. Both nonactivatable; no 044–056 geometry. Six reference images visually inspected and 6/6 hashes verified in issue #8. Independent JS checks passed; orthographic SVG generated. Await coordinator/user selection, adjacent interfaces and approval.
 
 Baseline ef9b4f5f277a0f40941997a4d655317e0bd47212; latest reviewed main f4cea6b6939c526f22db79b388c31fae72b561f4 adds only unrelated coordinator review-gate files and documentation; independent study continues per CONCURRENCY R2, no sync by specialist.
+
+## R2.1
+PR #17: corrected new candidate, 10 Node test groups, actual 002 and 027 sources; Shared and 02 notified. R1 unchanged; 027 mismatch remains open.

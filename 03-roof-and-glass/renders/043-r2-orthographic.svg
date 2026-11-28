@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760"><rect width="1200" height="760" fill="#111923"/><g font-family="Arial,sans-serif" fill="#eef2f7"><text x="40" y="43" font-size="25" font-weight="bold">043 R2.1 | Shared datum alignment</text><text x="40" y="70" font-size="14">Review-only A/B · metres · orthographic curve projection, not photorealism</text>
+<text x="40" y="102" font-size="17">SIDE</text><rect x="40" y="112" width="540" height="255" rx="8" fill="#1b2836" stroke="#405265"/>
+<path d="M202.00 282.93 L202.00 282.93 L422.50 183.25 L422.50 183.25 L202.00 282.93" stroke="#3fd6bd" stroke-width="3" stroke-dasharray="" fill="none"/>
+<path d="M202.00 282.93 L298.75 237.25" stroke="#3fd6bd" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M202.00 282.93 L298.75 237.25" stroke="#3fd6bd" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M224.50 277.30 L224.50 277.30 L422.50 183.25 L422.50 183.25 L224.50 277.30" stroke="#ffb65b" stroke-width="3" stroke-dasharray="7 4" fill="none"/>
+<path d="M224.50 277.30 L298.75 237.25" stroke="#ffb65b" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M224.50 277.30 L298.75 237.25" stroke="#ffb65b" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M422.50 183.25 L422.50 183.25" stroke="#c8d0dc" stroke-width="1.5" fill="none"/><path d="M55 352h56.25" stroke="#e8eff6" stroke-width="2"/><text x="55" y="346" font-size="11">0.25 m</text>
+<text x="620" y="102" font-size="17">TOP</text><rect x="620" y="112" width="540" height="255" rx="8" fill="#1b2836" stroke="#405265"/>
+<path d="M822.80 320.70 L822.80 158.30 L960.00 165.30 L960.00 313.70 L822.80 320.70" stroke="#3fd6bd" stroke-width="3" stroke-dasharray="" fill="none"/>
+<path d="M822.80 320.70 L883.00 345.90" stroke="#3fd6bd" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M822.80 158.30 L883.00 133.10" stroke="#3fd6bd" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M836.80 320.70 L836.80 158.30 L960.00 165.30 L960.00 313.70 L836.80 320.70" stroke="#ffb65b" stroke-width="3" stroke-dasharray="7 4" fill="none"/>
+<path d="M836.80 320.70 L883.00 345.90" stroke="#ffb65b" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M836.80 158.30 L883.00 133.10" stroke="#ffb65b" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M960.00 313.70 L960.00 165.30" stroke="#c8d0dc" stroke-width="1.5" fill="none"/><path d="M635 352h35" stroke="#e8eff6" stroke-width="2"/><text x="635" y="346" font-size="11">0.25 m</text>
+<text x="40" y="420" font-size="17">FRONT</text><rect x="40" y="430" width="540" height="255" rx="8" fill="#1b2836" stroke="#405265"/>
+<path d="M176.60 601.89 L443.40 601.89 L431.90 500.00 L188.10 500.00 L176.60 601.89" stroke="#3fd6bd" stroke-width="3" stroke-dasharray="" fill="none"/>
+<path d="M176.60 601.89 L135.20 555.20" stroke="#3fd6bd" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M443.40 601.89 L484.80 555.20" stroke="#3fd6bd" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M176.60 596.14 L443.40 596.14 L431.90 500.00 L188.10 500.00 L176.60 596.14" stroke="#ffb65b" stroke-width="3" stroke-dasharray="7 4" fill="none"/>
+<path d="M176.60 596.14 L135.20 555.20" stroke="#ffb65b" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M443.40 596.14 L484.80 555.20" stroke="#ffb65b" stroke-width="1.5" stroke-dasharray="2 4" fill="none"/>
+<path d="M188.10 500.00 L431.90 500.00" stroke="#c8d0dc" stroke-width="1.5" fill="none"/><path d="M55 670h57.5" stroke="#e8eff6" stroke-width="2"/><text x="55" y="664" font-size="11">0.25 m</text>
+<g transform="translate(640 445)"><text font-size="18" font-weight="bold">R2.1 checks</text><text y="30" font-size="15" fill="#3fd6bd">A · exact 002 datum</text><text y="56" font-size="15" fill="#ffb65b">B · Shared +25 mm Y / +100 mm Z</text><text y="82" font-size="15">Upper edge: 1.060 m, Y 1.100, Z -0.500</text><text y="110" font-size="14">Dotted: proposed side-guide to G0 (not a glass seam)</text><text y="143" font-size="15">027 A actual mismatch: 154.453–215.310 mm</text><text y="169" font-size="15">027 B actual mismatch: 154.453–228.079 mm</text><text y="200" font-size="14" fill="#ffb65b">IF-04 remains open; no variant selected.</text></g></g></svg>
