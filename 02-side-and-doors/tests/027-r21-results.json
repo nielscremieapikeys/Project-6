@@ -1,0 +1,250 @@
+{
+  "assertions": 40238,
+  "results": {
+    "A": {
+      "triangles": 6704,
+      "sharedFrontOuterG0M": 0,
+      "sharedFrontOuterG1Deg": 0.0000012074182697257333,
+      "sharedRearG0M": 1.1102230246251565e-16,
+      "sharedRearG1Deg": 0.000027146779972275284,
+      "actual057G0M": 0.23790754506740627,
+      "actual057G1Deg": 12.529064875402616,
+      "actual057NormalAngleDeg": 10.725750555415567,
+      "actual057ZOverlapM": 0.20999999999999985,
+      "sharedGlassG0M": 0,
+      "actual043PillarRootGapM": 0.5084378034725585,
+      "actual043NearestPillarSampleM": 0.21682869344605038,
+      "staticTireVertexHits": 0,
+      "closedEdges": 10056,
+      "minAreaM2": 0.0000049999308586734514,
+      "minNormalDot": 0.9999750615792701,
+      "maxNormalError": 3.264519432555346e-8,
+      "sweep": [
+        {
+          "angleDeg": 0,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.046654967727719376,
+          "min043PillarSampleDistanceM": 0.2138480464933484,
+          "pointsAboveClosedRoofY": 0
+        },
+        {
+          "angleDeg": 5,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.20886781026395249,
+          "min043PillarSampleDistanceM": 0.2136438490444913,
+          "pointsAboveClosedRoofY": 0
+        },
+        {
+          "angleDeg": 10,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.3539144815792962,
+          "min043PillarSampleDistanceM": 0.2133805372011272,
+          "pointsAboveClosedRoofY": 102
+        },
+        {
+          "angleDeg": 15,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.4943452814543035,
+          "min043PillarSampleDistanceM": 0.2130934051087075,
+          "pointsAboveClosedRoofY": 208
+        },
+        {
+          "angleDeg": 20,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.6323368363073049,
+          "min043PillarSampleDistanceM": 0.21283601291284632,
+          "pointsAboveClosedRoofY": 262
+        },
+        {
+          "angleDeg": 25,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.7661293082208472,
+          "min043PillarSampleDistanceM": 0.21246913657653713,
+          "pointsAboveClosedRoofY": 294
+        },
+        {
+          "angleDeg": 30,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.8946818399111287,
+          "min043PillarSampleDistanceM": 0.2121311734575226,
+          "pointsAboveClosedRoofY": 312
+        },
+        {
+          "angleDeg": 35,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.0163304524763441,
+          "min043PillarSampleDistanceM": 0.21178063552212228,
+          "pointsAboveClosedRoofY": 330
+        },
+        {
+          "angleDeg": 40,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.131223875486829,
+          "min043PillarSampleDistanceM": 0.2113752548436002,
+          "pointsAboveClosedRoofY": 342
+        },
+        {
+          "angleDeg": 45,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.237081814904366,
+          "min043PillarSampleDistanceM": 0.2110141048618004,
+          "pointsAboveClosedRoofY": 350
+        },
+        {
+          "angleDeg": 50,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.3337723138054591,
+          "min043PillarSampleDistanceM": 0.2106202748647334,
+          "pointsAboveClosedRoofY": 356
+        },
+        {
+          "angleDeg": 55,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.4202977892975457,
+          "min043PillarSampleDistanceM": 0.21022678674950945,
+          "pointsAboveClosedRoofY": 362
+        },
+        {
+          "angleDeg": 60,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.4959921733968,
+          "min043PillarSampleDistanceM": 0.20989175943885768,
+          "pointsAboveClosedRoofY": 364
+        }
+      ]
+    },
+    "B": {
+      "triangles": 6704,
+      "sharedFrontOuterG0M": 0,
+      "sharedFrontOuterG1Deg": 0.000011612577070626602,
+      "sharedRearG0M": 1.1102230246251565e-16,
+      "sharedRearG1Deg": 0.000027146779972275284,
+      "actual057G0M": 0.23790754506740627,
+      "actual057G1Deg": 12.529074654498794,
+      "actual057NormalAngleDeg": 10.725750555415567,
+      "actual057ZOverlapM": 0.20999999999999985,
+      "sharedGlassG0M": 0,
+      "actual043PillarRootGapM": 0.44131734613540846,
+      "actual043NearestPillarSampleM": 0.21277282081950238,
+      "staticTireVertexHits": 0,
+      "closedEdges": 10056,
+      "minAreaM2": 0.0000049999308586734514,
+      "minNormalDot": 0.9999752260175832,
+      "maxNormalError": 3.2573380548406305e-8,
+      "sweep": [
+        {
+          "angleDeg": 0,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.046654967727719376,
+          "min043PillarSampleDistanceM": 0.2097946676547406,
+          "pointsAboveClosedRoofY": 0
+        },
+        {
+          "angleDeg": 5,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.20886781026395249,
+          "min043PillarSampleDistanceM": 0.20958767193049552,
+          "pointsAboveClosedRoofY": 0
+        },
+        {
+          "angleDeg": 10,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.35530420256664696,
+          "min043PillarSampleDistanceM": 0.2093434332341601,
+          "pointsAboveClosedRoofY": 102
+        },
+        {
+          "angleDeg": 15,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.4958638712204878,
+          "min043PillarSampleDistanceM": 0.20912133989712367,
+          "pointsAboveClosedRoofY": 208
+        },
+        {
+          "angleDeg": 20,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.6335247398774299,
+          "min043PillarSampleDistanceM": 0.20878574044004197,
+          "pointsAboveClosedRoofY": 262
+        },
+        {
+          "angleDeg": 25,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.7677830739162207,
+          "min043PillarSampleDistanceM": 0.20847296113657388,
+          "pointsAboveClosedRoofY": 294
+        },
+        {
+          "angleDeg": 30,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 0.8969375223184128,
+          "min043PillarSampleDistanceM": 0.2081153424673072,
+          "pointsAboveClosedRoofY": 312
+        },
+        {
+          "angleDeg": 35,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.0191031550952274,
+          "min043PillarSampleDistanceM": 0.20771934147700546,
+          "pointsAboveClosedRoofY": 330
+        },
+        {
+          "angleDeg": 40,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.134383946486779,
+          "min043PillarSampleDistanceM": 0.2073565081418638,
+          "pointsAboveClosedRoofY": 342
+        },
+        {
+          "angleDeg": 45,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.240522067155655,
+          "min043PillarSampleDistanceM": 0.20689591408593097,
+          "pointsAboveClosedRoofY": 350
+        },
+        {
+          "angleDeg": 50,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.3372338564766888,
+          "min043PillarSampleDistanceM": 0.20647795272377542,
+          "pointsAboveClosedRoofY": 356
+        },
+        {
+          "angleDeg": 55,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.4235489770378695,
+          "min043PillarSampleDistanceM": 0.20606813782276653,
+          "pointsAboveClosedRoofY": 362
+        },
+        {
+          "angleDeg": 60,
+          "tirePointHits": 0,
+          "minRearSampleDistanceM": 1.498385577200364,
+          "min043PillarSampleDistanceM": 0.20562698520060674,
+          "pointsAboveClosedRoofY": 364
+        }
+      ]
+    }
+  },
+  "actual057Triangles": 1536,
+  "actual043Triangles": 512,
+  "sweep": {
+    "pivot": [
+      -0.96,
+      0.82,
+      -1.05
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "angleDeg": [
+      0,
+      -60
+    ],
+    "stepDeg": 5,
+    "samplesPerPose": 462,
+    "interpretation": "hypothetical scissor-like rotation of 027 only; sampled distances not collision clearance; hinge and motion not approved"
+  }
+}

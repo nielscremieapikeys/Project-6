@@ -1,0 +1,25 @@
+{
+  "rear": {
+    "ref": "e1e6966bab8c122b2a91115e11dcdd235192e8f2",
+    "path": "04-rear-and-spoiler/parts/057-candidate.js",
+    "exports": "part,surface,geometry",
+    "blob": "4557d7e0a564ec1745228cb2542ff7117b54e64c"
+  },
+  "roof": {
+    "ref": "78299f76d87a74c9fd76867a340af00eca7e7899",
+    "path": "03-roof-and-glass/parts/043-study.mjs",
+    "exports": "part,pillar,geometry",
+    "blob": "c708eaca9c25836b5dbd5c876b929e821246a6f6"
+  },
+  "shared": {
+    "ref": "9fce6d103abb36bf3959f610d1777bbf2595f01b",
+    "path": "shared/prototypes/interface-r2.mjs",
+    "exports": "evalCurve,tangent,tire",
+    "blob": "ca18e29b0e2db636c872af49086d6dd39b366f17"
+  },
+  "data": {
+    "ref": "9fce6d103abb36bf3959f610d1777bbf2595f01b",
+    "path": "shared/INTERFACE_PROPOSALS_R2.json",
+    "blob": "b112b891a708fb1715402a13741c32e1a56c3feb"
+  }
+}
