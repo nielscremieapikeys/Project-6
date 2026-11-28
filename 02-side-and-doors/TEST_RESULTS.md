@@ -11,3 +11,5 @@ R4: 321831 checks executed on pinned actual sources in JS runtime. SHA256 mesh e
 R4 follow-up: 441230 additional checks on actual 058-r4 owner source at 42d66fad. Both mesh revisions/families tested; sharedR2 technical 13/13 exterior nodes and zero Float32 polyline residual. Native Node replay supplied but not run; see 028-058-R4-ADDENDUM.md.
 
 R5: native Node 22.16.0 412646 assertions; actual cross audit 8018 assertions JS runtime; see 029-R5-REVIEW.md. Native B hash matches coordinator. Preserve previous raw hash.
+
+R5 native follow-up: actual 043/044/045 test exit 0 (8 groups), and 028 exact 12-byte diagnostic reconstruction reproduces historical raw SHA256. See native addendum.

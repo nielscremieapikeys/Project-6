@@ -1,0 +1,27 @@
+{
+  "node": "v22.16.0",
+  "v8": "12.4.254.21-node.26",
+  "nativeSHA": "d2059518f929d053350e10e81a7a5e314693a0ed641c6a9dc9d09c5a40894acb",
+  "historicalIsolateSHA": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622",
+  "reconstructedDiagnosticSHA": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622",
+  "differentFloat32Words": 12,
+  "differentBytes": 12,
+  "component": "normal Z only",
+  "vertexIndices": [
+    16573,
+    16577,
+    16580,
+    16586,
+    16591,
+    16595,
+    16720,
+    16722,
+    16725,
+    16728,
+    16731,
+    16738
+  ],
+  "maxAbsoluteDelta": 2.9103830456733704e-11,
+  "ULP": 1,
+  "warning": "temporary diagnostic copy only; never used as model or approval replacement"
+}

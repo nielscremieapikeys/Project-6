@@ -13,3 +13,5 @@ R4: 028 exact X mirror A/B candidate created; actual 057 R3 13/13 skin seam veri
 R4 follow-up: actual owner 058 published and cross-tested; sharedR2 R3 technical 13/13 exterior nodes, zero Float32 polyline error; all variants retained, no wall/clearance approval.
 
 R5: 029 A/B open skins built; 027/028 user-approved snapshots intact. Native tests passed, 044 and 057/058 pinned cross diagnostics; 045 pending.
+
+R5 follow-up: actual 045 native A/B cross-tested; 028 B runtime difference proven 12 normal-Z words, one ULP each; no raw hash replacement.

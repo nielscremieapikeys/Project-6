@@ -9,3 +9,5 @@ R3: actual 047/029/041 absent; physical joint, moving/fixed split, hinge, shell 
 R4: 058 actual source cross-test completed; sharedR2 passes exterior seam diagnostics, inner shell/wall clearance remains open; IF04/029/030 full perimeter, seals, sill, thickness, hinges and clearance unknown. No physical fit waiver.
 
 R5: actual 045/059 not available initially; inner wall/endcap ownership, physical thickness/seal, actual sill/hinge and clearance open. No lock.
+
+R5 update: 045 now tested; guide remainder and physical pillar/door joint absent. Runtime B byte discrepancy explained, not a waiver for exact hash policy. 059/033/047, actual thickness/endcap ownership and clearance open.

@@ -1,0 +1,61 @@
+{
+  "node": "v22.16.0",
+  "v8": "12.4.254.21-node.26",
+  "roofHead": "8a8860ca0e2ea808e9ba42827e398e8d51e42667",
+  "pins": {
+    "043-study-r2.mjs": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+    "044-r4.mjs": "81ed42535e96be58665b22d750ce294ae757dadf",
+    "045-r5.mjs": "31930e5221f7b10e1492cdd0262ecae74b40309b"
+  },
+  "variants": {
+    "AA": {
+      "pillarTriangles": 1536,
+      "glassTriangles": 40960,
+      "pillarRaw": "816349411233f59163fd07d1680e0fbdfbfe871244124fcebba2ce660d5d6efd",
+      "glassRaw": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+      "pillarGlassEdgeG0M": 0,
+      "guideG0M": 0,
+      "beltRootG0M": 0,
+      "doorPillarXSeparationLowerBoundM": 0.258400022983551,
+      "doorGlassXSeparationLowerBoundM": 0.2800000309944153,
+      "pillarPatchEndToBeltM": 0.44742526705585134
+    },
+    "AB": {
+      "pillarTriangles": 1536,
+      "glassTriangles": 40960,
+      "pillarRaw": "7966f46250c2dba597e7684830206ff12fae03bb646570461ec11bab38ae6202",
+      "glassRaw": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+      "pillarGlassEdgeG0M": 0,
+      "guideG0M": 0,
+      "beltRootG0M": 0,
+      "doorPillarXSeparationLowerBoundM": 0.258400022983551,
+      "doorGlassXSeparationLowerBoundM": 0.2800000309944153,
+      "pillarPatchEndToBeltM": 0.3660038382312402
+    },
+    "BA": {
+      "pillarTriangles": 1536,
+      "glassTriangles": 40960,
+      "pillarRaw": "816349411233f59163fd07d1680e0fbdfbfe871244124fcebba2ce660d5d6efd",
+      "glassRaw": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+      "pillarGlassEdgeG0M": 0,
+      "guideG0M": 0,
+      "beltRootG0M": 0,
+      "doorPillarXSeparationLowerBoundM": 0.258400022983551,
+      "doorGlassXSeparationLowerBoundM": 0.2800000309944153,
+      "pillarPatchEndToBeltM": 0.44742526705585134
+    },
+    "BB": {
+      "pillarTriangles": 1536,
+      "glassTriangles": 40960,
+      "pillarRaw": "7966f46250c2dba597e7684830206ff12fae03bb646570461ec11bab38ae6202",
+      "glassRaw": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+      "pillarGlassEdgeG0M": 0,
+      "guideG0M": 0,
+      "beltRootG0M": 0,
+      "doorPillarXSeparationLowerBoundM": 0.258400022983551,
+      "doorGlassXSeparationLowerBoundM": 0.2800000309944153,
+      "pillarPatchEndToBeltM": 0.3660038382312402
+    }
+  },
+  "assertions": 8
+}
