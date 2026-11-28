@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import * as F from '../parts/139.mjs';
+import * as R from '../parts/140.mjs';
+let count=0;
+const check=(name,fn)=>{fn();count++;console.log('PASS '+name)};
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-10);
+check('rear defaults and independent state',()=>{assert.equal(R.mock.radiusM,.386);assert.equal(F.mock.radiusM,.359);assert.deepEqual(R.mock.right,[.815,.386,1.478]);assert.deepEqual(R.reset(),{leftAngleRad:0,rightAngleRad:0})});
+check('signed unequal rear distance',()=>{const s=R.advance(R.reset(),{leftDistanceM:1.7,rightDistanceM:-.8});near(s.leftAngleRad,-1.7/.386);near(s.rightAngleRad,.8/.386);assert.ok(Object.isFrozen(s))});
+check('one side stopped and zero time',()=>{const s=R.createState(-3,7);near(R.advance(s,{leftDistanceM:0,rightDistanceM:1}).leftAngleRad,-3);assert.deepEqual(R.advanceVelocity(s,{dtSeconds:0,leftSpeedMps:4,rightSpeedMps:3}),s)});
+for(const fps of [24,30,60,144,240])check('FPS '+fps,()=>{let s=R.reset();for(let i=0;i<fps*2;i++)s=R.advanceVelocity(s,{dtSeconds:1/fps,leftSpeedMps:10,rightSpeedMps:-3});near(s.leftAngleRad,-20/.386);near(s.rightAngleRad,6/.386)});
+check('invalid radius/distance/time',()=>{for(const r of [0,-1,NaN,Infinity,null,'1'])assert.throws(()=>R.advance(R.reset(),{leftDistanceM:1,rightDistanceM:1,leftRadiusM:r}));assert.throws(()=>R.advance(R.reset(),{leftDistanceM:NaN,rightDistanceM:0}));assert.throws(()=>R.advanceVelocity(R.reset(),{dtSeconds:-1,leftSpeedMps:1,rightSpeedMps:1}))});
+check('caliper independent and pivots fixed',()=>{const b=R.bindings(R.advance(R.reset(),{leftDistanceM:1,rightDistanceM:-1}));for(const s of ['left','right']){assert.equal(b[s].caliper.spinAngleRad,0);assert.deepEqual(b[s].spin.pivot,R.mock[s]);assert.deepEqual(R.transformPoint(R.mock[s],R.mock[s],1),R.mock[s]);assert.ok(!b[s].spin.groups.includes('brakeCaliper'))}});
+check('turn and interpolation',()=>{near(R.deltaAngle(2*Math.PI*.386),-2*Math.PI);near(R.interpolateAngle(0,-4*Math.PI,.5),-2*Math.PI)});
+console.log(`${count}/${count} native Node smoke groups PASS; ${process.version}`);

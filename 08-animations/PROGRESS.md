@@ -9,3 +9,5 @@ R2.1: wheel owner and assembly confirmations received in PR #11; 095 R2 metadata
 R3: reviewed 139 snapshot definitively user-approved; technical lock pending. 11/11 new grouped diagnostics, 1,474,560 paired vertex transforms, 120 body/pose comparisons (118 separated, 2 unresolved 002 proxy overlaps). Exact approved 139 source preserved; no 140, no active binding.
 
 R4: 140 R1 rear controller candidate implemented; 19/19 unit and 7/7 diagnostic test groups passed in V8. 139 source unchanged and user-approved. 002 R3 proxy witnesses reproduced; expanded sweep 8/42 potential padded overlaps, 4/42 strict vertex-witness poses. 140 not user-approved/locked/active; no 141.
+
+R4 native smoke 11/11 passed; exact source SHA-256 and diagnostic grid added. Full cross-PR native run remains pending.

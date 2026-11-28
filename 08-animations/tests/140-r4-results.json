@@ -919,5 +919,67 @@
     "userApproved140": false,
     "technicalRelease": false,
     "active": false
+  },
+  "nativeSmoke": {
+    "runtime": "Node v22.16.0",
+    "passed": 11,
+    "total": 11,
+    "tests": [
+      {
+        "name": "rear defaults and independent state",
+        "status": "PASS"
+      },
+      {
+        "name": "signed unequal rear distance",
+        "status": "PASS"
+      },
+      {
+        "name": "one side stopped and zero time",
+        "status": "PASS"
+      },
+      {
+        "name": "FPS 24",
+        "status": "PASS"
+      },
+      {
+        "name": "FPS 30",
+        "status": "PASS"
+      },
+      {
+        "name": "FPS 60",
+        "status": "PASS"
+      },
+      {
+        "name": "FPS 144",
+        "status": "PASS"
+      },
+      {
+        "name": "FPS 240",
+        "status": "PASS"
+      },
+      {
+        "name": "invalid radius/distance/time",
+        "status": "PASS"
+      },
+      {
+        "name": "caliper independent and pivots fixed",
+        "status": "PASS"
+      },
+      {
+        "name": "turn and interpolation",
+        "status": "PASS"
+      }
+    ],
+    "sourceVerification": "Exact source text copied to isolated temporary directory, git hash-object compared to GitHub blobs before execution, SHA-256 independently computed with sha256sum. Native smoke imported original ES modules; no mapped imports. Full cross-PR suite not natively rerun in R4.",
+    "sources": {
+      "139.mjs": {
+        "gitBlob": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+        "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+      },
+      "140.mjs": {
+        "gitBlob": "ec13b29e14bac90408a6961cb21f8491c1736b5e",
+        "sha256": "0712464f311e7a60cd4f59bf6de0723b3c3624973e0144727d2ef89e1d227cb6"
+      }
+    }
   }
 }
