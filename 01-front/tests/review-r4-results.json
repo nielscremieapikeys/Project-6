@@ -1,0 +1,279 @@
+{
+  "main": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "parent": "991b06ebe39546166e5e10a76c296e9538bf9941",
+  "approvalRegister": "2da1828a7b2e578387791010e08f64b8db70c7f5",
+  "status": "candidate-studies-only",
+  "execution": {
+    "node": "22.16.0",
+    "npmScripts": 13,
+    "npmExit": 0,
+    "actual095CrossTestExit": 0,
+    "pinned043CrossTestExit": 0,
+    "pythonDiagnosticExit": 0,
+    "renderExit": 0
+  },
+  "aperture": {
+    "A": {
+      "triangles": 384,
+      "hash": "4fcf4bcc2361d7a995e37201f480a17fc20a0f3dbfdde998fdfa46fef6679457",
+      "boundsM": {
+        "min": [
+          -0.724846363067627,
+          0.500083863735199,
+          -2.1630358695983887
+        ],
+        "max": [
+          -0.6409657597541809,
+          0.5648083686828613,
+          -1.9977293014526367
+        ]
+      },
+      "minAreaM2": 8.224179247330032e-7,
+      "boundaryEdges": 384
+    },
+    "B": {
+      "triangles": 384,
+      "hash": "29abfe8913a634f95200e7287f3acab596ba39a60bcb76f3809d6570f1c8404e",
+      "boundsM": {
+        "min": [
+          -0.755993127822876,
+          0.49614644050598145,
+          -2.1728053092956543
+        ],
+        "max": [
+          -0.6344977021217346,
+          0.5840193629264832,
+          -1.956050992012024
+        ]
+      },
+      "minAreaM2": 0.0000012074693803538078,
+      "boundaryEdges": 384
+    }
+  },
+  "miter": {
+    "gridSamples": 3663,
+    "minProjectedM": 0.00040960320486732826,
+    "maxProjectedM": 0.0040000000000000036,
+    "innerSeamM": 0,
+    "outerTrianglesPreserved": 23520,
+    "allFourMeshesClosed": true,
+    "nonManifoldEdges": 0,
+    "hashes": {
+      "003-r3": "a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c",
+      "004-r2": "dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953",
+      "005-r2-miter": "596f00c6ca7d9708b090bf5e58896f1f7f986589b0f36d1d685d597a692b1684",
+      "006-miter": "a7e824466d03f820b9275689571c824434eae03a29b18fed6d81f537ce54bf00"
+    },
+    "crossPairs": [
+      {
+        "pair": "003-r3/005-r2",
+        "strict": 707,
+        "coplanarPositiveArea": 0,
+        "aabbPairs": 8199
+      },
+      {
+        "pair": "004-r2/006",
+        "strict": 707,
+        "coplanarPositiveArea": 0,
+        "aabbPairs": 8199
+      },
+      {
+        "pair": "003-r3/miter-005-r2",
+        "strict": 0,
+        "coplanarPositiveArea": 392,
+        "aabbPairs": 7666
+      },
+      {
+        "pair": "004-r2/miter-006",
+        "strict": 0,
+        "coplanarPositiveArea": 392,
+        "aabbPairs": 7666
+      },
+      {
+        "pair": "002/003-r3",
+        "strict": 105,
+        "coplanarPositiveArea": 384,
+        "aabbPairs": 4895
+      },
+      {
+        "pair": "002/004-r2",
+        "strict": 105,
+        "coplanarPositiveArea": 288,
+        "aabbPairs": 5130
+      },
+      {
+        "pair": "002/miter-005-r2",
+        "strict": 0,
+        "coplanarPositiveArea": 0,
+        "aabbPairs": 0
+      },
+      {
+        "pair": "002/miter-006",
+        "strict": 0,
+        "coplanarPositiveArea": 0,
+        "aabbPairs": 0
+      }
+    ],
+    "selfStrict": {
+      "003-r3": 0,
+      "004-r2": 0,
+      "005-r2": 69,
+      "006": 69,
+      "miter-005-r2": 0,
+      "miter-006": 0
+    },
+    "selfCoplanarAll": 0,
+    "containment": {
+      "perPairSamples": 180,
+      "oldCheekPair": {
+        "priorWitnessInsideBoth": true,
+        "sampledSharedInterior": 2
+      },
+      "newCheekPair": {
+        "priorWitnessInsideBoth": false,
+        "sampledSharedInterior": 0
+      }
+    },
+    "note": "392 coplanar positive-area pairs only between shared wall-v1/wall-v0; intended common wall contact not acceptance waiver; sampled containment not exhaustive"
+  },
+  "wheel": {
+    "pin": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+    "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+    "actualRimTrianglesPerSide": 4096,
+    "leftHash": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec",
+    "rightHash": "f75d461258151ea70da615c581236d4eb737c09dc4766cd19282df8e8d7ff068",
+    "statesPerSide": 21,
+    "hypothesis": {
+      "steerDeg": [
+        -35,
+        -30,
+        -15,
+        0,
+        15,
+        30,
+        35
+      ],
+      "heaveM": [
+        -0.05,
+        0,
+        0.05
+      ],
+      "paddingM": 0.01
+    },
+    "leftBoundsM": {
+      "min": [
+        -1.125355826296872,
+        -0.05,
+        -1.790766799888347
+      ],
+      "max": [
+        -0.504644173703128,
+        0.768,
+        -1.031233200111653
+      ]
+    },
+    "rightBoundsM": {
+      "min": [
+        0.504644173703128,
+        -0.05,
+        -1.790766799888347
+      ],
+      "max": [
+        1.125355826296872,
+        0.768,
+        -1.031233200111653
+      ]
+    },
+    "leftPaddedBoundsM": {
+      "min": [
+        -1.1392831111032722,
+        -0.06,
+        -1.803014248602263
+      ],
+      "max": [
+        -0.4907168888967276,
+        0.778,
+        -1.0189857513977372
+      ]
+    },
+    "rightPaddedBoundsM": {
+      "min": [
+        0.4907168888967276,
+        -0.06,
+        -1.803014248602263
+      ],
+      "max": [
+        1.1392831111032722,
+        0.778,
+        -1.0189857513977372
+      ]
+    },
+    "nonDisjoint": [
+      {
+        "side": "left",
+        "deg": -35,
+        "heave": 0,
+        "possibleTriangles": 4,
+        "insideVertexOccurrences": 0
+      },
+      {
+        "side": "left",
+        "deg": -35,
+        "heave": 0.05,
+        "possibleTriangles": 45,
+        "insideVertexOccurrences": 78
+      },
+      {
+        "side": "left",
+        "deg": -30,
+        "heave": 0.05,
+        "possibleTriangles": 27,
+        "insideVertexOccurrences": 42
+      },
+      {
+        "side": "right",
+        "deg": 30,
+        "heave": 0.05,
+        "possibleTriangles": 28,
+        "insideVertexOccurrences": 42
+      },
+      {
+        "side": "right",
+        "deg": 35,
+        "heave": 0,
+        "possibleTriangles": 4,
+        "insideVertexOccurrences": 0
+      },
+      {
+        "side": "right",
+        "deg": 35,
+        "heave": 0.05,
+        "possibleTriangles": 46,
+        "insideVertexOccurrences": 78
+      }
+    ],
+    "finalArchCurve": null,
+    "finalSteer": null,
+    "finalTravel": null,
+    "finalClearance": null
+  },
+  "roof": {
+    "pin": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+    "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+    "samples": 1001,
+    "AmaxM": 1.1102230246251565e-16,
+    "BoffsetM": 0.1030776406404416
+  },
+  "render": {
+    "kind": "actual CPU GGX triangle raster, four views plus photo; debug guide not lamp",
+    "photoSHA256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+    "guidePixels": {
+      "A/front": 16,
+      "A/three-quarter": 22,
+      "B/front": 35,
+      "B/three-quarter": 44
+    },
+    "fullPngSHA256": "caeea045e4746a6b2b170a02c4559c3c08bfb4f70ab26634cfc49e5885126da8",
+    "compactWebpSHA256": "fb0cb1e1f2b266c77c0df5fe153fa974ea1e4a4d2559627741d8f6b12c9844bd"
+  }
+}

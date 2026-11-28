@@ -10,3 +10,5 @@
 - Actual PBR CPU preview too light/flat versus reference; camera/lighting not calibrated. GPU WebGL blocked in environment; no production GPU validation. Separate 004-r2/006 and group 001–005 review still required.
 
 R3: actual shared interior in both diagonal/cheek closed shells, not just G0 contact. 0 outer/outer strict crossings in five scans, not proof of no exterior coplanar overlap. Hood-wall/tessellation uncertainty remains. Need IF-01 joint allowance or separate repair authorization. No new approval needed for unchanged e432fcc user-reviewed snapshots; technical release remains false. 043 A direct datum matches; B cowl offset intentional/unresolved. No wheel/door shell clearance claim.
+
+R4: 002/diagonal 105 strict crossings per side unresolved; candidate miter variable projected thickness min .409603 mm, 392 intended wall/wall coplanar pairs each side, nonexhaustive containment. Need technical acceptance and independent robust checks. 007 not calibrated, actual cut/lamps not authorized. 019/020 arch and tire absent, 002 cylinder proxy conflict at inward ±30/35° +50 mm; no physical clearance. Production WebGL/photo calibration open.
