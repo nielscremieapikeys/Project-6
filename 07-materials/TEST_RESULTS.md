@@ -41,3 +41,6 @@ Executed 39 numerical JS checks against the exact function bodies emitted in the
 - PASS: legacy base and F0 preserved
 - PASS: equal tone/normal continuity
 - PASS: all CPU pixels finite and bounded
+
+## R2 actual execution
+Node v22.16.0: 38 assertions, all passed, 4 real meshes. Native EGL/Mesa llvmpipe: 552 CPU/GLSL comparisons, maximum 1/255 for both paths against tolerance 2/255; 8 mesh-light comparisons, all passed; wheel fallback 0 changed pixels. Exact source Git blobs verified. Browser context unavailable; no browser conformance or hardware FPS result. See tests/128-r2-results.json and parts/128-R2-REVIEW.md. R1 historical results retained.

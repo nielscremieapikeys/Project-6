@@ -4,3 +4,6 @@
 - Material zone ownership and renderer caching contract remain open; adapter deliberately rejects mixed or unknown tones.
 - Photo-calibrated paint values and real clearcoat energy conservation not established. CPU preview is not actual car or GPU evidence.
 - Explicit coordinator/user approval outstanding; no activation. Issue #9 remains open.
+
+## R2 update
+Native GLES baseline comparison complete within tested scope. Browser WebGL still unavailable. External registry owner/zone provenance and immutable-buffer invalidation to be agreed with assembly; actual production integration, full-car visual review, seam validation and hardware performance remain open.

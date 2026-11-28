@@ -1,3 +1,5 @@
 # DECISIONS
 
 128 R1: explicit per-draw semantic opt-in only; retain legacy buffer and tone. Conservative fail-closed fallback for mixed/unknown draws and debug modes. Linear PBR test values per issue #9. CPU approximation for comparison only, no renderer integration or final lock.
+
+R2: keep R1 revision intact, add explicit caller-owned registry gate. No production registry created. GLES test shader is isolated derivative, never replaces shared baseline.

@@ -1,0 +1,81 @@
+{
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+  "checks": 38,
+  "samples": 552,
+  "max8bitError": [
+    1,
+    1
+  ],
+  "tolerance": 2,
+  "meshes": [
+    {
+      "id": "001",
+      "paint": true,
+      "triangles": 20,
+      "rows": [
+        {
+          "lighting": 0,
+          "covered": 575,
+          "changed": 574
+        },
+        {
+          "lighting": 1,
+          "covered": 575,
+          "changed": 575
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "paint": true,
+      "triangles": 8032,
+      "rows": [
+        {
+          "lighting": 0,
+          "covered": 7027,
+          "changed": 7027
+        },
+        {
+          "lighting": 1,
+          "covered": 7027,
+          "changed": 7027
+        }
+      ]
+    },
+    {
+      "id": "057",
+      "paint": true,
+      "triangles": 1536,
+      "rows": [
+        {
+          "lighting": 0,
+          "covered": 2249,
+          "changed": 2249
+        },
+        {
+          "lighting": 1,
+          "covered": 2249,
+          "changed": 2249
+        }
+      ]
+    },
+    {
+      "id": "095",
+      "paint": false,
+      "triangles": 4096,
+      "rows": [
+        {
+          "lighting": 0,
+          "covered": 1791,
+          "changed": 0
+        },
+        {
+          "lighting": 1,
+          "covered": 1791,
+          "changed": 0
+        }
+      ]
+    }
+  ]
+}
