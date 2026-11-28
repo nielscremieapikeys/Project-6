@@ -1,0 +1,43 @@
+{
+  "node": "v22.22.1",
+  "v8": "12.4.254.21-node.35",
+  "checks": [
+    "eight candidates, 21 approvals, five locks; closed production gate",
+    "stale head",
+    "stale main",
+    "candidate promotion",
+    "raw replaced by canonical",
+    "source replacement",
+    "tested head substitution",
+    "variant selected",
+    "collision alias",
+    "approval removed",
+    "missing candidate",
+    "stale observation",
+    "new live head fails closed"
+  ],
+  "gate": {
+    "errors": [],
+    "blocked": [
+      "technical review pending 008",
+      "technical review pending 029",
+      "technical review pending 045",
+      "technical review pending 059",
+      "technical review pending 097",
+      "technical review pending 115",
+      "technical review pending 130",
+      "technical review pending 141",
+      "no production assembly or collision model"
+    ],
+    "active": [],
+    "productionReady": false
+  },
+  "main": "5c797324a975dd3353b352dbe98291413fde912c",
+  "command": "node 09-assembly/tests/delivery-r5.test.mjs . 5c797324a975dd3353b352dbe98291413fde912c heads-final.json",
+  "runtime": {
+    "node": "v22.22.1",
+    "v8": "12.4.254.21-node.35",
+    "arch": "x64",
+    "platform": "linux"
+  }
+}
