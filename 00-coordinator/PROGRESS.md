@@ -1,6 +1,6 @@
 # Voortgang
 
-5/150 onderdelen formeel goedgekeurd; 004-r2 en 006 blijven kandidaten. Groep 001–005 inclusief correctieronde A blijft geregistreerd als goedgekeurd. Zie APPROVALS.json.
+21/150 unieke onderdeel-ID's definitief door gebruiker goedgekeurd; 5/150 technisch actief/vergrendeld. 004-r2 en 006 zijn gebruikersgoedgekeurd maar technisch nog niet actief. Groep 001–005 inclusief correctieronde A blijft geregistreerd als goedgekeurd. Zie APPROVALS.json.
 - 2026-11-28: eerste audit opgeslagen; tien werkbranches, zes referenties.
 - PR #1 Shared gemerged als voorstel/documentatie, geen definitieve activatie. 12 contractgroepen beoordeeld; technische werkvrijgave in WORK_RELEASE_R1.md.
 - 9/9 baseline-tests en 1/1 Shared-test opnieuw geslaagd op exacte bronblobs; aanvullende meshdiagnostiek in TEST_RESULTS_2026-11-28.md.
@@ -17,3 +17,5 @@
 - Correctie 2026-11-28: de gebruiker bedoelt definitieve gebruikersgoedkeuring van de negen getoonde kandidaat-revisies, met mogelijkheid tot latere herbeoordeling. De eerdere voorlopige registratie is vervangen door USER_APPROVALS_R1.json. 13 unieke onderdeel-ID's hebben gebruikersgoedkeuring (004-r2 telt niet dubbel); 5/150 zijn actief vergrendeld. Technische blokkades en variantkeuzes blijven open; geen modelmerge of productieactivatie.
 
 - R3 coordinator intake: 10/10 PR updates, 14 commits, 113 file entries in scope. Native additional Node reruns 027, Shared, 095, 139 pass as diagnostics; front internal overlap, 002 wheel proxy and cabin open. See R3_COORDINATOR_REVIEW.md. R4 released eight bounded new candidate studies 007/028/044/058/096/114/129/140 plus targeted corrections and 150/Shared review work. No technical activation, merge or changed approval; 13 user-approved, 5 active.
+
+- R4 gebruikersakkoord: 'Keur alles goed' na R4-controle. Acht nieuwe ID's 007/028/044/058/096/114/129/140 en vier revisiestudie-entries 005/006 miter,057 tessellation,113 vloeropties in USER_APPROVALS_R4.json. 21 unieke user-approved, 5 active locked. Geen variantselectie, contractacceptatie, modelmerge of productieactivatie; technische gates blijven open. Geen bewering van nieuwe Higgsfield-review door gebruiker.

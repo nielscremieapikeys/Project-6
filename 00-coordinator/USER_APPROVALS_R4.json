@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "userStatement": "Keur alles goed",
+  "status": "definitive-user-approval-revisitable",
+  "scope": "Eight new R4 part studies plus the separate repair/revision studies discussed in the combined R3/R4 review. Approval based on the described results, not a claim of new 3D render viewing.",
+  "priorRegister": {
+    "path": "00-coordinator/USER_APPROVALS_R1.json",
+    "blob": "2da1828a7b2e578387791010e08f64b8db70c7f5"
+  },
+  "reviewMain": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "entries": [
+    {
+      "id": "007",
+      "pr": 19,
+      "path": "01-front/parts/007-r1.js",
+      "reviewLabel": "007 R1 A/B aperture",
+      "reviewedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "sourceBlob": "e7d1cbfee9fc568af15f1cab6a01f9d52af00675",
+      "kind": "new-part",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "028",
+      "pr": 18,
+      "path": "02-side-and-doors/parts/028-r1.js",
+      "reviewLabel": "028 R1 right shoulder",
+      "reviewedHead": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "sourceBlob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83",
+      "kind": "new-part",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "044",
+      "pr": 17,
+      "path": "03-roof-and-glass/parts/044-r4.mjs",
+      "reviewLabel": "044 R4 windshield",
+      "reviewedHead": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "sourceBlob": "81ed42535e96be58665b22d750ce294ae757dadf",
+      "kind": "new-part",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "058",
+      "pr": 15,
+      "path": "04-rear-and-spoiler/parts/058-r4.js",
+      "reviewLabel": "058 R4 right rear shoulder",
+      "reviewedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "sourceBlob": "2721b701e842a0838b352c6df5525b6a7b4af0bf",
+      "kind": "new-part",
+      "variants": [
+        "sharedR2/reviewed-source",
+        "sharedR2/r3-technical",
+        "sideR1/reviewed-source",
+        "sideR1/r3-technical"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "096",
+      "pr": 14,
+      "path": "05-wheels/parts/096-r4.js",
+      "reviewLabel": "096 local hub",
+      "reviewedHead": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "sourceBlob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+      "kind": "new-part",
+      "variants": [
+        "left",
+        "right"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "114",
+      "pr": 13,
+      "path": "06-interior/parts/114-r4.js",
+      "reviewLabel": "114 local driver seat",
+      "reviewedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "sourceBlob": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+      "kind": "new-part",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "129",
+      "pr": 12,
+      "path": "07-materials/parts/129-black.mjs",
+      "reviewLabel": "129 black paint opt-in",
+      "reviewedHead": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+      "sourceBlob": "7432d55c40d29bbcbb33ce8086d1432fb93d18e9",
+      "kind": "new-part",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "140",
+      "pr": 11,
+      "path": "08-animations/parts/140.mjs",
+      "reviewLabel": "140 rear spin",
+      "reviewedHead": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+      "sourceBlob": "ec13b29e14bac90408a6961cb21f8491c1736b5e",
+      "kind": "new-part",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "005",
+      "pr": 19,
+      "path": "01-front/parts/if01-miter-r4.js",
+      "reviewLabel": "IF01 R4 left cheek miter",
+      "reviewedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "sourceBlob": "8959eea1f1fe16550624913135714f63850d315a",
+      "kind": "revision-study",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "006",
+      "pr": 19,
+      "path": "01-front/parts/if01-miter-r4.js",
+      "reviewLabel": "IF01 R4 right cheek miter",
+      "reviewedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "sourceBlob": "8959eea1f1fe16550624913135714f63850d315a",
+      "kind": "revision-study",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "057",
+      "pr": 15,
+      "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+      "reviewLabel": "057 R3 tessellation",
+      "reviewedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "sourceBlob": "feea6172d018d2e18aed8bd15727a4e45461edbc",
+      "kind": "revision-study",
+      "variants": [
+        "sharedR2",
+        "sideR1"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    },
+    {
+      "id": "113",
+      "pr": 13,
+      "path": "06-interior/parts/113-r3.js",
+      "reviewLabel": "113 R3 floor",
+      "reviewedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "sourceBlob": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c",
+      "kind": "revision-study",
+      "variants": [
+        "A-retain",
+        "A-r2-top",
+        "B-retain",
+        "B-r2-top"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false
+    }
+  ],
+  "newPartCount": 8,
+  "revisionStudyCount": 4,
+  "uniqueUserApprovedPartIds": 21,
+  "approvedIds": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "027",
+    "028",
+    "043",
+    "044",
+    "057",
+    "058",
+    "095",
+    "096",
+    "113",
+    "114",
+    "128",
+    "129",
+    "139",
+    "140"
+  ],
+  "activeLockedPartIds": 5,
+  "total": 150,
+  "variantSelection": null,
+  "reReviewIsPrecondition": false,
+  "technicalRelease": false,
+  "productionActivation": false,
+  "mergeAuthorization": false,
+  "excluded": [
+    "Shared contractvoorstellen",
+    "150 montagevalidator als eindmodel",
+    "nog niet ontwikkelde onderdelen",
+    "latere bronrevisies"
+  ],
+  "technicalBlockers": [
+    "IF01: hood/diagonal 105 strict crossings per side; miter min projected thickness .409603 mm; coplanar/containment gates open",
+    "IF05: skin alignment not wall fit or full clearance",
+    "IF04/08: seals, door/glass/roof/cabin unknown",
+    "IF07/11: wheel-cylinder proxy overlaps at hypothetical poses",
+    "Runtime-dependent Float32 hashes; native reproducibility and provenance needed",
+    "Production browser WebGL and complete assembly not validated"
+  ],
+  "notes": [
+    "No variant selection inferred; listed options approved as studies.",
+    "005/006 miter,057 tessellation and113 floor revisions do not increase distinct ID count.",
+    "No technical acceptance, active registry replacement or model activation."
+  ]
+}
