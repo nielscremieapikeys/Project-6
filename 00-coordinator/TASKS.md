@@ -5,8 +5,12 @@
 - [x] Beoordeel PR #1 en neem voorstellen op zonder automatische activatie.
 - [x] Leg werkvrijgave per afdeling en CONCURRENCY R2 vast.
 - [x] Bevestig branchsync en opvolging in issues #2–#10.
-- [ ] Laat 004-r2 en 006 visueel beoordelen; afzonderlijke expliciete gebruikersgoedkeuring en herbeoordeling groep 001–005.
+- [x] Gebruikersgoedkeuring 004-r2 en 006 geregistreerd in USER_APPROVALS_R1.json; technische lock en groep 001–005 herbeoordeling blijven afzonderlijk open.
 - [ ] Beoordeel afdelings-PR's en Shared R2 voor definitieve interfaces.
-- [ ] Publiceer gecontroleerde kandidaten alleen na statuscontrole en conform reviewprotocol.
+- [x] R1/R2.1 reviewgalerij gepubliceerd; lokale browser 21/21, externe live toegang HTTP 401.
 
 - [x] Bouw en test read-only PR-review-gate R1 (15/15).
+
+- [x] R3 intake en aanvullende native diagnostiek; zie R3_COORDINATOR_REVIEW.md.
+- [x] R4 beperkte nieuwe kandidaatstudies en correcties vrijgegeven.
+- [ ] Beoordeel R4 opleveringen, nieuwe revisies en technische blokkades; geen activatie zonder release.
