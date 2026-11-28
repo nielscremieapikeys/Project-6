@@ -1,0 +1,322 @@
+{
+  "format": "Transcribed complete numeric output of native tests; command regenerates original stdout. Two runs matched raw and quantized hashes for all 16 buffers.",
+  "runtime": {
+    "node": "v22.16.0",
+    "v8": "12.4.254.21-node.26",
+    "arch": "x64",
+    "platform": "linux",
+    "flags": []
+  },
+  "secondRuntime": {
+    "node": "v22.16.0",
+    "v8": "12.4.254.21-node.26",
+    "flags": [
+      "--jitless"
+    ],
+    "all16RawEqual": true,
+    "all16QuantizedEqual": true
+  },
+  "checks": 36679,
+  "secondChecks": 36679,
+  "commands": [
+    "node 04-rear-and-spoiler/tests/059-r5.test.mjs <read-only-snapshot-root>",
+    "node --jitless 04-rear-and-spoiler/tests/059-r5.test.mjs <read-only-snapshot-root>",
+    "node 04-rear-and-spoiler/tests/059-r5-overlap.mjs"
+  ],
+  "sourceSha256": {
+    "059-r5.js": "b144388dca5d739e1500a597b1f531594b8803651a85356b5e56968ec72e1704",
+    "059-r5.test.mjs": "1bb7d2867585f6f0fc56e1a2d6a111afd6043d04d573b757f5151f35413d52c9",
+    "059-r5-inputs.json": "a4af0eb20b7128920c8917ab8d725840da8a5bb4ffb3fc98c581749aa1db8b82"
+  },
+  "models": {
+    "sharedR2/margin40": {
+      "triangles": 6000,
+      "hashes": {
+        "raw": "4a2258abb1bcc64525b35ac22b41b4ca6032b01931e7e197df6c09daa204b1a9",
+        "quantized1e6": "90827060f9571f251d7efaea964483b3643447f29831a721581c6914ee70007f"
+      },
+      "nodes": 126,
+      "outerEdgeErrorM": 0,
+      "minHeightM": 0.03706816961626336,
+      "minAreaM2": 0.00000801288401425041,
+      "minDot": 0.9991091526738427,
+      "maxNormalErr": 3.260145375882928e-8,
+      "boundary": 298,
+      "minX": -0.9788086414337158,
+      "maxX": -0.9200000166893005,
+      "staticConservativeRadialClearanceM": 0.03990135133815115,
+      "paddedSweep": [
+        {
+          "dy": -0.05,
+          "minRadialClearanceM": 0.05549580096473339
+        },
+        {
+          "dy": 0,
+          "minRadialClearanceM": 0.02990135133815114
+        },
+        {
+          "dy": 0.05,
+          "minRadialClearanceM": -0.02002809395124061
+        }
+      ]
+    },
+    "sharedR2/margin60": {
+      "triangles": 6000,
+      "hashes": {
+        "raw": "4a20bc3b2c54f9c9f1777cf74a7ea2f14cbb8b39cde49af5905055c02c064179",
+        "quantized1e6": "4f6b566dbc49215d3a73b3c6aee3b4cf9c2d82e3cadf49edb7eb169e5dcbc3c3"
+      },
+      "nodes": 126,
+      "outerEdgeErrorM": 0,
+      "minHeightM": 0.01697467354756277,
+      "minAreaM2": 0.000004126463678011024,
+      "minDot": 0.9990600085964272,
+      "maxNormalErr": 3.9262493700675805e-8,
+      "boundary": 298,
+      "minX": -0.9788086414337158,
+      "maxX": -0.9200000166893005,
+      "staticConservativeRadialClearanceM": 0.059906622102952334,
+      "paddedSweep": [
+        {
+          "dy": -0.05,
+          "minRadialClearanceM": 0.0744545805123264
+        },
+        {
+          "dy": 0,
+          "minRadialClearanceM": 0.049906622102952325
+        },
+        {
+          "dy": 0.05,
+          "minRadialClearanceM": -0.000026909467271685195
+        }
+      ]
+    },
+    "sideR1/margin40": {
+      "triangles": 6000,
+      "hashes": {
+        "raw": "6de1b95199010eea6f6cd975b2f4da8810aa5f7f598e82fcf9b6adf596e70d7d",
+        "quantized1e6": "048de7827aac96fb2e11acfcc6bdde65ad666968657a26883f9ea98ed569a1d3"
+      },
+      "nodes": 126,
+      "outerEdgeErrorM": 0,
+      "minHeightM": 0.03067297900805921,
+      "minAreaM2": 0.000004796666075093579,
+      "minDot": 0.9995627683738543,
+      "maxNormalErr": 3.15400430217494e-8,
+      "boundary": 298,
+      "minX": -0.9691636562347412,
+      "maxX": -0.9200000166893005,
+      "staticConservativeRadialClearanceM": 0.03990135133815115,
+      "paddedSweep": [
+        {
+          "dy": -0.05,
+          "minRadialClearanceM": 0.05550303658694705
+        },
+        {
+          "dy": 0,
+          "minRadialClearanceM": 0.02990135133815114
+        },
+        {
+          "dy": 0.05,
+          "minRadialClearanceM": -0.02001360999982743
+        }
+      ]
+    },
+    "sideR1/margin60": {
+      "triangles": 6000,
+      "hashes": {
+        "raw": "804cb31fdf5eef22f5e10fb9339a9ede36c0187f861562fb5bfef9513e78d9e5",
+        "quantized1e6": "d3919dbb7d1ac57f72da25dc18a39e86ba4a2eda9a5ebd99f94b3496f6387b92"
+      },
+      "nodes": 126,
+      "outerEdgeErrorM": 0,
+      "minHeightM": 0.010629440965442827,
+      "minAreaM2": 0.000002063307112159879,
+      "minDot": 0.9995530825799019,
+      "maxNormalErr": 4.120341623448098e-8,
+      "boundary": 298,
+      "minX": -0.9691636562347412,
+      "maxX": -0.9200000166893005,
+      "staticConservativeRadialClearanceM": 0.059907867158952244,
+      "paddedSweep": [
+        {
+          "dy": -0.05,
+          "minRadialClearanceM": 0.0744545805123264
+        },
+        {
+          "dy": 0,
+          "minRadialClearanceM": 0.049907867158952235
+        },
+        {
+          "dy": 0.05,
+          "minRadialClearanceM": -0.000013093969900623836
+        }
+      ]
+    }
+  },
+  "joints": {
+    "left/A": {
+      "outer": 13,
+      "inner": 0,
+      "capNodes": 26,
+      "capAreaM2": 0.00017999992489770023,
+      "maxGapM": 1.1102230246251565e-16,
+      "backingOffsetM": 0.0030000000000000027,
+      "wallFit": false
+    },
+    "left/B": {
+      "outer": 13,
+      "inner": 0,
+      "capNodes": 26,
+      "capAreaM2": 0.00017999992489770023,
+      "maxGapM": 1.1102230246251565e-16,
+      "backingOffsetM": 0.0030000000000000027,
+      "wallFit": false
+    },
+    "right/A": {
+      "outer": 13,
+      "inner": 0,
+      "capNodes": 26,
+      "capAreaM2": 0.00017999992489770023,
+      "maxGapM": 1.1102230246251565e-16,
+      "backingOffsetM": 0.0030000000000000027,
+      "wallFit": false
+    },
+    "right/B": {
+      "outer": 13,
+      "inner": 0,
+      "capNodes": 26,
+      "capAreaM2": 0.00017999992489770023,
+      "maxGapM": 1.1102230246251565e-16,
+      "backingOffsetM": 0.0030000000000000027,
+      "wallFit": false
+    }
+  },
+  "runtimeMeshes": {
+    "027/A": {
+      "raw": "c1b6732214a2f158bb4cf64e649f04723d82748cebecec94b4b1d5875a133013",
+      "quantized1e6": "aad66b70272f1f351ef007322b4eeafa3dbc61697425c82c5356476e248276a0"
+    },
+    "028/A": {
+      "raw": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba",
+      "quantized1e6": "6bae457f7bdf792144c693f63c7b0692100ad283c30fe6a1788d3fd1eee18bf1"
+    },
+    "027/B": {
+      "raw": "e5b900c620d6af811feb418cf60ca9f062443916346d5c496c9a29a88c2c9253",
+      "quantized1e6": "1c26d76c42203342cd2b0c6cb757f65350d6272f70652e695b2afc9fc7ddef5a"
+    },
+    "028/B": {
+      "raw": "d2059518f929d053350e10e81a7a5e314693a0ed641c6a9dc9d09c5a40894acb",
+      "quantized1e6": "26cd87a5e5f94850de9e5f9e68f4aedc029acca7b3d7a115c71612885553dd94"
+    },
+    "057/sharedR2/reviewed-source": {
+      "raw": "66dfccb37fe6f2006516e76f0d302a336fc24019f9b3bab52be027b983d332ba",
+      "quantized1e6": "74e52e75b60ab301dd930a9b677c8bd5f4fc1cac83cbacc0cad4c97f4efdbfc7"
+    },
+    "058/sharedR2/reviewed-source": {
+      "raw": "140c2f8231a166be1c989bc733282908eff429d32dd87040f76d4d802fa6f56a",
+      "quantized1e6": "27db962f3677ee404d4c92a65285e7c3d9a8ed88882e35a70cdde71b1c0dc4fa"
+    },
+    "057/sharedR2/r3-technical": {
+      "raw": "f62d615b32ef35b3e8e4a042876e5061be212c8d52ad8bc3ef0d502d34c7d754",
+      "quantized1e6": "4cb2a07638c9d04211591a31f1080596d202b4a08c13785bdc1ea59a8462fa7f"
+    },
+    "058/sharedR2/r3-technical": {
+      "raw": "c0db6d02e5217fcb8ee535a36ab77a5294c1176e4ef6e299951ef90d01e621c1",
+      "quantized1e6": "36e162e19017b2fc81da657c3b8b1c1b912a95a1f020873bd0820f6e9f5c8d13"
+    },
+    "057/sideR1/reviewed-source": {
+      "raw": "dd3f333f3a42492faaf2ac69918d1cf85d655b1fc73f24f70cd9f9fa45089b27",
+      "quantized1e6": "7f2184a261274124a0940ed953801fde54b5d7b9025258e18a3113e28e7ed102"
+    },
+    "058/sideR1/reviewed-source": {
+      "raw": "b93b557a8bbaf50cd5514708014ac559238e921a1a3f7ac5e3fc8ba28c004bb3",
+      "quantized1e6": "d89fd5a814320c860f50cb099d684a952719fed824b7b4bd898cbf375777b59e"
+    },
+    "057/sideR1/r3-technical": {
+      "raw": "c3fa980a441a6402894df396193e37f1f67417bfd7f335088ce3a35c5b2fe8c7",
+      "quantized1e6": "671b9b8c8f9d6931d2543b4c6e6b0ad33992ace577424dda1a117557d58ec576"
+    },
+    "058/sideR1/r3-technical": {
+      "raw": "6be3aefe889fdd1893aa0d7037fd8180b3351a8e06527b03835a1e7fa607a359",
+      "quantized1e6": "d6a82db9c94f8fe5e244fd11bed6ddf1490f7409c6e3063e17958a8685ca9c5c"
+    }
+  },
+  "historical028B": {
+    "coordinatorRaw": "d2059518f929d053350e10e81a7a5e314693a0ed641c6a9dc9d09c5a40894acb",
+    "historicalV8Raw": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622",
+    "causeProven": false
+  },
+  "overlap": {
+    "sharedR2/margin40": {
+      "reviewed-source": {
+        "cells": 125,
+        "minimumPositiveRearXSeparationM": 0.008437514305114746,
+        "minimumPositiveFenderXSeparationM": 0.0003333091735839844,
+        "edgeExact": true,
+        "scope": "same-z cell open exterior skins only"
+      },
+      "r3-technical": {
+        "cells": 125,
+        "minimumPositiveRearXSeparationM": 0.022500038146972656,
+        "minimumPositiveFenderXSeparationM": 0.0003333091735839844,
+        "edgeExact": true,
+        "scope": "same-z cell open exterior skins only"
+      }
+    },
+    "sharedR2/margin60": {
+      "reviewed-source": {
+        "cells": 125,
+        "minimumPositiveRearXSeparationM": 0.008437514305114746,
+        "minimumPositiveFenderXSeparationM": 0.0003333091735839844,
+        "edgeExact": true,
+        "scope": "same-z cell open exterior skins only"
+      },
+      "r3-technical": {
+        "cells": 125,
+        "minimumPositiveRearXSeparationM": 0.022500038146972656,
+        "minimumPositiveFenderXSeparationM": 0.0003333091735839844,
+        "edgeExact": true,
+        "scope": "same-z cell open exterior skins only"
+      }
+    },
+    "sideR1/margin40": {
+      "reviewed-source": {
+        "cells": 125,
+        "minimumPositiveRearXSeparationM": 0.0015000104904174805,
+        "minimumPositiveFenderXSeparationM": 0.0003333091735839844,
+        "edgeExact": true,
+        "scope": "same-z cell open exterior skins only"
+      },
+      "r3-technical": {
+        "cells": 125,
+        "minimumPositiveRearXSeparationM": 0.0059999823570251465,
+        "minimumPositiveFenderXSeparationM": 0.0003333091735839844,
+        "edgeExact": true,
+        "scope": "same-z cell open exterior skins only"
+      }
+    },
+    "sideR1/margin60": {
+      "reviewed-source": {
+        "cells": 125,
+        "minimumPositiveRearXSeparationM": 0.0015000104904174805,
+        "minimumPositiveFenderXSeparationM": 0.0003333091735839844,
+        "edgeExact": true,
+        "scope": "same-z cell open exterior skins only"
+      },
+      "r3-technical": {
+        "cells": 125,
+        "minimumPositiveRearXSeparationM": 0.0059999823570251465,
+        "minimumPositiveFenderXSeparationM": 0.0003333091735839844,
+        "edgeExact": true,
+        "scope": "same-z cell open exterior skins only"
+      }
+    }
+  },
+  "limitations": [
+    "Exact source imports verified with Git SHA1, full Shared R4 JSON read via connector; native run used pinned extracted constants, not full JSON import.",
+    "Static cylinder not actual tire/arch. Positive YZ radial bound sufficient for separation, negative not proof of collision.",
+    "No full shell, physical cap or rear deck/glass acceptance.",
+    "Historical V8 generator bytes unavailable, cannot compute cross-runtime numerical delta against them. Quantized hashes supplemental only."
+  ]
+}

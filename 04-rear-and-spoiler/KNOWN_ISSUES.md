@@ -25,3 +25,9 @@
 - SharedR2 R3 gives 13/13 exact skin vertices; reviewed-source 5/13. sideR1 matches original 027 only (9/9). Closed side walls/backing/endcaps excluded from skin normal comparison; not removed or accepted. Wrong family gap 294.623 mm. IF05 physical gap/full shell and IF06 rear glass unresolved.
 - IF07 actual Shared rear nominal cylinder and wheel R3 padded ±50 mm hypothesis: static separation proven for unpadded shoulder mesh; padded broad-phase AABB still overlaps triangles, no intrusion at sampled configurations, no full sweep proof. Actual rear tire/arch/offset/camber/travel unknown. 059–094 not released.
 - Native Node wrapper and production WebGL/photoreal renderer not run here; JS isolate tests and shaded SVG evidence only.
+
+## R5
+- 059 four provisional open fender variants; 40/60 mm radial margins, runout and lower edge are hypotheses only; no actual 061/063 arch or 060 released. No cut to approved geometry. IF05 actual 027/028 endcap 26 nodes, 13/13 skin but 0/13 backing match; 3 mm offset, physical wall fit/continuation and 029/030 door boundaries open. No removal or overlap waiver.
+- Both 057 grids match 059 126/126 edge points; native per-cell half-space proof excludes crossing of these matching open skins only. No full shell clearance. IF06 actual rear glass/deck and seal unknown.
+- IF07 rear static proxy positive radial bound; hypothetical +50 mm padded bound inconclusive (negative), actual tire/arch/travel/camber/offset unknown. No dynamic acceptance.
+- Native Node v22.16.0 and --jitless hashes match all 16 buffers; historical 028 B raw differs from original V8 measurement, cause unproven. Quantized fingerprints supplemental. Shared contract exact connector pin read, extracted values used natively; full JSON native import and production photorealistic renderer not run.
