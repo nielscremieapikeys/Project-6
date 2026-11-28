@@ -1,3 +1,3 @@
 # DECISIONS
 
-Geen nieuwe afdelingsbeslissingen geregistreerd.
+R1/027: A conservative Hermite curve; B 35 mm outward midspan variation; common proposed endpoints and derivatives; fixed 3 mm study shell, mock neighbors only. No measured factory dimensions, no physical gap or hinge assumptions, no active revision change. See 027-R1-STUDY.md.

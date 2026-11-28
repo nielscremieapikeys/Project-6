@@ -1,0 +1,26 @@
+{
+  "A": {
+    "triangles": 4640,
+    "g0M": 0,
+    "g1Degrees": 0.000011983284169610918,
+    "glassG0M": 0,
+    "glassCreaseDegrees": 28.882883552297827,
+    "minAreaM2": 0.000003374890745533321,
+    "maxNormalLengthError": 3.057610997725391e-8,
+    "minNormalFaceDot": 0.9999999261265403,
+    "closedEdges": 6960,
+    "staticTireVertexHits": 0
+  },
+  "B": {
+    "triangles": 4640,
+    "g0M": 0,
+    "g1Degrees": 0.000021327258847706145,
+    "glassG0M": 0,
+    "glassCreaseDegrees": 28.882884979619952,
+    "minAreaM2": 0.000003374890745533321,
+    "maxNormalLengthError": 3.065390652423616e-8,
+    "minNormalFaceDot": 0.9999996913739194,
+    "closedEdges": 6960,
+    "staticTireVertexHits": 0
+  }
+}
