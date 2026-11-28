@@ -1,0 +1,442 @@
+{
+  "runtime": "V8 JavaScript isolate; exact fetched source evaluated after removing export declarations; Node wrapper supplied but not executed in this turn",
+  "main": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+  "reviewedHead": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+  "pins": {
+    "rim": {
+      "ref": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+    },
+    "anim": {
+      "ref": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+    },
+    "side": {
+      "ref": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+    },
+    "rear": {
+      "ref": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+    },
+    "shared": {
+      "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+      "path": "shared/INTERFACE_PROPOSALS_R2_1.json",
+      "blob": "5865f99a3cbb832b40948597fcb61a46c6aa33e8"
+    }
+  },
+  "proposal": {
+    "part": "095",
+    "revision": "R3 interface / clearance study only",
+    "reviewedHead": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+    "userApproval": true,
+    "technicalRelease": false,
+    "productionActivation": false,
+    "units": "m",
+    "zone": "rim",
+    "space": {
+      "vehicle": "pivot = actual part.pivots[side]; no extra translation",
+      "local": "pivot zero; one center translation; already mirrored",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "rollingRadius": 0.359,
+      "caliper": "steer and suspension only; no spin"
+    },
+    "rim": {
+      "outerDiameter": 0.59,
+      "beadSeatDatum": 0.57,
+      "beadSeatActual": null,
+      "spokeLanding": {
+        "r": 0.276,
+        "outwardX": [
+          0.081,
+          0.1078
+        ]
+      },
+      "lipFace": 0.115,
+      "fullWidth": null,
+      "offset": null,
+      "mountingFaceHypothesis": 0.025,
+      "conditionalET": 0.025,
+      "conditionalFullRimCenterline": 0
+    },
+    "packageHypotheses": {
+      "hub": {
+        "r": 0.09,
+        "outwardX": [
+          -0.04,
+          0.025
+        ]
+      },
+      "disc": {
+        "r": 0.17,
+        "outwardX": [
+          -0.055,
+          -0.025
+        ]
+      },
+      "caliper": {
+        "outerR": 0.205,
+        "outwardX": [
+          -0.075,
+          0.005
+        ],
+        "angularCoverage": null
+      }
+    },
+    "sweepHypotheses": {
+      "frontSteerDeg": [
+        -35,
+        -30,
+        -15,
+        0,
+        15,
+        30,
+        35
+      ],
+      "rearSteerDeg": [
+        0
+      ],
+      "verticalTravelM": [
+        -0.05,
+        0,
+        0.05
+      ],
+      "camberDeg": 0,
+      "clearancePaddingM": 0.01,
+      "steeringPivot": "nominal center (not actual kingpin)",
+      "finalSteer": null,
+      "finalTravel": null,
+      "finalCamber": null,
+      "finalClearance": null
+    },
+    "limitations": "Game packaging study only. Dimensions hypotheses, no physical brake, hub, tire, arch or dynamic collision geometry. No variant selected."
+  },
+  "result": {
+    "animation": {
+      "left": {
+        "checks": 61440,
+        "angleRad": -3.3426183844011144,
+        "maxSpace": 7.445123599498602e-8,
+        "maxNormal": 3.6982463980095304e-8,
+        "maxRadius": 2.220446049250313e-16,
+        "maxRoundtrip": 2.482534153247273e-16,
+        "maxSweepViolation": 0,
+        "triangles": 4096,
+        "bounds": {
+          "min": [
+            -0.9300000071525574,
+            0.06400000303983688,
+            -1.7059999704360962
+          ],
+          "max": [
+            -0.8899999856948853,
+            0.6539999842643738,
+            -1.1160000562667847
+          ]
+        }
+      },
+      "right": {
+        "checks": 61440,
+        "angleRad": -1.9498607242339832,
+        "maxSpace": 7.445123585666946e-8,
+        "maxNormal": 3.6982463980095304e-8,
+        "maxRadius": 2.220446049250313e-16,
+        "maxRoundtrip": 2.220446049250313e-16,
+        "maxSweepViolation": 0,
+        "triangles": 4096,
+        "bounds": {
+          "min": [
+            0.8899999856948853,
+            0.06400000303983688,
+            -1.7059999704360962
+          ],
+          "max": [
+            0.9300000071525574,
+            0.6539999842643738,
+            -1.1160000562667847
+          ]
+        }
+      }
+    },
+    "body": {
+      "027-A": {
+        "triangles": 6704,
+        "bounds": {
+          "min": [
+            -0.9700000286102295,
+            0.8199999928474426,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6970000267028809,
+            0.9511166214942932,
+            0.8500000238418579
+          ]
+        },
+        "sweeps": {
+          "front": {
+            "nominalAxisGapsM": [
+              0,
+              0.10199999284744266,
+              0.0020000476837158665
+            ],
+            "sampledAabbOverlapCases": 0,
+            "maxTriangleAabbCandidates": 0,
+            "continuousTriangleAabbCandidates": 0,
+            "status": "no triangle AABB overlap with conservative envelope for this hypothesis; NOT complete vehicle clearance"
+          },
+          "rear": {
+            "nominalAxisGapsM": [
+              0,
+              0.04799999284744261,
+              0.24199997615814217
+            ],
+            "sampledAabbOverlapCases": 0,
+            "maxTriangleAabbCandidates": 0,
+            "continuousTriangleAabbCandidates": 0,
+            "status": "no triangle AABB overlap with conservative envelope for this hypothesis; NOT complete vehicle clearance"
+          }
+        }
+      },
+      "027-B": {
+        "triangles": 6704,
+        "bounds": {
+          "min": [
+            -0.9941818714141846,
+            0.8199999928474426,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6970000267028809,
+            0.9511166214942932,
+            0.8500000238418579
+          ]
+        },
+        "sweeps": {
+          "front": {
+            "nominalAxisGapsM": [
+              0,
+              0.10199999284744266,
+              0.0020000476837158665
+            ],
+            "sampledAabbOverlapCases": 0,
+            "maxTriangleAabbCandidates": 0,
+            "continuousTriangleAabbCandidates": 0,
+            "status": "no triangle AABB overlap with conservative envelope for this hypothesis; NOT complete vehicle clearance"
+          },
+          "rear": {
+            "nominalAxisGapsM": [
+              0,
+              0.04799999284744261,
+              0.24199997615814217
+            ],
+            "sampledAabbOverlapCases": 0,
+            "maxTriangleAabbCandidates": 0,
+            "continuousTriangleAabbCandidates": 0,
+            "status": "no triangle AABB overlap with conservative envelope for this hypothesis; NOT complete vehicle clearance"
+          }
+        }
+      },
+      "057-sharedR2": {
+        "triangles": 8000,
+        "bounds": {
+          "min": [
+            -0.9708086252212524,
+            0.7799999713897705,
+            0.8500000238418579
+          ],
+          "max": [
+            -0.5179182291030884,
+            0.9399999976158142,
+            2.0999999046325684
+          ]
+        },
+        "sweeps": {
+          "front": {
+            "nominalAxisGapsM": [
+              0,
+              0.061999971389770536,
+              1.902000023841858
+            ],
+            "sampledAabbOverlapCases": 0,
+            "maxTriangleAabbCandidates": 0,
+            "continuousTriangleAabbCandidates": 0,
+            "status": "no triangle AABB overlap with conservative envelope for this hypothesis; NOT complete vehicle clearance"
+          },
+          "rear": {
+            "nominalAxisGapsM": [
+              0,
+              0.007999971389770488,
+              0
+            ],
+            "sampledAabbOverlapCases": 2,
+            "maxTriangleAabbCandidates": 447,
+            "continuousTriangleAabbCandidates": 447,
+            "status": "potential broad-phase overlap; NOT collision proof"
+          }
+        }
+      },
+      "057-sideR1": {
+        "triangles": 8000,
+        "bounds": {
+          "min": [
+            -0.9611636400222778,
+            0.7799999713897705,
+            1.0449999570846558
+          ],
+          "max": [
+            -0.5179182291030884,
+            0.8858045339584351,
+            2.0999999046325684
+          ]
+        },
+        "sweeps": {
+          "front": {
+            "nominalAxisGapsM": [
+              0,
+              0.061999971389770536,
+              2.096999957084656
+            ],
+            "sampledAabbOverlapCases": 0,
+            "maxTriangleAabbCandidates": 0,
+            "continuousTriangleAabbCandidates": 0,
+            "status": "no triangle AABB overlap with conservative envelope for this hypothesis; NOT complete vehicle clearance"
+          },
+          "rear": {
+            "nominalAxisGapsM": [
+              0,
+              0.007999971389770488,
+              0
+            ],
+            "sampledAabbOverlapCases": 2,
+            "maxTriangleAabbCandidates": 505,
+            "continuousTriangleAabbCandidates": 505,
+            "status": "potential broad-phase overlap; NOT collision proof"
+          }
+        }
+      }
+    },
+    "sweep": {
+      "front": {
+        "cases": 21,
+        "sampledUnion": {
+          "min": [
+            -1.135355826296872,
+            -0.06,
+            -1.800766799888347
+          ],
+          "max": [
+            -0.49464417370312797,
+            0.778,
+            -1.021233200111653
+          ]
+        },
+        "continuousEnvelope": {
+          "min": [
+            -1.135355826296872,
+            -0.060000000000000005,
+            -1.8019688307460335
+          ],
+          "max": [
+            -0.49464417370312797,
+            0.778,
+            -1.0200311692539665
+          ]
+        },
+        "maxSampledOutsideNominalHalfWidthM": 0.13535582629687193,
+        "continuousOutsideNominalHalfWidthM": 0.13535582629687193,
+        "nominal": {
+          "min": [
+            -0.9424999999999999,
+            0,
+            -1.77
+          ],
+          "max": [
+            -0.6875,
+            0.718,
+            -1.052
+          ]
+        }
+      },
+      "rear": {
+        "cases": 3,
+        "sampledUnion": {
+          "min": [
+            -0.97,
+            -0.06,
+            1.0819999999999999
+          ],
+          "max": [
+            -0.6599999999999999,
+            0.8320000000000001,
+            1.874
+          ]
+        },
+        "continuousEnvelope": {
+          "min": [
+            -0.97,
+            -0.060000000000000005,
+            1.0819999999999999
+          ],
+          "max": [
+            -0.6599999999999999,
+            0.8320000000000001,
+            1.874
+          ]
+        },
+        "maxSampledOutsideNominalHalfWidthM": 0,
+        "continuousOutsideNominalHalfWidthM": 0,
+        "nominal": {
+          "min": [
+            -0.96,
+            0,
+            1.092
+          ],
+          "max": [
+            -0.6699999999999999,
+            0.772,
+            1.8639999999999999
+          ]
+        }
+      }
+    },
+    "package": [
+      {
+        "id": "hub",
+        "r": 0.09,
+        "x": [
+          -0.04,
+          0.025
+        ],
+        "radialGap": 0.18599999999999997
+      },
+      {
+        "id": "disc",
+        "r": 0.17,
+        "x": [
+          -0.055,
+          -0.025
+        ],
+        "radialGap": 0.10599999999999996
+      },
+      {
+        "id": "caliper",
+        "r": 0.205,
+        "x": [
+          -0.075,
+          0.005
+        ],
+        "radialGap": 0.07099999999999998
+      }
+    ],
+    "checks": 34
+  }
+}

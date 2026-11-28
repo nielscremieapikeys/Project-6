@@ -1,0 +1,90 @@
+{
+  "part": "095",
+  "revision": "R3 interface / clearance study only",
+  "reviewedHead": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+  "userApproval": true,
+  "technicalRelease": false,
+  "productionActivation": false,
+  "units": "m",
+  "zone": "rim",
+  "space": {
+    "vehicle": "pivot = actual part.pivots[side]; no extra translation",
+    "local": "pivot zero; one center translation; already mirrored",
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "rollingRadius": 0.359,
+    "caliper": "steer and suspension only; no spin"
+  },
+  "rim": {
+    "outerDiameter": 0.59,
+    "beadSeatDatum": 0.57,
+    "beadSeatActual": null,
+    "spokeLanding": {
+      "r": 0.276,
+      "outwardX": [
+        0.081,
+        0.1078
+      ]
+    },
+    "lipFace": 0.115,
+    "fullWidth": null,
+    "offset": null,
+    "mountingFaceHypothesis": 0.025,
+    "conditionalET": 0.025,
+    "conditionalFullRimCenterline": 0
+  },
+  "packageHypotheses": {
+    "hub": {
+      "r": 0.09,
+      "outwardX": [
+        -0.04,
+        0.025
+      ]
+    },
+    "disc": {
+      "r": 0.17,
+      "outwardX": [
+        -0.055,
+        -0.025
+      ]
+    },
+    "caliper": {
+      "outerR": 0.205,
+      "outwardX": [
+        -0.075,
+        0.005
+      ],
+      "angularCoverage": null
+    }
+  },
+  "sweepHypotheses": {
+    "frontSteerDeg": [
+      -35,
+      -30,
+      -15,
+      0,
+      15,
+      30,
+      35
+    ],
+    "rearSteerDeg": [
+      0
+    ],
+    "verticalTravelM": [
+      -0.05,
+      0,
+      0.05
+    ],
+    "camberDeg": 0,
+    "clearancePaddingM": 0.01,
+    "steeringPivot": "nominal center (not actual kingpin)",
+    "finalSteer": null,
+    "finalTravel": null,
+    "finalCamber": null,
+    "finalClearance": null
+  },
+  "limitations": "Game packaging study only. Dimensions hypotheses, no physical brake, hub, tire, arch or dynamic collision geometry. No variant selected."
+}
