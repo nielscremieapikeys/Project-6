@@ -1,0 +1,32 @@
+{
+  "left": {
+    "ref": "7d6de841dd8f981e682b564e111ac740563d6375",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "exports": "surface,geometry,normal",
+    "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+  },
+  "right": {
+    "ref": "7d6de841dd8f981e682b564e111ac740563d6375",
+    "path": "02-side-and-doors/parts/028-r1.js",
+    "exports": "surface,geometry,normal",
+    "blob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83"
+  },
+  "rear": {
+    "ref": "42d66fad437d40bd38b4cbb618425990025948d2",
+    "path": "04-rear-and-spoiler/parts/057-r2.js",
+    "exports": "surface,geometry,gridU",
+    "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+  },
+  "technical": {
+    "ref": "42d66fad437d40bd38b4cbb618425990025948d2",
+    "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+    "exports": "surface,geometry,normal",
+    "blob": "feea6172d018d2e18aed8bd15727a4e45461edbc"
+  },
+  "rightRear": {
+    "ref": "42d66fad437d40bd38b4cbb618425990025948d2",
+    "path": "04-rear-and-spoiler/parts/058-r4.js",
+    "exports": "surface,geometry",
+    "blob": "2721b701e842a0838b352c6df5525b6a7b4af0bf"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "assertions": 441230,
+  "results": {
+    "sharedR2/reviewed-source": {
+      "triangles": 8000,
+      "segments": 32,
+      "A": {
+        "analyticG0M": 1.1102230246251565e-16,
+        "analyticG1Deg": 0.00004774266808483416,
+        "analyticNormalAngleDeg": 0.00006380494429904212,
+        "tessellatedG0M": 5.772536752967011e-8,
+        "exactExteriorNodes": 5,
+        "totalExteriorNodes": 13,
+        "innerCapNodesCoincidentWithRearSkin": 0,
+        "acceptedAsDiagnostic": true
+      },
+      "B": {
+        "analyticG0M": 1.1102230246251565e-16,
+        "analyticG1Deg": 0.00004774266808483416,
+        "analyticNormalAngleDeg": 0.00006380494429904212,
+        "tessellatedG0M": 5.772536752967011e-8,
+        "exactExteriorNodes": 5,
+        "totalExteriorNodes": 13,
+        "innerCapNodesCoincidentWithRearSkin": 0,
+        "acceptedAsDiagnostic": true
+      }
+    },
+    "sharedR2/r3-technical": {
+      "triangles": 3000,
+      "segments": 12,
+      "A": {
+        "analyticG0M": 1.1102230246251565e-16,
+        "analyticG1Deg": 0.00004774266808483416,
+        "analyticNormalAngleDeg": 0.00006380494429904212,
+        "tessellatedG0M": 0,
+        "exactExteriorNodes": 13,
+        "totalExteriorNodes": 13,
+        "innerCapNodesCoincidentWithRearSkin": 0,
+        "acceptedAsDiagnostic": true
+      },
+      "B": {
+        "analyticG0M": 1.1102230246251565e-16,
+        "analyticG1Deg": 0.00004774266808483416,
+        "analyticNormalAngleDeg": 0.00006380494429904212,
+        "tessellatedG0M": 0,
+        "exactExteriorNodes": 13,
+        "totalExteriorNodes": 13,
+        "innerCapNodesCoincidentWithRearSkin": 0,
+        "acceptedAsDiagnostic": true
+      }
+    },
+    "sideR1/reviewed-source": {
+      "triangles": 8000,
+      "segments": 32,
+      "A": {
+        "analyticG0M": 0.2946234885408833,
+        "analyticG1Deg": 7.519121072522107,
+        "analyticNormalAngleDeg": 10.681224779981745,
+        "tessellatedG0M": 0.29462346215023644,
+        "exactExteriorNodes": 0,
+        "totalExteriorNodes": 13,
+        "innerCapNodesCoincidentWithRearSkin": 0,
+        "acceptedAsDiagnostic": false
+      },
+      "B": {
+        "analyticG0M": 0.2946234885408833,
+        "analyticG1Deg": 7.519121072522107,
+        "analyticNormalAngleDeg": 10.681224779981745,
+        "tessellatedG0M": 0.29462346215023644,
+        "exactExteriorNodes": 0,
+        "totalExteriorNodes": 13,
+        "innerCapNodesCoincidentWithRearSkin": 0,
+        "acceptedAsDiagnostic": false
+      }
+    },
+    "sideR1/r3-technical": {
+      "triangles": 2000,
+      "segments": 8,
+      "A": {
+        "analyticG0M": 0.2946234885408833,
+        "analyticG1Deg": 7.519121072522107,
+        "analyticNormalAngleDeg": 10.681224779981745,
+        "tessellatedG0M": 0.29462346215023644,
+        "exactExteriorNodes": 0,
+        "totalExteriorNodes": 13,
+        "innerCapNodesCoincidentWithRearSkin": 0,
+        "acceptedAsDiagnostic": false
+      },
+      "B": {
+        "analyticG0M": 0.2946234885408833,
+        "analyticG1Deg": 7.519121072522107,
+        "analyticNormalAngleDeg": 10.681224779981745,
+        "tessellatedG0M": 0.29462346215023644,
+        "exactExteriorNodes": 0,
+        "totalExteriorNodes": 13,
+        "innerCapNodesCoincidentWithRearSkin": 0,
+        "acceptedAsDiagnostic": false
+      }
+    }
+  },
+  "limits": "Actual 058 owner source; exterior skin vs cap explicitly separate. No physical shell or clearance certification, no variant choice."
+}
