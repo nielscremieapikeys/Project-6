@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "assertions": 49075,
+  "curves": 11,
+  "samplesPerCurve": 1001,
+  "transverseLines": 4,
+  "maxMirrorErrorM": 0,
+  "maxMockG0M": 1.1102230246251565e-16,
+  "maxMockTangentVectorDifference": 0,
+  "staticCabinFrontZGapM": 0.052000000000000046,
+  "staticCabinRearZGapM": 0.14200000000000013,
+  "execution": "Connector V8; same function bodies and data serialized to repo",
+  "baseline": "ef9b4f5f277a0f40941997a4d655317e0bd47212"
+}

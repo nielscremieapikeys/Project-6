@@ -1,9 +1,8 @@
 # Taken
 
-- [x] Zes referentiefoto's bekeken en bronherkomst geïnventariseerd; SHA256-hercontrole open.
-- [x] Aansluitingen tussen afdelingen geïnventariseerd (IF-01–12).
-- [x] Eerste voorlopige contractvoorstellen vastgelegd; onbekende curves blijven blokkades.
-- [x] Conflicten en onzekerheden gedocumenteerd in technische audit.
-- [ ] Coördinator review en expliciete goedkeuring van voorstellen.
-- [ ] Voer npm test en shared/tests/interface-r1.mjs uit op actuele repo; controleer fotohashes.
-- [ ] Werk exacte ontbrekende curves uit met eigenaren; geen lock vóór goedkeuring.
+- [x] R1 audit; PR #1 gemerged als documentatie.
+- [x] R2 werkvrijgave en review-gate gelezen.
+- [x] Zes gepaarde interfacevoorstellen, pure JS prototype, mock tests en SVG.
+- [x] Coördinator baseline npm 9/9 en R1 1/1; roof #8 meldt 6/6 fotohashes.
+- [ ] Onafhankelijke Node R2 runner en eigenaarsovereenstemming.
+- [ ] Werkelijke mesh/naad/sweep en definitieve goedkeuring.

@@ -141,5 +141,13 @@
     "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
     "coordinationAuditCommit": "364fc55373bb2744d32304fd6d30745fcb689fb6",
     "note": "Additive proposals only. Existing entries unchanged; no activation or replacement."
+  },
+  "r2ProposalIndex": {
+    "status": "proposed",
+    "activation": false,
+    "file": "INTERFACE_PROPOSALS_R2.json",
+    "baseline": "ef9b4f5f277a0f40941997a4d655317e0bd47212",
+    "prototype": "prototypes/interface-r2.mjs",
+    "note": "Additive study. R1 and existing active/pending entries remain unchanged."
   }
 }

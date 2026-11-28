@@ -1,3 +1,3 @@
 # Voortgang
 
-Zes originele foto's visueel bekeken; oorspronkelijke bestanden onaangeroerd. Actieve/pending frontbronnen gecontroleerd; analytische bronformules gereproduceerd voor 1001 samples. IF-01–12 r1 als voorstel in INTERFACE_PROPOSALS_R1.json; technische audit bevat bronconflicten, prioriteiten en blockers. Originele npm-suite, nieuwe module-test en foto-hashes nog niet uitgevoerd. Geen goedgekeurde maatvoering of contracten gewijzigd. Coördinatorreview vereist.
+R1 PR #1 gemerged als voorstel. R2 zes interfacevoorstellen, 11 herbruikbare curves, 4 dwarslijnen, wiel-envelop en mock cabin, tests in JS runtime PASS, orthografische SVG. Geen actieve revisie of definitieve maat gewijzigd. Eigenaarsovereenstemming en onafhankelijke Node-run open.

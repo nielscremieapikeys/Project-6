@@ -1,0 +1,591 @@
+{
+  "revision": 2,
+  "status": "proposed",
+  "activation": false,
+  "sourceCommit": "ef9b4f5f277a0f40941997a4d655317e0bd47212",
+  "reviewGateCommit": "f4cea6b6939c526f22db79b388c31fae72b561f4",
+  "release": "00-coordinator/WORK_RELEASE_R1.md",
+  "units": "m",
+  "parameter": "t in [0,1]; longitudinal z increases linearly; s=dx/dz,dy/dz; side=1 left, -1 right; right reflects x only",
+  "tolerances": {
+    "analyticG0": 1e-9,
+    "meshG0Provisional": 0.00025,
+    "physicalGap": null,
+    "movingClearance": null
+  },
+  "sourceDatums": {
+    "hood": "002.surface(1,t)=[-.58+1.16*t,.657,-1.48]",
+    "leftDiagonal": "003-r3.surface(1,t)",
+    "leftCheek": "005-r2.surface(1,t)",
+    "leftCheekSamples": [
+      [
+        -0.99,
+        0.742,
+        -1.6
+      ],
+      [
+        -0.997,
+        0.724,
+        -1.628
+      ],
+      [
+        -0.997,
+        0.19,
+        -2
+      ]
+    ],
+    "rightDiagonal": "004.surface(1,t), active r1",
+    "rightCheek": "006.surface(1,t), pending only"
+  },
+  "nodes": {
+    "F": {
+      "p": [
+        -0.99,
+        0.742,
+        -1.6
+      ],
+      "s": [
+        0.03,
+        0.12
+      ],
+      "note": "position from active 005 upper rear corner; outgoing slope invented; no G1 to source"
+    },
+    "S": {
+      "p": [
+        -0.96,
+        0.82,
+        -1.05
+      ],
+      "s": [
+        0.01,
+        0.045
+      ],
+      "note": "proposed design datum"
+    },
+    "R": {
+      "p": [
+        -0.97,
+        0.88,
+        0.85
+      ],
+      "s": [
+        -0.015,
+        0.005
+      ],
+      "note": "proposed design datum"
+    },
+    "T": {
+      "p": [
+        -0.92,
+        0.78,
+        2.1
+      ],
+      "s": [
+        0.06,
+        -0.13
+      ],
+      "note": "proposed design datum"
+    },
+    "G0": {
+      "p": [
+        -0.76,
+        0.86,
+        -1.05
+      ],
+      "s": [
+        0.035,
+        0.13
+      ],
+      "note": "proposed design datum"
+    },
+    "G1": {
+      "p": [
+        -0.7,
+        0.94,
+        0.85
+      ],
+      "s": [
+        0.025,
+        -0.045
+      ],
+      "note": "proposed design datum"
+    },
+    "G2": {
+      "p": [
+        -0.53,
+        0.88,
+        1.55
+      ],
+      "s": [
+        0.22,
+        -0.1
+      ],
+      "note": "proposed design datum"
+    },
+    "K0": {
+      "p": [
+        -0.53,
+        1.1,
+        -0.5
+      ],
+      "s": [
+        0.04,
+        0.08
+      ],
+      "note": "proposed design datum"
+    },
+    "K1": {
+      "p": [
+        -0.49,
+        1.14,
+        0.3
+      ],
+      "s": [
+        0.04,
+        0
+      ],
+      "note": "proposed design datum"
+    },
+    "K2": {
+      "p": [
+        -0.4,
+        1.02,
+        1.05
+      ],
+      "s": [
+        0.16,
+        -0.18
+      ],
+      "note": "proposed design datum"
+    },
+    "L0": {
+      "p": [
+        -0.86,
+        0.24,
+        -1.05
+      ],
+      "s": [
+        0,
+        0
+      ],
+      "note": "proposed design datum"
+    },
+    "L1": {
+      "p": [
+        -0.86,
+        0.24,
+        0.85
+      ],
+      "s": [
+        0,
+        0
+      ],
+      "note": "proposed design datum"
+    },
+    "L2": {
+      "p": [
+        -0.89,
+        0.27,
+        1.45
+      ],
+      "s": [
+        -0.05,
+        0.05
+      ],
+      "note": "proposed design datum"
+    },
+    "C0": {
+      "p": [
+        -0.64,
+        0.22,
+        -1
+      ],
+      "s": [
+        0,
+        0
+      ],
+      "note": "proposed design datum"
+    },
+    "C1": {
+      "p": [
+        -0.7,
+        0.22,
+        -0.15
+      ],
+      "s": [
+        0,
+        0
+      ],
+      "note": "proposed design datum"
+    },
+    "C2": {
+      "p": [
+        -0.64,
+        0.24,
+        0.95
+      ],
+      "s": [
+        0,
+        0.02
+      ],
+      "note": "proposed design datum"
+    }
+  },
+  "curves": {
+    "frontTransition": [
+      "F",
+      "S"
+    ],
+    "sideShoulder": [
+      "S",
+      "R"
+    ],
+    "rearShoulder": [
+      "R",
+      "T"
+    ],
+    "doorGlassBelt": [
+      "G0",
+      "G1"
+    ],
+    "rearGlassBelt": [
+      "G1",
+      "G2"
+    ],
+    "roofSideFront": [
+      "K0",
+      "K1"
+    ],
+    "roofSideRear": [
+      "K1",
+      "K2"
+    ],
+    "sideSill": [
+      "L0",
+      "L1"
+    ],
+    "rearSill": [
+      "L1",
+      "L2"
+    ],
+    "floorFront": [
+      "C0",
+      "C1"
+    ],
+    "floorRear": [
+      "C1",
+      "C2"
+    ]
+  },
+  "lines": {
+    "hoodA": [
+      [
+        -0.58,
+        0.657,
+        -1.48
+      ],
+      [
+        0.58,
+        0.657,
+        -1.48
+      ]
+    ],
+    "hoodB": [
+      [
+        -0.58,
+        0.682,
+        -1.38
+      ],
+      [
+        0.58,
+        0.682,
+        -1.38
+      ]
+    ],
+    "windshieldTop": [
+      [
+        -0.53,
+        1.1,
+        -0.5
+      ],
+      [
+        0.53,
+        1.1,
+        -0.5
+      ]
+    ],
+    "rearGlassDeck": [
+      [
+        -0.53,
+        0.88,
+        1.55
+      ],
+      [
+        0.53,
+        0.88,
+        1.55
+      ]
+    ]
+  },
+  "wheels": {
+    "status": "provisional static only",
+    "front": {
+      "z": -1.411,
+      "r": 0.359,
+      "w": 0.255,
+      "x": 0.815
+    },
+    "rear": {
+      "z": 1.478,
+      "r": 0.386,
+      "w": 0.29,
+      "x": 0.815
+    },
+    "rimODVariant": 0.59,
+    "hub": null,
+    "offset": null,
+    "beadSeat": null,
+    "camber": null,
+    "steeringRange": null,
+    "suspensionTravel": null
+  },
+  "cabin": {
+    "status": "mock design variant, not complete cabin",
+    "z": [
+      -1,
+      0.95
+    ],
+    "maxAbsX": 0.7,
+    "floorY": [
+      0.22,
+      0.24
+    ],
+    "mockCeilingY": 1.02,
+    "thickness": null,
+    "seatRails": null,
+    "dashboard": null,
+    "pedals": null,
+    "doorSweep": null
+  },
+  "contracts": [
+    {
+      "id": "IF-02",
+      "owners": [
+        "01-front",
+        "02-side-and-doors"
+      ],
+      "parts": [
+        "005",
+        "006",
+        "017",
+        "018",
+        "025–028"
+      ],
+      "pairs": [
+        {
+          "a": "025/026",
+          "b": "027/028",
+          "curve": "frontTransition → sideShoulder",
+          "join": "S",
+          "continuity": "G1 mock"
+        }
+      ],
+      "open": [
+        "actual fender/door seam",
+        "shell overlap",
+        "006 pending; mirrored F is only candidate datum"
+      ],
+      "revision": 2,
+      "status": "proposed"
+    },
+    {
+      "id": "IF-04",
+      "owners": [
+        "02-side-and-doors",
+        "03-roof-and-glass",
+        "08-animations"
+      ],
+      "parts": [
+        "027–030",
+        "041–054",
+        "144",
+        "145"
+      ],
+      "pairs": [
+        {
+          "a": "029/030 upper door guide",
+          "b": "047/048 lower glass guide",
+          "curve": "doorGlassBelt",
+          "continuity": "G0 datum"
+        },
+        {
+          "a": "053/054",
+          "b": "051 roof guide",
+          "curve": "roofSideFront/roofSideRear",
+          "continuity": "G0 datum"
+        }
+      ],
+      "open": [
+        "seal gap",
+        "moving glass split",
+        "A-pillar root",
+        "hinge and sweep"
+      ],
+      "revision": 2,
+      "status": "proposed"
+    },
+    {
+      "id": "IF-05",
+      "owners": [
+        "02-side-and-doors",
+        "04-rear-and-spoiler"
+      ],
+      "parts": [
+        "027–036",
+        "057–066"
+      ],
+      "pairs": [
+        {
+          "a": "027/028",
+          "b": "057/058",
+          "curve": "sideShoulder → rearShoulder",
+          "join": "R",
+          "continuity": "G1 mock"
+        },
+        {
+          "a": "033/034",
+          "b": "059/060 lower guide",
+          "curve": "sideSill → rearSill",
+          "join": "L1",
+          "continuity": "G1 mock"
+        }
+      ],
+      "open": [
+        "door split",
+        "arch and quarter profile",
+        "actual seam gap"
+      ],
+      "revision": 2,
+      "status": "proposed"
+    },
+    {
+      "id": "IF-06",
+      "owners": [
+        "03-roof-and-glass",
+        "04-rear-and-spoiler"
+      ],
+      "parts": [
+        "049–056",
+        "057",
+        "058",
+        "067–070"
+      ],
+      "pairs": [
+        {
+          "a": "052/055/056",
+          "b": "067–069",
+          "curve": "rearGlassDeck",
+          "continuity": "G0 datum"
+        },
+        {
+          "a": "049/050",
+          "b": "057/058",
+          "curve": "rearGlassBelt",
+          "continuity": "G0 datum"
+        }
+      ],
+      "open": [
+        "glass thickness",
+        "seal gap",
+        "deck curvature",
+        "spoiler envelope"
+      ],
+      "revision": 2,
+      "status": "proposed"
+    },
+    {
+      "id": "IF-07",
+      "owners": [
+        "01-front",
+        "02-side-and-doors",
+        "04-rear-and-spoiler",
+        "05-wheels",
+        "08-animations"
+      ],
+      "parts": [
+        "019–022",
+        "059–064",
+        "095–112",
+        "139–143"
+      ],
+      "pairs": [
+        {
+          "a": "111/112 tire envelope",
+          "b": "019/020/061/062 arch study",
+          "curve": "static cylinder and AABB",
+          "continuity": "no contact intended",
+          "clearance": null
+        }
+      ],
+      "open": [
+        "hub",
+        "bead-seat",
+        "offset",
+        "camber",
+        "arch sweep",
+        "steering/suspension range"
+      ],
+      "revision": 2,
+      "status": "proposed"
+    },
+    {
+      "id": "IF-08",
+      "owners": [
+        "01-front",
+        "02-side-and-doors",
+        "03-roof-and-glass",
+        "05-wheels",
+        "06-interior"
+      ],
+      "parts": [
+        "025–056",
+        "111",
+        "112",
+        "113–127"
+      ],
+      "pairs": [
+        {
+          "a": "113 floor edge",
+          "b": "033/034 inner sill study",
+          "curve": "floorFront/floorRear",
+          "continuity": "mock datum, no contact claim"
+        },
+        {
+          "a": "113 cabin front/rear",
+          "b": "body/firewall guide",
+          "curve": "z=-1/.95",
+          "continuity": "mock envelope only"
+        }
+      ],
+      "open": [
+        "actual firewall/floor",
+        "thickness",
+        "seat rails",
+        "dash and pedals",
+        "headroom",
+        "door/glass sweep"
+      ],
+      "revision": 2,
+      "status": "proposed"
+    }
+  ],
+  "releaseDecisions": {
+    "IF-01": "Source analytic relations accepted; 004-r1 active, 004-r2/006 pending; analytic <=1e-9, mesh .25 mm provisional, folds may be intentional.",
+    "IF-03": "hoodA confirmed datum only; hoodB illustrative cowl variant (+.025 Y,+.10 Z), no selected glass shape; windshieldTop proposed.",
+    "IF-09": "04 owns 094, 08 general runtime; mechanical pivot/range unknown.",
+    "IF-10": "Legacy 7-float/tone retained, opt-in adapter only; 128 test variant.",
+    "IF-11": "m/s/rad; +X spin axis, negative spin forward -Z, separate steer/suspension parents, caliper no spin.",
+    "IF-12": "150 slot manifest and validator, hashes and fail closed; final assembly open."
+  },
+  "limitations": "All newly invented coordinates/slopes are explicit design variants, not measurements. Bare curves have no surface normals or physical thickness. Owner agreement and user approval required; no activation."
+}
