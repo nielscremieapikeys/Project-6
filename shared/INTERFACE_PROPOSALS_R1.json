@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "status": "proposed",
+  "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+  "coordinationAuditCommit": "364fc55373bb2744d32304fd6d30745fcb689fb6",
+  "globalRules": {
+    "parameter": "t in [0,1]; source entry under 01-front/parts unless stated",
+    "normal": "For exterior use actual source winding: 002 normalize(dU cross dV); corner-revision normalize(dV cross dU), mirrored normal [-nx,ny,nz]. Use one-sided derivatives at boundaries and each side of discontinuities, h=1e-5. Edge tangent = normalized derivative of edge curve in increasing t. Compare outward normals separately; do not assume G1.",
+    "thickness": "Offsets recorded from source are directional extrusion, not normal thickness; unknown neighbor thickness null until approved.",
+    "tolerances": "1e-9 m analytical comparison; .00025 m proposed tessellation/position criterion for intentional G0 joins only; no photo precision implication. No physical gap or moving clearance assumed.",
+    "unknown": "null or explicit unknown is not a geometry authorization. Existing main contracts stay active; proposals require approval."
+  },
+  "contracts": [
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-01",
+      "owners": [
+        "01-front"
+      ],
+      "parts": [
+        "001–026"
+      ],
+      "priority": "P0",
+      "type": "G0 existing analytical edges; intentional facet/crease possible; no new visible seam approved",
+      "edges": [
+        {
+          "parts": [
+            "001",
+            "002"
+          ],
+          "entries": [
+            "001.js",
+            "002.js"
+          ],
+          "curve": "002.surface(0,t) = [-.62+1.24*t,.488,-2.190]",
+          "tangent": [
+            1,
+            0,
+            0
+          ],
+          "normal": "001 adjacent upper face normalize([0,.040,-.014]); 002 use derivatives; not G1",
+          "thickness": "001 cross-section; 002 bottom offset [0,-.004,0]"
+        },
+        {
+          "parts": [
+            "002",
+            "003"
+          ],
+          "entries": [
+            "002.js",
+            "003-r3.js"
+          ],
+          "curve": "002.surface(t,0) = 003-r3.surface(.06+.94*t,0)",
+          "extension": "003-r3.surface(u,0), u in [0,.06], follows 001 end profile with breakpoint .06/9",
+          "thickness": "both offsets [0,-.004,0]"
+        },
+        {
+          "parts": [
+            "002",
+            "004"
+          ],
+          "entries": [
+            "002.js",
+            "004.js"
+          ],
+          "curve": "002.surface(t,1) = 004.surface(t,0)",
+          "pendingAlternative": "004-r2.surface(.06+.94*t,0)",
+          "thickness": "both offsets [0,-.004,0]"
+        },
+        {
+          "parts": [
+            "003",
+            "005"
+          ],
+          "entries": [
+            "003-r3.js",
+            "005-r2.js"
+          ],
+          "curve": "003-r3.surface(t,1) = 005-r2.surface(t,0)",
+          "thickness": "003 offset [0,-.004,0]; 005 offset [.004,0,0]",
+          "normalStudyDegrees": [
+            0.0008,
+            30.8812
+          ]
+        },
+        {
+          "parts": [
+            "004",
+            "006"
+          ],
+          "entries": [
+            "004-r2.js",
+            "006.js"
+          ],
+          "curve": "004-r2.surface(t,1) = 006.surface(t,0)",
+          "dependency": "both pending; active 004.js mismatches at t=0 by .0894930165",
+          "thickness": "004-r2 offset [0,-.004,0]; 006 offset [-.004,0,0]"
+        }
+      ],
+      "test": "sample >=1001 points plus breakpoints; analytic equality max 1e-9 m; proposed mesh position mismatch <=.00025 m (numerical/tessellation allowance, not photo accuracy); report normals and shell collisions separately",
+      "next": "007/008 lamp boundary not known; 009–011 follow opening/strip; 012–016 fascia/splitter; 017–026 fender/arch/transitions; no locked geometry before 004-r2/006 gate",
+      "uncertainty": "lamp aperture, seam gaps, shell overlap, curvature continuity and final fender contours unresolved"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-02",
+      "owners": [
+        "01-front",
+        "02-side-and-doors"
+      ],
+      "parts": [
+        "003",
+        "004",
+        "005",
+        "006",
+        "017",
+        "018",
+        "023–030",
+        "033–036"
+      ],
+      "priority": "P0",
+      "type": "source edge handoff, not yet a door seam",
+      "edges": [
+        {
+          "entry": "003-r3.js",
+          "curve": "surface(1,t)",
+          "anchors": [
+            [
+              -0.58,
+              0.657,
+              -1.48
+            ],
+            [
+              -0.99,
+              0.742,
+              -1.6
+            ]
+          ]
+        },
+        {
+          "entry": "005-r2.js",
+          "curve": "surface(1,t)",
+          "anchors": [
+            [
+              -0.99,
+              0.742,
+              -1.6
+            ],
+            [
+              -0.997,
+              0.724,
+              -1.628
+            ],
+            [
+              -0.997,
+              0.19,
+              -2
+            ]
+          ],
+          "breakpoint": 0.38,
+          "thicknessOffset": [
+            0.004,
+            0,
+            0
+          ]
+        },
+        {
+          "entry": "004.js",
+          "curve": "surface(1,t)",
+          "anchors": [
+            [
+              0.58,
+              0.657,
+              -1.48
+            ],
+            [
+              0.99,
+              0.742,
+              -1.6
+            ]
+          ]
+        },
+        {
+          "entry": "006.js",
+          "curve": "surface(1,t)",
+          "status": "pending",
+          "anchors": [
+            [
+              0.99,
+              0.742,
+              -1.6
+            ],
+            [
+              0.997,
+              0.724,
+              -1.628
+            ],
+            [
+              0.997,
+              0.19,
+              -2
+            ]
+          ],
+          "breakpoint": 0.38,
+          "thicknessOffset": [
+            -0.004,
+            0,
+            0
+          ]
+        }
+      ],
+      "test": "source edges sampled with breakpoints; downstream shared edge <=.00025 m if G0, tangent/normal recorded per segment",
+      "next": "027/028 shoulder design from front fender (017/018) via 025/026; no direct assumption that 005 touches door",
+      "uncertainty": "door front/rear contour, visible gap and tangent intent unknown; motion clearance pending IF-11"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-03",
+      "owners": [
+        "01-front",
+        "03-roof-and-glass"
+      ],
+      "parts": [
+        "002",
+        "003",
+        "004",
+        "023",
+        "024",
+        "043–046"
+      ],
+      "priority": "P0",
+      "type": "hood rear datum, not certified windshield base",
+      "curve": "002.surface(1,t) = [-.58+1.16*t,.657,-1.48]",
+      "anchors": [
+        [
+          -0.58,
+          0.657,
+          -1.48
+        ],
+        [
+          0.58,
+          0.657,
+          -1.48
+        ]
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "normal": "hood normalize(cross(dU,dV)) from 002.surface, evaluate one-sided at u=1",
+      "thicknessOffset": [
+        0,
+        -0.004,
+        0
+      ],
+      "next": "043 contour study anchored to datum; decide whether cowl/offset intervenes before locking 044",
+      "test": "match datum if direct join; otherwise document approved offset curve; <=.00025 m residual to chosen curve",
+      "uncertainty": "glass lower edge, cowl, rake, thickness and A-pillar geometry unknown"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-04",
+      "owners": [
+        "02-side-and-doors",
+        "03-roof-and-glass",
+        "08-animations"
+      ],
+      "parts": [
+        "027–030",
+        "035",
+        "036",
+        "041–054",
+        "144",
+        "145"
+      ],
+      "priority": "P1",
+      "type": "closed door/glass seal + swept envelope",
+      "curve": null,
+      "anchors": null,
+      "next": "paired LH/RH door belt, A-pillar and roof edge curves; distinguish fixed from moving glass",
+      "test": "closed-state gaps to agreed nominal; no unintended intersection through full agreed sweep",
+      "uncertainty": "door split, glass overlap, axis and clearance not measurable; no numerical hinge lock"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-05",
+      "owners": [
+        "02-side-and-doors",
+        "04-rear-and-spoiler"
+      ],
+      "parts": [
+        "027–036",
+        "057–066"
+      ],
+      "priority": "P1",
+      "type": "shoulder/rocker and rear quarter",
+      "curve": null,
+      "next": "057/058 shoulder studies from side/top and IF-02; share one curve at door-to-quarter transition",
+      "test": "G0 <=.00025 m only if intended continuous joint; record G1 or crease separately",
+      "uncertainty": "rear door termination, quarter bulge and exact sill edge unavailable"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-06",
+      "owners": [
+        "03-roof-and-glass",
+        "04-rear-and-spoiler"
+      ],
+      "parts": [
+        "049–056",
+        "067–070"
+      ],
+      "priority": "P1",
+      "type": "glass-to-rear deck",
+      "curve": null,
+      "next": "one common deck boundary + glass seal offset; define shoulder ends and roof silhouette",
+      "test": "check matching boundaries plus top/rear silhouette; no invented glass thickness",
+      "uncertainty": "deck length, glass edge and spoiler overlap unknown"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-07",
+      "owners": [
+        "01-front",
+        "02-side-and-doors",
+        "04-rear-and-spoiler",
+        "05-wheels",
+        "08-animations"
+      ],
+      "parts": [
+        "019–022",
+        "027–034",
+        "059–064",
+        "095–112",
+        "139–143"
+      ],
+      "priority": "P0",
+      "type": "provisional stationary tire envelope, NOT arch curve",
+      "front": {
+        "centerXAbs": 0.815,
+        "centerY": 0.359,
+        "centerZ": -1.411,
+        "radius": 0.359,
+        "width": 0.255,
+        "xAbsBounds": [
+          0.6875,
+          0.9425
+        ],
+        "yBounds": [
+          0,
+          0.718
+        ],
+        "zBounds": [
+          -1.77,
+          -1.052
+        ]
+      },
+      "rear": {
+        "centerXAbs": 0.815,
+        "centerY": 0.386,
+        "centerZ": 1.478,
+        "radius": 0.386,
+        "width": 0.29,
+        "xAbsBounds": [
+          0.67,
+          0.96
+        ],
+        "yBounds": [
+          0,
+          0.772
+        ],
+        "zBounds": [
+          1.092,
+          1.864
+        ]
+      },
+      "equation": "(y-centerY)^2+(z-centerZ)^2<=radius^2 AND abs(x-centerX)<=width/2; centerX = +/-centerXAbs",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "next": "095 rim lip radius must be derived from selected tire/rim cross-section, not outer tire radius; arch follows swept tire plus approved clearance",
+      "test": "wheelbase 2.889 m; ground tangent y=0; check static envelope and later full steering/suspension sweep, no body collision",
+      "uncertainty": "rim radius, hub mounting face, offset, camber, tire profile, full lock and travel unknown; clearance not specified"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-08",
+      "owners": [
+        "01-front",
+        "02-side-and-doors",
+        "03-roof-and-glass",
+        "06-interior"
+      ],
+      "parts": [
+        "025–036",
+        "041–056",
+        "113–127"
+      ],
+      "priority": "P1",
+      "type": "cabine enclosure",
+      "curve": null,
+      "next": "113 floor within sealed cabin after side/roof/firewall datums; identify floor, seat rails and dashboard anchor",
+      "test": "no shell/glass interference, passenger space and pedal movement checked against approved envelope",
+      "uncertainty": "no calibrated cabin dimensions or seat positions; dark open-door image insufficient"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-09",
+      "owners": [
+        "04-rear-and-spoiler",
+        "08-animations",
+        "09-assembly"
+      ],
+      "parts": [
+        "067–069",
+        "087–094",
+        "143",
+        "150"
+      ],
+      "priority": "P1",
+      "type": "spoiler cutout and moving assembly",
+      "pivot": null,
+      "axis": null,
+      "range": null,
+      "next": "04 owns 094 and spoiler geometry; 08 provides compatible parent/time/state conventions",
+      "test": "closed flushness and full sweep clearance once gap/axis/range approved",
+      "uncertainty": "spoiler kinematics and hidden supports not visible"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-10",
+      "owners": [
+        "07-materials",
+        "01-front",
+        "02-side-and-doors",
+        "03-roof-and-glass",
+        "04-rear-and-spoiler",
+        "05-wheels",
+        "06-interior",
+        "09-assembly"
+      ],
+      "parts": [
+        "001–138",
+        "149",
+        "150"
+      ],
+      "priority": "P1",
+      "type": "material adapter, no source shader replacement",
+      "existing": "shared/baseline/roadster-material.js; Float32Array position3 normal3 tone1; 001/002/005 tone 1, diagonal .82; shader tone branches include glass, emissive, rubber, interior",
+      "next": "128 silver study compare tones .82/1 under identical light; propose explicit semantic material IDs mapped to legacy tones without modifying locked geometry; define linear PBR colors, opacity, emissive, UV optional",
+      "test": "finite normals/tone, identical existing render path for approved parts; compare silver color across seams under same lighting",
+      "uncertainty": "exact finish, lighting and PBR values not photo-calibrated"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-11",
+      "owners": [
+        "08-animations",
+        "02-side-and-doors",
+        "04-rear-and-spoiler",
+        "05-wheels",
+        "06-interior",
+        "09-assembly"
+      ],
+      "parts": [
+        "041",
+        "042",
+        "087–094",
+        "111",
+        "112",
+        "120",
+        "123",
+        "124",
+        "139–149",
+        "150"
+      ],
+      "priority": "P1",
+      "type": "proposed transform API",
+      "next": "139 front wheel center pivots from IF-07 for study, axle +X (local); wheel rolling forward along -Z uses negative angular velocity about +X at no-slip; steering parent +Y, per-wheel steer sign/angle to validate; parent then pivot-local rotation; seconds/radians/meters",
+      "formula": "P = R*(p-pivot)+pivot+translation (baseline shader); normals N=R*n for rigid transforms",
+      "test": "zero state identity; unit axes; inverse round trip; mirror winding and no collisions over approved motion limits; at forward velocity -Z, verify contact-point world velocity zero for omega=-speed/r about +X",
+      "uncertainty": "door/spoiler pivots, suspension ranges and parent hierarchy require review"
+    },
+    {
+      "revision": 1,
+      "status": "proposed",
+      "sourceCommit": "e5ee679765478fcdcc8c8c49dc3b1909776a116e",
+      "units": "m",
+      "approval": "Coordinator review + explicit user approval + merge; no automatic activation",
+      "id": "IF-12",
+      "owners": [
+        "09-assembly",
+        "all specialist departments"
+      ],
+      "parts": [
+        "001–150"
+      ],
+      "priority": "P1",
+      "type": "assembly manifest proposal",
+      "next": "150 manifest with ID, department, active entry/revision, source/geometry hash, interface revision, material binding, transform/pivot and approved status; keep pending modules separate; load vehicle-space geometry without rescaling; identify LOD and collision proxy separately",
+      "test": "unique 150 assigned IDs, only approved entries in production, source and geometry hash verification, finite buffer stride 7 / triangles 21, bounds, seams, sweeps and group regressions",
+      "uncertainty": "runtime renderer/LOD/collision budgets and materials/animation APIs not approved"
+    }
+  ]
+}
