@@ -37,6 +37,7 @@ const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPrefere
 renderer.setSize(window.innerWidth, window.innerHeight);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.shadowMap.autoUpdate = false;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 0.6;
 
@@ -146,8 +147,8 @@ ui.game = game;
 function applyQuality(name) {
   game.quality = name;
   const q = QUALITY[name];
-  renderer.setPixelRatio(q.pixelRatio);
-  composer.setPixelRatio(q.pixelRatio);
+  renderer.setPixelRatio(q.pixelRatio * dynRes);
+  composer.setPixelRatio(q.pixelRatio * dynRes);
   renderer.shadowMap.enabled = q.shadows;
   env.sun.castShadow = q.shadows;
   if (q.shadows) {
@@ -164,6 +165,18 @@ function applyQuality(name) {
   $('quality-select').value = name;
 }
 game.setQuality = applyQuality;
+
+let dynRes = 1;
+function adjustDynRes(fps) {
+  const base = QUALITY[game.quality].pixelRatio;
+  let changed = false;
+  if (fps < 26 && dynRes > 0.72) { dynRes = Math.max(0.72, dynRes - 0.08); changed = true; }
+  else if (fps > 55 && dynRes < 1) { dynRes = Math.min(1, dynRes + 0.08); changed = true; }
+  if (changed) {
+    renderer.setPixelRatio(base * dynRes);
+    composer.setPixelRatio(base * dynRes);
+  }
+}
 
 const keys = {};
 let lookX = 0, lookY = 0;
@@ -356,7 +369,8 @@ function frame(dt) {
   if (fpsAcc > 0.5) {
     const fps = Math.round(fpsFrames / fpsAcc);
     const col = fps >= 50 ? '#9fe8a0' : fps >= 28 ? '#ffd479' : '#ff7b6b';
-    $('fps-counter').innerHTML = `<b style="color:${col}">${fps}</b> fps · chunks ${world.chunks.size}`;
+    $('fps-counter').innerHTML = `<b style="color:${col}">${fps}</b> fps · ${Math.round(dynRes * 100)}% res · chunks ${world.chunks.size}`;
+    if (game.started && !game.paused) adjustDynRes(fps);
     if (game.started && !game.paused && !lowFpsWarned && fps < 25) {
       lowFpsStreak++;
       if (lowFpsStreak >= 4) {
@@ -435,6 +449,7 @@ function frame(dt) {
   }
 
   composer.render();
+  if (QUALITY[game.quality].shadows) renderer.shadowMap.needsUpdate = true;
 }
 
 function pregenChunks(done) {
