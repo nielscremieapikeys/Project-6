@@ -1,0 +1,108 @@
+{
+  "node": "v22.22.1",
+  "v8": "12.4.254.21-node.35",
+  "results": {
+    "029": {
+      "ref": "9cd404c738b9e25c7663c8a051333768248c031e",
+      "path": "02-side-and-doors/parts/029-r1.js",
+      "files": [
+        {
+          "path": "02-side-and-doors/parts/029-r1.js",
+          "blobSha": "56cdf3e2ee2e6d3847006445a5d87992dd6b2a2b",
+          "sha256": "0480dc211188480bcdf988ff2c1f959fc6a6575bc4bb016b75904ffd77d17570"
+        },
+        {
+          "path": "02-side-and-doors/parts/027-r21.js",
+          "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+          "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+        }
+      ],
+      "meshes": [
+        {
+          "variant": "A",
+          "triangles": 16384,
+          "raw": "454586b211decc0a879c38748bb508daa4668c709df33ea473d3d2cb53cec64e",
+          "canonical": "d05b513d5fd4a65fbcae9a1b886cb6ab6a8afb88a6c5f05e3d551cabc101efa6",
+          "normal": 3.0449772925322804e-8,
+          "degenerate": 0,
+          "minDot": 0.9999955395977272,
+          "edgeGapM": 0
+        },
+        {
+          "variant": "B",
+          "triangles": 16384,
+          "raw": "6dbe1979d6e0584b132f0a163c8526db7e1cc7cd03259b709a334b33658c2fbc",
+          "canonical": "1f3b4c131c712fe4836b3f0db27de75f15c244fd2b3c32bf3a916ca4e62ed498",
+          "normal": 3.2409537498168106e-8,
+          "degenerate": 0,
+          "minDot": 0.9999791639655328,
+          "edgeGapM": 0
+        }
+      ],
+      "checks": [
+        "source pin 02-side-and-doors/parts/029-r1.js",
+        "source pin 02-side-and-doors/parts/027-r21.js",
+        "nonactive",
+        "quality A",
+        "exact edge A",
+        "quality B",
+        "exact edge B"
+      ],
+      "productionReady": false
+    },
+    "045": {
+      "ref": "8a8860ca0e2ea808e9ba42827e398e8d51e42667",
+      "path": "03-roof-and-glass/parts/045-r5.mjs",
+      "files": [
+        {
+          "path": "03-roof-and-glass/parts/045-r5.mjs",
+          "blobSha": "31930e5221f7b10e1492cdd0262ecae74b40309b",
+          "sha256": "9a06c99856aa4850e410468b8431ddd774996cc1f7283039bbd73b9770177cbf"
+        },
+        {
+          "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+          "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+          "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+        },
+        {
+          "path": "03-roof-and-glass/parts/044-r4.mjs",
+          "blobSha": "81ed42535e96be58665b22d750ce294ae757dadf",
+          "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+        }
+      ],
+      "meshes": [
+        {
+          "variant": "A",
+          "triangles": 1536,
+          "raw": "816349411233f59163fd07d1680e0fbdfbfe871244124fcebba2ce660d5d6efd",
+          "canonical": "bc501c96b5830687d37b5eca5cf69e72e7bf1fd29d8b272298f0d99f53ee9922",
+          "normal": 4.07419955550381e-8,
+          "degenerate": 0,
+          "minDot": 0.9964659747226444,
+          "edgeGapM": 0
+        },
+        {
+          "variant": "B",
+          "triangles": 1536,
+          "raw": "7966f46250c2dba597e7684830206ff12fae03bb646570461ec11bab38ae6202",
+          "canonical": "9c81179695c1e3c93bffec1673538d45faffb17fbecc891b600f9efed368ad1b",
+          "normal": 3.455608477143102e-8,
+          "degenerate": 0,
+          "minDot": 0.9963480530775622,
+          "edgeGapM": 0
+        }
+      ],
+      "checks": [
+        "source pin 03-roof-and-glass/parts/045-r5.mjs",
+        "source pin 03-roof-and-glass/parts/043-study-r2.mjs",
+        "source pin 03-roof-and-glass/parts/044-r4.mjs",
+        "nonactive",
+        "quality A",
+        "exact edge A",
+        "quality B",
+        "exact edge B"
+      ],
+      "productionReady": false
+    }
+  }
+}

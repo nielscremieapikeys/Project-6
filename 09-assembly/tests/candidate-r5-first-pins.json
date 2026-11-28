@@ -1,0 +1,34 @@
+{
+  "029": {
+    "ref": "9cd404c738b9e25c7663c8a051333768248c031e",
+    "path": "02-side-and-doors/parts/029-r1.js",
+    "files": [
+      {
+        "path": "02-side-and-doors/parts/029-r1.js",
+        "blobSha": "56cdf3e2ee2e6d3847006445a5d87992dd6b2a2b"
+      },
+      {
+        "path": "02-side-and-doors/parts/027-r21.js",
+        "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+      }
+    ]
+  },
+  "045": {
+    "ref": "8a8860ca0e2ea808e9ba42827e398e8d51e42667",
+    "path": "03-roof-and-glass/parts/045-r5.mjs",
+    "files": [
+      {
+        "path": "03-roof-and-glass/parts/045-r5.mjs",
+        "blobSha": "31930e5221f7b10e1492cdd0262ecae74b40309b"
+      },
+      {
+        "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+        "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+      },
+      {
+        "path": "03-roof-and-glass/parts/044-r4.mjs",
+        "blobSha": "81ed42535e96be58665b22d750ce294ae757dadf"
+      }
+    ]
+  }
+}
