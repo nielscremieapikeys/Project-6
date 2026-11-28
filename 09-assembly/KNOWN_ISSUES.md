@@ -1,6 +1,6 @@
-# KNOWN_ISSUES
-- 13 unique user-approved IDs, 5 locked active; 145 slots not technically locked (includes 8 newly user-approved IDs). 004-r2 approval separate from active 004 R1.
-- Front shell strict crossings unresolved; hash pass cannot clear interference. 001/002/006 geometry hashes observed, not newly registered.
-- 027/057 analytical join only; tessellation/thickness/clearance gate and variant choice open. 043 actual glass and cowl absent. 113 cabin front/rear/width mismatch. 095/139 dynamic hub/brake/arch clearance open.
-- 128 trusted semantic zone and runtime mutation invalidation not production-integrated; GPU/final renderer unresolved.
-- R1 front parser scope unchanged. 150 excluded from user approval; no production assembly. No Node ESM/Actions execution in this session, no photorealistic vehicle render.
+# KNOWN_ISSUES — R4
+- 007 not published at observed pin; no fabricated source or geometry. Other seven released studies present, not user-approved or active.
+- 057/113 new technical revisions not approved; no variant selection.
+- Front full-shell strict crossings reproduced; zero exterior-only strict crossings does not prove coplanar or solid clearance. Collision geometry null; trim/miter study and closure/intersection gates open.
+- 028/058 exact 13/13 seam points not full physical joint/door clearance. 044 glass thickness/seal/cowl unknown. 096 mount/hub/brake/arch dimensions unknown. 114 rails/occupant/headroom/cabin floor height unknown. 140 rear mesh missing; dynamic clearance unresolved.
+- 129/128 production semantic zone provenance and actual browser binding open. V8 diagnostics only; native Node/Actions/GPU not executed by assembly R4. No full photorealistic render or production assembly.

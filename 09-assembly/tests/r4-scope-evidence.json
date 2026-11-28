@@ -1,0 +1,68 @@
+{
+  "description": "PR file listings checked read-only at the last observations, each under 100 entries; not a live lock. Counts include prior rounds. No cross-owner path observed.",
+  "observations": [
+    {
+      "pr": 19,
+      "head": "991b06ebe39546166e5e10a76c296e9538bf9941",
+      "owner": "01-front",
+      "count": 21,
+      "inScope": true
+    },
+    {
+      "pr": 18,
+      "head": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "owner": "02-side-and-doors",
+      "count": 40,
+      "inScope": true
+    },
+    {
+      "pr": 17,
+      "head": "cbc05cb0c8cb1b48ca54d6203b79bb5928d58468",
+      "owner": "03-roof-and-glass",
+      "count": 28,
+      "inScope": true
+    },
+    {
+      "pr": 15,
+      "head": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "owner": "04-rear-and-spoiler",
+      "count": 27,
+      "inScope": true
+    },
+    {
+      "pr": 14,
+      "head": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "owner": "05-wheels",
+      "count": 25,
+      "inScope": true
+    },
+    {
+      "pr": 13,
+      "head": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "owner": "06-interior",
+      "count": 25,
+      "inScope": true
+    },
+    {
+      "pr": 12,
+      "head": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+      "owner": "07-materials",
+      "count": 32,
+      "inScope": true
+    },
+    {
+      "pr": 11,
+      "head": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+      "owner": "08-animations",
+      "count": 29,
+      "inScope": true
+    },
+    {
+      "pr": 20,
+      "head": "ef9fda19f511c22f0bc04d527c4b1adb1f35dc0f",
+      "owner": "shared",
+      "count": 33,
+      "inScope": true
+    }
+  ]
+}

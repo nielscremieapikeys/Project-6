@@ -1,0 +1,77 @@
+{
+  "main": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "pins": [
+    {
+      "head": "cbc05cb0c8cb1b48ca54d6203b79bb5928d58468",
+      "path": "03-roof-and-glass/parts/044-r4.mjs",
+      "blobSha": "81ed42535e96be58665b22d750ce294ae757dadf",
+      "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+    },
+    {
+      "head": "cbc05cb0c8cb1b48ca54d6203b79bb5928d58468",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+    }
+  ],
+  "checks": [
+    "A 4 x 1001 contour samples",
+    "A finite buffers",
+    "A normals and winding",
+    "A opt-in changes tone only",
+    "B 4 x 1001 contour samples",
+    "B finite buffers",
+    "B normals and winding",
+    "B opt-in changes tone only",
+    "044 no thickness or seal",
+    "044 no technical activation",
+    "044 explicit variant required"
+  ],
+  "gateChecks": [
+    "seven sources present, one missing, no activation",
+    "044 no approval",
+    "044 material binding rejected",
+    "044 wrong mesh hash",
+    "044 wrong dependency",
+    "044 variant missing"
+  ],
+  "meshes": [
+    {
+      "variant": "A/legacy",
+      "triangles": 40960,
+      "sha256": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+      "normalError": 3.32229999067124e-8
+    },
+    {
+      "variant": "A/preview",
+      "triangles": 40960,
+      "sha256": "5b5eaa73be39ca46e7f3bfb054e57a21990976d4db3300a1606e99a591447116",
+      "normalError": 3.32229999067124e-8
+    },
+    {
+      "variant": "B/legacy",
+      "triangles": 40960,
+      "sha256": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+      "normalError": 3.296216899428828e-8
+    },
+    {
+      "variant": "B/preview",
+      "triangles": 40960,
+      "sha256": "7fcd984b0268a60305450bf1270f7be800d052d99208813e55cd045da8c6b13d",
+      "normalError": 3.296216899428828e-8
+    }
+  ],
+  "metrics": {
+    "A": {
+      "boundaryGapM": 0,
+      "minFacetNormalDot": 0.9999938901931429,
+      "triangles": 40960
+    },
+    "B": {
+      "boundaryGapM": 0,
+      "minFacetNormalDot": 0.9999938980640467,
+      "triangles": 40960
+    }
+  },
+  "execution": "V8 exact pinned source bodies; no actual GPU/Node ESM execution; open glass midsurface only."
+}
