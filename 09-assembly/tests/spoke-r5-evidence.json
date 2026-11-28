@@ -1,0 +1,68 @@
+{
+  "node": "v22.22.1",
+  "v8": "12.4.254.21-node.35",
+  "ref": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+  "files": [
+    {
+      "path": "05-wheels/parts/097-r5.js",
+      "blobSha": "5494edbb5f7997ca0f21320955e5aa7832136f64",
+      "sha256": "ac2c7b3948c33dc30675b31d727f417c198a571fa979dae99d36f5e6c6b858e8"
+    },
+    {
+      "path": "05-wheels/parts/095.js",
+      "blobSha": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+    },
+    {
+      "path": "05-wheels/parts/096-r4.js",
+      "blobSha": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+      "sha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341"
+    }
+  ],
+  "meshes": [
+    {
+      "variant": "left-local",
+      "triangles": 4896,
+      "raw": "4bf092fd88970495f25fe03851c64daffeff7e2c44b485bb584fc593efe02392",
+      "canonical": "ee71babe5ed1952d9859b559d158255c65d570660b6dd5d018f3cfdc1239a328",
+      "normal": 4.1284745067038386e-8,
+      "degenerate": 0,
+      "minDot": 0.9981745684725101,
+      "boundaryEdges": 0
+    },
+    {
+      "variant": "right-local",
+      "triangles": 4896,
+      "raw": "0973e9a30ee231e2796e09e2140b48facbec86927df8f4e4edd873452b1d2739",
+      "canonical": "28e1f77e3a5ae46a8111fe964f36904064fc4dcfde8c223c8ec74acdfbf35f18",
+      "normal": 4.1284745067038386e-8,
+      "degenerate": 0,
+      "minDot": 0.9981745684725101,
+      "boundaryEdges": 0
+    }
+  ],
+  "checks": [
+    "pin 05-wheels/parts/097-r5.js",
+    "pin 05-wheels/parts/095.js",
+    "pin 05-wheels/parts/096-r4.js",
+    "quality left-local",
+    "quality right-local",
+    "mirrored winding/normals",
+    "actual hub outer radius agrees with study",
+    "actual rim radial bounds contain spoke outer datum",
+    "no final count/fit/mount",
+    "reject vehicle mounting"
+  ],
+  "actualHostRadialBounds": {
+    "rim": [
+      0.2759999869578234,
+      0.29500001454604635
+    ],
+    "hub": [
+      0.0219999991296181,
+      0.09000000357627869
+    ]
+  },
+  "productionReady": false,
+  "limits": "local mesh/host radial datum diagnostics, no physical joint or complete wheel clearance"
+}
