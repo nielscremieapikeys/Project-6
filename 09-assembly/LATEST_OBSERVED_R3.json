@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "sourceMain": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+  "priorReviewInventoryBlob": "dbb7bb3c77752e81360616b1fa2d08add4c62179",
+  "description": "Pinned heads observed during parallel R3 work; not a moving latest pointer. Original approval remains bound to reviewed snapshots; no automatic activation or approval of changes.",
+  "reviewedSources": [
+    {
+      "id": "004",
+      "pr": 19,
+      "reviewedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "observedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "path": "01-front/parts/004-r2.js",
+      "blobSha": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+      "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7",
+      "reviewedSourceUnchanged": true,
+      "userApprovalScope": "reviewed source only; observed PR head not itself a new approval",
+      "technicalRelease": false,
+      "active": false
+    },
+    {
+      "id": "006",
+      "pr": 19,
+      "reviewedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "observedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "path": "01-front/parts/006.js",
+      "blobSha": "94fcc6b151b844b32f962552b013eeb76775caee",
+      "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1",
+      "reviewedSourceUnchanged": true,
+      "userApprovalScope": "reviewed source only; observed PR head not itself a new approval",
+      "technicalRelease": false,
+      "active": false
+    },
+    {
+      "id": "027",
+      "pr": 18,
+      "reviewedHead": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "observedHead": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+      "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b",
+      "reviewedSourceUnchanged": true,
+      "userApprovalScope": "reviewed source only; observed PR head not itself a new approval",
+      "technicalRelease": false,
+      "active": false
+    },
+    {
+      "id": "057",
+      "pr": 15,
+      "reviewedHead": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "observedHead": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+      "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220",
+      "reviewedSourceUnchanged": true,
+      "userApprovalScope": "reviewed source only; observed PR head not itself a new approval",
+      "technicalRelease": false,
+      "active": false
+    },
+    {
+      "id": "043",
+      "pr": 17,
+      "reviewedHead": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+      "observedHead": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9",
+      "reviewedSourceUnchanged": true,
+      "userApprovalScope": "reviewed source only; observed PR head not itself a new approval",
+      "technicalRelease": false,
+      "active": false
+    },
+    {
+      "id": "095",
+      "pr": 14,
+      "reviewedHead": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "observedHead": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+      "path": "05-wheels/parts/095.js",
+      "blobSha": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb",
+      "reviewedSourceUnchanged": true,
+      "userApprovalScope": "reviewed source only; observed PR head not itself a new approval",
+      "technicalRelease": false,
+      "active": false
+    },
+    {
+      "id": "139",
+      "pr": 11,
+      "reviewedHead": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "observedHead": "0da653db7a63cc5ea460b3d0e40016699e2a56b6",
+      "path": "08-animations/parts/139.mjs",
+      "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+      "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56",
+      "reviewedSourceUnchanged": true,
+      "userApprovalScope": "reviewed source only; observed PR head not itself a new approval",
+      "technicalRelease": false,
+      "active": false
+    },
+    {
+      "id": "113",
+      "pr": 13,
+      "reviewedHead": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "observedHead": "823e18bec989d22176a39aa0cdecf0ab1c0c2a48",
+      "path": "06-interior/parts/113-r1.js",
+      "blobSha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+      "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c",
+      "reviewedSourceUnchanged": true,
+      "userApprovalScope": "reviewed source only; observed PR head not itself a new approval",
+      "technicalRelease": false,
+      "active": false
+    },
+    {
+      "id": "128",
+      "pr": 12,
+      "reviewedHead": "534bcfa58dced3a7bd69273fd726958ff4bf4d62",
+      "observedHead": "534bcfa58dced3a7bd69273fd726958ff4bf4d62",
+      "path": "07-materials/parts/128-binding-r2.mjs",
+      "blobSha": "910714b5c23ee11eb21e2d7a9494fcd17d82b51f",
+      "sha256": "b5e6c6db0a432a99962a6502acd53b2cde34b4263eb7ea54a1b6f21eb44040b4",
+      "reviewedSourceUnchanged": true,
+      "userApprovalScope": "reviewed source only; observed PR head not itself a new approval",
+      "technicalRelease": false,
+      "active": false
+    }
+  ],
+  "newCandidate": {
+    "id": "113",
+    "revision": 3,
+    "pr": 13,
+    "observedHead": "823e18bec989d22176a39aa0cdecf0ab1c0c2a48",
+    "path": "06-interior/parts/113-r3.js",
+    "blobSha": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c",
+    "sha256": "23105d6f95140293422f7faaeb76a003f9b559e53b3dbbaa6813912bfc3c9294",
+    "userApproval": false,
+    "technicalRelease": false,
+    "active": false,
+    "variants": [
+      "A-retain",
+      "A-r2-top",
+      "B-retain",
+      "B-r2-top"
+    ]
+  },
+  "sharedProposal": {
+    "pr": 20,
+    "head": "aa4ea804591690a0f5ea6941f809ddb605c409ca",
+    "path": "shared/INTERFACE_PROPOSALS_R3.json",
+    "blobSha": "c1e3293198d8d7307596e87ffe01d0eaffd2df1c",
+    "sha256": "56ca774202a5b5e643ee7600575d22052866b8ebe9517bd7d19fe765aaf9ace2",
+    "technicalRelease": false,
+    "active": false
+  },
+  "productionReady": false
+}

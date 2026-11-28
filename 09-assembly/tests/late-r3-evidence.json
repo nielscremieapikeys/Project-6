@@ -1,0 +1,80 @@
+{
+  "observedHead": "dadc037edf34fbfe8675e5c07730ac3bd39fe54e",
+  "reviewedSourcesVerified": 9,
+  "additionalProposalHashes": 2,
+  "floorChecks": [
+    "A-retain finite mesh",
+    "A-retain footprint bounds",
+    "A-retain normals and not selected",
+    "A-r2-top finite mesh",
+    "A-r2-top footprint bounds",
+    "A-r2-top normals and not selected",
+    "B-retain finite mesh",
+    "B-retain footprint bounds",
+    "B-retain normals and not selected",
+    "B-r2-top finite mesh",
+    "B-r2-top footprint bounds",
+    "B-r2-top normals and not selected",
+    "R1 source geometry preserved",
+    "R3 is not activated"
+  ],
+  "measurements": {
+    "A-retain": {
+      "triangles": 52,
+      "min": [
+        -0.699999988079071,
+        0.2549999952316284,
+        -1
+      ],
+      "max": [
+        0.699999988079071,
+        0.30000001192092896,
+        0.949999988079071
+      ],
+      "sha256": "68f1b089795171c678245592e45a5acd376f22eb4f241f9cd3edb283c2d266d5"
+    },
+    "A-r2-top": {
+      "triangles": 52,
+      "min": [
+        -0.699999988079071,
+        0.1850000023841858,
+        -1
+      ],
+      "max": [
+        0.699999988079071,
+        0.23000000417232513,
+        0.949999988079071
+      ],
+      "sha256": "dbe42f84bf76790639fa9623e797fc38cf11d787d076445f34c1e2abfa4e5e0e"
+    },
+    "B-retain": {
+      "triangles": 36,
+      "min": [
+        -0.699999988079071,
+        0.24500000476837158,
+        -1
+      ],
+      "max": [
+        0.699999988079071,
+        0.371052622795105,
+        0.949999988079071
+      ],
+      "sha256": "89c58a2eab0722bbdf8594692738d2e72e8a7ccdfa8e3ca521e9e975135fc6b1"
+    },
+    "B-r2-top": {
+      "triangles": 36,
+      "min": [
+        -0.699999988079071,
+        0.16500000655651093,
+        -1
+      ],
+      "max": [
+        0.699999988079071,
+        0.2357894778251648,
+        0.949999988079071
+      ],
+      "sha256": "a2de0d99c5020c1809ee8d4fb7cd3dc99df1d182ab36084dd1874ae21aaffb2f"
+    }
+  },
+  "runtime": "V8 static import/export adapter; no Node ESM execution; new 113 source only, no approval transfer."
+}
