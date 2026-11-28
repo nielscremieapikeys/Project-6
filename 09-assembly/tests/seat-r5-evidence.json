@@ -1,0 +1,266 @@
+{
+  "node": "v22.22.1",
+  "v8": "12.4.254.21-node.35",
+  "ref": "995572a910a438bf664fc6c8235465efde53487a",
+  "files": [
+    {
+      "path": "06-interior/parts/115-r5.js",
+      "blobSha": "f8ce252f7c118d1d7b5c10b0e9dda0b5f0dbf8ad",
+      "sha256": "c50c9caf9d53b70c63e8c86ec427a6473863a8135840169b669a1de8ffbf330c"
+    },
+    {
+      "path": "06-interior/parts/114-r4.js",
+      "blobSha": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+      "sha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf"
+    },
+    {
+      "path": "06-interior/parts/113-r1.js",
+      "blobSha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+      "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c"
+    },
+    {
+      "path": "06-interior/parts/113-r3.js",
+      "blobSha": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c",
+      "sha256": "23105d6f95140293422f7faaeb76a003f9b559e53b3dbbaa6813912bfc3c9294"
+    }
+  ],
+  "meshes": [
+    {
+      "variant": "local",
+      "triangles": 4640,
+      "raw": "c3f69c7d480fc46cf0e0267ee156685a4c12dc89b348bfe1e4494b31a82c5c42",
+      "canonical": "060db8e214a0abfcd3c598a64268a2cb34ac30863af699218e7157e6f7dbed03",
+      "normal": 4.0781956700541855e-8,
+      "degenerate": 0,
+      "minDot": 0.5916524494238308,
+      "lo": [
+        -0.24400000274181366,
+        0.0016093750018626451,
+        -0.3100000023841858
+      ],
+      "hi": [
+        0.24400000274181366,
+        0.699999988079071,
+        0.35606250166893005
+      ]
+    }
+  ],
+  "checks": [
+    "pin 06-interior/parts/115-r5.js",
+    "pin 06-interior/parts/114-r4.js",
+    "pin 06-interior/parts/113-r1.js",
+    "pin 06-interior/parts/113-r3.js",
+    "actual 114 reflected with winding/normals",
+    "quality 115",
+    "no approved placement or rail",
+    "hypothetical placement R1-A/P1",
+    "hypothetical placement R1-A/P2",
+    "hypothetical placement R3-A-retain/P1",
+    "hypothetical placement R3-A-retain/P2",
+    "hypothetical placement R3-A-r2-top/P1",
+    "hypothetical placement R3-A-r2-top/P2",
+    "hypothetical placement R1-B/P1",
+    "hypothetical placement R1-B/P2",
+    "hypothetical placement R3-B-retain/P1",
+    "hypothetical placement R3-B-retain/P2",
+    "hypothetical placement R3-B-r2-top/P1",
+    "hypothetical placement R3-B-r2-top/P2",
+    "six floors two placements"
+  ],
+  "placements": [
+    {
+      "floor": "R1-A",
+      "placement": "P1",
+      "lo": [
+        0.10599999725818632,
+        0.325000011920929,
+        -0.4300000023841858
+      ],
+      "hi": [
+        0.5940000027418136,
+        1.0233906249981373,
+        0.23606250166893006
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R1-A",
+      "placement": "P2",
+      "lo": [
+        0.13599999725818634,
+        0.325000011920929,
+        -0.1500000023841858
+      ],
+      "hi": [
+        0.6240000027418137,
+        1.0233906249981373,
+        0.5160625016689301
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R3-A-retain",
+      "placement": "P1",
+      "lo": [
+        0.10599999725818632,
+        0.325000011920929,
+        -0.4300000023841858
+      ],
+      "hi": [
+        0.5940000027418136,
+        1.0233906249981373,
+        0.23606250166893006
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R3-A-retain",
+      "placement": "P2",
+      "lo": [
+        0.13599999725818634,
+        0.325000011920929,
+        -0.1500000023841858
+      ],
+      "hi": [
+        0.6240000027418137,
+        1.0233906249981373,
+        0.5160625016689301
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R3-A-r2-top",
+      "placement": "P1",
+      "lo": [
+        0.10599999725818632,
+        0.25500000417232516,
+        -0.4300000023841858
+      ],
+      "hi": [
+        0.5940000027418136,
+        0.9533906172495336,
+        0.23606250166893006
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R3-A-r2-top",
+      "placement": "P2",
+      "lo": [
+        0.13599999725818634,
+        0.25500000417232516,
+        -0.1500000023841858
+      ],
+      "hi": [
+        0.6240000027418137,
+        0.9533906172495336,
+        0.5160625016689301
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R1-B",
+      "placement": "P1",
+      "lo": [
+        0.10599999725818632,
+        0.4149999856948853,
+        -0.4300000023841858
+      ],
+      "hi": [
+        0.5940000027418136,
+        1.1133905987720936,
+        0.23606250166893006
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R1-B",
+      "placement": "P2",
+      "lo": [
+        0.13599999725818634,
+        0.4149999856948853,
+        -0.1500000023841858
+      ],
+      "hi": [
+        0.6240000027418137,
+        1.1133905987720936,
+        0.5160625016689301
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R3-B-retain",
+      "placement": "P1",
+      "lo": [
+        0.10599999725818632,
+        0.396052622795105,
+        -0.4300000023841858
+      ],
+      "hi": [
+        0.5940000027418136,
+        1.0944432358723133,
+        0.23606250166893006
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R3-B-retain",
+      "placement": "P2",
+      "lo": [
+        0.13599999725818634,
+        0.396052622795105,
+        -0.1500000023841858
+      ],
+      "hi": [
+        0.6240000027418137,
+        1.0944432358723133,
+        0.5160625016689301
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R3-B-r2-top",
+      "placement": "P1",
+      "lo": [
+        0.10599999725818632,
+        0.2607894778251648,
+        -0.4300000023841858
+      ],
+      "hi": [
+        0.5940000027418136,
+        0.9591800909023732,
+        0.23606250166893006
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    },
+    {
+      "floor": "R3-B-r2-top",
+      "placement": "P2",
+      "lo": [
+        0.13599999725818634,
+        0.2607894778251648,
+        -0.1500000023841858
+      ],
+      "hi": [
+        0.6240000027418137,
+        0.9591800909023732,
+        0.5160625016689301
+      ],
+      "verticalAabbGapM": 0.025000000000000022,
+      "physicalClearance": null
+    }
+  ],
+  "productionReady": false,
+  "limits": "mirror design hypothesis only; AABB relative to highest floor vertex, not physical seat mounting, occupant fit, cabin or driver clearance"
+}
