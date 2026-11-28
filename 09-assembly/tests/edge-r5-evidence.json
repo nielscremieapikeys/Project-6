@@ -1,0 +1,207 @@
+{
+  "node": "v22.22.1",
+  "v8": "12.4.254.21-node.35",
+  "results": {
+    "008": {
+      "ref": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+      "path": "01-front/parts/008-r1.js",
+      "files": [
+        {
+          "path": "01-front/parts/008-r1.js",
+          "blobSha": "0acbba35377afeb49a62a295cb99e96e417fb082",
+          "sha256": "8a8d9f5f4b960aee590e4faf2bf008299a2c83dcd0da4852132e5d9435b7a55e"
+        },
+        {
+          "path": "01-front/parts/007-r1.js",
+          "blobSha": "e7d1cbfee9fc568af15f1cab6a01f9d52af00675",
+          "sha256": "a09f78a0949d6e828e9348d362f21ab99ccc0b003b2362c7ce572d14d37081a0"
+        },
+        {
+          "path": "01-front/parts/001.js",
+          "blobSha": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+          "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+        },
+        {
+          "path": "01-front/parts/002.js",
+          "blobSha": "9785e9adfc301ba801b337052e106eebf75518c5",
+          "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+        },
+        {
+          "path": "01-front/parts/003-r3.js",
+          "blobSha": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+          "sha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab"
+        },
+        {
+          "path": "01-front/parts/corner-revision.js",
+          "blobSha": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+          "sha256": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+        },
+        {
+          "path": "01-front/parts/003-approved.js",
+          "blobSha": "7d0e3698d659bf4d5f93294be37071b2fba11111",
+          "sha256": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa"
+        },
+        {
+          "path": "01-front/parts/003.js",
+          "blobSha": "6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+          "sha256": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c"
+        },
+        {
+          "path": "01-front/parts/003-variants.js",
+          "blobSha": "f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+          "sha256": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91"
+        },
+        {
+          "path": "01-front/parts/005.js",
+          "blobSha": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+          "sha256": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677"
+        },
+        {
+          "path": "01-front/parts/005-r2.js",
+          "blobSha": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+          "sha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741"
+        },
+        {
+          "path": "01-front/parts/004-r2.js",
+          "blobSha": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+          "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7"
+        },
+        {
+          "path": "01-front/parts/mirror.js",
+          "blobSha": "88e3562d0dae9b9d45ccb56f0f7a8e9b84ac55b9",
+          "sha256": "99bbe830485364c5e6e7ae0a1c88bd7bdba8e56fb1bdb76ba9dce04811a04ba5"
+        },
+        {
+          "path": "01-front/parts/006.js",
+          "blobSha": "94fcc6b151b844b32f962552b013eeb76775caee",
+          "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1"
+        }
+      ],
+      "meshes": [
+        {
+          "variant": "A",
+          "triangles": 384,
+          "raw": "47e3e864b71a3d5d91d6d2a9fa9388035b3267c94070a109ce669027367f3400",
+          "canonical": "6cf3f9b905e52cc72aae2d551c36de9838e68db43a02e718c01678353e7fcdf8",
+          "normal": 3.045770258225389e-8,
+          "degenerate": 0,
+          "minDot": 0.9999998631832695,
+          "mirrorGapM": 0,
+          "offsetErrorM": 1.1622647289044608e-16
+        },
+        {
+          "variant": "B",
+          "triangles": 384,
+          "raw": "de28bde128a05e32406fb0c2d24ef015a8f1b67eb1a050d41fc4ca80c9952545",
+          "canonical": "9c46a6d4bb95da4ebc57a4b2fcc19a317de92d39b910a7f071d456b7726f06fa",
+          "normal": 3.1927578358903475e-8,
+          "degenerate": 0,
+          "minDot": 0.999999959939921,
+          "mirrorGapM": 0,
+          "offsetErrorM": 1.1839487723541708e-16
+        }
+      ],
+      "checks": [
+        "source pin 01-front/parts/008-r1.js",
+        "source pin 01-front/parts/007-r1.js",
+        "source pin 01-front/parts/001.js",
+        "source pin 01-front/parts/002.js",
+        "source pin 01-front/parts/003-r3.js",
+        "source pin 01-front/parts/corner-revision.js",
+        "source pin 01-front/parts/003-approved.js",
+        "source pin 01-front/parts/003.js",
+        "source pin 01-front/parts/003-variants.js",
+        "source pin 01-front/parts/005.js",
+        "source pin 01-front/parts/005-r2.js",
+        "source pin 01-front/parts/004-r2.js",
+        "source pin 01-front/parts/mirror.js",
+        "source pin 01-front/parts/006.js",
+        "nonactive",
+        "mirror contour A",
+        "diagnostic offset A",
+        "quality A",
+        "same triangle count A",
+        "mirror contour B",
+        "diagnostic offset B",
+        "quality B",
+        "same triangle count B",
+        "actual right datum",
+        "no cut or depth"
+      ],
+      "productionReady": false
+    },
+    "059": {
+      "ref": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+      "path": "04-rear-and-spoiler/parts/059-r5.js",
+      "files": [
+        {
+          "path": "04-rear-and-spoiler/parts/059-r5.js",
+          "blobSha": "bff7161a6ad22b7603fc93dcb5de0676e603c640",
+          "sha256": "b144388dca5d739e1500a597b1f531594b8803651a85356b5e56968ec72e1704"
+        },
+        {
+          "path": "04-rear-and-spoiler/parts/057-r2.js",
+          "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+          "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+        }
+      ],
+      "meshes": [
+        {
+          "variant": "sharedR2/margin40",
+          "triangles": 6000,
+          "raw": "4a2258abb1bcc64525b35ac22b41b4ca6032b01931e7e197df6c09daa204b1a9",
+          "canonical": "90827060f9571f251d7efaea964483b3643447f29831a721581c6914ee70007f",
+          "normal": 3.260145375882928e-8,
+          "degenerate": 0,
+          "minDot": 0.9998550936808425,
+          "edgeGapM": 0
+        },
+        {
+          "variant": "sharedR2/margin60",
+          "triangles": 6000,
+          "raw": "4a20bc3b2c54f9c9f1777cf74a7ea2f14cbb8b39cde49af5905055c02c064179",
+          "canonical": "4f6b566dbc49215d3a73b3c6aee3b4cf9c2d82e3cadf49edb7eb169e5dcbc3c3",
+          "normal": 3.9262493700675805e-8,
+          "degenerate": 0,
+          "minDot": 0.9992051773450128,
+          "edgeGapM": 0
+        },
+        {
+          "variant": "sideR1/margin40",
+          "triangles": 6000,
+          "raw": "6de1b95199010eea6f6cd975b2f4da8810aa5f7f598e82fcf9b6adf596e70d7d",
+          "canonical": "048de7827aac96fb2e11acfcc6bdde65ad666968657a26883f9ea98ed569a1d3",
+          "normal": 3.15400430217494e-8,
+          "degenerate": 0,
+          "minDot": 0.9995627683738542,
+          "edgeGapM": 0
+        },
+        {
+          "variant": "sideR1/margin60",
+          "triangles": 6000,
+          "raw": "804cb31fdf5eef22f5e10fb9339a9ede36c0187f861562fb5bfef9513e78d9e5",
+          "canonical": "d3919dbb7d1ac57f72da25dc18a39e86ba4a2eda9a5ebd99f94b3496f6387b92",
+          "normal": 4.120341623448098e-8,
+          "degenerate": 0,
+          "minDot": 0.999553082579902,
+          "edgeGapM": 0
+        }
+      ],
+      "checks": [
+        "source pin 04-rear-and-spoiler/parts/059-r5.js",
+        "source pin 04-rear-and-spoiler/parts/057-r2.js",
+        "nonactive",
+        "exact shoulder sharedR2/margin40",
+        "quality sharedR2/margin40",
+        "exact shoulder sharedR2/margin60",
+        "quality sharedR2/margin60",
+        "exact shoulder sideR1/margin40",
+        "quality sideR1/margin40",
+        "exact shoulder sideR1/margin60",
+        "quality sideR1/margin60",
+        "no physical arch"
+      ],
+      "productionReady": false
+    }
+  }
+}

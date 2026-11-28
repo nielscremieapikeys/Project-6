@@ -1,0 +1,78 @@
+{
+  "008": {
+    "ref": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+    "path": "01-front/parts/008-r1.js",
+    "files": [
+      {
+        "path": "01-front/parts/008-r1.js",
+        "blobSha": "0acbba35377afeb49a62a295cb99e96e417fb082"
+      },
+      {
+        "path": "01-front/parts/007-r1.js",
+        "blobSha": "e7d1cbfee9fc568af15f1cab6a01f9d52af00675"
+      },
+      {
+        "path": "01-front/parts/001.js",
+        "blobSha": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+      },
+      {
+        "path": "01-front/parts/002.js",
+        "blobSha": "9785e9adfc301ba801b337052e106eebf75518c5"
+      },
+      {
+        "path": "01-front/parts/003-r3.js",
+        "blobSha": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5"
+      },
+      {
+        "path": "01-front/parts/corner-revision.js",
+        "blobSha": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2"
+      },
+      {
+        "path": "01-front/parts/003-approved.js",
+        "blobSha": "7d0e3698d659bf4d5f93294be37071b2fba11111"
+      },
+      {
+        "path": "01-front/parts/003.js",
+        "blobSha": "6076a5bd53524b96e774fcdabb5d8973b69a95b9"
+      },
+      {
+        "path": "01-front/parts/003-variants.js",
+        "blobSha": "f7bb4145fb289cb3bc38294e70a82be27805d4c0"
+      },
+      {
+        "path": "01-front/parts/005.js",
+        "blobSha": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab"
+      },
+      {
+        "path": "01-front/parts/005-r2.js",
+        "blobSha": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de"
+      },
+      {
+        "path": "01-front/parts/004-r2.js",
+        "blobSha": "e831ea63024b5ed52d25f8f0e675010a76cc36e5"
+      },
+      {
+        "path": "01-front/parts/mirror.js",
+        "blobSha": "88e3562d0dae9b9d45ccb56f0f7a8e9b84ac55b9"
+      },
+      {
+        "path": "01-front/parts/006.js",
+        "blobSha": "94fcc6b151b844b32f962552b013eeb76775caee"
+      }
+    ]
+  },
+  "059": {
+    "ref": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+    "path": "04-rear-and-spoiler/parts/059-r5.js",
+    "files": [
+      {
+        "path": "04-rear-and-spoiler/parts/059-r5.js",
+        "blobSha": "bff7161a6ad22b7603fc93dcb5de0676e603c640"
+      },
+      {
+        "path": "04-rear-and-spoiler/parts/057-r2.js",
+        "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+      }
+    ]
+  }
+}
