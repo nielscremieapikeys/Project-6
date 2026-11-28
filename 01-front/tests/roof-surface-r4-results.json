@@ -1,0 +1,25 @@
+{
+  "roofHead": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+  "hoodHash": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+  "samples": 1001,
+  "variants": {
+    "A": {
+      "minGapM": 0,
+      "maxGapM": 1.1102230246251565e-16,
+      "hoodEdgePresent": 41,
+      "glassEdgePresent": 321,
+      "sharedHoodStations": 41,
+      "glassTriangles": 40960,
+      "glassHash": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576"
+    },
+    "B": {
+      "minGapM": 0.1030776406404416,
+      "maxGapM": 0.1030776406404416,
+      "hoodEdgePresent": 41,
+      "glassEdgePresent": 321,
+      "sharedHoodStations": 0,
+      "glassTriangles": 40960,
+      "glassHash": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5"
+    }
+  }
+}
