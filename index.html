@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COSTA VERDE — Open World</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:100%; height:100%; overflow:hidden; background:#000; font-family:'Segoe UI',Arial,sans-serif; color:#fff; }
+  #game-canvas { position:fixed; inset:0; display:block; }
+  .hidden { display:none !important; }
+
+  /* ---------- HUD ---------- */
+  #hud { position:fixed; inset:0; pointer-events:none; z-index:10; }
+  #hud-top-right { position:absolute; top:18px; right:22px; text-align:right; }
+  #clock { font-size:26px; font-weight:600; letter-spacing:2px; text-shadow:0 2px 6px rgba(0,0,0,.9); }
+  #money { font-size:30px; font-weight:700; color:#9fe8a0; text-shadow:0 2px 8px rgba(0,0,0,.9); }
+  #weather-label { font-size:13px; opacity:.85; text-shadow:0 1px 4px #000; margin-top:2px; }
+  #hud-bottom-left { position:absolute; left:22px; bottom:20px; }
+  #minimap-frame { width:220px; height:220px; border-radius:50%; overflow:hidden; border:3px solid rgba(255,255,255,.75);
+                   box-shadow:0 4px 18px rgba(0,0,0,.6); background:#0a2c3a; }
+  #minimap { width:220px; height:220px; }
+  #zone-name { margin-top:6px; font-size:15px; font-weight:600; letter-spacing:1px; text-transform:uppercase;
+               color:#ffd479; text-shadow:0 2px 6px #000; }
+  #speedo { position:absolute; right:26px; bottom:24px; text-align:right; }
+  #speed-value { font-size:44px; font-weight:800; text-shadow:0 2px 8px #000; }
+  #speed-unit { font-size:13px; opacity:.8; }
+  #vehicle-name { font-size:15px; color:#ffd479; text-shadow:0 2px 6px #000; }
+  #mission-box { position:absolute; top:18px; left:50%; transform:translateX(-50%); text-align:center; max-width:560px; }
+  #mission-title { font-size:17px; font-weight:700; color:#ffd479; text-shadow:0 2px 6px #000; }
+  #mission-desc { font-size:14px; text-shadow:0 1px 4px #000; }
+  #mission-timer { font-size:20px; font-weight:700; text-shadow:0 2px 6px #000; }
+  #notifications { position:absolute; left:50%; bottom:120px; transform:translateX(-50%); text-align:center; width:600px; }
+  .notification { background:rgba(0,0,0,.65); border-left:4px solid #ffd479; padding:8px 16px; margin:5px auto;
+                 font-size:15px; border-radius:4px; animation:notif-in .3s ease; backdrop-filter:blur(4px); }
+  @keyframes notif-in { from { opacity:0; transform:translateY(12px);} to { opacity:1; transform:none;} }
+  #interact-hint { position:absolute; left:50%; top:62%; transform:translateX(-50%); font-size:16px;
+                   background:rgba(0,0,0,.6); padding:8px 18px; border-radius:20px; text-shadow:0 1px 3px #000; }
+  #damage-vignette { position:fixed; inset:0; pointer-events:none; z-index:9; opacity:0;
+                     box-shadow:inset 0 0 180px rgba(255,0,0,.85); transition:opacity .25s; }
+  #crosshair { position:absolute; left:50%; top:50%; width:6px; height:6px; margin:-3px; border-radius:50%;
+               background:rgba(255,255,255,.8); display:none; }
+
+  /* ---------- Phone / menu ---------- */
+  #phone { position:fixed; right:26px; bottom:26px; width:320px; max-height:70vh; overflow-y:auto; z-index:20;
+           background:rgba(10,14,20,.92); border:1px solid rgba(255,255,255,.15); border-radius:18px;
+           padding:18px; backdrop-filter:blur(10px); box-shadow:0 10px 40px rgba(0,0,0,.7); }
+  #phone h2 { font-size:18px; margin-bottom:10px; color:#ffd479; letter-spacing:1px; }
+  .phone-section { margin-bottom:14px; }
+  .phone-section h3 { font-size:12px; text-transform:uppercase; opacity:.6; margin-bottom:6px; letter-spacing:1px; }
+  .btn { display:block; width:100%; text-align:left; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12);
+         color:#fff; padding:9px 12px; margin:4px 0; border-radius:8px; font-size:14px; cursor:pointer; }
+  .btn:hover { background:rgba(255,215,120,.2); border-color:#ffd479; }
+  .btn.active { background:rgba(255,215,120,.25); border-color:#ffd479; }
+  .btn small { display:block; opacity:.6; font-size:11px; }
+  select, input[type=range] { width:100%; padding:6px; background:#1a2230; color:#fff; border:1px solid #334; border-radius:6px; }
+
+  /* ---------- Start screen ---------- */
+  #start-screen { position:fixed; inset:0; z-index:50; display:flex; flex-direction:column; align-items:center;
+                  justify-content:center; background:radial-gradient(ellipse at 50% 30%, #14304a 0%, #050a12 70%);
+                  cursor:pointer; }
+  #start-screen h1 { font-size:88px; font-weight:900; letter-spacing:14px;
+                     background:linear-gradient(180deg,#ffd479,#ff7b4f 60%,#c33); -webkit-background-clip:text;
+                     background-clip:text; color:transparent; text-shadow:0 10px 50px rgba(255,120,60,.25); }
+  #start-screen h2 { font-size:18px; letter-spacing:8px; opacity:.7; margin-top:6px; text-transform:uppercase; }
+  #start-screen .press { margin-top:60px; font-size:20px; animation:pulse 1.6s infinite; letter-spacing:3px; }
+  @keyframes pulse { 0%,100%{opacity:.4} 50%{opacity:1} }
+  #start-controls { margin-top:30px; font-size:13px; opacity:.55; line-height:1.9; text-align:center; }
+  #loading-bar { width:420px; height:6px; background:rgba(255,255,255,.15); border-radius:3px; margin-top:26px; overflow:hidden; }
+  #loading-fill { height:100%; width:0%; background:linear-gradient(90deg,#ffd479,#ff7b4f); transition:width .2s; }
+  #loading-text { margin-top:10px; font-size:13px; opacity:.7; }
+  #fps-counter { position:fixed; left:10px; top:8px; font-size:11px; opacity:.5; z-index:30; }
+</style>
+</head>
+<body>
+<canvas id="game-canvas"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="hud-top-right">
+    <div id="clock">08:00</div>
+    <div id="money">$ 500</div>
+    <div id="weather-label">Zonnig</div>
+  </div>
+  <div id="hud-bottom-left">
+    <div id="minimap-frame"><canvas id="minimap" width="440" height="440"></canvas></div>
+    <div id="zone-name">Palma Downtown</div>
+  </div>
+  <div id="speedo" class="hidden">
+    <div id="vehicle-name"></div>
+    <div id="speed-value">0</div>
+    <div id="speed-unit">km/u</div>
+  </div>
+  <div id="mission-box" class="hidden">
+    <div id="mission-title"></div>
+    <div id="mission-desc"></div>
+    <div id="mission-timer" class="hidden"></div>
+  </div>
+  <div id="notifications"></div>
+  <div id="interact-hint" class="hidden"></div>
+  <div id="crosshair"></div>
+</div>
+<div id="damage-vignette"></div>
+
+<div id="phone" class="hidden">
+  <h2>📱 COSTA PHONE</h2>
+  <div class="phone-section"><h3>Missies</h3><div id="phone-missions"></div></div>
+  <div class="phone-section"><h3>Radio</h3><div id="phone-radio"></div></div>
+  <div class="phone-section"><h3>Grafiek</h3>
+    <select id="quality-select">
+      <option value="low">Laag</option>
+      <option value="medium">Gemiddeld</option>
+      <option value="high" selected>Hoog</option>
+      <option value="ultra">Ultra</option>
+    </select>
+  </div>
+  <div class="phone-section"><h3>Systeem</h3>
+    <button class="btn" id="btn-save">💾 Spel opslaan</button>
+    <button class="btn" id="btn-load">📂 Spel laden</button>
+    <button class="btn" id="btn-respawn">📍 Naar thuispunt</button>
+  </div>
+  <div class="phone-section"><h3>Besturing</h3>
+    <div style="font-size:12px;opacity:.75;line-height:1.8">
+      WASD bewegen / rijden · Shift rennen · Spatie springen<br>
+      F voertuig in/uit · V camera · H claxon · M kaart<br>
+      Tab telefoon · Muis kijken · Esc pauze
+    </div>
+  </div>
+</div>
+
+<div id="start-screen">
+  <h1>COSTA VERDE</h1>
+  <h2>Palma City · Open World</h2>
+  <div class="press">KLIK OM TE SPELEN</div>
+  <div id="loading-bar"><div id="loading-fill"></div></div>
+  <div id="loading-text">Stad genereren…</div>
+  <div id="start-controls">
+    Rondlopen WASD · Rennen SHIFT · Springen SPATIE · Instappen F · Camera V · Telefoon TAB · Claxon H
+  </div>
+</div>
+<div id="fps-counter"></div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

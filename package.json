@@ -1,0 +1,9 @@
+{
+  "name": "costa-verde",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "COSTA VERDE - open world driving/action game (Three.js)",
+  "dependencies": {
+    "three": "^0.160.0"
+  }
+}
