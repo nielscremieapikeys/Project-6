@@ -1,0 +1,416 @@
+{
+  "main": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "checks": [
+    "028 A exact mirror",
+    "028 A finite stride",
+    "028 A normal and facet checks",
+    "028 A /058 analytical G0",
+    "028 A /058 exact 13 seam vertices",
+    "028 B exact mirror",
+    "028 B finite stride",
+    "028 B normal and facet checks",
+    "028 B /058 analytical G0",
+    "028 B /058 exact 13 seam vertices",
+    "096 left local finite stride",
+    "096 left local normal and facet checks",
+    "096 right local finite stride",
+    "096 right local normal and facet checks",
+    "096 exact mirrored axes/winding",
+    "096 vehicle mount unknown",
+    "096 rejects vehicle-space request",
+    "096 local pivot zero",
+    "114 local finite stride",
+    "114 local normal and facet checks",
+    "114 cushion finite stride",
+    "114 cushion normal and facet checks",
+    "114 back finite stride",
+    "114 back normal and facet checks",
+    "114 no placement or rail assignment",
+    "floor R1-A finite stride",
+    "floor R1-A normal and facet checks",
+    "114 R1-A/P1 diagnostic placement finite",
+    "114 R1-A/P2 diagnostic placement finite",
+    "floor R3-A-retain finite stride",
+    "floor R3-A-retain normal and facet checks",
+    "114 R3-A-retain/P1 diagnostic placement finite",
+    "114 R3-A-retain/P2 diagnostic placement finite",
+    "floor R3-A-r2-top finite stride",
+    "floor R3-A-r2-top normal and facet checks",
+    "114 R3-A-r2-top/P1 diagnostic placement finite",
+    "114 R3-A-r2-top/P2 diagnostic placement finite",
+    "floor R1-B finite stride",
+    "floor R1-B normal and facet checks",
+    "114 R1-B/P1 diagnostic placement finite",
+    "114 R1-B/P2 diagnostic placement finite",
+    "floor R3-B-retain finite stride",
+    "floor R3-B-retain normal and facet checks",
+    "114 R3-B-retain/P1 diagnostic placement finite",
+    "114 R3-B-retain/P2 diagnostic placement finite",
+    "floor R3-B-r2-top finite stride",
+    "floor R3-B-r2-top normal and facet checks",
+    "114 R3-B-r2-top/P1 diagnostic placement finite",
+    "114 R3-B-r2-top/P2 diagnostic placement finite",
+    "140 actual controller radius .386",
+    "140 forward/reverse independent",
+    "140 FPS independence",
+    "140 reset",
+    "140 calipers separate",
+    "140 invalid radius rejected"
+  ],
+  "gateChecks": [
+    "six present two absent no activation",
+    "140 no approval",
+    "096 no mounting",
+    "028 wrong dependency hash",
+    "114 mesh mismatch",
+    "140 fake mesh",
+    "previous 129 not replaced"
+  ],
+  "meshes": {
+    "114": [
+      {
+        "variant": "local",
+        "sha256": "2be257e010f74f2b1b1a98b17fe901b9213f0414f1ad8f9e1d8acc8fa6d21cb4",
+        "triangles": 4640,
+        "min": [
+          -0.24400000274181366,
+          0.0016093750018626451,
+          -0.3100000023841858
+        ],
+        "max": [
+          0.24400000274181366,
+          0.699999988079071,
+          0.35606250166893005
+        ],
+        "maxNormalError": 4.0781956700541855e-8,
+        "degenerate": 0
+      },
+      {
+        "variant": "cushion",
+        "sha256": "8543bbab64f99af87c4acd2815a7ffa8c9fddc4d829234d9425bcdd9daabb51b",
+        "triangles": 2320,
+        "min": [
+          -0.24400000274181366,
+          0.0016093750018626451,
+          -0.3100000023841858
+        ],
+        "max": [
+          0.24400000274181366,
+          0.16837500035762787,
+          0.25999999046325684
+        ],
+        "maxNormalError": 4.0781956700541855e-8,
+        "degenerate": 0
+      },
+      {
+        "variant": "back",
+        "sha256": "3ccb2e9bf4536a532f9dacebf32f404b698ddb24a3a098ed90279179fb37ab25",
+        "triangles": 2320,
+        "min": [
+          -0.23800000548362732,
+          0.17800000309944153,
+          0.17599999904632568
+        ],
+        "max": [
+          0.23800000548362732,
+          0.699999988079071,
+          0.35606250166893005
+        ],
+        "maxNormalError": 3.845473206531835e-8,
+        "degenerate": 0
+      }
+    ],
+    "028": [
+      {
+        "variant": "A",
+        "sha256": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba",
+        "triangles": 6704,
+        "min": [
+          0.6970000267028809,
+          0.8199999928474426,
+          -1.0499999523162842
+        ],
+        "max": [
+          0.9700000286102295,
+          0.9511166214942932,
+          0.8500000238418579
+        ],
+        "maxNormalError": 3.264519432555346e-8,
+        "degenerate": 0
+      },
+      {
+        "variant": "B",
+        "sha256": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622",
+        "triangles": 6704,
+        "min": [
+          0.6970000267028809,
+          0.8199999928474426,
+          -1.0499999523162842
+        ],
+        "max": [
+          0.9941818714141846,
+          0.9511166214942932,
+          0.8500000238418579
+        ],
+        "maxNormalError": 3.2573380548406305e-8,
+        "degenerate": 0
+      }
+    ],
+    "096": [
+      {
+        "variant": "left-local",
+        "sha256": "8118297f942c6ea204f752cb64e06a658ea57cfe6f9f786eaea40a824f78dc2b",
+        "triangles": 13056,
+        "min": [
+          -0.02500000037252903,
+          -0.09000000357627869,
+          -0.09000000357627869
+        ],
+        "max": [
+          0.03999999910593033,
+          0.09000000357627869,
+          0.09000000357627869
+        ],
+        "maxNormalError": 4.1351953861124e-8,
+        "degenerate": 0
+      },
+      {
+        "variant": "right-local",
+        "sha256": "46b52e7713570dce2ad6c4fa808044ad96eac7ac3587827aeeb1b1ed187b2b73",
+        "triangles": 13056,
+        "min": [
+          -0.03999999910593033,
+          -0.09000000357627869,
+          -0.09000000357627869
+        ],
+        "max": [
+          0.02500000037252903,
+          0.09000000357627869,
+          0.09000000357627869
+        ],
+        "maxNormalError": 4.1351953861124e-8,
+        "degenerate": 0
+      }
+    ]
+  },
+  "measurements": {
+    "028-A": {
+      "gapM": 1.1102230246251565e-16,
+      "sharedVertices": 13
+    },
+    "028-B": {
+      "gapM": 1.1102230246251565e-16,
+      "sharedVertices": 13
+    },
+    "hub": {
+      "localOnly": true,
+      "geometryNotMounted": true,
+      "nominalPivot": [
+        -0.815,
+        0.359,
+        -1.411
+      ]
+    },
+    "seat": [
+      {
+        "floor": "R1-A",
+        "placement": "P1",
+        "min": [
+          -0.5940000027418136,
+          0.325000011920929,
+          -0.4300000023841858
+        ],
+        "max": [
+          -0.10599999725818632,
+          1.0233906249981373,
+          0.23606250166893006
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R1-A",
+        "placement": "P2",
+        "min": [
+          -0.6240000027418137,
+          0.325000011920929,
+          -0.1500000023841858
+        ],
+        "max": [
+          -0.13599999725818634,
+          1.0233906249981373,
+          0.5160625016689301
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R3-A-retain",
+        "placement": "P1",
+        "min": [
+          -0.5940000027418136,
+          0.325000011920929,
+          -0.4300000023841858
+        ],
+        "max": [
+          -0.10599999725818632,
+          1.0233906249981373,
+          0.23606250166893006
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R3-A-retain",
+        "placement": "P2",
+        "min": [
+          -0.6240000027418137,
+          0.325000011920929,
+          -0.1500000023841858
+        ],
+        "max": [
+          -0.13599999725818634,
+          1.0233906249981373,
+          0.5160625016689301
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R3-A-r2-top",
+        "placement": "P1",
+        "min": [
+          -0.5940000027418136,
+          0.25500000417232516,
+          -0.4300000023841858
+        ],
+        "max": [
+          -0.10599999725818632,
+          0.9533906172495336,
+          0.23606250166893006
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R3-A-r2-top",
+        "placement": "P2",
+        "min": [
+          -0.6240000027418137,
+          0.25500000417232516,
+          -0.1500000023841858
+        ],
+        "max": [
+          -0.13599999725818634,
+          0.9533906172495336,
+          0.5160625016689301
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R1-B",
+        "placement": "P1",
+        "min": [
+          -0.5940000027418136,
+          0.4149999856948853,
+          -0.4300000023841858
+        ],
+        "max": [
+          -0.10599999725818632,
+          1.1133905987720936,
+          0.23606250166893006
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R1-B",
+        "placement": "P2",
+        "min": [
+          -0.6240000027418137,
+          0.4149999856948853,
+          -0.1500000023841858
+        ],
+        "max": [
+          -0.13599999725818634,
+          1.1133905987720936,
+          0.5160625016689301
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R3-B-retain",
+        "placement": "P1",
+        "min": [
+          -0.5940000027418136,
+          0.396052622795105,
+          -0.4300000023841858
+        ],
+        "max": [
+          -0.10599999725818632,
+          1.0944432358723133,
+          0.23606250166893006
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R3-B-retain",
+        "placement": "P2",
+        "min": [
+          -0.6240000027418137,
+          0.396052622795105,
+          -0.1500000023841858
+        ],
+        "max": [
+          -0.13599999725818634,
+          1.0944432358723133,
+          0.5160625016689301
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R3-B-r2-top",
+        "placement": "P1",
+        "min": [
+          -0.5940000027418136,
+          0.2607894778251648,
+          -0.4300000023841858
+        ],
+        "max": [
+          -0.10599999725818632,
+          0.9591800909023732,
+          0.23606250166893006
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      },
+      {
+        "floor": "R3-B-r2-top",
+        "placement": "P2",
+        "min": [
+          -0.6240000027418137,
+          0.2607894778251648,
+          -0.1500000023841858
+        ],
+        "max": [
+          -0.13599999725818634,
+          0.9591800909023732,
+          0.5160625016689301
+        ],
+        "verticalAabbGapM": 0.025000000000000022,
+        "status": "AABB placement only; no actual cabin/rail/occupant/swept clearance"
+      }
+    ],
+    "animation": {
+      "rearMesh": "missing; actual pure controller with provisional mock pivots only",
+      "radiusM": 0.386,
+      "leftRad": -2.5906735751295336,
+      "rightRad": 1.2953367875647668
+    }
+  },
+  "execution": "Exact pinned source bodies, V8 static ESM adaptation; no native Node execution. Controller only, no rear rim mesh. Seat placements are AABB diagnostic hypotheses."
+}
