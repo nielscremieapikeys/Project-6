@@ -35,3 +35,5 @@ R2 review: shell-interference diagnostics completed; clean joint gate blocked. C
 R3 004-r2/006: user-approved reviewed versions; technical shell gate blocked. 005-r2/003-r3 active unchanged. R3 diagnostic and 043 cross-test complete; no 007 final. Await coordinator joint-policy/technical release decision, not duplicate user approval.
 
 R4: 007 A/B contour study delivered, no cut or lamp; 019/020 interface envelope only (actual arch missing). IF01 candidate miter separate; 002 hood seam remains unresolved. No 008 or next final part.
+
+R5 008: separate right aperture A/B study delivered, no panel cuts, no user approval yet. IF01 hood bevel diagnostic delivered but not technically accepted; 019/020 remain interface-only. No further parts authorized.

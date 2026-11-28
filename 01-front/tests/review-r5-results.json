@@ -1,0 +1,223 @@
+{
+  "main": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "parent": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+  "approvedRegisters": {
+    "R1": "2da1828a7b2e578387791010e08f64b8db70c7f5",
+    "R4": "b282a65526b1528b4583c73eb730f50d1f176358",
+    "technicalGate": "ee4978218631c356d328fdb982aa400877cd8450"
+  },
+  "runtime": [
+    {
+      "node": "v22.16.0",
+      "v8": "12.4.254.21-node.26",
+      "exit": 0
+    },
+    {
+      "node": "v24.11.1",
+      "v8": "13.6.233.10-node.28",
+      "exit": 0
+    }
+  ],
+  "rawMatchAcrossRuntimes": 13,
+  "original": {
+    "001": "321c494a7763806df4280b65405d38bd0da29854ac543eef44407a3e124d03e0",
+    "002": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+    "003-r3": "a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c",
+    "004-r2": "dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953",
+    "005-r2": "b85309b57e4adda14508adf1827852ae6fa88b188b3572ae5cf9b46eb333ec84",
+    "006": "8182ae3e6c65709dcba7010d4dd87f517563460d8ffc10acd9e55d788c2cf2d5"
+  },
+  "sourceFiles": {
+    "parts/008-r1.js": "0acbba35377afeb49a62a295cb99e96e417fb082",
+    "parts/if01-hood-r5.js": "811ed5fdbe1f0ba2e249229b93842f3961bb5a6d",
+    "tests/roadster-r5.mjs": "88711b6ad8a0d433af1a8728cc5aae85ac04b382",
+    "tests/wheels-cross-r5.js": "743425aae64df397b74d642534e515fd1925d425",
+    "tests/hood-intersections-r5.py": "ecb0b4aeacaf892ae54a8ad2e536a8793b3a5d27",
+    "renders/aperture-r5.py": "52e778a467e6d8bbc658cafddef793c498636969",
+    "renders/aperture-r5-thumb.webp": "42f6bf8bb7077eb19c3fc84073591d110f4dd97c"
+  },
+  "meshResults": {
+    "008-A": {
+      "triangles": 384,
+      "raw": "47e3e864b71a3d5d91d6d2a9fa9388035b3267c94070a109ce669027367f3400",
+      "quantized1e5": "86a6bd1b715870f753b309b2223c9d0571684a06e0ef275b287bdac8b825a9d7"
+    },
+    "008-B": {
+      "triangles": 384,
+      "raw": "de28bde128a05e32406fb0c2d24ef015a8f1b67eb1a050d41fc4ca80c9952545",
+      "quantized1e5": "d9288e676814cd10606a704f1701ad40b4113b7df29e0e8b82698d3aaa356046"
+    },
+    "bevel-002": {
+      "triangles": 8032,
+      "raw": "fb9ddc14ef9a418381e96ec52aa5d13525e89751bd17765a136bdcb26bdfaf7a",
+      "quantized1e5": "1c57b7b37a992699d42b743c2dd13f630d2c119022575f3bb5f81d6bd9583e91"
+    },
+    "bevel-003-r3": {
+      "triangles": 9896,
+      "raw": "b9ca3ac6e6bd6c394ae046a59bae6d60bf8770fc786b067fb46f4c47e20b206e",
+      "quantized1e5": "b0fd0ba0f8692b7b2c3228f5efd21226ccd4ba44e602f2306af174ad39db01b8"
+    },
+    "bevel-004-r2": {
+      "triangles": 9896,
+      "raw": "74cdb7b54660d05113a9f030aff8c1d39b69f5ee1adbd8717821a8714943adf1",
+      "quantized1e5": "5cd1f02bca46fb36ed84434e5ca66a942d1b4a02fabc1bd928c49cfe09659dca"
+    },
+    "miter-005-r2": {
+      "triangles": 14648,
+      "raw": "596f00c6ca7d9708b090bf5e58896f1f7f986589b0f36d1d685d597a692b1684",
+      "quantized1e5": "7113ca0bc83b15927d72231f4961632ee984e4b7f6cd1c6bc0b57466aa6f5e02"
+    },
+    "miter-006": {
+      "triangles": 14648,
+      "raw": "a7e824466d03f820b9275689571c824434eae03a29b18fed6d81f537ce54bf00",
+      "quantized1e5": "d46bb9168f4e4ae581b176c1b3126e6a3b8d5b23c74786c6f5e988fa89674c90"
+    }
+  },
+  "aperture": {
+    "A": {
+      "leftRaw": "4fcf4bcc2361d7a995e37201f480a17fc20a0f3dbfdde998fdfa46fef6679457",
+      "offsetErrorM": 1.1254018550399536e-16,
+      "mirrorErrorM": 0,
+      "minNormalDot": 0.9999998631832695
+    },
+    "B": {
+      "leftRaw": "29abfe8913a634f95200e7287f3acab596ba39a60bcb76f3809d6570f1c8404e",
+      "offsetErrorM": 1.0603497246908233e-16,
+      "mirrorErrorM": 0,
+      "minNormalDot": 0.999999959939921
+    },
+    "boundaryEdgesPerVariant": 384,
+    "orientationErrors": 0,
+    "nonManifoldEdges": 0
+  },
+  "bevel": {
+    "preservedExteriorTriangles": 13248,
+    "projectedThicknessM": {
+      "min": 0.003614394905159541,
+      "max": 0.00391704181680629,
+      "samples": 20402
+    },
+    "oldStrict": [
+      105,
+      105
+    ],
+    "newStrict": [
+      147,
+      147
+    ],
+    "oldCoplanar": [
+      384,
+      288
+    ],
+    "newCoplanar": [
+      0,
+      0
+    ],
+    "strictHitCounts": [
+      196,
+      196
+    ],
+    "maxDistanceToAnalyticSeamM": [
+      1.6106135992311987e-7,
+      1.6106037880736286e-7
+    ],
+    "maxVerticalDepthM": [
+      1.6104980593567575e-7,
+      1.6104882327727665e-7
+    ],
+    "sampledInwardCentroidsPerPair": 132,
+    "sharedInteriorWitnesses": 0,
+    "selfStrict": 0,
+    "selfCoplanar": 0,
+    "closed": true,
+    "orientationErrors": 0
+  },
+  "r4Recheck": {
+    "minProjectedM": 0.00040960320486732826,
+    "oldCheekStrict": [
+      707,
+      707
+    ],
+    "combinedStrict": [
+      0,
+      0
+    ],
+    "combinedCoplanar": [
+      392,
+      392
+    ],
+    "sampledInwardCentroidsPerPair": 180,
+    "sharedInteriorWitnesses": 0,
+    "oldSelfStrict": [
+      69,
+      69
+    ],
+    "miterSelfStrict": [
+      0,
+      0
+    ]
+  },
+  "wheels": {
+    "pin": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+    "sourceBlobs": [
+      "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4"
+    ],
+    "states": 42,
+    "meshes": {
+      "rimLeft": {
+        "triangles": 4096,
+        "raw": "ad64c7abafe313f5c4a6286e8878b391cf0279e71a2bc2b80ceff313061d67",
+        "vertexOccurrences": 258048
+      },
+      "rimRight": {
+        "triangles": 4096,
+        "raw": "d3a4730af03c47bad54599e4c4f67bc1d08be80a7f55f7eed76df235319b88ee",
+        "vertexOccurrences": 258048
+      },
+      "hubLeft": {
+        "triangles": 13056,
+        "raw": "8118297f942c6ea204f752cb64e06a658ea57cfe6f9f786eaea40a824f78dc2b",
+        "vertexOccurrences": 822528
+      },
+      "hubRight": {
+        "triangles": 13056,
+        "raw": "46b52e7713570dce2ad6c4fa808044ad96eac7ac3587827aeeb1b1ed187b2b73",
+        "vertexOccurrences": 822528
+      }
+    },
+    "minAabbSeparationM": {
+      "rim": 0.09028277654933303,
+      "hub": 0.13020098433416716
+    },
+    "hoodProxyInsideOccurrences": {
+      "inward30Plus50": [
+        42,
+        42
+      ],
+      "inward35Plus50": [
+        78,
+        78
+      ]
+    },
+    "possibleTriangles": {
+      "inward30Plus50": [
+        27,
+        28
+      ],
+      "inward35Plus50": [
+        45,
+        46
+      ]
+    },
+    "physicalClearance": null
+  },
+  "render": {
+    "pngSHA256": "15b35b72c221dd79fbf89c3c2346f292d18e2033a324b80b571670bf7279897a",
+    "thumbSHA256": "05d8fb6d608280a858cd5f68cdfbe05063566707f71db92f6551f77c2c04adc8",
+    "kind": "CPU z-buffer studio preview, 4 panels, not PBR production",
+    "browser": "Chromium 144 timed out; no browser verification"
+  },
+  "technicalRelease": false,
+  "userApprovalForNewCandidates": false
+}
