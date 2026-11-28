@@ -3,7 +3,7 @@
   "date": "2026-11-28",
   "userStatement": "Ik keur ze voorlopig goed",
   "scope": "Negen kandidaatonderdelen in de voorafgaande beoordelingslijst; voorlopige visuele acceptatie van de reviewstudies, geen keuze tussen varianten",
-  "status": "provisional-visual-only",
+  "status": "superseded",
   "reviewMain": "f927bfaaaed6e4d89e8fde3ec3a5f5fb4364bf9d",
   "reviewWebsiteCommit": "7f911657aa0c5dfca49c68aaa16bc731b6a7ed42",
   "reviewUrl": "https://bayside-open-world.higgsfield.app/project6-review.html",
@@ -115,5 +115,7 @@
     "No silent variant choice",
     "Materially changed visible candidate revisions require renewed review",
     "No merge or production activation without explicit subsequent authorization"
-  ]
+  ],
+  "supersededBy": "USER_APPROVALS_R1.json",
+  "supersessionReason": "met voorlopig goedgekeurd bedoel ik definitief goedgekeurd maar ik moet het later nog eens bekijken"
 }

@@ -13,3 +13,5 @@
 - Joint R1/R2.1 review: all ten PRs verified, updated compatibility tests, front shell blockers and unaligned 113 documented. Review-only Higgsfield commit 7f91165 pushed, deploy deployed; see JOINT_REVIEW_R1_R21.md. No final approvals or model merges.
 
 - 2026-11-28: gebruiker heeft negen kandidaatonderdelen voorlopig visueel geaccepteerd; exacte scope/PR-heads in PROVISIONAL_VISUAL_APPROVALS_R1.json. Geen variantkeuze, technische acceptatie, definitieve goedkeuring, merge of productieactivatie. Vervolgwerk per afdeling: WORK_RELEASE_R3.md. Formele stand blijft 5/150.
+
+- Correctie 2026-11-28: de gebruiker bedoelt definitieve gebruikersgoedkeuring van de negen getoonde kandidaat-revisies, met mogelijkheid tot latere herbeoordeling. De eerdere voorlopige registratie is vervangen door USER_APPROVALS_R1.json. 13 unieke onderdeel-ID's hebben gebruikersgoedkeuring (004-r2 telt niet dubbel); 5/150 zijn actief vergrendeld. Technische blokkades en variantkeuzes blijven open; geen modelmerge of productieactivatie.
