@@ -1,4 +1,28 @@
 import * as THREE from 'three';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+
+function mergeStaticInto(parent) {
+  const buckets = new Map();
+  for (const child of [...parent.children]) {
+    if (!child.isMesh || child.isSprite) continue;
+    const mat = child.material;
+    if (!mat || Array.isArray(mat)) continue;
+    child.updateMatrix();
+    const geom = child.geometry.clone().applyMatrix4(child.matrix);
+    if (!buckets.has(mat)) buckets.set(mat, []);
+    buckets.get(mat).push({ geom, mesh: child });
+  }
+  for (const [mat, items] of buckets) {
+    if (items.length < 2) { items.forEach(i => i.geom.dispose()); continue; }
+    const mergedGeom = mergeGeometries(items.map(i => i.geom), false);
+    items.forEach(i => i.geom.dispose());
+    if (!mergedGeom) continue;
+    items.forEach(i => { parent.remove(i.mesh); i.mesh.geometry.dispose(); });
+    const mesh = new THREE.Mesh(mergedGeom, mat);
+    mesh.castShadow = true;
+    parent.add(mesh);
+  }
+}
 
 const SKINS = [0xe2b294, 0xc98d63, 0x8a5a3a, 0xf0c8a8, 0x6e4428];
 const SHIRTS = [0xd0d4da, 0x2a4a7a, 0x8a1e2a, 0x3a6a3e, 0xe0a030, 0x555a66, 0xe8e0d0, 0x7a3a7a];
@@ -79,6 +103,7 @@ export function buildHumanoid(scale = 1) {
     const templeR = templeL.clone(); templeR.position.x = 0.08;
     head.add(bar, templeL, templeR);
   }
+  mergeStaticInto(head);
   head.position.y = 1.56;
 
   const mkLimb = (mat, len, thick, isLeg) => {

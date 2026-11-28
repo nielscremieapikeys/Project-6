@@ -164,6 +164,9 @@ ok(sedan.doorOpenT < 1.4 && sedan.doorL.rotation.y > 0, 'door animates open then
 let tri2 = 0;
 sedan.mesh.traverse(o => { if (o.isMesh) tri2 += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3; });
 ok(tri2 > 38000, `car model is high-detail (${Math.round(tri2)} tris)`);
+let sedanMeshes = 0;
+sedan.mesh.traverse(o => { if (o.isMesh) sedanMeshes++; });
+ok(sedanMeshes < 60, `vehicle draw calls merged (${sedanMeshes} meshes)`);
 const sport = new Vehicle('sports', 10, 0, 0);
 ok(sport.features && sport.features.diffuser && sport.features.wing && sport.features.splitter && sport.features.exhaust, 'aero parts: splitter, wing, diffuser, exhaust');
 world.setNight(1);

@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { districtAt } from './world.js';
 
 const COLORS = [0xc0c8d0, 0x14161a, 0x8a1420, 0x1a3a6a, 0xe8e4da, 0x3a5a3a, 0xb07820, 0x5a5f66, 0xd8dbe0, 0x274a4a, 0x7a1e2a, 0x2a2d33];
@@ -95,6 +96,29 @@ function cyl(rt, rb, h, seg, mat, x, y, z, rx = 0, ry = 0, rz = 0) {
   return m;
 }
 
+function mergeStaticInto(parent) {
+  const buckets = new Map();
+  for (const child of [...parent.children]) {
+    if (!child.isMesh || child.isSprite) continue;
+    const mat = child.material;
+    if (!mat || Array.isArray(mat)) continue;
+    child.updateMatrix();
+    const geom = child.geometry.clone().applyMatrix4(child.matrix);
+    if (!buckets.has(mat)) buckets.set(mat, []);
+    buckets.get(mat).push({ geom, mesh: child });
+  }
+  for (const [mat, items] of buckets) {
+    if (items.length < 2) { items.forEach(i => i.geom.dispose()); continue; }
+    const mergedGeom = mergeGeometries(items.map(i => i.geom), false);
+    items.forEach(i => i.geom.dispose());
+    if (!mergedGeom) continue;
+    items.forEach(i => { parent.remove(i.mesh); i.mesh.geometry.dispose(); });
+    const mesh = new THREE.Mesh(mergedGeom, mat);
+    mesh.castShadow = true;
+    parent.add(mesh);
+  }
+}
+
 function buildWheel(T, r, w, steer, colorSeed) {
   const steerG = new THREE.Group();
   const spinG = new THREE.Group();
@@ -117,6 +141,7 @@ function buildWheel(T, r, w, steer, colorSeed) {
   const disc = cyl(r * 0.52, r * 0.52, w * 0.18, 32, new THREE.MeshStandardMaterial({ color: 0x6a6d72, roughness: 0.35, metalness: 0.9 }), 0, 0, 0, 0, 0, Math.PI / 2);
   const caliper = box(w * 0.16, r * 0.5, r * 0.34, new THREE.MeshStandardMaterial({ color: 0xb02818, roughness: 0.4, metalness: 0.5 }), 0, r * 0.42, 0);
   steerG.add(spinG, disc, caliper);
+  mergeStaticInto(spinG);
   return { steerG, spinG };
 }
 
@@ -456,6 +481,9 @@ export function buildVehicleMesh(kind, colorHex, T = null) {
     }
     glows = { headGlowMat, tailGlowMat };
   }
+  g.traverse(o => { if (o.isMesh) { o.castShadow = true; } });
+  mergeStaticInto(bodyG);
+  mergeStaticInto(g);
   g.traverse(o => { if (o.isMesh) { o.castShadow = true; } });
   return { group: g, bodyG, wheels, steerWheels, headMat, tailMat, rotor, tailRotor, bodyMat: paint, doorL, doorR, indLMat: indLMatV, indRMat: indRMatV, glows, features };
 }
