@@ -9,3 +9,5 @@
 - Geen actieve modelgeometrie of goedkeuringsregister gewijzigd; geen Higgsfield-publicatie.
 
 - R1/R2 intake: 10 specialistische PR's #11–#20 ontvangen, alle mapscopecontroles geslaagd; #14 draft. Eerste bronreview en onafhankelijke ankervergelijking opgeslagen in REVIEW_INTAKE_R1_R2.md. Alle PR's van commentaar voorzien, geen merge of nieuwe approval. R2.1 afstemming noodzakelijk.
+
+- Joint R1/R2.1 review: all ten PRs verified, updated compatibility tests, front shell blockers and unaligned 113 documented. Review-only Higgsfield commit 7f91165 pushed, deploy deployed; see JOINT_REVIEW_R1_R21.md. No final approvals or model merges.
