@@ -7,3 +7,5 @@ R2.1: 40238 assertions executed on actual pinned JS source bodies; actual seam m
 R3: 91603 assertions executed on exact pinned JS function bodies; analytic/tess seam separate, strict triangle crossing diagnostics and 52 poses. See tests/027-r3-results.json; Node replay not executed.
 
 R4: 321831 checks executed on pinned actual sources in JS runtime. SHA256 mesh evidence; 13/13 skin nodes and exact mirror. Native Node replay provided, not run here. Actual 058 not yet at baseline.
+
+R4 follow-up: 441230 additional checks on actual 058-r4 owner source at 42d66fad. Both mesh revisions/families tested; sharedR2 technical 13/13 exterior nodes and zero Float32 polyline residual. Native Node replay supplied but not run; see 028-058-R4-ADDENDUM.md.

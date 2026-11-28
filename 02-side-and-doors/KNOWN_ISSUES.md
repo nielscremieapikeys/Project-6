@@ -6,4 +6,4 @@ R2.1: real 057 R1 seam mismatch and .210 m Z overlap remain, 043 is not 047. Fin
 
 R3: actual 047/029/041 absent; physical joint, moving/fixed split, hinge, shell and continuous sweep not certified. 043 guide corner not G1. No variant choice.
 
-R4: 058 actual source cross-test pending; IF04/029/030 full perimeter, seals, sill, thickness, hinges and clearance unknown. No physical fit waiver.
+R4: 058 actual source cross-test completed; sharedR2 passes exterior seam diagnostics, inner shell/wall clearance remains open; IF04/029/030 full perimeter, seals, sill, thickness, hinges and clearance unknown. No physical fit waiver.
