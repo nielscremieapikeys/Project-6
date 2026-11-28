@@ -1,3 +1,3 @@
 # TEST_RESULTS
 
-Alle negen oorspronkelijke baseline-tests draaiden succesvol op de Higgsfield-bron (001–006, 003-curvature, groep 1–5, hoekcorrectie). GitHub-kopie heeft aangepaste relatieve importpaden; draai `npm test` opnieuw ter verificatie. De test van 006 bevestigt 101 gedeelde randpunten met 004-r2; 004 origineel past niet bij de herwerkte hoek.
+Historische bronimport: negen baseline-tests geslaagd op Higgsfield. R1: lokaal opnieuw uitgevoerd tegen byte-identieke GitHub-baseline ef9b4f5f277a0f40941997a4d655317e0bd47212 met Node 22.16.0; negen bestaande plus één nieuwe front-test geslaagd. Zie REVIEW_R1.md voor metingen en volledige kandidaat-/actieve geometriehashes. Nieuwe test `node 01-front/tests/roadster-review-r1.mjs` of `npm test`. Geen PBR, foto-overlap of globale shell-interferentie gevalideerd.

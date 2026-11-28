@@ -8,8 +8,8 @@ Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast
 | 003 | Linker diagonale motorkapplaat | Geïmporteerd; actieve revisie goedgekeurd |
 | 004 | Rechter diagonale motorkapplaat | Geïmporteerd; actieve revisie goedgekeurd |
 | 005 | Linker buitenste neusplaat | Geïmporteerd; actieve revisie goedgekeurd |
-| 006 | Rechter buitenste neusplaat | Geïmporteerd; review 006 en 004-r2 vereist |
-| 007 | Linker koplampuitsparing | Nog te doen |
+| 006 | Rechter buitenste neusplaat | R1 reviewpakket gereed; 006 en 004-r2 wachten op gebruikersreview |
+| 007 | Linker koplampuitsparing | Studie toegestaan; definitieve reviewgate open |
 | 008 | Rechter koplampuitsparing | Nog te doen |
 | 009 | Linker koplamp | Nog te doen |
 | 010 | Rechter koplamp | Nog te doen |
