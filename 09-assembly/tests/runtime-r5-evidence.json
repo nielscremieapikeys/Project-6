@@ -1,0 +1,100 @@
+{
+  "main": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "pins": {
+    "02-side-and-doors/parts/028-r1.js": {
+      "head": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "blobSha": "7d7c83b2d0e4bca868cb145829217a8951fd0a83",
+      "sha256": "0f669aced79af1fc9ad52138bc9b0c50b4151cbd036b28255665021380377c93"
+    },
+    "02-side-and-doors/parts/027-r21.js": {
+      "head": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+      "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+    },
+    "06-interior/parts/114-r4.js": {
+      "head": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "blobSha": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+      "sha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf"
+    }
+  },
+  "native": {
+    "runtime": {
+      "node": "v22.22.1",
+      "v8": "12.4.254.21-node.35",
+      "arch": "x64",
+      "platform": "linux"
+    },
+    "report": {
+      "114": {
+        "raw": "151f146d749bd07905818b8681124097ffdd409912bbf9e0974ad0017aa91e13",
+        "canonical": "ac392ff5ee93083914db7d827abc88e5ee6f684fe69c0b5f6065eb1b94dd8f96",
+        "triangles": 4640,
+        "normal": 4.0781956700541855e-8,
+        "degenerate": 0,
+        "minDot": 0.5916524494238308
+      },
+      "028-A": {
+        "raw": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba",
+        "canonical": "6bae457f7bdf792144c693f63c7b0692100ad283c30fe6a1788d3fd1eee18bf1",
+        "triangles": 6704,
+        "normal": 3.264519432555346e-8,
+        "degenerate": 0,
+        "minDot": 0.9999750615792697
+      },
+      "028-B": {
+        "raw": "d2059518f929d053350e10e81a7a5e314693a0ed641c6a9dc9d09c5a40894acb",
+        "canonical": "26cd87a5e5f94850de9e5f9e68f4aedc029acca7b3d7a115c71612885553dd94",
+        "triangles": 6704,
+        "normal": 3.2573380548406305e-8,
+        "degenerate": 0,
+        "minDot": 0.999975226017583
+      }
+    }
+  },
+  "isolate": {
+    "114": {
+      "raw": "2be257e010f74f2b1b1a98b17fe901b9213f0414f1ad8f9e1d8acc8fa6d21cb4",
+      "canonical": "ac392ff5ee93083914db7d827abc88e5ee6f684fe69c0b5f6065eb1b94dd8f96",
+      "triangles": 4640
+    },
+    "028-A": {
+      "raw": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba",
+      "canonical": "6bae457f7bdf792144c693f63c7b0692100ad283c30fe6a1788d3fd1eee18bf1",
+      "triangles": 6704
+    },
+    "028-B": {
+      "raw": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622",
+      "canonical": "26cd87a5e5f94850de9e5f9e68f4aedc029acca7b3d7a115c71612885553dd94",
+      "triangles": 6704
+    }
+  },
+  "canonicalDefinition": "ordered Float32 components rounded with Math.round(x*1e6), signed int32 little-endian; supplemental only",
+  "method": "Native ESM Node versus isolated V8 static ESM adaptation, exact source SHA256 verified. Isolate build version not exposed. Direct per-word comparison not completed; canonical matching does not imply exact equality.",
+  "historicalRaw": {
+    "114": [
+      {
+        "variant": "local",
+        "sha256": "2be257e010f74f2b1b1a98b17fe901b9213f0414f1ad8f9e1d8acc8fa6d21cb4"
+      },
+      {
+        "variant": "cushion",
+        "sha256": "8543bbab64f99af87c4acd2815a7ffa8c9fddc4d829234d9425bcdd9daabb51b"
+      },
+      {
+        "variant": "back",
+        "sha256": "3ccb2e9bf4536a532f9dacebf32f404b698ddb24a3a098ed90279179fb37ab25"
+      }
+    ],
+    "028": [
+      {
+        "variant": "A",
+        "sha256": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba"
+      },
+      {
+        "variant": "B",
+        "sha256": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622"
+      }
+    ]
+  },
+  "productionReady": false
+}

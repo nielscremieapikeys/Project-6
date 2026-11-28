@@ -1,0 +1,13 @@
+{
+  "main": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "node": {
+    "node": "v22.22.1",
+    "v8": "12.4.254.21-node.35",
+    "arch": "x64",
+    "platform": "linux"
+  },
+  "exitCode": 0,
+  "checks": 16,
+  "command": "node 09-assembly/tests/inventory-r5.test.mjs . b2437ceb609b26da07320d5aa2a6b4fa5fde718e heads.json",
+  "note": "Exact Git blob SHA1 for every central/historical snapshot file, native test executed in temporary isolated workspace; no website/project deployment."
+}
