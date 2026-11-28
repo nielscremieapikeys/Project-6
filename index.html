@@ -139,6 +139,16 @@
 </div>
 <div id="fps-counter"></div>
 
+<script>
+  window.addEventListener('error', function (e) {
+    var el = document.getElementById('fps-counter');
+    var msg = 'FOUT: ' + (e && e.message ? e.message : 'onbekend');
+    if (el) { el.textContent = msg; el.style.color = '#ff7b6b'; }
+    var lt = document.getElementById('loading-text');
+    if (lt) lt.textContent = msg;
+  });
+</script>
+
 <script type="importmap">
 {
   "imports": {

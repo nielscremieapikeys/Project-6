@@ -291,12 +291,12 @@ const beamCones = [-1, 1].map(() => {
 function updateHeadLights() {
   const v = player.vehicle;
   const show = !!v && v.lightsOn && v.kind !== 'boat' && v.kind !== 'heli';
+  const f = v ? v.forward : null;
   for (let i = 0; i < 2; i++) {
     const sl = headLights[i];
     sl.visible = show;
     if (!show) continue;
     const s = i === 0 ? -1 : 1;
-    const f = v.forward;
     const sideX = f.z * s, sideZ = -f.x * s;
     sl.position.set(
       v.pos.x + f.x * v.K.L * 0.46 + sideX * v.K.W * 0.3,
@@ -347,9 +347,25 @@ let elapsed = 0;
 const clock = new THREE.Clock();
 let footAcc = 0, saveAcc = 0, eventAcc = 20, fpsAcc = 0, fpsFrames = 0;
 
+let fatalShown = false;
+function showFatal(e) {
+  console.error(e);
+  if (fatalShown) return;
+  fatalShown = true;
+  const msg = 'FOUT: ' + (e && e.message ? e.message : e);
+  const el = $('fps-counter');
+  if (el) { el.textContent = msg; el.style.color = '#ff7b6b'; }
+}
+
 function animate() {
   requestAnimationFrame(animate);
   const dt = Math.min(clock.getDelta(), 0.05);
+  try {
+    frame(dt);
+  } catch (e) { showFatal(e); }
+}
+
+function frame(dt) {
   elapsed += dt;
   fpsAcc += dt; fpsFrames++;
   if (fpsAcc > 0.5) { $('fps-counter').textContent = `${Math.round(fpsFrames / fpsAcc)} fps · chunks ${world.chunks.size}`; fpsAcc = 0; fpsFrames = 0; }
