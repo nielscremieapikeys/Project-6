@@ -13,3 +13,6 @@ R3: keep both historical contour sources byte-identical. Bowed R1 matches Shared
 
 ## R4
 R4: 044 exact straight 043-r2 boundary, 24 mm provisional normal-direction crown, 64x320 grid, no thickness/seal/cowl. Opt-in legacy glass tone -.14 only; default clay. IF04 actual 027-r21 lower belt and separate sideGuide; right reflected pending 028.
+
+## R5
+045 uses actual left 043/044 edge and first 12% sideGuide root. 35 mm top width and 6 mm crown explicitly hypothetical. Opaque tone 1; no binding, seal or cowl. No family selection.

@@ -15,3 +15,6 @@ R3: two incompatible contract families remain; owner consensus required. No actu
 
 ## R4 actual 028 addendum
 028 source available and endpoint verified; physical doors/sideglass and dynamic clearance still unknown.
+
+## R5
+Physical pillar thickness, seal/cowl, door/side glass mating, roof inner/headroom and production material binding unknown. 029/047/130 absent at initial pins. Native and secondary V8 hashes reported separately; no production release.

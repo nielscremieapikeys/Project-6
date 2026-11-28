@@ -87,3 +87,6 @@ R3: 6210 assertions in V8 on exact source function bodies, full pinned JSON; ESM
 
 ## R4 actual 028 addendum
 281579 assertions passed; actual 028 belt mirror and 129/129 vertices, guide endpoint zero; sampled ordering only. See 044-r4-028-results.json; native replay not executed.
+
+## R5
+Native v22.22.1, 12312 assertions, exact source pins and raw hashes; second native replay reproduced them. Secondary V8 raw and quantized comparison in JSON. 65/65 044 shared vertices and A 41/41 hood stations, B 103.078 mm. Open skin separating-plane tests and actual side/hood bounds; no solid clearance.

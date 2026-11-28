@@ -1,0 +1,134 @@
+{
+  "status": "PASS_DIAGNOSTICS_ONLY",
+  "variants": {
+    "A": {
+      "triangles": 1536,
+      "uniqueVertices": 845,
+      "boundaryEdges": 152,
+      "nonmanifoldEdges": 0,
+      "areaM2": 0.03235717048210475,
+      "minTriangleAreaM2": 0.00001569496050147483,
+      "maxNormalError": 4.07419955550381e-8,
+      "minNormalFaceDot": 0.9964370452557452,
+      "glassEdgeResidualM": 0,
+      "edge043ResidualM": 0,
+      "rootGuideResidualM": 0,
+      "beltGuideEndpointM": 0,
+      "common044MeshStations": 65,
+      "common002044Stations": 41,
+      "hoodOffsetM": 0,
+      "pillarSignedXZMaxM": 3.10430721128796e-8,
+      "glassSignedXZMinM": -2.1263044769348483e-8,
+      "hoodZSeparationM": 0,
+      "sideXSeparationLowerBoundM": 0.09540003538131714,
+      "rawSha256": "816349411233f59163fd07d1680e0fbdfbfe871244124fcebba2ce660d5d6efd",
+      "quantizedFingerprint": "bc501c96b5830687d37b5eca5cf69e72e7bf1fd29d8b272298f0d99f53ee9922",
+      "glassRawSha256": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+      "glassPreviewRawSha256": "5b5eaa73be39ca46e7f3bfb054e57a21990976d4db3300a1606e99a591447116",
+      "glassRawMatchesRecorded": true,
+      "glassPreviewRawMatchesRecorded": true
+    },
+    "B": {
+      "triangles": 1536,
+      "uniqueVertices": 845,
+      "boundaryEdges": 152,
+      "nonmanifoldEdges": 0,
+      "areaM2": 0.029288427957193015,
+      "minTriangleAreaM2": 0.000014214190604220625,
+      "maxNormalError": 3.455608477143102e-8,
+      "minNormalFaceDot": 0.9963480530775622,
+      "glassEdgeResidualM": 0,
+      "edge043ResidualM": 0,
+      "rootGuideResidualM": 0,
+      "beltGuideEndpointM": 0,
+      "common044MeshStations": 65,
+      "common002044Stations": 0,
+      "hoodOffsetM": 0.1030776406404416,
+      "pillarSignedXZMaxM": 3.131953152379907e-8,
+      "glassSignedXZMinM": -2.1511858183664856e-8,
+      "hoodZSeparationM": 0.10000002384185791,
+      "sideXSeparationLowerBoundM": 0.09540003538131714,
+      "rawSha256": "7966f46250c2dba597e7684830206ff12fae03bb646570461ec11bab38ae6202",
+      "quantizedFingerprint": "9c81179695c1e3c93bffec1673538d45faffb17fbecc891b600f9efed368ad1b",
+      "glassRawSha256": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+      "glassPreviewRawSha256": "7fcd984b0268a60305450bf1270f7be800d052d99208813e55cd045da8c6b13d",
+      "glassRawMatchesRecorded": true,
+      "glassPreviewRawMatchesRecorded": true
+    }
+  },
+  "physicalClearanceAccepted": false,
+  "assertions": 12312,
+  "runtime": {
+    "node": "v22.22.1",
+    "v8": "12.4.254.21-node.35",
+    "arch": "x64",
+    "platform": "linux"
+  },
+  "sourceHashes": {
+    "nose": {
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+      "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+    },
+    "hood": {
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5",
+      "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+    },
+    "roof1": {
+      "blob": "c708eaca9c25836b5dbd5c876b929e821246a6f6",
+      "sha256": "97b2b97cee8da7da7ae2a3f4bee560695cfa7a442e85cc9655e731b55d0914d4"
+    },
+    "roof": {
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+    },
+    "glass": {
+      "blob": "81ed42535e96be58665b22d750ce294ae757dadf",
+      "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+    },
+    "oldResults": {
+      "blob": "e1278bb413c2802b2a718064cdc5ae59b3c996fe",
+      "sha256": "cdc7a95f851cc01b287af78b79151e5bfc57f9b3d5c70582e18dc7827198c456"
+    },
+    "left": {
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+      "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+    },
+    "right": {
+      "blob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83",
+      "sha256": "0f669aced79af1fc9ad52138bc9b0c50b4151cbd036b28255665021380377c93"
+    },
+    "sideIF": {
+      "blob": "203e9b2f738aeffc8c9394692c05bbbfcc67da43",
+      "sha256": "fe02fcc53edc28d225ce2123d724a6a64370bfce89ecb2f1692de5f010129737"
+    },
+    "sharedIF": {
+      "blob": "a867c7d54e205f9cecf5d2889d59d39caecf67d5",
+      "sha256": "d499242d65426b09f621a04fd8ad5f0202fc3f95fd4cb192a8b647d5f27fbc92"
+    }
+  },
+  "sourceSha256": "9a06c99856aa4850e410468b8431ddd774996cc1f7283039bbd73b9770177cbf",
+  "testSha256": "86fc8c9a7679d25a4eab6a6acf5d18b140c574e54f7e9e459d945d799d7e618c",
+  "hashEncoding": "raw little-endian Float32 stride 7; quantized signed Int32 little-endian round(component*1e6), supplementary only",
+  "crossRuntime": {
+    "secondaryRuntime": "isolated V8 evaluator, actual source bodies with only ESM import/export syntax adapted; engine version unavailable",
+    "variants": {
+      "A": {
+        "rawSha256": "816349411233f59163fd07d1680e0fbdfbfe871244124fcebba2ce660d5d6efd",
+        "quantizedFingerprint": "bc501c96b5830687d37b5eca5cf69e72e7bf1fd29d8b272298f0d99f53ee9922",
+        "rawEqual": true,
+        "quantizedEqual": true,
+        "glassRawEqual": true,
+        "glassPreviewRawEqual": true
+      },
+      "B": {
+        "rawSha256": "7966f46250c2dba597e7684830206ff12fae03bb646570461ec11bab38ae6202",
+        "quantizedFingerprint": "9c81179695c1e3c93bffec1673538d45faffb17fbecc891b600f9efed368ad1b",
+        "rawEqual": true,
+        "quantizedEqual": true,
+        "glassRawEqual": true,
+        "glassPreviewRawEqual": true
+      }
+    }
+  },
+  "nativeRecheck": "PASS with SHA256 and Git blob verification on all pinned dependencies; exact candidate hashes reproduced"
+}

@@ -15,3 +15,6 @@ R3: definitive user approval of pinned 043 A/B recorded centrally; no new approv
 
 ## R4 actual 028 addendum
 Actual 028 now independently tested as read-only; no change to 044.
+
+## R5
+043/044 reviewed snapshots preserved; 045 A/B local skin delivered, no approval transfer.

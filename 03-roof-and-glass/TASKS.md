@@ -25,3 +25,6 @@ R3: 043 user-approved reviewed snapshot remains unchanged; technical interface p
 
 ## R4
 R4: 044 A/B candidate surfaces delivered for coordinator review. 043 approval unchanged; 044 not user-reviewed or active; no 045–056 model started.
+
+## R5
+045 candidate A/B delivered; 043/044 user approval unchanged. 046–056 not started.
