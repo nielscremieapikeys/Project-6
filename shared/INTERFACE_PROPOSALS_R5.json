@@ -391,7 +391,12 @@
       "actualTire": null,
       "arch": null,
       "actualTravel": null,
-      "brakeClearance": null
+      "brakeClearance": null,
+      "actual059": {
+        "evidence": "tests/interface-r5-more-results.json",
+        "fourAlternatives": true,
+        "actualArch": null
+      }
     },
     "IF-08": {
       "115": "local seat frame; separate mirror/design and mock placements relative to 114, no rail or occupant fit",
@@ -417,7 +422,12 @@
       "registry": "exact buffer identity and raw content hash, source/zone/runtime; mutation invalidates, fail closed",
       "transmission": null,
       "productionWebGL": null,
-      "blendPolicy": null
+      "blendPolicy": null,
+      "actual130": {
+        "evidence": "tests/interface-r5-more-results.json",
+        "registryMutationTest": true,
+        "physicalTransmission": null
+      }
     },
     "IF-11": {
       "141": "explicit steer axis/pivot/travel inputs; spin +X then steer then heave, independent sides, caliper no spin; actual limits null",
@@ -431,7 +441,12 @@
       "steerAxis": null,
       "steerRange": null,
       "travel": null,
-      "continuousNarrowPhase": null
+      "continuousNarrowPhase": null,
+      "actual141": {
+        "evidence": "tests/interface-r5-more-results.json",
+        "actual095and096": true,
+        "actualSteeringAxis": null
+      }
     },
     "IF-12": {
       "owners": [
@@ -461,6 +476,18 @@
     }
   },
   "newR5SourcesAtFollowup": {
+    "130": {
+      "commit": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+      "path": "07-materials/parts/130-glass.mjs",
+      "blob": "384d5ddf0452284907d843d527d2afa81b73448f",
+      "sourceSha256": "420fe65103561332a52343ca0c709b113853181dda0fdbe8e605113921def348"
+    },
+    "141": {
+      "commit": "71852341c125b897051eaf7ecf856413618d8043",
+      "path": "08-animations/parts/141.mjs",
+      "blob": "238eb39d30b2206883594720f513ef29fb5e6c4e",
+      "sourceSha256": "11e83326a4bb3de431285eb13addcf844fb5afda66d451b7331bfcdea4005cae"
+    },
     "029": {
       "commit": "9cd404c738b9e25c7663c8a051333768248c031e",
       "path": "02-side-and-doors/parts/029-r1.js",
@@ -473,12 +500,18 @@
       "blob": "31930e5221f7b10e1492cdd0262ecae74b40309b",
       "sha256": "9a06c99856aa4850e410468b8431ddd774996cc1f7283039bbd73b9770177cbf"
     },
-    "otherSix": "Remaining studies checked separately; historical first follow-up snapshot retained in report.",
+    "otherSix": "At second follow-up 097/115 absent; six real R5 source candidates verified in separate tests.",
     "008": {
       "commit": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
       "path": "01-front/parts/008-r1.js",
       "blob": "0acbba35377afeb49a62a295cb99e96e417fb082",
       "sourceSha256": "8a8d9f5f4b960aee590e4faf2bf008299a2c83dcd0da4852132e5d9435b7a55e"
+    },
+    "059": {
+      "commit": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+      "path": "04-rear-and-spoiler/parts/059-r5.js",
+      "blob": "bff7161a6ad22b7603fc93dcb5de0676e603c640",
+      "sourceSha256": "b144388dca5d739e1500a597b1f531594b8803651a85356b5e56968ec72e1704"
     }
   }
 }

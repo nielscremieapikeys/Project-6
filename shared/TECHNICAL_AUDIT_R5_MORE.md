@@ -1,0 +1,3 @@
+# R5 supplemental 008 / 059 / 130 / 141
+
+008 exact mirror and diagnostic offset tested against actual left and right sources: separate results file. 059 four family/arch combinations checked against actual 057 outer edge. 130 actual glass buffers and registry invalidation (mutated copy restored, no source write); 141 real 095/096 local/vehicle transforms and caliper isolation. No physical fit, actual arch, real steering axis, production binding or native browser/GPU claim. Native replay supplied; connector V8 actual functions executed, engine version unavailable. 097/115 not present at second intake. All R5 candidates remain unapproved and inactive.

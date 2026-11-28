@@ -1,0 +1,228 @@
+{
+  "execution": "V8 connector, version unavailable; source bodies exact, ESM wrappers adapted, source and mesh hashes; no native replay here",
+  "pins": {
+    "rear": {
+      "commit": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+      "sourceSha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+    },
+    "fender": {
+      "commit": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+      "path": "04-rear-and-spoiler/parts/059-r5.js",
+      "blob": "bff7161a6ad22b7603fc93dcb5de0676e603c640",
+      "sourceSha256": "b144388dca5d739e1500a597b1f531594b8803651a85356b5e56968ec72e1704"
+    },
+    "roof": {
+      "commit": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sourceSha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+    },
+    "glass": {
+      "commit": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+      "path": "03-roof-and-glass/parts/044-r4.mjs",
+      "blob": "81ed42535e96be58665b22d750ce294ae757dadf",
+      "sourceSha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+    },
+    "tint": {
+      "commit": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+      "path": "07-materials/parts/130-glass.mjs",
+      "blob": "384d5ddf0452284907d843d527d2afa81b73448f",
+      "sourceSha256": "420fe65103561332a52343ca0c709b113853181dda0fdbe8e605113921def348"
+    },
+    "registry": {
+      "commit": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+      "path": "07-materials/parts/review-registry-r5.mjs",
+      "blob": "b9a73f4a173178c6766c8d8b6141d765e99d91d8",
+      "sourceSha256": "6d4adfb8fb5e42f286b639d22625fd7eeb79bee11c440673bfe87bb8fba75124"
+    },
+    "spin": {
+      "commit": "71852341c125b897051eaf7ecf856413618d8043",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+      "sourceSha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+    },
+    "steer": {
+      "commit": "71852341c125b897051eaf7ecf856413618d8043",
+      "path": "08-animations/parts/141.mjs",
+      "blob": "238eb39d30b2206883594720f513ef29fb5e6c4e",
+      "sourceSha256": "11e83326a4bb3de431285eb13addcf844fb5afda66d451b7331bfcdea4005cae"
+    },
+    "rim": {
+      "commit": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sourceSha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+    },
+    "hub": {
+      "commit": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "path": "05-wheels/parts/096-r4.js",
+      "blob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+      "sourceSha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341"
+    }
+  },
+  "checks": 24,
+  "fender": [
+    {
+      "family": "sharedR2",
+      "arch": "margin40",
+      "topG0M": 0,
+      "minSampleLowerRadialInsideWheelZRangeM": 0.4259999999999999,
+      "nominalSolidCylinderVertexOccurrences": 0,
+      "triangles": 6000,
+      "rawSha256": "131f5944b03ae3e2dd0a4b94f545cb4f4a828f7c8fb3aafc3097e472c6cb88b4",
+      "quantizedSha256": "90827060f9571f251d7efaea964483b3643447f29831a721581c6914ee70007f",
+      "min": [
+        -0.9788086414337158,
+        0.30000001192092896,
+        0.8500000238418579
+      ],
+      "max": [
+        -0.9200000166893005,
+        0.8800641894340515,
+        2.0999999046325684
+      ],
+      "normalMax": 3.260145375882928e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    {
+      "family": "sharedR2",
+      "arch": "margin60",
+      "topG0M": 0,
+      "minSampleLowerRadialInsideWheelZRangeM": 0.4459999999999999,
+      "nominalSolidCylinderVertexOccurrences": 0,
+      "triangles": 6000,
+      "rawSha256": "4a20bc3b2c54f9c9f1777cf74a7ea2f14cbb8b39cde49af5905055c02c064179",
+      "quantizedSha256": "4f6b566dbc49215d3a73b3c6aee3b4cf9c2d82e3cadf49edb7eb169e5dcbc3c3",
+      "min": [
+        -0.9788086414337158,
+        0.30000001192092896,
+        0.8500000238418579
+      ],
+      "max": [
+        -0.9200000166893005,
+        0.8800641894340515,
+        2.0999999046325684
+      ],
+      "normalMax": 3.9262493700675805e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    {
+      "family": "sideR1",
+      "arch": "margin40",
+      "topG0M": 0,
+      "minSampleLowerRadialInsideWheelZRangeM": 0.4259999999999999,
+      "nominalSolidCylinderVertexOccurrences": 0,
+      "triangles": 6000,
+      "rawSha256": "6de1b95199010eea6f6cd975b2f4da8810aa5f7f598e82fcf9b6adf596e70d7d",
+      "quantizedSha256": "048de7827aac96fb2e11acfcc6bdde65ad666968657a26883f9ea98ed569a1d3",
+      "min": [
+        -0.9691636562347412,
+        0.30000001192092896,
+        1.0449999570846558
+      ],
+      "max": [
+        -0.9200000166893005,
+        0.8504183292388916,
+        2.0999999046325684
+      ],
+      "normalMax": 3.15400430217494e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    {
+      "family": "sideR1",
+      "arch": "margin60",
+      "topG0M": 0,
+      "minSampleLowerRadialInsideWheelZRangeM": 0.4459999999999999,
+      "nominalSolidCylinderVertexOccurrences": 0,
+      "triangles": 6000,
+      "rawSha256": "f9ad502a7ca73035e1bf3bb690a38eceabaa4ef9ef14f8aed718c6e511d4192b",
+      "quantizedSha256": "d3919dbb7d1ac57f72da25dc18a39e86ba4a2eda9a5ebd99f94b3496f6387b92",
+      "min": [
+        -0.9691636562347412,
+        0.30000001192092896,
+        1.0449999570846558
+      ],
+      "max": [
+        -0.9200000166893005,
+        0.8504183292388916,
+        2.0999999046325684
+      ],
+      "normalMax": 4.120341623448098e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    }
+  ],
+  "glass": [
+    {
+      "variant": "A",
+      "preview": {
+        "triangles": 40960,
+        "rawSha256": "5b5eaa73be39ca46e7f3bfb054e57a21990976d4db3300a1606e99a591447116",
+        "quantizedSha256": "99e4ea06de480b584befad4f8cc71f2b43c71f5571f03364b25097a860b9935b",
+        "min": [
+          -0.5799999833106995,
+          0.6570000052452087,
+          -1.4800000190734863
+        ],
+        "max": [
+          0.5799999833106995,
+          1.100000023841858,
+          -0.5
+        ],
+        "normalMax": 3.32229999067124e-8,
+        "negativeWinding": 0,
+        "degenerate": 0
+      },
+      "registryTests": 4,
+      "productionBinding": null
+    },
+    {
+      "variant": "B",
+      "preview": {
+        "triangles": 40960,
+        "rawSha256": "7fcd984b0268a60305450bf1270f7be800d052d99208813e55cd045da8c6b13d",
+        "quantizedSha256": "2889e274b81eea7ca429eb523dc1b7797a107bc5f983bef589248b06493aec15",
+        "min": [
+          -0.5799999833106995,
+          0.6819999814033508,
+          -1.3799999952316284
+        ],
+        "max": [
+          0.5799999833106995,
+          1.100000023841858,
+          -0.5
+        ],
+        "normalMax": 3.296216899428828e-8,
+        "negativeWinding": 0,
+        "degenerate": 0
+      },
+      "registryTests": 4,
+      "productionBinding": null
+    }
+  ],
+  "steer": [
+    {
+      "side": "left",
+      "rimTriangles": 4096,
+      "hubTriangles": 13056,
+      "localVehicleMaxM": 7.445123599990061e-8,
+      "hubSpaceMaxM": 2.482534153247273e-16,
+      "normalLengthChange": 4.440892098500626e-16,
+      "configuration": "hypothetical center yaw, no final axis or limit"
+    },
+    {
+      "side": "right",
+      "rimTriangles": 4096,
+      "hubTriangles": 13056,
+      "localVehicleMaxM": 7.445123605226961e-8,
+      "hubSpaceMaxM": 2.220446049250313e-16,
+      "normalLengthChange": 4.440892098500626e-16,
+      "configuration": "hypothetical center yaw, no final axis or limit"
+    }
+  ]
+}
