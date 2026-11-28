@@ -1,0 +1,18 @@
+# 129 black paint — R4 independent study
+Read main a8e92d031c35927de93f768430dc96f48f84b41a; WORK_RELEASE_R4, R3_COORDINATOR_REVIEW, USER_APPROVALS_R1, CONCURRENCY, PROGRESS and PR #12 coordinator feedback. Own starting head 90bda6d14cf495120dfee1ec4bb7fcd6e5bbf0e0. Main-only changes since R3 are coordinator release documentation; independent study permitted. 128 user-approved at 534bcfa58dced3a7bd69273fd726958ff4bf4d62 remains byte-identical. 129 new candidate only, not user-approved or active; no 130 or variant selection.
+
+## Design
+129-black.mjs exports a separate immutable descriptor and opt-in binding resolver. Linear RGB [.025,.028,.032], metallic .25, roughness .32, coat .80, coat roughness .12, opacity 1, zero emission. These are assumed design-study values, not measured paint. F0 at tone 1 [.03625,.037,.038]; at .82 base [.0205,.02296,.02624]. Same legacy tone and tone mapping, experimental view-side coat attenuation as R2. No flakes, UV, extra dependencies, real raytracing or physical color calibration. Dark zones in photographs do not prove black paint; no final material assignment. Black cannot accept silver binding and vice versa. Exact externally prevalidated registry entry, zone black-paint, material ID black_paint, matching buffer and source ID required; invalid/mixed/unknown/nonpaint/debug falls back. Owner must validate source/zone/hash and invalidate on any mutation; registry is not authentication. Isolated test shader derived at two checked baseline anchors only; never substitute in production.
+
+## Reproduction
+Same actual read-only sources as R3 pins: 17 source blobs, 4 registered mesh hashes, 8 actual models, all verified again by unchanged R3 export. Active 001/002/003-r3/004-r1/005-r2 plus separate user-approved 004-r2/006 and 095 rim. Reviewed versions pinned, not latest unapproved alternatives. No need for unavailable new R4 geometry. From pinned source fixture (see 128-R3-REVIEW.md):
+```
+node 07-materials/tests/128-r3-export.mjs /tmp/p6proof4
+node 07-materials/tests/129-r4.test.mjs /tmp/p6proof4
+python 07-materials/tests/128-r3-gles.py /tmp/p6proof4
+python 07-materials/tests/129-r4-gles.py /tmp/p6proof4
+python 07-materials/tests/129-browser-probe.py
+```
+Node 22.16.0: 79/79 R3 and 116/116 new assertions, real mesh byte hashes before/after. Native GLES: three shader programs compiled, 12 three-way material comparisons (24 comparison pairs black-vs-legacy and black-vs-128), 12 silver metrics matched independent R3 rerun, 8 fallback pairs pixel-identical. Every paired coverage mask equal; black darker in all 12 views. See compact actual result JSON, full JSON and two PNG sheets regenerate from runner; reduced real readback SVG in renders. 640x400 per panel, active and separate review-study, both lights and 3 camera angles. Normal/tone and seam diagnostics unchanged from R3. No geometry change or shell-clearance claim. Black mean displayed brightness 81.3259–147.9336 across 12 views, no near-white pixels by threshold any channel >=254. Display values are not photometric luminance. No production assignment; high contrast is a design outcome not proof of accuracy.
+
+Browser probe: two Chromium headless ANGLE configurations (swiftshader and swiftshader-webgl), both getContext('webgl') returned null. Explicit blocker: no browser GPU compilation/regression result; native software GLES (Mesa llvmpipe) is not browser or hardware performance proof. Python/NumPy/Pillow/Playwright/Mesa only test tooling. No final renderer binding, calibration, full car or technical activation. Preserve 128 and all approved snapshots. No main/Higgsfield/other branch write.

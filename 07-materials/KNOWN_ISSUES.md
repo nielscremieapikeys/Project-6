@@ -10,3 +10,6 @@ Native GLES baseline comparison complete within tested scope. Browser WebGL stil
 
 ## R3
 128 user-approved snapshot no longer awaits duplicate visual approval. Production renderer/zone binding, immutable-buffer invalidation, full shell geometry and calibrated light/exposure, browser WebGL/hardware performance remain open. Native GLES R3 reference comparisons passed. No next definitive part authorized.
+
+## R4
+129 proposed parameters and black zone require review; no production assignments inferred. Both browser context probes failed; production integration, hardware performance, full car light/photo calibration and shell clearance remain open. No new approval inferred; 128 existing approval preserved.

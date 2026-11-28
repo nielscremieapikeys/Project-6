@@ -3,7 +3,7 @@ Verantwoordelijkheid: 128–138. Branch: `parts/07-materials`.
 | Part | Taak | Status |
 |---|---|---|
 | 128 | Zilveren carrosserielak | R1 prototype, review/GPU open |
-| 129 | Zwarte carrosserielak | Nog te doen |
+| 129 | Zwarte carrosserielak | R4 kandidaat, review/WebGL open |
 | 130 | Getint glas | Nog te doen |
 | 131 | Velgmateriaal | Nog te doen |
 | 132 | Bandrubber | Nog te doen |

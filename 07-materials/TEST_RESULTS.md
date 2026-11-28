@@ -47,3 +47,6 @@ Node v22.16.0: 38 assertions, all passed, 4 real meshes. Native EGL/Mesa llvmpip
 
 ## R3
 79/79 Node checks, 17 exact source blobs, 4 registered geometry hashes match, 8 unchanged buffers; 16/16 native GLES comparison pairs, 4 zero-difference fallback pairs. 5 analytic seam pairs x 1001 samples; maximum G0 4.44e-16 m, maximum unoriented normal angle 30.881°. See tests/128-r3-results.json. Browser and hardware tests not performed; no full shell clearance claim. Prior results preserved.
+
+## R4
+Executed native Node 22.16.0 R3 export (79/79) and 129 tests (116/116), actual eight pinned meshes. Three shaders compiled native GLES; 12 three-way render comparisons, 12 independent R3 silver metrics matched, 8 fallback pairs zero pixel difference. Both Chromium WebGL context probes returned null. See tests/129-r4-results.json; no production WebGL/hardware claim.
