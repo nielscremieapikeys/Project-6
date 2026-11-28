@@ -1,0 +1,445 @@
+{
+  "status": "PASS_CAMERA_MATH_ONLY",
+  "checks": 216,
+  "nominalEnvelopeM": {
+    "min": [
+      -1,
+      0,
+      -2.25
+    ],
+    "max": [
+      1,
+      1.172,
+      2.25
+    ]
+  },
+  "distanceToTargetM": 15.14741358777927,
+  "cameraHeightM": 2.668112520535872,
+  "minimumPixelMargins": {
+    "left": 432.213894693836,
+    "right": 432.21389469383575,
+    "top": 588.5230255450471,
+    "bottom": 443.9436561459454
+  },
+  "frames": [
+    {
+      "id": "frame-01",
+      "name": "front",
+      "azimuthDeg": 0,
+      "eye": [
+        0,
+        2.668112520535872,
+        -15
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-02",
+      "name": "front-left-22.5",
+      "azimuthDeg": 22.5,
+      "eye": [
+        -5.740251485476347,
+        2.668112520535872,
+        -13.858192987669302
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-03",
+      "name": "front-left-45",
+      "azimuthDeg": 45,
+      "eye": [
+        -10.606601717798211,
+        2.668112520535872,
+        -10.606601717798213
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-04",
+      "name": "front-left-67.5",
+      "azimuthDeg": 67.5,
+      "eye": [
+        -13.858192987669302,
+        2.668112520535872,
+        -5.740251485476348
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-05",
+      "name": "left",
+      "azimuthDeg": 90,
+      "eye": [
+        -15,
+        2.668112520535872,
+        0
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-06",
+      "name": "rear-left-112.5",
+      "azimuthDeg": 112.5,
+      "eye": [
+        -13.858192987669302,
+        2.668112520535872,
+        5.740251485476346
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-07",
+      "name": "rear-left-135",
+      "azimuthDeg": 135,
+      "eye": [
+        -10.606601717798213,
+        2.668112520535872,
+        10.606601717798211
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-08",
+      "name": "rear-left-157.5",
+      "azimuthDeg": 157.5,
+      "eye": [
+        -5.740251485476349,
+        2.668112520535872,
+        13.858192987669302
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-09",
+      "name": "rear",
+      "azimuthDeg": 180,
+      "eye": [
+        0,
+        2.668112520535872,
+        15
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-10",
+      "name": "rear-right-202.5",
+      "azimuthDeg": 202.5,
+      "eye": [
+        5.740251485476338,
+        2.668112520535872,
+        13.858192987669305
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-11",
+      "name": "rear-right-225",
+      "azimuthDeg": 225,
+      "eye": [
+        10.606601717798211,
+        2.668112520535872,
+        10.606601717798215
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-12",
+      "name": "rear-right-247.5",
+      "azimuthDeg": 247.5,
+      "eye": [
+        13.858192987669304,
+        2.668112520535872,
+        5.7402514854763425
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-13",
+      "name": "right",
+      "azimuthDeg": 270,
+      "eye": [
+        15,
+        2.668112520535872,
+        0
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-14",
+      "name": "front-right-292.5",
+      "azimuthDeg": 292.5,
+      "eye": [
+        13.8581929876693,
+        2.668112520535872,
+        -5.7402514854763504
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-15",
+      "name": "front-right-315",
+      "azimuthDeg": 315,
+      "eye": [
+        10.606601717798215,
+        2.668112520535872,
+        -10.60660171779821
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    },
+    {
+      "id": "frame-16",
+      "name": "front-right-337.5",
+      "azimuthDeg": 337.5,
+      "eye": [
+        5.740251485476343,
+        2.668112520535872,
+        -13.858192987669304
+      ],
+      "target": [
+        0,
+        0.56,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "projection": "perspective",
+      "width": 3840,
+      "height": 2160,
+      "focalLengthMm": 85,
+      "sensorWidthMm": 36,
+      "verticalFovDeg": 13.585861564471855
+    }
+  ],
+  "limits": "Nominal bounding box only. Manifest validation checks metadata, not actual image pixels. No complete model, render or calibrated reference validation.",
+  "nodeVersion": "v22.22.1",
+  "sourceMain": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e"
+}
