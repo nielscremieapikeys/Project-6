@@ -1,0 +1,295 @@
+{
+  "main": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+  "inventoryBlob": "dbb7bb3c77752e81360616b1fa2d08add4c62179",
+  "passed": [
+    "027 real part identity",
+    "043 real part identity",
+    "057 real part identity",
+    "095 real part identity",
+    "113 real part identity",
+    "027-A finite triangle buffer",
+    "027-A normalized normals and nondegenerate",
+    "043-A finite triangle buffer",
+    "043-A normalized normals and nondegenerate",
+    "113-A finite triangle buffer",
+    "113-A normalized normals and nondegenerate",
+    "027-B finite triangle buffer",
+    "027-B normalized normals and nondegenerate",
+    "043-B finite triangle buffer",
+    "043-B normalized normals and nondegenerate",
+    "113-B finite triangle buffer",
+    "113-B normalized normals and nondegenerate",
+    "057-sharedR2 finite triangle buffer",
+    "057-sharedR2 normalized normals and nondegenerate",
+    "057-sideR1 finite triangle buffer",
+    "057-sideR1 normalized normals and nondegenerate",
+    "095-left-vehicle finite triangle buffer",
+    "095-left-vehicle normalized normals and nondegenerate",
+    "095-left-local finite triangle buffer",
+    "095-left-local normalized normals and nondegenerate",
+    "095 left local/vehicle offset",
+    "139 left pivot",
+    "139 left vertex round trip",
+    "095-right-vehicle finite triangle buffer",
+    "095-right-vehicle normalized normals and nondegenerate",
+    "095-right-local finite triangle buffer",
+    "095-right-local normalized normals and nondegenerate",
+    "095 right local/vehicle offset",
+    "139 right pivot",
+    "139 right vertex round trip",
+    "027 A / 057 sharedR2 G0 1001 samples",
+    "027 A / 057 sideR1 incompatible",
+    "027 B / 057 sharedR2 G0 1001 samples",
+    "027 B / 057 sideR1 incompatible",
+    "043 A / active 002 actual G0",
+    "043 B cowl not direct join",
+    "043 A side guide reaches 027 glass datum",
+    "043 B side guide reaches 027 glass datum",
+    "139 independent left/right spin",
+    "139 calipers do not spin",
+    "128 unregistered draw legacy",
+    "128 exact review binding accepts actual paint study",
+    "128 cloned binding rejected",
+    "128 changed buffer reference rejected",
+    "128 actual rim fallback",
+    "assembly byte-hash gate detects in-place geometry change",
+    "review paint source not mutated",
+    "113 unresolved front/rear excess detected",
+    "113 A width excess detected"
+  ],
+  "observed": {
+    "meshes": {
+      "027-A": {
+        "triangles": 6704,
+        "min": [
+          -0.9700000286102295,
+          0.8199999928474426,
+          -1.0499999523162842
+        ],
+        "max": [
+          -0.6970000267028809,
+          0.9511166214942932,
+          0.8500000238418579
+        ],
+        "maxNormalError": 3.264519432555346e-8,
+        "degenerate": 0,
+        "geometrySha256": "c1b6732214a2f158bb4cf64e649f04723d82748cebecec94b4b1d5875a133013"
+      },
+      "043-A": {
+        "triangles": 512,
+        "min": [
+          -0.5813916921615601,
+          0.6561792492866516,
+          -1.4818238019943237
+        ],
+        "max": [
+          0.5813916921615601,
+          1.100820779800415,
+          -0.4981761574745178
+        ],
+        "maxNormalError": 2.5531338931905623e-8,
+        "degenerate": 0,
+        "geometrySha256": "526e4a1534b8f98baf384cf1683dc5bb151504b8d8d2fd0981a1c16b7b3f3bfa"
+      },
+      "113-A": {
+        "triangles": 36,
+        "min": [
+          -0.7200000286102295,
+          0.2549999952316284,
+          -1.0199999809265137
+        ],
+        "max": [
+          0.7200000286102295,
+          0.30000001192092896,
+          1.0399999618530273
+        ],
+        "maxNormalError": 1.3953330491034421e-8,
+        "degenerate": 0,
+        "geometrySha256": "c80cf8cd01f1977b35bb441022bc8b7df50072bfd946aa89e1cff3d222bd25bd"
+      },
+      "027-B": {
+        "triangles": 6704,
+        "min": [
+          -0.9941818714141846,
+          0.8199999928474426,
+          -1.0499999523162842
+        ],
+        "max": [
+          -0.6970000267028809,
+          0.9511166214942932,
+          0.8500000238418579
+        ],
+        "maxNormalError": 3.2573380548406305e-8,
+        "degenerate": 0,
+        "geometrySha256": "e82bc15e433ab18697f98639db031666977464046214f39f2f99bf4f0d3bb4c4"
+      },
+      "043-B": {
+        "triangles": 512,
+        "min": [
+          -0.5813191533088684,
+          0.6811792850494385,
+          -1.3818238973617554
+        ],
+        "max": [
+          0.5813191533088684,
+          1.100820779800415,
+          -0.4981761574745178
+        ],
+        "maxNormalError": 1.870398302905585e-8,
+        "degenerate": 0,
+        "geometrySha256": "1369312d4e6165f6c4fe597969ded3180c0a73ccd9df1079d44155e0fc59fe97"
+      },
+      "113-B": {
+        "triangles": 36,
+        "min": [
+          -0.699999988079071,
+          0.24500000476837158,
+          -1.0199999809265137
+        ],
+        "max": [
+          0.699999988079071,
+          0.38999998569488525,
+          1.0399999618530273
+        ],
+        "maxNormalError": 1.3953330491034421e-8,
+        "degenerate": 0,
+        "geometrySha256": "60d3e05c845c8db3ec2fb78515d5b963355bf0498bea1be95ac7ac67ce6529c9"
+      },
+      "057-sharedR2": {
+        "triangles": 8000,
+        "min": [
+          -0.9708086252212524,
+          0.7799999713897705,
+          0.8500000238418579
+        ],
+        "max": [
+          -0.5179182291030884,
+          0.9399999976158142,
+          2.0999999046325684
+        ],
+        "maxNormalError": 3.058504904895898e-8,
+        "degenerate": 0,
+        "geometrySha256": "66dfccb37fe6f2006516e76f0d302a336fc24019f9b3bab52be027b983d332ba"
+      },
+      "057-sideR1": {
+        "triangles": 8000,
+        "min": [
+          -0.9611636400222778,
+          0.7799999713897705,
+          1.0449999570846558
+        ],
+        "max": [
+          -0.5179182291030884,
+          0.8858045339584351,
+          2.0999999046325684
+        ],
+        "maxNormalError": 3.218063127086168e-8,
+        "degenerate": 0,
+        "geometrySha256": "dd3f333f3a42492faaf2ac69918d1cf85d655b1fc73f24f70cd9f9fa45089b27"
+      },
+      "095-left-vehicle": {
+        "triangles": 4096,
+        "min": [
+          -0.9300000071525574,
+          0.06400000303983688,
+          -1.7059999704360962
+        ],
+        "max": [
+          -0.8899999856948853,
+          0.6539999842643738,
+          -1.1160000562667847
+        ],
+        "maxNormalError": 3.6982463980095304e-8,
+        "degenerate": 0,
+        "geometrySha256": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec"
+      },
+      "095-left-local": {
+        "triangles": 4096,
+        "min": [
+          -0.11500000208616257,
+          -0.29499998688697815,
+          -0.29499998688697815
+        ],
+        "max": [
+          -0.07500000298023224,
+          0.29499998688697815,
+          0.29499998688697815
+        ],
+        "maxNormalError": 3.6982463980095304e-8,
+        "degenerate": 0,
+        "geometrySha256": "ad64c7abafe313f5c4a6286e8878b391cf0279e71a2bc2b2b80ceff313061d67"
+      },
+      "095-right-vehicle": {
+        "triangles": 4096,
+        "min": [
+          0.8899999856948853,
+          0.06400000303983688,
+          -1.7059999704360962
+        ],
+        "max": [
+          0.9300000071525574,
+          0.6539999842643738,
+          -1.1160000562667847
+        ],
+        "maxNormalError": 3.6982463980095304e-8,
+        "degenerate": 0,
+        "geometrySha256": "f75d461258151ea70da615c581236d4eb737c09dc4766cd19282df8e8d7ff068"
+      },
+      "095-right-local": {
+        "triangles": 4096,
+        "min": [
+          0.07500000298023224,
+          -0.29499998688697815,
+          -0.29499998688697815
+        ],
+        "max": [
+          0.11500000208616257,
+          0.29499998688697815,
+          0.29499998688697815
+        ],
+        "maxNormalError": 3.6982463980095304e-8,
+        "degenerate": 0,
+        "geometrySha256": "d3a4730af03c47bad54599e4c4f67bc1d08be80a7f55f7eed76df235319b88ee"
+      }
+    },
+    "interfaces": {
+      "095-left-offsetM": 7.29560851731037e-8,
+      "095-right-offsetM": 7.29560851731037e-8,
+      "027-A-057": {
+        "sharedR2MaxM": 1.1102230246251565e-16,
+        "sideR1MaxM": 0.2946234885408833,
+        "samples": 1001
+      },
+      "027-B-057": {
+        "sharedR2MaxM": 1.1102230246251565e-16,
+        "sideR1MaxM": 0.2946234885408833,
+        "samples": 1001
+      },
+      "043-002": {
+        "AmaxM": 1.1102230246251565e-16,
+        "BmaxM": 0.1030776406404416,
+        "samples": 1001
+      },
+      "113-A": {
+        "frontExcessM": 0.019999980926513672,
+        "rearExcessM": 0.08999996185302739,
+        "halfWidthExcessM": 0.020000028610229537
+      },
+      "113-B": {
+        "frontExcessM": 0.019999980926513672,
+        "rearExcessM": 0.08999996185302739,
+        "halfWidthExcessM": 0
+      }
+    },
+    "blocked": [
+      "front shell crossings (owner diagnostic)",
+      "027/057 mesh seam/tessellation and thickness classification; no variant selection",
+      "043 actual glass/cowl/door interface",
+      "113 cabin bounds",
+      "095/139 hub/brake/arch swept clearance",
+      "128 trusted renderer binding, in-place mutation invalidation and GPU comparison",
+      "all final technical locks/production integration"
+    ]
+  },
+  "execution": "Exact read-only pinned source bodies; V8 JS with import/export adapter; no Node ESM or GPU execution. Both variants kept; no geometry or production change."
+}

@@ -1,2 +1,2 @@
 # PROGRESS
-R1 and R2 corrections on PR #16; main review baseline 6935add687bb14f035bc51cadfe1a18b515ba248. Manifest unchanged; five active, 145 lack approval, two front candidates, seven separate non-active studies. 91 checks executed in V8. Issue #7 remains open. No final assembly.
+R3 on PR #16. Main 1c0275af10c0f7c89e5ba82f0b784a8be621fd83; original technical manifest unchanged. 13 unique user-approved IDs, 5 locked active, 9 reviewed snapshots (004 already counted), 8 new unique IDs not active. Review inventory separate. 95 R3 checks passed in V8, including front hash gate and actual pinned cross-module checks. No final assembly. Issue #7 open.
