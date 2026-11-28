@@ -29,3 +29,5 @@ Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast
 | 024 | Rechter overgang naar motorkap | Nog te doen |
 | 025 | Linker overgang naar deur | Nog te doen |
 | 026 | Rechter overgang naar deur | Nog te doen |
+
+R2 review: shell-interference diagnostics completed; clean joint gate blocked. CPU PBR/photo comparison and isolated 004-r2/006/group views delivered; calibrated overlay/GPU and explicit approval open. No 007 final.

@@ -1,0 +1,233 @@
+{
+  "main": "6935add687bb14f035bc51cadfe1a18b515ba248",
+  "frontParent": "32ad259556d91fafc72e79abf88fb57a5c854b70",
+  "material": {
+    "pr": 12,
+    "head": "3482ffc3b5f06e388829da080b6774d766526d8e",
+    "blob": "1ea49b55d6003434745a2db44935209384327449",
+    "adapterAccepted": 7
+  },
+  "photo": {
+    "blob": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+    "sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c"
+  },
+  "hashes": {
+    "001": "321c494a7763806df4280b65405d38bd0da29854ac543eef44407a3e124d03e0",
+    "002": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+    "003-r3": "a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c",
+    "004": "c8e4abacb515c742d4ff4f20d8cacb5c5bc3cc88275add01c5bdb10b2401ba14",
+    "004-r2": "dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953",
+    "005-r2": "b85309b57e4adda14508adf1827852ae6fa88b188b3572ae5cf9b46eb333ec84",
+    "006": "8182ae3e6c65709dcba7010d4dd87f517563460d8ffc10acd9e55d788c2cf2d5"
+  },
+  "baselineTestScripts": 10,
+  "shellDiagnosticScripts": 1,
+  "npmExit": 0,
+  "geometryGate": "BLOCKED — cross-shell strict intersections",
+  "shell": {
+    "epsilonM": 1e-7,
+    "cellM": 0.04,
+    "pairs": {
+      "001/002": {
+        "candidates": 1004,
+        "contacts": 453,
+        "crossings": 0
+      },
+      "001/003-r3": {
+        "candidates": 152,
+        "contacts": 95,
+        "crossings": 0
+      },
+      "001/004": {
+        "candidates": 42,
+        "contacts": 26,
+        "crossings": 0
+      },
+      "001/005-r2": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "001/006": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "002/003-r3": {
+        "candidates": 4895,
+        "contacts": 3666,
+        "crossings": 105
+      },
+      "002/004": {
+        "candidates": 3953,
+        "contacts": 2790,
+        "crossings": 0
+      },
+      "002/005-r2": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "002/006": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "003-r3/004": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "003-r3/005-r2": {
+        "candidates": 8199,
+        "contacts": 3873,
+        "crossings": 707
+      },
+      "003-r3/006": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "004/005-r2": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "004/006": {
+        "candidates": 4141,
+        "contacts": 1824,
+        "crossings": 517
+      },
+      "005-r2/006": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "001/004-r2": {
+        "candidates": 152,
+        "contacts": 95,
+        "crossings": 0
+      },
+      "002/004-r2": {
+        "candidates": 5130,
+        "contacts": 3571,
+        "crossings": 105
+      },
+      "003-r3/004-r2": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "004-r2/005-r2": {
+        "candidates": 0,
+        "contacts": 0,
+        "crossings": 0
+      },
+      "004-r2/006": {
+        "candidates": 8199,
+        "contacts": 3873,
+        "crossings": 707
+      }
+    },
+    "examples": [
+      {
+        "pair": "002/003-r3",
+        "triangleA": 160,
+        "triangleB": 9424,
+        "centroidA": [
+          -0.608305553595225,
+          0.4938850204149882,
+          -2.165347178777059
+        ]
+      },
+      {
+        "pair": "002/004-r2",
+        "triangleA": 317,
+        "triangleB": 9424,
+        "centroidA": [
+          0.6085694432258606,
+          0.49270294109980267,
+          -2.170277754465739
+        ]
+      },
+      {
+        "pair": "003-r3/005-r2",
+        "triangleA": 80,
+        "triangleB": 2,
+        "centroidA": [
+          -0.6458333333333334,
+          0.4732067883014679,
+          -2.2322994073232016
+        ]
+      },
+      {
+        "pair": "004-r2/006",
+        "triangleA": 80,
+        "triangleB": 2,
+        "centroidA": [
+          0.6458333333333334,
+          0.4732067883014679,
+          -2.2322994073232016
+        ]
+      },
+      {
+        "pair": "004/006",
+        "triangleA": 764,
+        "triangleB": 3746,
+        "centroidA": [
+          0.7300347288449606,
+          0.5583271781603495,
+          -2.016319513320923
+        ]
+      }
+    ]
+  },
+  "render": {
+    "method": "CPU triangle raster, GGX/Smith/Schlick, approximate studio environment and clearcoat; not production shader",
+    "webgl": "blocked by environment: ERR_BLOCKED_BY_ADMINISTRATOR",
+    "fullPngSha256": "36e8ffcc58d9c05f989ed4c60b4fb559576b157cd3b9dfbf50593b30d4df196f",
+    "compactWebpBlob": "ea335a1e76258825905e2c872328618370ed2428",
+    "views": [
+      {
+        "label": "Active 001-005 | front",
+        "triangles": 35924,
+        "visiblePixels": 8694
+      },
+      {
+        "label": "Candidate 001-006 | front",
+        "triangles": 57140,
+        "visiblePixels": 10656
+      },
+      {
+        "label": "004-r2 | separate review",
+        "triangles": 9896,
+        "visiblePixels": 1093
+      },
+      {
+        "label": "006 | separate review",
+        "triangles": 14648,
+        "visiblePixels": 2833
+      },
+      {
+        "label": "Candidate | three-quarter",
+        "triangles": 57140,
+        "visiblePixels": 14777
+      },
+      {
+        "label": "Active 001-005 | three-quarter",
+        "triangles": 35924,
+        "visiblePixels": 11969
+      },
+      {
+        "label": "Candidate | legacy material",
+        "triangles": 57140,
+        "visiblePixels": 14777
+      },
+      {
+        "label": "Candidate | top",
+        "triangles": 57140,
+        "visiblePixels": 19080
+      }
+    ]
+  }
+}
