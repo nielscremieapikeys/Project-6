@@ -1,3 +1,3 @@
 # Voortgang
 
-R3: reviewed candidate heads pinned; actual 027/057/043/113/095/139 and 001/002 diagnostics executed. IF-04/05/08 and dynamic hypotheses documented; 13 user-approved IDs, 5 active (central register only). No selection or activation. Physical seams/shell, full moving geometry, owner consensus and independent R3 Node replay remain open.
+R4 IF01/04/05/07/08/10/11 proposed; actual 057-r3 seams, six floors, 002 proxy, 128 registry, mirror and contour diagnostics. R1–R3 preserved; no activation or variant selection. New owner parts absent at pinned heads. Native replay, physical gates and owner consensus open.

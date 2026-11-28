@@ -1,0 +1,10 @@
+# Shared R4 — contract proposals and direct pinned diagnostics
+Main a8e92d031c35927de93f768430dc96f48f84b41a; previous shared aa4ea804591690a0f5ea6941f809ddb605c409ca. WORK_RELEASE_R4, R3_COORDINATOR_REVIEW, USER_APPROVALS_R1, CONCURRENCY, PROGRESS and latest #20 review read. Main-only R4 delta coordinator docs. 13 user-approved, 5 locked; no transfer or selection. New eight part sources absent in inspected PR heads; no owner parts fabricated here.
+- IF01: separate trim/miter only; exterior byte-identical, positive thickness, closure, strict/coplanar/containment/self diagnostics. No hidden overlap allowance. Actual trim not in pinned heads.
+- IF05: actual 057-r3 technical candidate reproduces both family seams, shape unchanged; original meshes preserved. Open skin vs closed shell unresolved.
+- IF04: straight and bowed families separated; mathematical Coons boundary test, not actual 044. Mirror test is not 028/058 owner model. No thickness, hinge, seal, cowl or split inferred.
+- IF08: all six actual floor meshes compared. R2 top band nonbinding; preserve all. 114 local reference and six placement alternatives; actual seat unavailable.
+- IF07/11: actual hood source reproduces 27/28 potential triangles and 42 inside-vertex occurrences each at inward ±30° and +50 mm heave. Expanded ±35° study logged; solid tire proxy not physical collision. 096 packaging hypotheses from owner; rear motion math only, not 140.
+- IF10: actual 002 buffer and 128 adapter four registry tests; no GPU/native browser, no 129/044 production binding. Shader unchanged.
+- Executed 31 explicit assertion groups and sampled diagnostics in V8 with actual fetched source functions; only ESM wrappers adapted. Git blob IDs recorded; Node runner verifies blobs before native imports; native runner not separately executed. No full CI, no calibrated rendering. Previous coordinator runs historical.
+- Technical SVG shows seam grid and floor dimensions from actual meshes; not a photoreal car. Older proposals preserved. Owner consensus required.

@@ -1,0 +1,707 @@
+{
+  "status": "PASS_DIAGNOSTIC_ONLY",
+  "checks": 31,
+  "seams": [
+    {
+      "family": "sharedR2",
+      "variant": "A",
+      "sideVertices": 13,
+      "oldRearVertices": 33,
+      "oldShared": 5,
+      "technicalRearVertices": 13,
+      "newShared": 13,
+      "technicalTriangles": 3000,
+      "analyticG0M": 1.1102230246251565e-16,
+      "shapeDeltaM": 0,
+      "maxSampleNormalAngleDeg": 0.00021538291118285358,
+      "maxFloat32LineErrorM": 3.404905654781474e-8
+    },
+    {
+      "family": "sharedR2",
+      "variant": "B",
+      "sideVertices": 13,
+      "oldRearVertices": 33,
+      "oldShared": 5,
+      "technicalRearVertices": 13,
+      "newShared": 13,
+      "technicalTriangles": 3000,
+      "analyticG0M": 1.1102230246251565e-16,
+      "shapeDeltaM": 0,
+      "maxSampleNormalAngleDeg": 0.00021538291118285358,
+      "maxFloat32LineErrorM": 3.404905654781474e-8
+    },
+    {
+      "family": "sideR1",
+      "variant": "A",
+      "sideVertices": 9,
+      "oldRearVertices": 33,
+      "oldShared": 9,
+      "technicalRearVertices": 9,
+      "newShared": 9,
+      "technicalTriangles": 2000,
+      "analyticG0M": 1.5700924586837752e-16,
+      "shapeDeltaM": 0,
+      "maxSampleNormalAngleDeg": 0.0007821083879969108,
+      "maxFloat32LineErrorM": 5.118987920978076e-8
+    },
+    {
+      "family": "sideR1",
+      "variant": "B",
+      "sideVertices": 9,
+      "oldRearVertices": 33,
+      "oldShared": 9,
+      "technicalRearVertices": 9,
+      "newShared": 9,
+      "technicalTriangles": 2000,
+      "analyticG0M": 1.5700924586837752e-16,
+      "shapeDeltaM": 0,
+      "maxSampleNormalAngleDeg": 0.0007490383482113181,
+      "maxFloat32LineErrorM": 5.118987920978076e-8
+    }
+  ],
+  "floor": [
+    {
+      "variant": "A",
+      "height": "R1",
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -0.7200000286102295,
+          0.2549999952316284,
+          -1.0199999809265137
+        ],
+        "max": [
+          0.7200000286102295,
+          0.30000001192092896,
+          1.0399999618530273
+        ]
+      },
+      "thickness": 0.045,
+      "mockBasePenetrationM": 0,
+      "actualCabinAccepted": false
+    },
+    {
+      "variant": "A",
+      "height": "retain",
+      "triangles": 52,
+      "bounds": {
+        "min": [
+          -0.699999988079071,
+          0.2549999952316284,
+          -1
+        ],
+        "max": [
+          0.699999988079071,
+          0.30000001192092896,
+          0.949999988079071
+        ]
+      },
+      "thickness": 0.045,
+      "mockBasePenetrationM": 0,
+      "actualCabinAccepted": false
+    },
+    {
+      "variant": "A",
+      "height": "r2-top",
+      "triangles": 52,
+      "bounds": {
+        "min": [
+          -0.699999988079071,
+          0.1850000023841858,
+          -1
+        ],
+        "max": [
+          0.699999988079071,
+          0.23000000417232513,
+          0.949999988079071
+        ]
+      },
+      "thickness": 0.045,
+      "mockBasePenetrationM": 0.04499999761581422,
+      "actualCabinAccepted": false
+    },
+    {
+      "variant": "B",
+      "height": "R1",
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -0.699999988079071,
+          0.24500000476837158,
+          -1.0199999809265137
+        ],
+        "max": [
+          0.699999988079071,
+          0.38999998569488525,
+          1.0399999618530273
+        ]
+      },
+      "thickness": 0.055,
+      "mockBasePenetrationM": 0,
+      "actualCabinAccepted": false
+    },
+    {
+      "variant": "B",
+      "height": "retain",
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -0.699999988079071,
+          0.24500000476837158,
+          -1
+        ],
+        "max": [
+          0.699999988079071,
+          0.371052622795105,
+          0.949999988079071
+        ]
+      },
+      "thickness": 0.055,
+      "mockBasePenetrationM": 0,
+      "actualCabinAccepted": false
+    },
+    {
+      "variant": "B",
+      "height": "r2-top",
+      "triangles": 36,
+      "bounds": {
+        "min": [
+          -0.699999988079071,
+          0.16500000655651093,
+          -1
+        ],
+        "max": [
+          0.699999988079071,
+          0.2357894778251648,
+          0.949999988079071
+        ]
+      },
+      "thickness": 0.055,
+      "mockBasePenetrationM": 0.06499999344348908,
+      "actualCabinAccepted": false
+    }
+  ],
+  "glass": [
+    {
+      "family": "straight",
+      "variant": "A",
+      "boundaryResidualM": 5.438959822042073e-16,
+      "note": "mathematical boundary test, not 044 owner model"
+    },
+    {
+      "family": "bowed",
+      "variant": "A",
+      "boundaryResidualM": 5.438959822042073e-16,
+      "note": "mathematical boundary test, not 044 owner model"
+    },
+    {
+      "family": "straight",
+      "variant": "B",
+      "boundaryResidualM": 5.087681048627601e-16,
+      "note": "mathematical boundary test, not 044 owner model"
+    },
+    {
+      "family": "bowed",
+      "variant": "B",
+      "boundaryResidualM": 5.087681048627601e-16,
+      "note": "mathematical boundary test, not 044 owner model"
+    }
+  ],
+  "hood": [
+    {
+      "side": "left",
+      "yawDeg": -35,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.03508114103539578
+    },
+    {
+      "side": "left",
+      "yawDeg": -35,
+      "heaveM": 0,
+      "possibleTriangles": 4,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0
+    },
+    {
+      "side": "left",
+      "yawDeg": -35,
+      "heaveM": 0.05,
+      "possibleTriangles": 45,
+      "insideVertexOccurrences": 78,
+      "lowerBoundM": 0
+    },
+    {
+      "side": "left",
+      "yawDeg": -30,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.03532399192293055
+    },
+    {
+      "side": "left",
+      "yawDeg": -30,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.0009284002136329961
+    },
+    {
+      "side": "left",
+      "yawDeg": -30,
+      "heaveM": 0.05,
+      "possibleTriangles": 27,
+      "insideVertexOccurrences": 42,
+      "lowerBoundM": 0
+    },
+    {
+      "side": "left",
+      "yawDeg": -15,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.053039264408041215
+    },
+    {
+      "side": "left",
+      "yawDeg": -15,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.032360557855622245
+    },
+    {
+      "side": "left",
+      "yawDeg": -15,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.018336312098217466
+    },
+    {
+      "side": "left",
+      "yawDeg": 0,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.09954599096054306
+    },
+    {
+      "side": "left",
+      "yawDeg": 0,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.09530331143201184
+    },
+    {
+      "side": "left",
+      "yawDeg": 0,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.09292305762214373
+    },
+    {
+      "side": "left",
+      "yawDeg": 15,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11735110434721285
+    },
+    {
+      "side": "left",
+      "yawDeg": 15,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11735110434721285
+    },
+    {
+      "side": "left",
+      "yawDeg": 15,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11735110434721285
+    },
+    {
+      "side": "left",
+      "yawDeg": 30,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11051599387944444
+    },
+    {
+      "side": "left",
+      "yawDeg": 30,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11051599387944444
+    },
+    {
+      "side": "left",
+      "yawDeg": 30,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11051599387944444
+    },
+    {
+      "side": "left",
+      "yawDeg": 35,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.10457752912731216
+    },
+    {
+      "side": "left",
+      "yawDeg": 35,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.10457752912731216
+    },
+    {
+      "side": "left",
+      "yawDeg": 35,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.10457752912731216
+    },
+    {
+      "side": "right",
+      "yawDeg": -35,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.10457752912731216
+    },
+    {
+      "side": "right",
+      "yawDeg": -35,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.10457752912731216
+    },
+    {
+      "side": "right",
+      "yawDeg": -35,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.10457752912731216
+    },
+    {
+      "side": "right",
+      "yawDeg": -30,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11051599387944444
+    },
+    {
+      "side": "right",
+      "yawDeg": -30,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11051599387944444
+    },
+    {
+      "side": "right",
+      "yawDeg": -30,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11051599387944444
+    },
+    {
+      "side": "right",
+      "yawDeg": -15,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11735110434721285
+    },
+    {
+      "side": "right",
+      "yawDeg": -15,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11735110434721285
+    },
+    {
+      "side": "right",
+      "yawDeg": -15,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.11735110434721285
+    },
+    {
+      "side": "right",
+      "yawDeg": 0,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.09954599096054306
+    },
+    {
+      "side": "right",
+      "yawDeg": 0,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.09530331143201184
+    },
+    {
+      "side": "right",
+      "yawDeg": 0,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.09292305762214373
+    },
+    {
+      "side": "right",
+      "yawDeg": 15,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.053039264408041215
+    },
+    {
+      "side": "right",
+      "yawDeg": 15,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.032360557855622245
+    },
+    {
+      "side": "right",
+      "yawDeg": 15,
+      "heaveM": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.018336312098217466
+    },
+    {
+      "side": "right",
+      "yawDeg": 30,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.03532399192293055
+    },
+    {
+      "side": "right",
+      "yawDeg": 30,
+      "heaveM": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.0009284002136329961
+    },
+    {
+      "side": "right",
+      "yawDeg": 30,
+      "heaveM": 0.05,
+      "possibleTriangles": 28,
+      "insideVertexOccurrences": 42,
+      "lowerBoundM": 0
+    },
+    {
+      "side": "right",
+      "yawDeg": 35,
+      "heaveM": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0.03508114103539578
+    },
+    {
+      "side": "right",
+      "yawDeg": 35,
+      "heaveM": 0,
+      "possibleTriangles": 4,
+      "insideVertexOccurrences": 0,
+      "lowerBoundM": 0
+    },
+    {
+      "side": "right",
+      "yawDeg": 35,
+      "heaveM": 0.05,
+      "possibleTriangles": 46,
+      "insideVertexOccurrences": 78,
+      "lowerBoundM": 0
+    }
+  ],
+  "mirror": [
+    {
+      "family": "sharedR2",
+      "variant": "A",
+      "triangles": 6704,
+      "roundTripExact": true,
+      "maxFacetToStoredNormalDeg": 0.40460391538747015,
+      "note": "test mirror only, not actual 028"
+    },
+    {
+      "family": "sharedR2",
+      "variant": "B",
+      "triangles": 6704,
+      "roundTripExact": true,
+      "maxFacetToStoredNormalDeg": 0.40326750565943065,
+      "note": "test mirror only, not actual 028"
+    },
+    {
+      "family": "sideR1",
+      "variant": "A",
+      "triangles": 4640,
+      "roundTripExact": true,
+      "maxFacetToStoredNormalDeg": 0.01860762477088496,
+      "note": "test mirror only, not actual 028"
+    },
+    {
+      "family": "sideR1",
+      "variant": "B",
+      "triangles": 4640,
+      "roundTripExact": true,
+      "maxFacetToStoredNormalDeg": 0.04451070139132763,
+      "note": "test mirror only, not actual 028"
+    }
+  ],
+  "materials": [
+    {
+      "actualHoodTriangles": 8032,
+      "descriptor": "silver_metallic",
+      "identityTests": 4,
+      "note": "CPU adapter only; no actual WebGL or black paint descriptor"
+    }
+  ],
+  "wheel": [
+    {
+      "side": "left",
+      "pivot": [
+        -0.815,
+        0.359,
+        -1.411
+      ],
+      "rimTriangles": 4096,
+      "frontAngleForPoint7M": -1.9498607242339832
+    },
+    {
+      "side": "right",
+      "pivot": [
+        0.815,
+        0.359,
+        -1.411
+      ],
+      "rimTriangles": 4096,
+      "frontAngleForPoint7M": -1.9498607242339832
+    }
+  ],
+  "rearMotion": [
+    {
+      "distanceM": -0.7,
+      "angleRad": 1.8134715025906734,
+      "source": "139 actual function reused as math test, not 140"
+    },
+    {
+      "distanceM": 0,
+      "angleRad": 0,
+      "source": "139 actual function reused as math test, not 140"
+    },
+    {
+      "distanceM": 0.7,
+      "angleRad": -1.8134715025906734,
+      "source": "139 actual function reused as math test, not 140"
+    }
+  ],
+  "pins": {
+    "sideOld": {
+      "commit": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+      "path": "02-side-and-doors/parts/027-candidate.js",
+      "blob": "6b6fd4b97521603c518066549df7a38ef6a81a18"
+    },
+    "side": {
+      "commit": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+    },
+    "rear": {
+      "commit": "85fac01c8d3984da2cb7081d79c8901047a75c07",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+    },
+    "rear3": {
+      "commit": "85fac01c8d3984da2cb7081d79c8901047a75c07",
+      "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+      "blob": "feea6172d018d2e18aed8bd15727a4e45461edbc"
+    },
+    "roof": {
+      "commit": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+    },
+    "roofOld": {
+      "commit": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+      "path": "03-roof-and-glass/parts/043-study.mjs",
+      "blob": "c708eaca9c25836b5dbd5c876b929e821246a6f6"
+    },
+    "floor": {
+      "commit": "823e18bec989d22176a39aa0cdecf0ab1c0c2a48",
+      "path": "06-interior/parts/113-r1.js",
+      "blob": "defc7cc11501482c4b7f556866cfe7163d644e4a"
+    },
+    "floor3": {
+      "commit": "823e18bec989d22176a39aa0cdecf0ab1c0c2a48",
+      "path": "06-interior/parts/113-r3.js",
+      "blob": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c"
+    },
+    "wheel": {
+      "commit": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+    },
+    "anim": {
+      "commit": "0da653db7a63cc5ea460b3d0e40016699e2a56b6",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+    },
+    "silver": {
+      "commit": "90bda6d14cf495120dfee1ec4bb7fcd6e5bbf0e0",
+      "path": "07-materials/parts/128-silver.mjs",
+      "blob": "1ea49b55d6003434745a2db44935209384327449"
+    },
+    "binding": {
+      "commit": "90bda6d14cf495120dfee1ec4bb7fcd6e5bbf0e0",
+      "path": "07-materials/parts/128-binding-r2.mjs",
+      "blob": "910714b5c23ee11eb21e2d7a9494fcd17d82b51f"
+    },
+    "nose": {
+      "commit": "a8e92d031c35927de93f768430dc96f48f84b41a",
+      "path": "01-front/parts/001.js",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+    },
+    "hood": {
+      "commit": "a8e92d031c35927de93f768430dc96f48f84b41a",
+      "path": "01-front/parts/002.js",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5"
+    },
+    "wheelPackage": {
+      "commit": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+      "path": "05-wheels/parts/095-interface-r3.json",
+      "blob": "37c6a709ecc731030d7a1ae01d4af62850b28d4b"
+    }
+  },
+  "execution": "V8 actual fetched source functions; module wrappers adapted"
+}

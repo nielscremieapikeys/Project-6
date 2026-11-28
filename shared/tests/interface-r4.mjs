@@ -1,0 +1,4 @@
+// Node 22+; eight owner checkout roots in order 02,04,03,06,05,08,07,01(main).
+import {readFileSync} from 'node:fs';import {createHash} from 'node:crypto';import {resolve} from 'node:path';import {pathToFileURL} from 'node:url';import {audit} from '../prototypes/interface-r4.mjs';
+const d=JSON.parse(readFileSync(new URL('../INTERFACE_PROPOSALS_R4.json',import.meta.url),'utf8')),roots=process.argv.slice(2),owners=['02','04','03','06','05','08','07','01'];if(roots.length!==8)throw Error('Eight read-only checkout roots required');const m={};for(const [k,s] of Object.entries(d.pins)){const f=resolve(roots[owners.indexOf(s.path.slice(0,2))],s.path),b=readFileSync(f);if(createHash('sha1').update('blob '+b.length+String.fromCharCode(0)).update(b).digest('hex')!==s.blob)throw Error('blob mismatch '+k);if(!f.endsWith('.json'))m[k]=await import(pathToFileURL(f).href);}
+console.log(JSON.stringify(audit(d,m),null,2));

@@ -1,0 +1,411 @@
+{
+  "revision": "R4",
+  "status": "proposed",
+  "activation": false,
+  "variantSelection": null,
+  "sourceMain": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "sharedPrevious": "aa4ea804591690a0f5ea6941f809ddb605c409ca",
+  "pins": {
+    "sideOld": {
+      "commit": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+      "path": "02-side-and-doors/parts/027-candidate.js",
+      "blob": "6b6fd4b97521603c518066549df7a38ef6a81a18"
+    },
+    "side": {
+      "commit": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+    },
+    "rear": {
+      "commit": "85fac01c8d3984da2cb7081d79c8901047a75c07",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+    },
+    "rear3": {
+      "commit": "85fac01c8d3984da2cb7081d79c8901047a75c07",
+      "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+      "blob": "feea6172d018d2e18aed8bd15727a4e45461edbc"
+    },
+    "roof": {
+      "commit": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+    },
+    "roofOld": {
+      "commit": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+      "path": "03-roof-and-glass/parts/043-study.mjs",
+      "blob": "c708eaca9c25836b5dbd5c876b929e821246a6f6"
+    },
+    "floor": {
+      "commit": "823e18bec989d22176a39aa0cdecf0ab1c0c2a48",
+      "path": "06-interior/parts/113-r1.js",
+      "blob": "defc7cc11501482c4b7f556866cfe7163d644e4a"
+    },
+    "floor3": {
+      "commit": "823e18bec989d22176a39aa0cdecf0ab1c0c2a48",
+      "path": "06-interior/parts/113-r3.js",
+      "blob": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c"
+    },
+    "wheel": {
+      "commit": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+    },
+    "anim": {
+      "commit": "0da653db7a63cc5ea460b3d0e40016699e2a56b6",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+    },
+    "silver": {
+      "commit": "90bda6d14cf495120dfee1ec4bb7fcd6e5bbf0e0",
+      "path": "07-materials/parts/128-silver.mjs",
+      "blob": "1ea49b55d6003434745a2db44935209384327449"
+    },
+    "binding": {
+      "commit": "90bda6d14cf495120dfee1ec4bb7fcd6e5bbf0e0",
+      "path": "07-materials/parts/128-binding-r2.mjs",
+      "blob": "910714b5c23ee11eb21e2d7a9494fcd17d82b51f"
+    },
+    "nose": {
+      "commit": "a8e92d031c35927de93f768430dc96f48f84b41a",
+      "path": "01-front/parts/001.js",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+    },
+    "hood": {
+      "commit": "a8e92d031c35927de93f768430dc96f48f84b41a",
+      "path": "01-front/parts/002.js",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5"
+    },
+    "wheelPackage": {
+      "commit": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+      "path": "05-wheels/parts/095-interface-r3.json",
+      "blob": "37c6a709ecc731030d7a1ae01d4af62850b28d4b"
+    }
+  },
+  "approval": {
+    "userApprovedIds": 13,
+    "activeLockedIds": 5,
+    "transfer": false,
+    "sharedExcluded": true
+  },
+  "contracts": {
+    "IF-01": {
+      "owners": [
+        "01-front",
+        "09-assembly",
+        "shared"
+      ],
+      "status": "proposed",
+      "trimStudyOnly": true,
+      "exterior": "exact original Float32 exterior triangle records including positions, normals, tone and order",
+      "minThicknessM": null,
+      "permittedPenetrationM": null,
+      "clearanceM": null,
+      "allowedContact": null,
+      "acceptance": [
+        "exterior byte-identical",
+        "closed oriented two-manifold candidate",
+        "positive local thickness along defined inward path",
+        "strict/coplanar intersection and both-direction containment plus self-intersection",
+        "separate boundary contact and numerical epsilon; no hidden-overlap waiver"
+      ],
+      "displayAlternative": "separate exterior rendering and collision model; not a physical acceptance",
+      "lamp007": {
+        "apertureCurve": null,
+        "depth": null,
+        "cutApprovedPanel": false
+      }
+    },
+    "IF-04": {
+      "owners": [
+        "02-side-and-doors",
+        "03-roof-and-glass",
+        "08-animations"
+      ],
+      "status": "proposed",
+      "families": {
+        "straight": {
+          "side": "027-r21 A/B",
+          "roof": "043-study-r2 A/B",
+          "belt": "actual glassBoundary(t), t=(z+1.05)/1.9",
+          "guide": "actual sideGuide root to belt endpoint"
+        },
+        "bowed": {
+          "side": "027-candidate A/B",
+          "roof": "043-study A/B",
+          "belt": "actual surface(t,1)",
+          "guide": null
+        }
+      },
+      "mirror": "reflect position/normal X only, reverse triangle winding, preserve tone",
+      "windshield044": {
+        "boundaries": [
+          "lower(A|B,t)",
+          "upper(t)",
+          "pillar(A|B,L,t)",
+          "pillar(A|B,R,t)"
+        ],
+        "surface": "Coons boundary test",
+        "family": "straight A/B separate"
+      },
+      "door029030": "reference curves only",
+      "movingFixedSplit": null,
+      "sealGapM": null,
+      "glassThicknessM": null,
+      "doorThicknessM": null,
+      "hingePivot": null,
+      "hingeAxis": null,
+      "rangeRad": null
+    },
+    "IF-05": {
+      "owners": [
+        "02-side-and-doors",
+        "04-rear-and-spoiler"
+      ],
+      "status": "proposed",
+      "families": [
+        {
+          "id": "sharedR2",
+          "side": "027-r21 A/B",
+          "rear": "057-r2 sharedR2",
+          "technical": "057-r3 sharedR2 (12 subdivisions)",
+          "seamZ": 0.85,
+          "outer": [
+            -0.97,
+            0.88,
+            0.85
+          ],
+          "inner": [
+            -0.7,
+            0.94,
+            0.85
+          ]
+        },
+        {
+          "id": "sideR1",
+          "side": "027-candidate A/B",
+          "rear": "057-r2 sideR1",
+          "technical": "057-r3 sideR1 (8 subdivisions)",
+          "seamZ": 1.045,
+          "outer": [
+            -0.955,
+            0.845,
+            1.045
+          ],
+          "inner": [
+            -0.907,
+            0.863,
+            1.045
+          ]
+        }
+      ],
+      "parameter": "v=0 outer,1 inner",
+      "right028058": "mirror same family; no cross-family combination",
+      "grid": "12/12 or 8/8 technical alternatives, no automatic replacement",
+      "physicalSeamGapM": null,
+      "rearSkinThicknessM": null,
+      "closedJoint": null
+    },
+    "IF-07": {
+      "owners": [
+        "01-front",
+        "05-wheels",
+        "08-animations",
+        "04-rear-and-spoiler"
+      ],
+      "status": "proposed",
+      "front": {
+        "centerAbsX": 0.815,
+        "y": 0.359,
+        "z": -1.411,
+        "r": 0.359,
+        "w": 0.255
+      },
+      "rear": {
+        "centerAbsX": 0.815,
+        "y": 0.386,
+        "z": 1.478,
+        "r": 0.386,
+        "w": 0.29
+      },
+      "packaging096": {
+        "hub": {
+          "r": 0.09,
+          "outwardX": [
+            -0.04,
+            0.025
+          ]
+        },
+        "disc": {
+          "r": 0.17,
+          "outwardX": [
+            -0.055,
+            -0.025
+          ]
+        },
+        "caliper": {
+          "outerR": 0.205,
+          "outwardX": [
+            -0.075,
+            0.005
+          ],
+          "angularCoverage": null
+        }
+      },
+      "rim": {
+        "outerDiameter": 0.59,
+        "beadSeatDatum": 0.57,
+        "beadSeatActual": null,
+        "spokeLanding": {
+          "r": 0.276,
+          "outwardX": [
+            0.081,
+            0.1078
+          ]
+        },
+        "lipFace": 0.115,
+        "fullWidth": null,
+        "offset": null,
+        "mountingFaceHypothesis": 0.025,
+        "conditionalET": 0.025,
+        "conditionalFullRimCenterline": 0
+      },
+      "sweep": {
+        "frontSteerDeg": [
+          -35,
+          -30,
+          -15,
+          0,
+          15,
+          30,
+          35
+        ],
+        "rearSteerDeg": [
+          0
+        ],
+        "verticalTravelM": [
+          -0.05,
+          0,
+          0.05
+        ],
+        "camberDeg": 0,
+        "clearancePaddingM": 0.01,
+        "steeringPivot": "nominal center (not actual kingpin)",
+        "finalSteer": null,
+        "finalTravel": null,
+        "finalCamber": null,
+        "finalClearance": null
+      },
+      "arch019020": "conservative swept cylinder AABB study, not actual arch; preserve 002",
+      "steeringAxis": null,
+      "actualHub": null,
+      "actualTire": null,
+      "actualClearance": null
+    },
+    "IF-08": {
+      "owners": [
+        "02-side-and-doors",
+        "03-roof-and-glass",
+        "06-interior"
+      ],
+      "status": "proposed",
+      "floorStation": "[z,halfWidth,topY]; bottomY=topY-thickness",
+      "historicalR2Band": {
+        "topY": [
+          0.22,
+          0.24
+        ],
+        "binding": false
+      },
+      "reviewedR1": "A/B unchanged; z[-1.02,1.04]",
+      "newR3": "A/B × retain/r2-top, not user-reviewed; z[-1,.95], |X|<=.70",
+      "mockCabin": {
+        "min": [
+          -0.76,
+          0.23,
+          -1.08
+        ],
+        "max": [
+          0.76,
+          1.08,
+          1.08
+        ],
+        "note": "Rectangular hypothetical interior clearance, not a real shell"
+      },
+      "seat114": {
+        "coordinateSpace": "local",
+        "localOrigin": "proposed center of seat underside at support reference; +Y up,-Z forward",
+        "placement": "six separate floor placement alternatives",
+        "rails": null,
+        "headroom": null,
+        "seatAttachment": null
+      },
+      "actualSill": null,
+      "actualFirewall": null,
+      "roofInner": null,
+      "physicalClearance": null
+    },
+    "IF-10": {
+      "owners": [
+        "07-materials",
+        "03-roof-and-glass",
+        "09-assembly"
+      ],
+      "status": "proposed",
+      "stride": 7,
+      "descriptorColorSpace": "linear-sRGB",
+      "zone": "explicit draw zone, no tone-only ownership",
+      "registry": "identity-bound WeakMap, buffer/source provenance, invalidate on changes, legacy fallback",
+      "paint129": "separate opt-in descriptor, no approval transfer",
+      "glass044": "explicit glass zone; separate transparent pass opt-in",
+      "glassTransmission": null,
+      "glassThickness": null,
+      "blendPolicy": null,
+      "productionWebGL": null
+    },
+    "IF-11": {
+      "owners": [
+        "08-animations",
+        "05-wheels",
+        "09-assembly"
+      ],
+      "status": "proposed",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "forward": "-Z",
+      "frontRadius": 0.359,
+      "rearRadius": 0.386,
+      "rear140": "independent signed distance per side; negative forward; delta=-distance/r; no real rear mesh",
+      "rearPivots": {
+        "left": [
+          -0.815,
+          0.386,
+          1.478
+        ],
+        "right": [
+          0.815,
+          0.386,
+          1.478
+        ]
+      },
+      "order": "local spin then steer then heave/center translation; vehicle geometry no extra center; caliper steer/heave only",
+      "actualRearHub": null,
+      "actualSteeringAxis": null,
+      "actualTravel": null,
+      "rendererBinding": null
+    }
+  },
+  "newStudiesAtPinnedHeads": {
+    "114": null,
+    "129": null,
+    "140": null,
+    "007": null,
+    "028": null,
+    "044": null,
+    "058": null,
+    "096": null
+  }
+}
