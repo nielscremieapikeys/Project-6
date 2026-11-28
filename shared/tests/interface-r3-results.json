@@ -1,0 +1,948 @@
+{
+  "status": "PASS_DIAGNOSTIC_NOT_TECHNICAL_ACCEPTANCE",
+  "checks": 6027,
+  "g0M": 1.1102230246251565e-16,
+  "maxLongitudinalTangentAngleDeg": 0.00004774266808483416,
+  "maxSurfaceNormalAngleDeg": 0.00002158207384712059,
+  "sideR1MismatchRangeM": [
+    0.19851256435802755,
+    0.2946234885408833
+  ],
+  "tessellation": {
+    "sideSegments": 12,
+    "rearSegments": 32,
+    "commonParameters": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "sideOnly": 8,
+    "rearOnly": 28,
+    "maxChordResidualM": 1.1102230246251565e-16
+  },
+  "hoodAResidualM": 1.1102230246251565e-16,
+  "guideToBeltEndpointM": 0,
+  "sideBeltABResidualM": 0,
+  "sideMesh": {
+    "A": {
+      "triangles": 6704,
+      "box": {
+        "min": [
+          -0.9700000286102295,
+          0.8199999928474426,
+          -1.0499999523162842
+        ],
+        "max": [
+          -0.6970000267028809,
+          0.9511166214942932,
+          0.8500000238418579
+        ]
+      }
+    },
+    "B": {
+      "triangles": 6704,
+      "box": {
+        "min": [
+          -0.9941818714141846,
+          0.8199999928474426,
+          -1.0499999523162842
+        ],
+        "max": [
+          -0.6970000267028809,
+          0.9511166214942932,
+          0.8500000238418579
+        ]
+      }
+    }
+  },
+  "rearMesh": {
+    "sharedR2": {
+      "triangles": 8000,
+      "box": {
+        "min": [
+          -0.9708086252212524,
+          0.7799999713897705,
+          0.8500000238418579
+        ],
+        "max": [
+          -0.5179182291030884,
+          0.9399999976158142,
+          2.0999999046325684
+        ]
+      }
+    },
+    "sideR1": {
+      "triangles": 8000,
+      "box": {
+        "min": [
+          -0.9611636400222778,
+          0.7799999713897705,
+          1.0449999570846558
+        ],
+        "max": [
+          -0.5179182291030884,
+          0.8858045339584351,
+          2.0999999046325684
+        ]
+      }
+    }
+  },
+  "floor": {
+    "A": {
+      "triangles": 36,
+      "box": {
+        "min": [
+          -0.7200000286102295,
+          0.2549999952316284,
+          -1.0199999809265137
+        ],
+        "max": [
+          0.7200000286102295,
+          0.30000001192092896,
+          1.0399999618530273
+        ]
+      },
+      "thickness": 0.045,
+      "frontStaticZGapM": 0.032000019073486374,
+      "rearStaticZGapM": 0.05200003814697274,
+      "wheelAabbOverlapCases": 0
+    },
+    "B": {
+      "triangles": 36,
+      "box": {
+        "min": [
+          -0.699999988079071,
+          0.24500000476837158,
+          -1.0199999809265137
+        ],
+        "max": [
+          0.699999988079071,
+          0.38999998569488525,
+          1.0399999618530273
+        ]
+      },
+      "thickness": 0.055,
+      "frontStaticZGapM": 0.032000019073486374,
+      "rearStaticZGapM": 0.05200003814697274,
+      "wheelAabbOverlapCases": 0
+    }
+  },
+  "wheel": {
+    "left": {
+      "triangles": 4096,
+      "localVehicleMaxM": 7.445123585367894e-8,
+      "spinSpaceMaxM": 7.445123585666946e-8,
+      "steerTravelCases": 15,
+      "outsideTireAabbVertices": 0
+    },
+    "right": {
+      "triangles": 4096,
+      "localVehicleMaxM": 7.445123585367894e-8,
+      "spinSpaceMaxM": 7.445123585666946e-8,
+      "steerTravelCases": 15,
+      "outsideTireAabbVertices": 0
+    }
+  },
+  "doorProxy": {
+    "A": [
+      {
+        "angleDeg": 0,
+        "box": {
+          "min": [
+            -0.9700000286102295,
+            0.8199999928474426,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6970000267028809,
+            0.9511166214942932,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      },
+      {
+        "angleDeg": 15,
+        "box": {
+          "min": [
+            -0.9635379081866129,
+            0.859223564210659,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.678441175745662,
+            0.9363073619814487,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      },
+      {
+        "angleDeg": 30,
+        "box": {
+          "min": [
+            -0.9532050657502772,
+            0.8585000269321261,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6654337459308833,
+            0.9823205182512726,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      },
+      {
+        "angleDeg": 45,
+        "box": {
+          "min": [
+            -0.9297056173695277,
+            0.857878710339346,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6574825367323925,
+            1.0226345765316454,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      },
+      {
+        "angleDeg": 60,
+        "box": {
+          "min": [
+            -0.8946410116168378,
+            0.8454404214948606,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6550307897017111,
+            1.0518653571877319,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      }
+    ],
+    "B": [
+      {
+        "angleDeg": 0,
+        "box": {
+          "min": [
+            -0.9941818714141846,
+            0.8199999928474426,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6970000267028809,
+            0.9511166214942932,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      },
+      {
+        "angleDeg": 15,
+        "box": {
+          "min": [
+            -0.9862367360097336,
+            0.859223564210659,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.678441175745662,
+            0.9363073619814487,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      },
+      {
+        "angleDeg": 30,
+        "box": {
+          "min": [
+            -0.9634283154792235,
+            0.8585000269321261,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6654337459308833,
+            0.9823205182512726,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      },
+      {
+        "angleDeg": 45,
+        "box": {
+          "min": [
+            -0.9297056173695277,
+            0.857878710339346,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6574825367323925,
+            1.0283051821176952,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      },
+      {
+        "angleDeg": 60,
+        "box": {
+          "min": [
+            -0.8946410116168378,
+            0.8454404214948606,
+            -1.0499999523162842
+          ],
+          "max": [
+            -0.6550307897017111,
+            1.0641058784318222,
+            0.8500000238418579
+          ]
+        },
+        "staticTireAabbOverlapCount": 0,
+        "floorAabbOverlap": false
+      }
+    ]
+  },
+  "sweepCases": 72,
+  "sweep": [
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": -30,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": -30,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": -30,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": -15,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": -15,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": -15,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": 0,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": 0,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": 0,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": 15,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": 15,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": 15,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": 30,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": 30,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": -1,
+      "steer": 30,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": -30,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": -30,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": -30,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": -15,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": -15,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": -15,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": 0,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": 0,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": 0,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": 15,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": 15,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": 15,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": 30,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": 30,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "front",
+      "sign": 1,
+      "steer": 30,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "rear",
+      "sign": -1,
+      "steer": 0,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "rear",
+      "sign": -1,
+      "steer": 0,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "rear",
+      "sign": -1,
+      "steer": 0,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "rear",
+      "sign": 1,
+      "steer": 0,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "rear",
+      "sign": 1,
+      "steer": 0,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "A",
+      "axle": "rear",
+      "sign": 1,
+      "steer": 0,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": -30,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": -30,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": -30,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": -15,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": -15,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": -15,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": 0,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": 0,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": 0,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": 15,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": 15,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": 15,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": 30,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": 30,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": -1,
+      "steer": 30,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": -30,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": -30,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": -30,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": -15,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": -15,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": -15,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": 0,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": 0,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": 0,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": 15,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": 15,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": 15,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": 30,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": 30,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "front",
+      "sign": 1,
+      "steer": 30,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "rear",
+      "sign": -1,
+      "steer": 0,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "rear",
+      "sign": -1,
+      "steer": 0,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "rear",
+      "sign": -1,
+      "steer": 0,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "rear",
+      "sign": 1,
+      "steer": 0,
+      "travel": -0.05,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "rear",
+      "sign": 1,
+      "steer": 0,
+      "travel": 0,
+      "floorSegmentAabbHits": 0
+    },
+    {
+      "variant": "B",
+      "axle": "rear",
+      "sign": 1,
+      "steer": 0,
+      "travel": 0.05,
+      "floorSegmentAabbHits": 0
+    }
+  ],
+  "sweptOverlapCases": 0,
+  "limits": "AABB overlaps are conservative candidates, not collisions. No complete door/glass/tire/arch/cabin shell, no continuous sweep or physical clearance acceptance. Mesh T-junction unresolved.",
+  "pins": {
+    "side": {
+      "commit": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+    },
+    "rear": {
+      "commit": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+    },
+    "roof": {
+      "commit": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+    },
+    "floor": {
+      "commit": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "path": "06-interior/parts/113-r1.js",
+      "blob": "defc7cc11501482c4b7f556866cfe7163d644e4a"
+    },
+    "wheel": {
+      "commit": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+    },
+    "anim": {
+      "commit": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+    },
+    "nose": {
+      "commit": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+      "path": "01-front/parts/001.js",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+    },
+    "hood": {
+      "commit": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+      "path": "01-front/parts/002.js",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5"
+    }
+  },
+  "execution": "V8 exact fetched source bodies, ESM wrappers adapted"
+}

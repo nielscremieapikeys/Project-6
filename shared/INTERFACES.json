@@ -157,5 +157,13 @@
     "prototype": "prototypes/interface-r2.1.mjs",
     "mainReviewed": "6935add687bb14f035bc51cadfe1a18b515ba248",
     "note": "Cross-PR candidate coordination; R2 data retained."
+  },
+  "r3ProposalIndex": {
+    "status": "proposed",
+    "activation": false,
+    "file": "INTERFACE_PROPOSALS_R3.json",
+    "prototype": "prototypes/interface-r3.mjs",
+    "mainReviewed": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+    "note": "Latest reviewed source compatibility, historical R2/R2.1 retained; no activation."
   }
 }

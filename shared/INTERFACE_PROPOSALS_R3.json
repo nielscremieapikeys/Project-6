@@ -1,0 +1,308 @@
+{
+  "revision": "R3",
+  "status": "proposed",
+  "activation": false,
+  "variantSelection": null,
+  "mainReviewed": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+  "previousSharedHead": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+  "pins": {
+    "side": {
+      "commit": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+    },
+    "rear": {
+      "commit": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+    },
+    "roof": {
+      "commit": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+    },
+    "floor": {
+      "commit": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "path": "06-interior/parts/113-r1.js",
+      "blob": "defc7cc11501482c4b7f556866cfe7163d644e4a"
+    },
+    "wheel": {
+      "commit": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+    },
+    "anim": {
+      "commit": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+    },
+    "nose": {
+      "commit": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+      "path": "01-front/parts/001.js",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+    },
+    "hood": {
+      "commit": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+      "path": "01-front/parts/002.js",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5"
+    }
+  },
+  "approvalPolicy": "Nine reviewed candidate entries definitively user-approved at pinned heads; 13 unique IDs, 5 active. No approval transfer to changed revisions. Shared excluded. No variant selection.",
+  "IF04": {
+    "status": "proposed",
+    "owners": [
+      "02-side-and-doors",
+      "03-roof-and-glass",
+      "08-animations"
+    ],
+    "frontBelt": {
+      "z": -1.05,
+      "point": [
+        -0.76,
+        0.86,
+        -1.05
+      ]
+    },
+    "rearBelt": {
+      "z": 0.85,
+      "point": [
+        -0.7,
+        0.94,
+        0.8499999999999999
+      ]
+    },
+    "curves": {
+      "belt": "027-r21.glassBoundary(t), common to A/B, t=(z+1.05)/1.9",
+      "pillar": "043-study-r2.pillar(A|B,L|R,t)",
+      "sideGuide": "043-study-r2.sideGuide(A|B,L|R,t), ends at belt front point",
+      "upper": "043-study-r2.upper(t)"
+    },
+    "physicalGlassThickness": null,
+    "sealGap": null,
+    "fixedMovingSplit": null,
+    "hinge": null,
+    "actualGlassSurface": null,
+    "doorMesh": null
+  },
+  "IF05": {
+    "status": "proposed",
+    "owners": [
+      "02-side-and-doors",
+      "04-rear-and-spoiler"
+    ],
+    "reviewedCompatiblePair": "027-r21 A or B + 057-r2 sharedR2 (diagnostic, not selection)",
+    "seamZ": 0.85,
+    "outer": [
+      -0.97,
+      0.88,
+      0.85
+    ],
+    "inner": [
+      -0.7,
+      0.94,
+      0.85
+    ],
+    "parameter": "v=0 outer,1 inner; both evaluate same v. 027 u=1 and 057 sharedR2 u=0.",
+    "sideDzOuter": [
+      -0.015,
+      0.005,
+      1
+    ],
+    "sideDzInner": [
+      0.025,
+      -0.045,
+      1
+    ],
+    "segments": {
+      "side": 12,
+      "rear": 32,
+      "commonExactGrid": 4,
+      "proposedFutureSharedGrid": 96
+    },
+    "alternative": "057 sideR1 at z=1.045 remains reviewed alternative, NOT compatible with 027-r21. Earlier R2.1 adapter at z=1.045 is historical candidate, not current sharedR2 pair.",
+    "physicalGap": null,
+    "physicalThicknessMatch": null
+  },
+  "IF08": {
+    "status": "proposed",
+    "owners": [
+      "01-front",
+      "02-side-and-doors",
+      "03-roof-and-glass",
+      "05-wheels",
+      "06-interior"
+    ],
+    "previousR2Mock": {
+      "z": [
+        -1,
+        0.95
+      ],
+      "maxAbsX": 0.7,
+      "floorY": [
+        0.22,
+        0.24
+      ]
+    },
+    "floor": {
+      "stationDefinition": "[z,halfWidth,TOP y]; bottom=top-thickness; linear interpolation along z; closed floor mesh",
+      "variants": {
+        "A": {
+          "label": "Vlakke lage vloer",
+          "thickness": 0.045,
+          "stations": [
+            [
+              -1.02,
+              0.57,
+              0.3
+            ],
+            [
+              -0.65,
+              0.72,
+              0.3
+            ],
+            [
+              0.35,
+              0.72,
+              0.3
+            ],
+            [
+              0.85,
+              0.59,
+              0.3
+            ],
+            [
+              1.04,
+              0.47,
+              0.3
+            ]
+          ]
+        },
+        "B": {
+          "label": "Geprofileerde hogere vloer",
+          "thickness": 0.055,
+          "stations": [
+            [
+              -1.02,
+              0.55,
+              0.36
+            ],
+            [
+              -0.65,
+              0.7,
+              0.3
+            ],
+            [
+              0.35,
+              0.7,
+              0.3
+            ],
+            [
+              0.85,
+              0.57,
+              0.35
+            ],
+            [
+              1.04,
+              0.45,
+              0.39
+            ]
+          ]
+        }
+      }
+    },
+    "sharedStudyEnvelope": {
+      "min": [
+        -0.76,
+        0.23,
+        -1.08
+      ],
+      "max": [
+        0.76,
+        1.08,
+        1.08
+      ],
+      "meaning": "Existing 113 hypothetical box, proposed only to accommodate both unchanged floor variants. Not measured shell, floor-edge interface or headroom."
+    },
+    "actualFirewall": null,
+    "actualSill": null,
+    "actualRoofInner": null,
+    "seatRails": null,
+    "doorSweep": null
+  },
+  "dynamic": {
+    "status": "hypothesis-only",
+    "owners": [
+      "02-side-and-doors",
+      "03-roof-and-glass",
+      "05-wheels",
+      "06-interior",
+      "08-animations"
+    ],
+    "wheels": {
+      "front": {
+        "z": -1.411,
+        "r": 0.359,
+        "w": 0.255,
+        "x": 0.815
+      },
+      "rear": {
+        "z": 1.478,
+        "r": 0.386,
+        "w": 0.29,
+        "x": 0.815
+      },
+      "steerDegrees": [
+        -30,
+        -15,
+        0,
+        15,
+        30
+      ],
+      "travelM": [
+        -0.05,
+        0,
+        0.05
+      ],
+      "rearSteerDegrees": [
+        0
+      ],
+      "pivot": "nominal tire center; no actual kingpin",
+      "note": "sampled diagnostic values, not vehicle mechanical limits; positive travel raises wheel center."
+    },
+    "doorProxy": {
+      "pivot": [
+        -0.76,
+        0.86,
+        -1.05
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "anglesDeg": [
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "note": "arbitrary longitudinal-axis lift of existing 027 shoulder strip ONLY, not real door/pivot or clearance acceptance."
+    },
+    "hub": null,
+    "brake": null,
+    "actualRanges": null
+  },
+  "frontShell": {
+    "status": "open",
+    "note": "Strict shell crossing pairs from front PR #19 not accepted as permitted interference. Propose separate inner joint trim/miter study with unchanged exterior; test watertightness, positive thickness, intersections and containment. No change to existing geometry."
+  },
+  "runtime": {
+    "status": "proposed",
+    "coordinateSpace": [
+      "vehicle",
+      "local"
+    ],
+    "rule": "vehicle geometry no additional pivot translation; local mirrored geometry translated once; material zone binding explicit and hash-bound, legacy fallback; candidate inventory separated from active."
+  }
+}
