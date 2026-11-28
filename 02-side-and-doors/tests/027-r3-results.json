@@ -1,0 +1,1573 @@
+{
+  "variants": {
+    "A": {
+      "mesh": {
+        "triangles": 6704,
+        "boundaryEdges": 0,
+        "nonManifoldOrMiswoundEdges": 0,
+        "minAreaM2": 0.0000049999308586734514,
+        "maxNormalLengthError": 3.264519432555346e-8,
+        "minNormalFaceDot": 0.9999750615792701,
+        "signedVolumeM3": 0.0004064289697082934
+      },
+      "analyticG0M": 1.1102230246251565e-16,
+      "analyticG1Deg": 0.00004775030141577827,
+      "analyticNormalAngleDeg": 0.00006380494429904212,
+      "tessellatedSameVMaxM": 5.772536752967011e-8,
+      "sideTessToAnalyticM": 4.143273173008633e-8,
+      "rearTessToAnalyticM": 4.271619997875543e-8,
+      "sideNodeFloat32M": 4.143273173008633e-8,
+      "rearNodeFloat32M": 4.271619997875543e-8,
+      "sideEdgeSegments": 12,
+      "rearEdgeSegments": 32,
+      "rearFirstFacetVsSideNormalDeg": 0.14423428639897956,
+      "wrongPairG0M": 0.2946234885408833,
+      "legacyPairG0M": 1.5700924586837752e-16
+    },
+    "B": {
+      "mesh": {
+        "triangles": 6704,
+        "boundaryEdges": 0,
+        "nonManifoldOrMiswoundEdges": 0,
+        "minAreaM2": 0.0000049999308586734514,
+        "maxNormalLengthError": 3.2573380548406305e-8,
+        "minNormalFaceDot": 0.9999752260175832,
+        "signedVolumeM3": 0.000406544243475538
+      },
+      "analyticG0M": 1.1102230246251565e-16,
+      "analyticG1Deg": 0.00004775030141577827,
+      "analyticNormalAngleDeg": 0.00006380494429904212,
+      "tessellatedSameVMaxM": 5.772536752967011e-8,
+      "sideTessToAnalyticM": 4.143273173008633e-8,
+      "rearTessToAnalyticM": 4.271619997875543e-8,
+      "sideNodeFloat32M": 4.143273173008633e-8,
+      "rearNodeFloat32M": 4.271619997875543e-8,
+      "sideEdgeSegments": 12,
+      "rearEdgeSegments": 32,
+      "rearFirstFacetVsSideNormalDeg": 0.14423409609070262,
+      "wrongPairG0M": 0.2946234885408833,
+      "legacyPairG0M": 1.5700924586837752e-16
+    }
+  },
+  "roof": {
+    "AA": {
+      "frontGuideG0M": 0,
+      "frontGuideTangentAngleDeg": 28.67854427175805,
+      "rearGlassG0M": 1.1102230246251565e-16,
+      "pillarRootSeparateDistanceM": 0.5084378034725585,
+      "guideToClosedBeltHasPhysicalGap": false,
+      "physicalGapKnown": false
+    },
+    "AB": {
+      "frontGuideG0M": 0,
+      "frontGuideTangentAngleDeg": 34.262469759233724,
+      "rearGlassG0M": 1.1102230246251565e-16,
+      "pillarRootSeparateDistanceM": 0.4159134525355003,
+      "guideToClosedBeltHasPhysicalGap": false,
+      "physicalGapKnown": false
+    },
+    "BA": {
+      "frontGuideG0M": 0,
+      "frontGuideTangentAngleDeg": 28.67854427175805,
+      "rearGlassG0M": 1.1102230246251565e-16,
+      "pillarRootSeparateDistanceM": 0.5084378034725585,
+      "guideToClosedBeltHasPhysicalGap": false,
+      "physicalGapKnown": false
+    },
+    "BB": {
+      "frontGuideG0M": 0,
+      "frontGuideTangentAngleDeg": 34.262469759233724,
+      "rearGlassG0M": 1.1102230246251565e-16,
+      "pillarRootSeparateDistanceM": 0.4159134525355003,
+      "guideToClosedBeltHasPhysicalGap": false,
+      "physicalGapKnown": false
+    }
+  },
+  "other": {
+    "rearMesh": {
+      "triangles": 8000,
+      "boundaryEdges": 314,
+      "nonManifoldOrMiswoundEdges": 0,
+      "minAreaM2": 0.00004321643233826897,
+      "maxNormalLengthError": 3.058504904895898e-8,
+      "minNormalFaceDot": 0.9999999694065573,
+      "signedVolumeM3": null
+    },
+    "rearAlternativeMesh": {
+      "triangles": 8000,
+      "boundaryEdges": 314,
+      "nonManifoldOrMiswoundEdges": 0,
+      "minAreaM2": 0.000005790656262722296,
+      "maxNormalLengthError": 3.218063127086168e-8,
+      "minNormalFaceDot": 0.9999999676359274,
+      "signedVolumeM3": null
+    },
+    "roofA": {
+      "triangles": 512,
+      "boundaryEdges": 512,
+      "nonManifoldOrMiswoundEdges": 0,
+      "minAreaM2": 0.000019265684344544648,
+      "maxNormalLengthError": 2.5531338931905623e-8,
+      "minNormalFaceDot": 0.9999999743490656,
+      "signedVolumeM3": null
+    },
+    "floorA": {
+      "triangles": 36,
+      "boundaryEdges": 0,
+      "nonManifoldOrMiswoundEdges": 0,
+      "minAreaM2": 0.0050562465324078204,
+      "maxNormalLengthError": 1.3953330491034421e-8,
+      "minNormalFaceDot": 0.9999999860466661,
+      "signedVolumeM3": 0.12481654618811606
+    },
+    "roofB": {
+      "triangles": 512,
+      "boundaryEdges": 512,
+      "nonManifoldOrMiswoundEdges": 0,
+      "minAreaM2": 0.00001577623379337841,
+      "maxNormalLengthError": 1.870398302905585e-8,
+      "minNormalFaceDot": 0.9999999842113783,
+      "signedVolumeM3": null
+    },
+    "floorB": {
+      "triangles": 36,
+      "boundaryEdges": 0,
+      "nonManifoldOrMiswoundEdges": 0,
+      "minAreaM2": 0.006179852473690731,
+      "maxNormalLengthError": 1.3953330491034421e-8,
+      "minNormalFaceDot": 0.9999999860466691,
+      "signedVolumeM3": 0.14802151107710632
+    }
+  },
+  "sweep": [
+    {
+      "variant": "A",
+      "pivotName": "S",
+      "pivot": [
+        -0.96,
+        0.82,
+        -1.05
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "poses": [
+        {
+          "angleDeg": 0,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 5,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 10,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 15,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 20,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 25,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 30,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 35,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 40,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 45,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 50,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 55,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 60,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "variant": "A",
+      "pivotName": "G0",
+      "pivot": [
+        -0.76,
+        0.86,
+        -1.05
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "poses": [
+        {
+          "angleDeg": 0,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 5,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 10,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 15,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 20,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 25,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 30,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 35,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 40,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 45,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 50,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 55,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 60,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "pivotName": "S",
+      "pivot": [
+        -0.96,
+        0.82,
+        -1.05
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "poses": [
+        {
+          "angleDeg": 0,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 5,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 10,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 15,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 20,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 25,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 30,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 35,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 40,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 45,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 50,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 55,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 60,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "pivotName": "G0",
+      "pivot": [
+        -0.76,
+        0.86,
+        -1.05
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "poses": [
+        {
+          "angleDeg": 0,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 5,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 10,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 15,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 20,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 25,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 30,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 35,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 40,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 45,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 50,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 55,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        },
+        {
+          "angleDeg": 60,
+          "tireVertexHits": 0,
+          "crossings": {
+            "rear": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "roofB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorA": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            },
+            "floorB": {
+              "strictTrianglePairs": 0,
+              "exampleTriangleIds": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "negativeControls": {
+    "crossingDetected": true,
+    "coplanarExcluded": true,
+    "wrongPairRejected": true
+  },
+  "assertions": 91603,
+  "limitations": [
+    "strict segment/triangle interior crossing only; misses coplanar overlaps, containment, boundary contacts and between-pose collisions",
+    "static tire vertex inclusion only; no complete tire surface or wheel motion",
+    "027 shoulder is not complete door; hypothetical pivots and angles only",
+    "043 debug ribbon is not pillar or side glass shell; 113 floor only; no full cabin/body",
+    "tessellated seam is common-v polyline sampling, not physical gap or shell contact proof"
+  ]
+}

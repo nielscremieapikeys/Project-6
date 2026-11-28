@@ -1,0 +1,60 @@
+{
+  "id": "IF-04",
+  "revision": "R3-proposal-02",
+  "status": "proposed-not-active",
+  "sourceHead": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+  "approvedSnapshot": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+  "variantSelection": null,
+  "units": "m",
+  "belt": {
+    "source": "027-r21.glassBoundary(t)",
+    "t": [
+      0,
+      1
+    ],
+    "side": "L",
+    "front": [
+      -0.76,
+      0.86,
+      -1.05
+    ],
+    "rear": [
+      -0.7,
+      0.94,
+      0.8499999999999999
+    ],
+    "parameter": "linear Z, t increasing rearward, v=1 inner"
+  },
+  "front": {
+    "source": "043-study-r2.sideGuide(variant,'L',1)",
+    "continuity": "G0 datum only",
+    "pillarSeparate": true
+  },
+  "futureSideGlass": "047 lower reference edge, no physical glass surface yet",
+  "physicalSealGapM": null,
+  "glassThicknessM": null,
+  "doorThicknessM": null,
+  "movingFixedSplit": null,
+  "hingePivot": null,
+  "hingeAxis": null,
+  "hingeRangeRad": null,
+  "dynamicClearanceM": null,
+  "sweepStudy": {
+    "pivotOptions": [
+      "S",
+      "G0"
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "angleDeg": [
+      0,
+      -60
+    ],
+    "stepDeg": 5,
+    "status": "hypothetical shoulder-only test; not a door kinematic contract"
+  },
+  "notes": "No activation, no physical contact requirement. 043 A/B direct/cowl selection remains open. 027 R1 / 057 sideR1 separate alternative, not selected."
+}

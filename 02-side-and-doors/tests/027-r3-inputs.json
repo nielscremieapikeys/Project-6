@@ -1,0 +1,37 @@
+{
+  "side": {
+    "ref": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "exports": "part,nodes,surface,geometry,glassBoundary,normal",
+    "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+  },
+  "sideR1": {
+    "ref": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+    "path": "02-side-and-doors/parts/027-candidate.js",
+    "exports": "surface,geometry",
+    "blob": "6b6fd4b97521603c518066549df7a38ef6a81a18"
+  },
+  "rear": {
+    "ref": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+    "path": "04-rear-and-spoiler/parts/057-r2.js",
+    "exports": "part,surface,geometry,gridU",
+    "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+  },
+  "roof": {
+    "ref": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+    "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+    "exports": "part,sideGuide,pillar,lower,upper,geometry",
+    "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+  },
+  "floor": {
+    "ref": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+    "path": "06-interior/parts/113-r1.js",
+    "exports": "part,variants,geometry",
+    "blob": "defc7cc11501482c4b7f556866cfe7163d644e4a"
+  },
+  "shared": {
+    "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+    "path": "shared/INTERFACE_PROPOSALS_R2.json",
+    "blob": "b112b891a708fb1715402a13741c32e1a56c3feb"
+  }
+}

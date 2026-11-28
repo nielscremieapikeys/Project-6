@@ -3,7 +3,7 @@ Verantwoordelijkheid: 027–042. Branch: `parts/02-side-and-doors`.
 Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast als blokkade; vraag de coördinator om bevestiging.
 | Part | Taak | Status |
 |---|---|---|
-| 027 | Linker schouderlijn | R2.1 A/B correctie; echte cross-PR tests; finale interfaces open |
+| 027 | Linker schouderlijn | Gebruiker goedgekeurd R2.1 A/B; R3 verificatie, technische vrijgave open |
 | 028 | Rechter schouderlijn | Nog te doen |
 | 029 | Linker deurpaneel | Nog te doen |
 | 030 | Rechter deurpaneel | Nog te doen |
