@@ -1,0 +1,1295 @@
+{
+  "schemaVersion": 1,
+  "interface": "IF-12/R5 review-only",
+  "main": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "previousAssemblyHead": "08aab7a8592a4d5451685532b1bf4ada4935135b",
+  "registerPins": {
+    "00-coordinator/USER_APPROVALS_R1.json": "2da1828a7b2e578387791010e08f64b8db70c7f5",
+    "00-coordinator/USER_APPROVALS_R4.json": "b282a65526b1528b4583c73eb730f50d1f176358",
+    "00-coordinator/APPROVALS.json": "eec0025f96b1df594f3ec3b815d790b00a035130",
+    "00-coordinator/TECHNICAL_GATE_R4.json": "ee4978218631c356d328fdb982aa400877cd8450",
+    "09-assembly/MANIFEST.json": "7d4a651e644093f3f2acba86aee1f693c99d0f6e",
+    "09-assembly/REVIEW_INVENTORY_R3.json": "dbb7bb3c77752e81360616b1fa2d08add4c62179",
+    "09-assembly/R4_COMPLETE_SNAPSHOT.json": "896a19bf956101a5936a4946b76cdc3272889e28",
+    "09-assembly/REVIEW_INVENTORY_R4.json": "dedfdfb7072536e3e5e4132ad080b37e717b7f75"
+  },
+  "observedOwnerHeads": {
+    "11": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+    "12": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+    "13": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+    "14": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+    "15": "42d66fad437d40bd38b4cbb618425990025948d2",
+    "17": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+    "18": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+    "19": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+    "20": "ef9fda19f511c22f0bc04d527c4b1adb1f35dc0f"
+  },
+  "activeLocks": [
+    {
+      "id": "001",
+      "revision": 1,
+      "entry": "001.js"
+    },
+    {
+      "id": "002",
+      "revision": 1,
+      "entry": "002.js"
+    },
+    {
+      "id": "003",
+      "revision": 3,
+      "entry": "003-r3.js"
+    },
+    {
+      "id": "004",
+      "revision": 1,
+      "entry": "004.js"
+    },
+    {
+      "id": "005",
+      "revision": 2,
+      "entry": "005-r2.js"
+    }
+  ],
+  "r1Approvals": [
+    {
+      "id": "004",
+      "pr": 19,
+      "reviewLabel": "004-r2",
+      "reviewedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "observedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "path": "01-front/parts/004-r2.js",
+      "type": "geometry",
+      "variants": [
+        "R2"
+      ],
+      "variantSelected": null,
+      "blobSha": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+      "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "006",
+      "pr": 19,
+      "reviewLabel": "006",
+      "reviewedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "observedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "path": "01-front/parts/006.js",
+      "type": "geometry",
+      "variants": [
+        "R1"
+      ],
+      "variantSelected": null,
+      "blobSha": "94fcc6b151b844b32f962552b013eeb76775caee",
+      "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "027",
+      "pr": 18,
+      "reviewLabel": "027 A/B (R2.1)",
+      "reviewedHead": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "observedHead": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "type": "geometry",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+      "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "057",
+      "pr": 15,
+      "reviewLabel": "057 (Shared R2 / sideR1 alternatief)",
+      "reviewedHead": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "observedHead": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "type": "open-surface",
+      "variants": [
+        "sharedR2",
+        "sideR1"
+      ],
+      "variantSelected": null,
+      "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+      "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "043",
+      "pr": 17,
+      "reviewLabel": "043 A/B",
+      "reviewedHead": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+      "observedHead": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "type": "debug-contour",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "095",
+      "pr": 14,
+      "reviewLabel": "095",
+      "reviewedHead": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "observedHead": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "path": "05-wheels/parts/095.js",
+      "type": "geometry",
+      "variants": [
+        "R1"
+      ],
+      "variantSelected": null,
+      "blobSha": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "139",
+      "pr": 11,
+      "reviewLabel": "139",
+      "reviewedHead": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "observedHead": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "path": "08-animations/parts/139.mjs",
+      "type": "animation-controller",
+      "variants": [
+        "R1"
+      ],
+      "variantSelected": null,
+      "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+      "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "113",
+      "pr": 13,
+      "reviewLabel": "113 A/B",
+      "reviewedHead": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "observedHead": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "path": "06-interior/parts/113-r1.js",
+      "type": "geometry",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "blobSha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+      "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "128",
+      "pr": 12,
+      "reviewLabel": "128",
+      "reviewedHead": "534bcfa58dced3a7bd69273fd726958ff4bf4d62",
+      "observedHead": "534bcfa58dced3a7bd69273fd726958ff4bf4d62",
+      "path": "07-materials/parts/128-binding-r2.mjs",
+      "type": "material-adapter",
+      "variants": [
+        "R2"
+      ],
+      "variantSelected": null,
+      "blobSha": "910714b5c23ee11eb21e2d7a9494fcd17d82b51f",
+      "sha256": "b5e6c6db0a432a99962a6502acd53b2cde34b4263eb7ea54a1b6f21eb44040b4",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "dependencies": [
+        {
+          "path": "07-materials/parts/128-silver.mjs",
+          "blobSha": "1ea49b55d6003434745a2db44935209384327449",
+          "sha256": "05de78439f567735dc5d1f60d03ba5ced8dba0a2bad6798b38fcb929914746e8"
+        }
+      ]
+    }
+  ],
+  "r4Approvals": [
+    {
+      "id": "007",
+      "pr": 19,
+      "path": "01-front/parts/007-r1.js",
+      "reviewLabel": "007 R1 A/B aperture",
+      "reviewedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "sourceBlob": "e7d1cbfee9fc568af15f1cab6a01f9d52af00675",
+      "kind": "new-part",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "007",
+        "pr": 19,
+        "owner": "01-front",
+        "kind": "geometry",
+        "observedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+        "status": "source-pinned-review-only",
+        "sourceFiles": [
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/007-r1.js",
+            "blobSha": "e7d1cbfee9fc568af15f1cab6a01f9d52af00675",
+            "sha256": "a09f78a0949d6e828e9348d362f21ab99ccc0b003b2362c7ce572d14d37081a0"
+          },
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/001.js",
+            "blobSha": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+            "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+          },
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/003-r3.js",
+            "blobSha": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+            "sha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab"
+          },
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/002.js",
+            "blobSha": "9785e9adfc301ba801b337052e106eebf75518c5",
+            "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+          },
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/corner-revision.js",
+            "blobSha": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+            "sha256": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+          },
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/003-approved.js",
+            "blobSha": "7d0e3698d659bf4d5f93294be37071b2fba11111",
+            "sha256": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa"
+          },
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/003-variants.js",
+            "blobSha": "f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+            "sha256": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91"
+          },
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/003.js",
+            "blobSha": "6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+            "sha256": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c"
+          },
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/005-r2.js",
+            "blobSha": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+            "sha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741"
+          },
+          {
+            "head": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+            "path": "01-front/parts/005.js",
+            "blobSha": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+            "sha256": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677"
+          }
+        ],
+        "meshEvidence": [
+          {
+            "variant": "A",
+            "triangles": 384,
+            "sha256": "4fcf4bcc2361d7a995e37201f480a17fc20a0f3dbfdde998fdfa46fef6679457",
+            "maxNormalError": 3.045770258225389e-8,
+            "degenerate": 0
+          },
+          {
+            "variant": "B",
+            "triangles": 384,
+            "sha256": "29abfe8913a634f95200e7287f3acab596ba39a60bcb76f3809d6570f1c8404e",
+            "maxNormalError": 3.1927578358903475e-8,
+            "degenerate": 0
+          }
+        ],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null,
+        "testStatus": "diagnostics-pass-only"
+      }
+    },
+    {
+      "id": "028",
+      "pr": 18,
+      "path": "02-side-and-doors/parts/028-r1.js",
+      "reviewLabel": "028 R1 right shoulder",
+      "reviewedHead": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "sourceBlob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83",
+      "kind": "new-part",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "028",
+        "pr": 18,
+        "owner": "02-side-and-doors",
+        "kind": "geometry",
+        "observedHead": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+        "status": "source-pinned-review-only",
+        "sourceFiles": [
+          {
+            "head": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+            "path": "02-side-and-doors/parts/028-r1.js",
+            "blobSha": "7d7c83b2d0e4bca868cb145829217a8951fd0a83",
+            "sha256": "0f669aced79af1fc9ad52138bc9b0c50b4151cbd036b28255665021380377c93"
+          },
+          {
+            "head": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+            "path": "02-side-and-doors/parts/027-r21.js",
+            "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+            "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+          }
+        ],
+        "meshEvidence": [
+          {
+            "variant": "A",
+            "sha256": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba",
+            "triangles": 6704,
+            "min": [
+              0.6970000267028809,
+              0.8199999928474426,
+              -1.0499999523162842
+            ],
+            "max": [
+              0.9700000286102295,
+              0.9511166214942932,
+              0.8500000238418579
+            ],
+            "maxNormalError": 3.264519432555346e-8,
+            "degenerate": 0
+          },
+          {
+            "variant": "B",
+            "sha256": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622",
+            "triangles": 6704,
+            "min": [
+              0.6970000267028809,
+              0.8199999928474426,
+              -1.0499999523162842
+            ],
+            "max": [
+              0.9941818714141846,
+              0.9511166214942932,
+              0.8500000238418579
+            ],
+            "maxNormalError": 3.2573380548406305e-8,
+            "degenerate": 0
+          }
+        ],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null,
+        "testStatus": "diagnostics-pass-only"
+      }
+    },
+    {
+      "id": "044",
+      "pr": 17,
+      "path": "03-roof-and-glass/parts/044-r4.mjs",
+      "reviewLabel": "044 R4 windshield",
+      "reviewedHead": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "sourceBlob": "81ed42535e96be58665b22d750ce294ae757dadf",
+      "kind": "new-part",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "044",
+        "pr": 17,
+        "owner": "03-roof-and-glass",
+        "kind": "geometry",
+        "observedHead": "cbc05cb0c8cb1b48ca54d6203b79bb5928d58468",
+        "status": "source-pinned-review-only",
+        "sourceFiles": [
+          {
+            "head": "cbc05cb0c8cb1b48ca54d6203b79bb5928d58468",
+            "path": "03-roof-and-glass/parts/044-r4.mjs",
+            "blobSha": "81ed42535e96be58665b22d750ce294ae757dadf",
+            "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+          },
+          {
+            "head": "cbc05cb0c8cb1b48ca54d6203b79bb5928d58468",
+            "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+            "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+            "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+          }
+        ],
+        "meshEvidence": [
+          {
+            "variant": "A/legacy",
+            "triangles": 40960,
+            "sha256": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+            "normalError": 3.32229999067124e-8
+          },
+          {
+            "variant": "A/preview",
+            "triangles": 40960,
+            "sha256": "5b5eaa73be39ca46e7f3bfb054e57a21990976d4db3300a1606e99a591447116",
+            "normalError": 3.32229999067124e-8
+          },
+          {
+            "variant": "B/legacy",
+            "triangles": 40960,
+            "sha256": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+            "normalError": 3.296216899428828e-8
+          },
+          {
+            "variant": "B/preview",
+            "triangles": 40960,
+            "sha256": "7fcd984b0268a60305450bf1270f7be800d052d99208813e55cd045da8c6b13d",
+            "normalError": 3.296216899428828e-8
+          }
+        ],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null,
+        "testStatus": "diagnostics-pass-only"
+      }
+    },
+    {
+      "id": "058",
+      "pr": 15,
+      "path": "04-rear-and-spoiler/parts/058-r4.js",
+      "reviewLabel": "058 R4 right rear shoulder",
+      "reviewedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "sourceBlob": "2721b701e842a0838b352c6df5525b6a7b4af0bf",
+      "kind": "new-part",
+      "variants": [
+        "sharedR2/reviewed-source",
+        "sharedR2/r3-technical",
+        "sideR1/reviewed-source",
+        "sideR1/r3-technical"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "058",
+        "pr": 15,
+        "owner": "04-rear-and-spoiler",
+        "kind": "geometry",
+        "observedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+        "status": "source-pinned-review-only",
+        "sourceFiles": [
+          {
+            "head": "42d66fad437d40bd38b4cbb618425990025948d2",
+            "path": "04-rear-and-spoiler/parts/058-r4.js",
+            "blobSha": "2721b701e842a0838b352c6df5525b6a7b4af0bf",
+            "sha256": "c4084f2786dc8d1fa97da8ddf38ebeb1d494253f9f713ac14eb3179763b3c471"
+          },
+          {
+            "head": "42d66fad437d40bd38b4cbb618425990025948d2",
+            "path": "04-rear-and-spoiler/parts/057-r2.js",
+            "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+            "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+          },
+          {
+            "head": "42d66fad437d40bd38b4cbb618425990025948d2",
+            "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+            "blobSha": "feea6172d018d2e18aed8bd15727a4e45461edbc",
+            "sha256": "8b2b307ea1152e76a2e79ba5c8a6ec3c2b52635905f3cf4b74a1ebfc948a99e4"
+          }
+        ],
+        "meshEvidence": [
+          {
+            "variant": "sharedR2/reviewed-source",
+            "triangles": 8000,
+            "sha256": "140c2f8231a166be1c989bc733282908eff429d32dd87040f76d4d802fa6f56a",
+            "maxNormalError": 3.058504904895898e-8
+          },
+          {
+            "variant": "sharedR2/r3-technical",
+            "triangles": 3000,
+            "sha256": "c0db6d02e5217fcb8ee535a36ab77a5294c1176e4ef6e299951ef90d01e621c1",
+            "maxNormalError": 3.024296180154096e-8
+          },
+          {
+            "variant": "sideR1/reviewed-source",
+            "triangles": 8000,
+            "sha256": "b93b557a8bbaf50cd5514708014ac559238e921a1a3f7ac5e3fc8ba28c004bb3",
+            "maxNormalError": 3.218063127086168e-8
+          },
+          {
+            "variant": "sideR1/r3-technical",
+            "triangles": 2000,
+            "sha256": "6be3aefe889fdd1893aa0d7037fd8180b3351a8e06527b03835a1e7fa607a359",
+            "maxNormalError": 3.210715193713298e-8
+          }
+        ],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null
+      }
+    },
+    {
+      "id": "096",
+      "pr": 14,
+      "path": "05-wheels/parts/096-r4.js",
+      "reviewLabel": "096 local hub",
+      "reviewedHead": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "sourceBlob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+      "kind": "new-part",
+      "variants": [
+        "left",
+        "right"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "096",
+        "pr": 14,
+        "owner": "05-wheels",
+        "kind": "geometry",
+        "observedHead": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+        "status": "source-pinned-review-only",
+        "sourceFiles": [
+          {
+            "head": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+            "path": "05-wheels/parts/096-r4.js",
+            "blobSha": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+            "sha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341"
+          }
+        ],
+        "meshEvidence": [
+          {
+            "variant": "left-local",
+            "sha256": "8118297f942c6ea204f752cb64e06a658ea57cfe6f9f786eaea40a824f78dc2b",
+            "triangles": 13056,
+            "min": [
+              -0.02500000037252903,
+              -0.09000000357627869,
+              -0.09000000357627869
+            ],
+            "max": [
+              0.03999999910593033,
+              0.09000000357627869,
+              0.09000000357627869
+            ],
+            "maxNormalError": 4.1351953861124e-8,
+            "degenerate": 0
+          },
+          {
+            "variant": "right-local",
+            "sha256": "46b52e7713570dce2ad6c4fa808044ad96eac7ac3587827aeeb1b1ed187b2b73",
+            "triangles": 13056,
+            "min": [
+              -0.03999999910593033,
+              -0.09000000357627869,
+              -0.09000000357627869
+            ],
+            "max": [
+              0.02500000037252903,
+              0.09000000357627869,
+              0.09000000357627869
+            ],
+            "maxNormalError": 4.1351953861124e-8,
+            "degenerate": 0
+          }
+        ],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null,
+        "testStatus": "diagnostics-pass-only"
+      }
+    },
+    {
+      "id": "114",
+      "pr": 13,
+      "path": "06-interior/parts/114-r4.js",
+      "reviewLabel": "114 local driver seat",
+      "reviewedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "sourceBlob": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+      "kind": "new-part",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "114",
+        "pr": 13,
+        "owner": "06-interior",
+        "kind": "geometry",
+        "observedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+        "status": "source-pinned-review-only",
+        "sourceFiles": [
+          {
+            "head": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+            "path": "06-interior/parts/114-r4.js",
+            "blobSha": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+            "sha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf"
+          }
+        ],
+        "meshEvidence": [
+          {
+            "variant": "local",
+            "sha256": "2be257e010f74f2b1b1a98b17fe901b9213f0414f1ad8f9e1d8acc8fa6d21cb4",
+            "triangles": 4640,
+            "min": [
+              -0.24400000274181366,
+              0.0016093750018626451,
+              -0.3100000023841858
+            ],
+            "max": [
+              0.24400000274181366,
+              0.699999988079071,
+              0.35606250166893005
+            ],
+            "maxNormalError": 4.0781956700541855e-8,
+            "degenerate": 0
+          },
+          {
+            "variant": "cushion",
+            "sha256": "8543bbab64f99af87c4acd2815a7ffa8c9fddc4d829234d9425bcdd9daabb51b",
+            "triangles": 2320,
+            "min": [
+              -0.24400000274181366,
+              0.0016093750018626451,
+              -0.3100000023841858
+            ],
+            "max": [
+              0.24400000274181366,
+              0.16837500035762787,
+              0.25999999046325684
+            ],
+            "maxNormalError": 4.0781956700541855e-8,
+            "degenerate": 0
+          },
+          {
+            "variant": "back",
+            "sha256": "3ccb2e9bf4536a532f9dacebf32f404b698ddb24a3a098ed90279179fb37ab25",
+            "triangles": 2320,
+            "min": [
+              -0.23800000548362732,
+              0.17800000309944153,
+              0.17599999904632568
+            ],
+            "max": [
+              0.23800000548362732,
+              0.699999988079071,
+              0.35606250166893005
+            ],
+            "maxNormalError": 3.845473206531835e-8,
+            "degenerate": 0
+          }
+        ],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null,
+        "testStatus": "diagnostics-pass-only"
+      }
+    },
+    {
+      "id": "129",
+      "pr": 12,
+      "path": "07-materials/parts/129-black.mjs",
+      "reviewLabel": "129 black paint opt-in",
+      "reviewedHead": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+      "sourceBlob": "7432d55c40d29bbcbb33ce8086d1432fb93d18e9",
+      "kind": "new-part",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "129",
+        "pr": 12,
+        "owner": "07-materials",
+        "kind": "material",
+        "observedHead": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+        "status": "source-pinned-review-only",
+        "sourceFiles": [
+          {
+            "head": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+            "path": "07-materials/parts/129-black.mjs",
+            "blobSha": "7432d55c40d29bbcbb33ce8086d1432fb93d18e9",
+            "sha256": "51e55ece7044ba2562e2e844a1afcf7dcb725b89d491ab051cfed88de197093a"
+          }
+        ],
+        "meshEvidence": [],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null,
+        "materialTest": "review-only"
+      }
+    },
+    {
+      "id": "140",
+      "pr": 11,
+      "path": "08-animations/parts/140.mjs",
+      "reviewLabel": "140 rear spin",
+      "reviewedHead": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+      "sourceBlob": "ec13b29e14bac90408a6961cb21f8491c1736b5e",
+      "kind": "new-part",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "140",
+        "pr": 11,
+        "owner": "08-animations",
+        "kind": "animation",
+        "observedHead": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+        "status": "source-pinned-review-only",
+        "sourceFiles": [
+          {
+            "head": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+            "path": "08-animations/parts/140.mjs",
+            "blobSha": "ec13b29e14bac90408a6961cb21f8491c1736b5e",
+            "sha256": "0712464f311e7a60cd4f59bf6de0723b3c3624973e0144727d2ef89e1d227cb6"
+          },
+          {
+            "head": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+            "path": "08-animations/parts/139.mjs",
+            "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+            "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+          }
+        ],
+        "meshEvidence": [],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null,
+        "testStatus": "diagnostics-pass-only"
+      }
+    },
+    {
+      "id": "005",
+      "pr": 19,
+      "path": "01-front/parts/if01-miter-r4.js",
+      "reviewLabel": "IF01 R4 left cheek miter",
+      "reviewedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "sourceBlob": "8959eea1f1fe16550624913135714f63850d315a",
+      "kind": "revision-study",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": null
+    },
+    {
+      "id": "006",
+      "pr": 19,
+      "path": "01-front/parts/if01-miter-r4.js",
+      "reviewLabel": "IF01 R4 right cheek miter",
+      "reviewedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "sourceBlob": "8959eea1f1fe16550624913135714f63850d315a",
+      "kind": "revision-study",
+      "variants": [],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": null
+    },
+    {
+      "id": "057",
+      "pr": 15,
+      "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+      "reviewLabel": "057 R3 tessellation",
+      "reviewedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "sourceBlob": "feea6172d018d2e18aed8bd15727a4e45461edbc",
+      "kind": "revision-study",
+      "variants": [
+        "sharedR2",
+        "sideR1"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "057",
+        "pr": 15,
+        "owner": "04-rear-and-spoiler",
+        "kind": "geometry",
+        "observedHead": "85fac01c8d3984da2cb7081d79c8901047a75c07",
+        "revision": "3-technical-candidate",
+        "status": "source-pinned",
+        "sourceFiles": [
+          {
+            "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+            "blobSha": "feea6172d018d2e18aed8bd15727a4e45461edbc",
+            "sha256": "8b2b307ea1152e76a2e79ba5c8a6ec3c2b52635905f3cf4b74a1ebfc948a99e4"
+          },
+          {
+            "path": "04-rear-and-spoiler/parts/057-r2.js",
+            "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+            "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+          }
+        ],
+        "meshEvidence": [
+          {
+            "variant": "sharedR2",
+            "sha256": "f62d615b32ef35b3e8e4a042876e5061be212c8d52ad8bc3ef0d502d34c7d754",
+            "triangles": 3000,
+            "maxNormalError": 3.024296180154096e-8,
+            "min": [
+              -0.9708086252212524,
+              0.7799999713897705,
+              0.8500000238418579
+            ],
+            "max": [
+              -0.5179182291030884,
+              0.9399999976158142,
+              2.0999999046325684
+            ]
+          },
+          {
+            "variant": "sideR1",
+            "sha256": "c3fa980a441a6402894df396193e37f1f67417bfd7f335088ce3a35c5b2fe8c7",
+            "triangles": 2000,
+            "maxNormalError": 3.210715193713298e-8,
+            "min": [
+              -0.9611636400222778,
+              0.7799999713897705,
+              1.0449999570846558
+            ],
+            "max": [
+              -0.5179182291030884,
+              0.8858045339584351,
+              2.0999999046325684
+            ]
+          }
+        ],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null
+      }
+    },
+    {
+      "id": "113",
+      "pr": 13,
+      "path": "06-interior/parts/113-r3.js",
+      "reviewLabel": "113 R3 floor",
+      "reviewedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "sourceBlob": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c",
+      "kind": "revision-study",
+      "variants": [
+        "A-retain",
+        "A-r2-top",
+        "B-retain",
+        "B-r2-top"
+      ],
+      "variantSelected": null,
+      "status": "user-approved",
+      "userApproval": true,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "technicalAcceptance": false,
+      "previousObservation": {
+        "id": "113",
+        "pr": 13,
+        "owner": "06-interior",
+        "kind": "geometry",
+        "observedHead": "823e18bec989d22176a39aa0cdecf0ab1c0c2a48",
+        "revision": "3",
+        "status": "source-pinned",
+        "sourceFiles": [
+          {
+            "path": "06-interior/parts/113-r3.js",
+            "blobSha": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c",
+            "sha256": "23105d6f95140293422f7faaeb76a003f9b559e53b3dbbaa6813912bfc3c9294"
+          },
+          {
+            "path": "06-interior/parts/113-r1.js",
+            "blobSha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+            "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c"
+          }
+        ],
+        "meshEvidence": [
+          {
+            "variant": "A-retain",
+            "sha256": "68f1b089795171c678245592e45a5acd376f22eb4f241f9cd3edb283c2d266d5",
+            "triangles": 52,
+            "maxNormalError": 1.3953330491034421e-8,
+            "min": [
+              -0.699999988079071,
+              0.2549999952316284,
+              -1
+            ],
+            "max": [
+              0.699999988079071,
+              0.30000001192092896,
+              0.949999988079071
+            ]
+          },
+          {
+            "variant": "A-r2-top",
+            "sha256": "dbe42f84bf76790639fa9623e797fc38cf11d787d076445f34c1e2abfa4e5e0e",
+            "triangles": 52,
+            "maxNormalError": 1.3953330491034421e-8,
+            "min": [
+              -0.699999988079071,
+              0.1850000023841858,
+              -1
+            ],
+            "max": [
+              0.699999988079071,
+              0.23000000417232513,
+              0.949999988079071
+            ]
+          },
+          {
+            "variant": "B-retain",
+            "sha256": "89c58a2eab0722bbdf8594692738d2e72e8a7ccdfa8e3ca521e9e975135fc6b1",
+            "triangles": 36,
+            "maxNormalError": 1.3953330491034421e-8,
+            "min": [
+              -0.699999988079071,
+              0.24500000476837158,
+              -1
+            ],
+            "max": [
+              0.699999988079071,
+              0.371052622795105,
+              0.949999988079071
+            ]
+          },
+          {
+            "variant": "B-r2-top",
+            "sha256": "a2de0d99c5020c1809ee8d4fb7cd3dc99df1d182ab36084dd1874ae21aaffb2f",
+            "triangles": 36,
+            "maxNormalError": 1.3953330491034421e-8,
+            "min": [
+              -0.699999988079071,
+              0.16500000655651093,
+              -1
+            ],
+            "max": [
+              0.699999988079071,
+              0.2357894778251648,
+              0.949999988079071
+            ]
+          }
+        ],
+        "userApproval": false,
+        "technicalRelease": false,
+        "active": false,
+        "variantSelected": null,
+        "materialBinding": null,
+        "animationBinding": null,
+        "collisionBinding": null
+      }
+    }
+  ],
+  "newStudies": [
+    {
+      "id": "008",
+      "pr": 19,
+      "owner": "01-front",
+      "kind": "geometry",
+      "observedHead": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "status": "not-present-at-observed-head",
+      "sourceFiles": [],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null
+    },
+    {
+      "id": "029",
+      "pr": 18,
+      "owner": "02-side-and-doors",
+      "kind": "geometry",
+      "observedHead": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "status": "not-present-at-observed-head",
+      "sourceFiles": [],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null
+    },
+    {
+      "id": "045",
+      "pr": 17,
+      "owner": "03-roof-and-glass",
+      "kind": "geometry",
+      "observedHead": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "status": "not-present-at-observed-head",
+      "sourceFiles": [],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null
+    },
+    {
+      "id": "059",
+      "pr": 15,
+      "owner": "04-rear-and-spoiler",
+      "kind": "geometry",
+      "observedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "status": "not-present-at-observed-head",
+      "sourceFiles": [],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null
+    },
+    {
+      "id": "097",
+      "pr": 14,
+      "owner": "05-wheels",
+      "kind": "geometry",
+      "observedHead": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "status": "not-present-at-observed-head",
+      "sourceFiles": [],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null
+    },
+    {
+      "id": "115",
+      "pr": 13,
+      "owner": "06-interior",
+      "kind": "geometry",
+      "observedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "status": "not-present-at-observed-head",
+      "sourceFiles": [],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null
+    },
+    {
+      "id": "130",
+      "pr": 12,
+      "owner": "07-materials",
+      "kind": "material",
+      "observedHead": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+      "status": "not-present-at-observed-head",
+      "sourceFiles": [],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null
+    },
+    {
+      "id": "141",
+      "pr": 11,
+      "owner": "08-animations",
+      "kind": "animation",
+      "observedHead": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+      "status": "not-present-at-observed-head",
+      "sourceFiles": [],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null
+    }
+  ],
+  "userApprovedIds": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "027",
+    "028",
+    "043",
+    "044",
+    "057",
+    "058",
+    "095",
+    "096",
+    "113",
+    "114",
+    "128",
+    "129",
+    "139",
+    "140"
+  ],
+  "productionReady": false
+}

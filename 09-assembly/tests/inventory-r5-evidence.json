@@ -1,0 +1,32 @@
+{
+  "main": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "passed": [
+    "21 IDs, five locks, eight released studies, no activation",
+    "stale main",
+    "stale PR",
+    "stale approval blob",
+    "duplicate counted approval",
+    "lost prior approval",
+    "R4 approval transferred",
+    "R4 variant selected",
+    "revision activation",
+    "candidate promotion",
+    "candidate material binding",
+    "candidate owner",
+    "missing candidate",
+    "lock substitution",
+    "live owner head advancement fails closed",
+    "manifest promotion rejected"
+  ],
+  "execution": "V8 isolated gate checks on actual fetched JSON; native wrapper provided; native run pending",
+  "registerPins": {
+    "00-coordinator/USER_APPROVALS_R1.json": "2da1828a7b2e578387791010e08f64b8db70c7f5",
+    "00-coordinator/USER_APPROVALS_R4.json": "b282a65526b1528b4583c73eb730f50d1f176358",
+    "00-coordinator/APPROVALS.json": "eec0025f96b1df594f3ec3b815d790b00a035130",
+    "00-coordinator/TECHNICAL_GATE_R4.json": "ee4978218631c356d328fdb982aa400877cd8450",
+    "09-assembly/MANIFEST.json": "7d4a651e644093f3f2acba86aee1f693c99d0f6e",
+    "09-assembly/REVIEW_INVENTORY_R3.json": "dbb7bb3c77752e81360616b1fa2d08add4c62179",
+    "09-assembly/R4_COMPLETE_SNAPSHOT.json": "896a19bf956101a5936a4946b76cdc3272889e28",
+    "09-assembly/REVIEW_INVENTORY_R4.json": "dedfdfb7072536e3e5e4132ad080b37e717b7f75"
+  }
+}
