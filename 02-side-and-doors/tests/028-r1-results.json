@@ -1,0 +1,85 @@
+{
+  "assertions": 321831,
+  "variants": {
+    "A": {
+      "leftBufferSHA256": "c1b6732214a2f158bb4cf64e649f04723d82748cebecec94b4b1d5875a133013",
+      "rightMesh": {
+        "triangles": 6704,
+        "edges": 10056,
+        "openEdges": 0,
+        "minAreaM2": 0.0000049999308586734514,
+        "maxNormalError": 3.264519432555346e-8,
+        "minNormalDot": 0.9999750615792701,
+        "signedVolumeM3": 0.0004064289697082934,
+        "min": [
+          0.6970000267028809,
+          0.8199999928474426,
+          -1.0499999523162842
+        ],
+        "max": [
+          0.9700000286102295,
+          0.9511166214942932,
+          0.8500000238418579
+        ],
+        "sha256": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba"
+      },
+      "mirrorPositionM": 0,
+      "mirrorNormalVectorError": 0,
+      "actual057LeftG0M": 1.1102230246251565e-16,
+      "reflected057RightG0M": 1.1102230246251565e-16,
+      "rightG1Degrees": 0.00004774266808483416,
+      "normalAngleDegrees": 0.0002153812190051908,
+      "old057ExactSkinNodes": 5,
+      "new057ExactSkinNodes": 13,
+      "old057Float32PolylineM": 5.772536752967011e-8,
+      "new057Float32PolylineM": 0,
+      "wrongSideR1PairG0M": 0.2946234885408833,
+      "rearAnalyticShapeChangeM": 0,
+      "right043GuideG0M": 0
+    },
+    "B": {
+      "leftBufferSHA256": "e82bc15e433ab18697f98639db031666977464046214f39f2f99bf4f0d3bb4c4",
+      "rightMesh": {
+        "triangles": 6704,
+        "edges": 10056,
+        "openEdges": 0,
+        "minAreaM2": 0.0000049999308586734514,
+        "maxNormalError": 3.2573380548406305e-8,
+        "minNormalDot": 0.9999752260175832,
+        "signedVolumeM3": 0.000406544243475538,
+        "min": [
+          0.6970000267028809,
+          0.8199999928474426,
+          -1.0499999523162842
+        ],
+        "max": [
+          0.9941818714141846,
+          0.9511166214942932,
+          0.8500000238418579
+        ],
+        "sha256": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622"
+      },
+      "mirrorPositionM": 0,
+      "mirrorNormalVectorError": 0,
+      "actual057LeftG0M": 1.1102230246251565e-16,
+      "reflected057RightG0M": 1.1102230246251565e-16,
+      "rightG1Degrees": 0.00004774266808483416,
+      "normalAngleDegrees": 0.0002153812190051908,
+      "old057ExactSkinNodes": 5,
+      "new057ExactSkinNodes": 13,
+      "old057Float32PolylineM": 5.772536752967011e-8,
+      "new057Float32PolylineM": 0,
+      "wrongSideR1PairG0M": 0.2946234885408833,
+      "rearAnalyticShapeChangeM": 0,
+      "right043GuideG0M": 0
+    }
+  },
+  "actual057R3Triangles": 3000,
+  "actual057R2Triangles": 8000,
+  "actual058Status": "not available at baseline; right seam diagnostic uses reflected actual 057, not owner 058",
+  "limits": [
+    "skin edge only, not end cap/physical wall or clearance",
+    "no 058 mesh at pinned baseline",
+    "no full door, sill, side glass, hinge or physical gap"
+  ]
+}

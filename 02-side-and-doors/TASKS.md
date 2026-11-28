@@ -4,7 +4,7 @@ Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast
 | Part | Taak | Status |
 |---|---|---|
 | 027 | Linker schouderlijn | Gebruiker goedgekeurd R2.1 A/B; R3 verificatie, technische vrijgave open |
-| 028 | Rechter schouderlijn | Nog te doen |
+| 028 | Rechter schouderlijn | R4 A/B kandidaat; technische review en gebruikersreview open |
 | 029 | Linker deurpaneel | Nog te doen |
 | 030 | Rechter deurpaneel | Nog te doen |
 | 031 | Linker zwarte onderzijde | Nog te doen |

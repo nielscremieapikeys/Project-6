@@ -1,0 +1,11 @@
+# R4 — 028 right shoulder candidate
+Main a8e92d031c35927de93f768430dc96f48f84b41a, previous own head a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc; approved 027 snapshot 830f3043eba0837571bb98a3441d3dbe08eb7f1d. 027 source d4ba3c80f693295a901a0432cbdd88b1327fb725 preserved. 028 is new, not user-reviewed or active; A/B retained, no variant choice. Mirror X position and normal exactly, reverse each triangle [0,2,1] and retain tone. No geometry approximation, rescale or translation. 6704 triangles each. Exact read-only pins in tests/028-r1-inputs.json; original source function bodies executed in JS runtime, including actual 057 R3 imported dependency via explicit binding. SHA256 on raw Float32 bytes computed by tested implementation; native Node replay uses crypto and validates Git blob hashes; not executed in Node here.
+
+## Results
+321831 assertions passed, includes per-component exact mirror checks. For A/B: actual 057 R3 sharedR2 vs left 027 analytical G0 1.1102230246251565e-16 m; right test reflects actual 057, not actual 058. Right G1 0.00004774266808483416°, normal angle 0.0002153812190051908°. Actual 057 R3 12 segments yields 13/13 exact Float32 skin vertices and 0 m common-v polyline error; R2 32 segments 5/13 and 5.772536752967011e-8 m. 057 sideR1 rejected as mixed pairing. Skin match not end-cap/wall or physical clearance proof. 043 R2 A/B right guide ends at actual 028 belt. No 058 available at pinned baseline, request owner exact source. New 028 mesh closed, winding/normals/volume and bounds tested. Source/mesh hashes in JSON.
+
+## IF04 / 029/030
+IF04-029-030-R4-PROPOSAL.json defines both reflected upper shoulder and belt curves, front/rear stations and cross edges as references only. Actual door outline, vertical and lower edges, physical seals, thickness, inner sill, fixed/moving split and hinge/sweep unknown/null. 113 TOP convention accepted, no floor-height or variant selection. No 029/030 mesh or actual side glass. Existing R3 motion diagnostic does not certify door clearance.
+
+## Visual evidence
+Shaded SVG generated from actual 027/028 and 057 R3 surface functions, right rear is reflected diagnostic only; roof guides shown. Reproduction included. Not photorealistic or full car. No main, other maps, active geometry, merge or Higgsfield changes.

@@ -1,0 +1,31 @@
+{
+  "left": {
+    "ref": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "exports": "part,nodes,surface,geometry,normal,glassBoundary",
+    "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+  },
+  "rear": {
+    "ref": "85fac01c8d3984da2cb7081d79c8901047a75c07",
+    "path": "04-rear-and-spoiler/parts/057-r2.js",
+    "exports": "part,surface,geometry,gridU",
+    "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+  },
+  "rearTech": {
+    "ref": "85fac01c8d3984da2cb7081d79c8901047a75c07",
+    "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+    "exports": "part,surface,normal,geometry",
+    "blob": "feea6172d018d2e18aed8bd15727a4e45461edbc"
+  },
+  "roof": {
+    "ref": "c731cd4911ace89e242cd611a20b75625ed5b9ca",
+    "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+    "exports": "part,sideGuide,pillar,geometry",
+    "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+  },
+  "shared": {
+    "ref": "aa4ea804591690a0f5ea6941f809ddb605c409ca",
+    "path": "shared/INTERFACE_PROPOSALS_R3.json",
+    "blob": "c1e3293198d8d7307596e87ffe01d0eaffd2df1c"
+  }
+}

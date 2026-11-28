@@ -1,0 +1,74 @@
+{
+  "revision": "R4-02-proposal",
+  "status": "interface-study-not-active",
+  "variantSelected": null,
+  "units": "m",
+  "sourceLeft": {
+    "ref": "a3cd80d19dbcb36fa7a5aa25d568ac396b88c9fc",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "exports": "part,nodes,surface,geometry,normal,glassBoundary",
+    "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+  },
+  "IF04": {
+    "families": [
+      "straight/Shared R2/027-r21/028-r1",
+      "bowed/R2.1/027 R1 legacy; no 028 legacy mesh released"
+    ],
+    "beltL": "027-r21.glassBoundary(t)",
+    "beltR": "028-r1.glassBoundary(t)",
+    "frontL": [
+      -0.76,
+      0.86,
+      -1.05
+    ],
+    "frontR": [
+      0.76,
+      0.86,
+      -1.05
+    ],
+    "rearL": [
+      -0.7,
+      0.94,
+      0.8499999999999999
+    ],
+    "rearR": [
+      0.7,
+      0.94,
+      0.8499999999999999
+    ],
+    "parameter": "t=(z+1.05)/1.9",
+    "roofBridge": "043-study-r2.sideGuide(A|B,L|R,1) reaches front belt point; G0 datum only",
+    "glassThicknessM": null,
+    "sealGapM": null,
+    "fixedMovingSplit": null,
+    "pivot": null,
+    "axis": null,
+    "rangeRad": null
+  },
+  "door029030": {
+    "status": "boundary proposal only; no model",
+    "upperGuideL": "027-r21.surface(t,0,A|B) outer shoulder reference",
+    "upperGuideR": "028-r1.surface(t,0,A|B) outer shoulder reference",
+    "innerGlassGuide": "beltL/R separately; door-owned moving subset unknown",
+    "frontStationZ": -1.05,
+    "rearStationZ": 0.85,
+    "frontCrossEdge": "surface(0,v,A|B) shared shoulder cross-section reference, not full door edge",
+    "rearCrossEdge": "surface(1,v,A|B) shared shoulder cross-section reference",
+    "lowerEdge": null,
+    "frontVerticalEdge": null,
+    "rearVerticalEdge": null,
+    "innerSill": null,
+    "panelThicknessM": null,
+    "doorGapM": null,
+    "hinge": null,
+    "handlePosition": null,
+    "sweep": null
+  },
+  "IF08": {
+    "floorStationY": "TOP per R4 decision; retain alternatives",
+    "floorBoundary": "read-only owner 113 variants; no final sill/door attachment inferred",
+    "headroom": null,
+    "actualSill": null,
+    "actualDoorSweep": null
+  }
+}

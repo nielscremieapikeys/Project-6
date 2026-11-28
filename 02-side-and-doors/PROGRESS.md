@@ -7,3 +7,5 @@ R2.1: 027 corrected to Shared R2 stations; actual 057/043 diagnostics and sweep.
 Parallel Shared R2.1 alternative (original z=1.045 seam) tested read-only; passes proposed adapted rear join, actual owner 057 still mismatches. Explicit selection required. See 027-SHARED-R21-ADDENDUM.md.
 
 R3: approved 027 A/B snapshot unchanged; exact 057 sharedR2 and 043 A/B datum tests; analytic vs Float32 seam passes. IF-04 proposal, 52 hypothetical poses, technical lock pending.
+
+R4: 028 exact X mirror A/B candidate created; actual 057 R3 13/13 skin seam verified on 027 and reflected right diagnostic; IF04/029/030 proposal only. Await actual 058 cross-test.
