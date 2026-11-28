@@ -1,0 +1,182 @@
+{
+  "main": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "gateChecks": [
+    "8 released IDs plus 2 separate revisions; closed production gate",
+    "duplicate",
+    "unreleased ID",
+    "wrong owner",
+    "wrong PR",
+    "approval transfer",
+    "technical activation",
+    "variant choice",
+    "unapproved material",
+    "unapproved animation",
+    "render collision alias",
+    "fake source in missing slot",
+    "foreign source",
+    "source hash mismatch",
+    "mesh hash mismatch",
+    "malformed schema",
+    "active manifest promotion rejected",
+    "missing source rejected",
+    "missing mesh rejected"
+  ],
+  "revisionChecks": [
+    "057 sharedR2 analytic shape preserved",
+    "057 sharedR2 new mesh hash differs",
+    "057 sharedR2 normals",
+    "057 sharedR2 old geometry unchanged",
+    "057 sideR1 analytic shape preserved",
+    "057 sideR1 new mesh hash differs",
+    "057 sideR1 normals",
+    "057 sideR1 old geometry unchanged",
+    "027 A / 057 R3 exact vertices",
+    "027 A / 057 old grid unresolved",
+    "027 B / 057 R3 exact vertices",
+    "027 B / 057 old grid unresolved",
+    "113 A-retain bounds",
+    "113 A-retain normals and unselected",
+    "113 A-retain distinct geometry",
+    "113 A-r2-top bounds",
+    "113 A-r2-top normals and unselected",
+    "113 A-r2-top distinct geometry",
+    "113 A reviewed original unchanged",
+    "113 B-retain bounds",
+    "113 B-retain normals and unselected",
+    "113 B-retain distinct geometry",
+    "113 B-r2-top bounds",
+    "113 B-r2-top normals and unselected",
+    "113 B-r2-top distinct geometry",
+    "113 B reviewed original unchanged",
+    "both revisions nonactive"
+  ],
+  "measurements": {
+    "sharedR2": {
+      "analyticGapM": 0,
+      "oldTriangles": 8000,
+      "newTriangles": 3000
+    },
+    "sideR1": {
+      "analyticGapM": 0,
+      "oldTriangles": 8000,
+      "newTriangles": 2000
+    },
+    "027-A": {
+      "oldSharedVertices": 5,
+      "newSharedVertices": 13,
+      "sideVertices": 13
+    },
+    "027-B": {
+      "oldSharedVertices": 5,
+      "newSharedVertices": 13,
+      "sideVertices": 13
+    }
+  },
+  "hashes": {
+    "rear": {
+      "sharedR2": {
+        "sha256": "f62d615b32ef35b3e8e4a042876e5061be212c8d52ad8bc3ef0d502d34c7d754",
+        "triangles": 3000,
+        "maxNormalError": 3.024296180154096e-8,
+        "min": [
+          -0.9708086252212524,
+          0.7799999713897705,
+          0.8500000238418579
+        ],
+        "max": [
+          -0.5179182291030884,
+          0.9399999976158142,
+          2.0999999046325684
+        ]
+      },
+      "sideR1": {
+        "sha256": "c3fa980a441a6402894df396193e37f1f67417bfd7f335088ce3a35c5b2fe8c7",
+        "triangles": 2000,
+        "maxNormalError": 3.210715193713298e-8,
+        "min": [
+          -0.9611636400222778,
+          0.7799999713897705,
+          1.0449999570846558
+        ],
+        "max": [
+          -0.5179182291030884,
+          0.8858045339584351,
+          2.0999999046325684
+        ]
+      }
+    },
+    "floor": {
+      "A-retain": {
+        "sha256": "68f1b089795171c678245592e45a5acd376f22eb4f241f9cd3edb283c2d266d5",
+        "triangles": 52,
+        "maxNormalError": 1.3953330491034421e-8,
+        "min": [
+          -0.699999988079071,
+          0.2549999952316284,
+          -1
+        ],
+        "max": [
+          0.699999988079071,
+          0.30000001192092896,
+          0.949999988079071
+        ]
+      },
+      "A-r2-top": {
+        "sha256": "dbe42f84bf76790639fa9623e797fc38cf11d787d076445f34c1e2abfa4e5e0e",
+        "triangles": 52,
+        "maxNormalError": 1.3953330491034421e-8,
+        "min": [
+          -0.699999988079071,
+          0.1850000023841858,
+          -1
+        ],
+        "max": [
+          0.699999988079071,
+          0.23000000417232513,
+          0.949999988079071
+        ]
+      },
+      "B-retain": {
+        "sha256": "89c58a2eab0722bbdf8594692738d2e72e8a7ccdfa8e3ca521e9e975135fc6b1",
+        "triangles": 36,
+        "maxNormalError": 1.3953330491034421e-8,
+        "min": [
+          -0.699999988079071,
+          0.24500000476837158,
+          -1
+        ],
+        "max": [
+          0.699999988079071,
+          0.371052622795105,
+          0.949999988079071
+        ]
+      },
+      "B-r2-top": {
+        "sha256": "a2de0d99c5020c1809ee8d4fb7cd3dc99df1d182ab36084dd1874ae21aaffb2f",
+        "triangles": 36,
+        "maxNormalError": 1.3953330491034421e-8,
+        "min": [
+          -0.699999988079071,
+          0.16500000655651093,
+          -1
+        ],
+        "max": [
+          0.699999988079071,
+          0.2357894778251648,
+          0.949999988079071
+        ]
+      }
+    }
+  },
+  "execution": "V8 JS exact read-only source, static import/export adapter; native Node suite not run here.",
+  "missingAtPinnedHeads": [
+    "007",
+    "028",
+    "044",
+    "058",
+    "096",
+    "114",
+    "129",
+    "140"
+  ]
+}
