@@ -3,7 +3,7 @@ Verantwoordelijkheid: 113–127. Branch: `parts/06-interior`.
 R1-vrijgave staat voorlopige studies toe; geen definitieve geometrie met onbekende aansluitpunten.
 | Part | Taak | Status |
 |---|---|---|
-| 113 | Interieurvloer | R1 prototype A/B, review vereist; definitief geblokkeerd |
+| 113 | Interieurvloer | R1 A/B gebruikersgoedgekeurd; R3 kandidaatstudie, technisch geblokkeerd |
 | 114 | Bestuurdersstoel | Nog te doen |
 | 115 | Passagiersstoel | Nog te doen |
 | 116 | Hoofdsteunen | Nog te doen |

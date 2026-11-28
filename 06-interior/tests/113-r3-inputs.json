@@ -1,0 +1,53 @@
+{
+  "floor": {
+    "ref": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+    "path": "06-interior/parts/113-r1.js",
+    "sha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+    "exports": [
+      "variants",
+      "geometry"
+    ]
+  },
+  "side": {
+    "ref": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "sha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+    "exports": [
+      "surface",
+      "geometry",
+      "glassBoundary"
+    ]
+  },
+  "roof": {
+    "ref": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+    "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+    "sha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+    "exports": [
+      "lower",
+      "upper",
+      "pillar",
+      "geometry"
+    ]
+  },
+  "shared": {
+    "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+    "path": "shared/prototypes/interface-r2.1.mjs",
+    "sha": "eaffe3b61e5b85e42f7c4f56e5052f093afbaebe",
+    "exports": [
+      "floorEdge",
+      "sidePoint",
+      "lower",
+      "upper"
+    ]
+  },
+  "r2": {
+    "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+    "path": "shared/INTERFACE_PROPOSALS_R2.json",
+    "sha": "b112b891a708fb1715402a13741c32e1a56c3feb"
+  },
+  "r21": {
+    "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+    "path": "shared/INTERFACE_PROPOSALS_R2_1.json",
+    "sha": "5865f99a3cbb832b40948597fcb61a46c6aa33e8"
+  }
+}

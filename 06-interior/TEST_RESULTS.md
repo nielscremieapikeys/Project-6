@@ -29,3 +29,6 @@
   ]
 }
 ```
+
+## R3
+5043 assertions geslaagd in V8 op exacte gepinde modulebron (ES export syntax aangepast voor isolaat) en R3-functies. Reproduceerbare Node wrapper tests/113-r3-cross.mjs nog niet in Node/CI uitgevoerd. Zie tests/113-r3-results.json voor exacte resultaten en beperkingen.
