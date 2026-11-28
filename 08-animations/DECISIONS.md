@@ -1,3 +1,4 @@
 # DECISIONS
 
-Geen nieuwe afdelingsbeslissingen geregistreerd.
+## 139 R1 (prototype only)
+Baseline: ef9b4f5f277a0f40941997a4d655317e0bd47212. IF-07/IF-11 work release. Use unwrapped radians and signed local distance per wheel; negative spin about local +X for forward travel. Optional velocity integration uses seconds. No-slip is a model assumption; physics-provided angular state can use createState separately, not double-integrate. State is immutable. Bind rim/tire/rotatingHub/brakeDisc under spin node; caliper follows steering/suspension only. Point transform uses vehicle-space pivot exactly once, normal rotation excludes translation. Parent matrices/steering are caller responsibilities; do not apply both world-space and local pivot offsets. No mechanical spin limit; neutral zero; interpolation unwrapped. Mock pivots only, no definitive wheel geometry. 094 remains owned by 04; proposed shared runtime uses m/s/rad, local transforms and independent state, no spoiler implementation here. Original 03-doors-open.webp was viewed during preparation; no wheel axis/pivot dimensions can be measured from it.

@@ -3,7 +3,7 @@ Verantwoordelijkheid: 139–149. Branch: `parts/08-animations`.
 Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast als blokkade; vraag de coördinator om bevestiging.
 | Part | Taak | Status |
 |---|---|---|
-| 139 | Rotatie voorwielen | Nog te doen |
+| 139 | Rotatie voorwielen | R1 prototype, wacht op review |
 | 140 | Rotatie achterwielen | Nog te doen |
 | 141 | Stuurbeweging voorwielen | Nog te doen |
 | 142 | Wielophanging | Nog te doen |

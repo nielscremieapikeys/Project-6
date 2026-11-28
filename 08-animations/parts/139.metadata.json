@@ -1,0 +1,53 @@
+{
+  "part": "139",
+  "revision": 1,
+  "status": "prototype-not-approved",
+  "sourceCommit": "ef9b4f5f277a0f40941997a4d655317e0bd47212",
+  "release": "WORK_RELEASE_R1",
+  "interfaces": [
+    "IF-07 R1",
+    "IF-11 R1"
+  ],
+  "units": {
+    "length": "m",
+    "time": "s",
+    "angle": "rad"
+  },
+  "mock": {
+    "radiusM": 0.359,
+    "leftPivot": [
+      -0.815,
+      0.359,
+      -1.411
+    ],
+    "rightPivot": [
+      0.815,
+      0.359,
+      -1.411
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "source": "shared/DIMENSIONS.json provisional outline; no final wheel dimensions"
+  },
+  "dependencies": [
+    "05-wheels/111",
+    "098",
+    "103",
+    "104",
+    "107",
+    "109",
+    "IF-12 runtime integration"
+  ],
+  "unknown": [
+    "effective rolling radius",
+    "hub origin and offsets",
+    "final mesh IDs",
+    "steering/suspension sweep",
+    "renderer binding"
+  ],
+  "owner094": "04-rear-and-spoiler",
+  "productionActivation": false
+}
