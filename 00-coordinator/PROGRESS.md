@@ -11,3 +11,5 @@
 - R1/R2 intake: 10 specialistische PR's #11–#20 ontvangen, alle mapscopecontroles geslaagd; #14 draft. Eerste bronreview en onafhankelijke ankervergelijking opgeslagen in REVIEW_INTAKE_R1_R2.md. Alle PR's van commentaar voorzien, geen merge of nieuwe approval. R2.1 afstemming noodzakelijk.
 
 - Joint R1/R2.1 review: all ten PRs verified, updated compatibility tests, front shell blockers and unaligned 113 documented. Review-only Higgsfield commit 7f91165 pushed, deploy deployed; see JOINT_REVIEW_R1_R21.md. No final approvals or model merges.
+
+- 2026-11-28: gebruiker heeft negen kandidaatonderdelen voorlopig visueel geaccepteerd; exacte scope/PR-heads in PROVISIONAL_VISUAL_APPROVALS_R1.json. Geen variantkeuze, technische acceptatie, definitieve goedkeuring, merge of productieactivatie. Vervolgwerk per afdeling: WORK_RELEASE_R3.md. Formele stand blijft 5/150.
