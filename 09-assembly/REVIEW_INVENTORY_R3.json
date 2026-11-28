@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "interface": "IF-12/R3 review-only",
+  "sourceMain": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+  "approvalRegisterBlob": "2da1828a7b2e578387791010e08f64b8db70c7f5",
+  "technicalRegisterBlob": "eec0025f96b1df594f3ec3b815d790b00a035130",
+  "manifestBlob": "7d4a651e644093f3f2acba86aee1f693c99d0f6e",
+  "manifestSha256": "cdf344941ea02eeacfeb721470ab4da290def63342b57bc5ba07028a32fbf37d",
+  "entries": [
+    {
+      "id": "004",
+      "pr": 19,
+      "reviewLabel": "004-r2",
+      "reviewedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "observedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "path": "01-front/parts/004-r2.js",
+      "type": "geometry",
+      "variants": [
+        "R2"
+      ],
+      "variantSelected": null,
+      "blobSha": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+      "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "006",
+      "pr": 19,
+      "reviewLabel": "006",
+      "reviewedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "observedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "path": "01-front/parts/006.js",
+      "type": "geometry",
+      "variants": [
+        "R1"
+      ],
+      "variantSelected": null,
+      "blobSha": "94fcc6b151b844b32f962552b013eeb76775caee",
+      "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "027",
+      "pr": 18,
+      "reviewLabel": "027 A/B (R2.1)",
+      "reviewedHead": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "observedHead": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "type": "geometry",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+      "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "057",
+      "pr": 15,
+      "reviewLabel": "057 (Shared R2 / sideR1 alternatief)",
+      "reviewedHead": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "observedHead": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "type": "open-surface",
+      "variants": [
+        "sharedR2",
+        "sideR1"
+      ],
+      "variantSelected": null,
+      "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+      "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "043",
+      "pr": 17,
+      "reviewLabel": "043 A/B",
+      "reviewedHead": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+      "observedHead": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "type": "debug-contour",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "095",
+      "pr": 14,
+      "reviewLabel": "095",
+      "reviewedHead": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "observedHead": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "path": "05-wheels/parts/095.js",
+      "type": "geometry",
+      "variants": [
+        "R1"
+      ],
+      "variantSelected": null,
+      "blobSha": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "139",
+      "pr": 11,
+      "reviewLabel": "139",
+      "reviewedHead": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "observedHead": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "path": "08-animations/parts/139.mjs",
+      "type": "animation-controller",
+      "variants": [
+        "R1"
+      ],
+      "variantSelected": null,
+      "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+      "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "113",
+      "pr": 13,
+      "reviewLabel": "113 A/B",
+      "reviewedHead": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "observedHead": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "path": "06-interior/parts/113-r1.js",
+      "type": "geometry",
+      "variants": [
+        "A",
+        "B"
+      ],
+      "variantSelected": null,
+      "blobSha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+      "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false
+    },
+    {
+      "id": "128",
+      "pr": 12,
+      "reviewLabel": "128",
+      "reviewedHead": "534bcfa58dced3a7bd69273fd726958ff4bf4d62",
+      "observedHead": "534bcfa58dced3a7bd69273fd726958ff4bf4d62",
+      "path": "07-materials/parts/128-binding-r2.mjs",
+      "type": "material-adapter",
+      "variants": [
+        "R2"
+      ],
+      "variantSelected": null,
+      "blobSha": "910714b5c23ee11eb21e2d7a9494fcd17d82b51f",
+      "sha256": "b5e6c6db0a432a99962a6502acd53b2cde34b4263eb7ea54a1b6f21eb44040b4",
+      "userApproval": true,
+      "userStatus": "definitive-user-approval-revisitable",
+      "reReviewRequested": true,
+      "reReviewIsPrecondition": false,
+      "technicalAcceptance": false,
+      "technicalRelease": false,
+      "productionActivation": false,
+      "active": false,
+      "dependencies": [
+        {
+          "path": "07-materials/parts/128-silver.mjs",
+          "blobSha": "1ea49b55d6003434745a2db44935209384327449",
+          "sha256": "05de78439f567735dc5d1f60d03ba5ced8dba0a2bad6798b38fcb929914746e8"
+        }
+      ]
+    }
+  ],
+  "uniqueUserApprovedPartIds": 13,
+  "activeLockedPartIds": 5,
+  "productionReady": false
+}

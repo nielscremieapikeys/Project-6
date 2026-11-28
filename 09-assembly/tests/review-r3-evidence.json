@@ -1,0 +1,73 @@
+{
+  "sourceMain": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+  "manifestBlob": "7d4a651e644093f3f2acba86aee1f693c99d0f6e",
+  "passed": [
+    "nine reviewed snapshots, thirteen unique, five locked, no activation",
+    "duplicate review",
+    "missing review",
+    "new head cannot inherit approval",
+    "wrong reviewed head",
+    "variant selection rejected",
+    "technical acceptance rejected",
+    "activation rejected",
+    "technical release rejected",
+    "re-review not precondition",
+    "missing user approval",
+    "source tamper",
+    "malformed source path",
+    "dependency tamper",
+    "double count 004",
+    "active manifest promotion refused",
+    "invalid central user register rejected",
+    "null schema",
+    "missing source"
+  ],
+  "sourceHashes": [
+    {
+      "id": "004",
+      "head": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7"
+    },
+    {
+      "id": "006",
+      "head": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1"
+    },
+    {
+      "id": "027",
+      "head": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+    },
+    {
+      "id": "057",
+      "head": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+    },
+    {
+      "id": "043",
+      "head": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+      "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+    },
+    {
+      "id": "095",
+      "head": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+    },
+    {
+      "id": "139",
+      "head": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+    },
+    {
+      "id": "113",
+      "head": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c"
+    },
+    {
+      "id": "128",
+      "head": "534bcfa58dced3a7bd69273fd726958ff4bf4d62",
+      "sha256": "b5e6c6db0a432a99962a6502acd53b2cde34b4263eb7ea54a1b6f21eb44040b4"
+    }
+  ],
+  "runtime": "Isolated V8 JS; source text read at pinned commits; no active load or Node suite execution."
+}
