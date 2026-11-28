@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "interface": "IF-12/R5 delivery overlay",
+  "main": "5c797324a975dd3353b352dbe98291413fde912c",
+  "baselineReleaseMain": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "observedOwnerHeads": {
+    "11": "71852341c125b897051eaf7ecf856413618d8043",
+    "12": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+    "13": "995572a910a438bf664fc6c8235465efde53487a",
+    "14": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+    "15": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+    "17": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+    "18": "a84fa8e8561538c86d1b365a80919620d057b669",
+    "19": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+    "20": "37b5bbe2cfdb7a97d535960d85ce35b09961582f"
+  },
+  "registerPins": {
+    "00-coordinator/USER_APPROVALS_R1.json": "2da1828a7b2e578387791010e08f64b8db70c7f5",
+    "00-coordinator/USER_APPROVALS_R4.json": "b282a65526b1528b4583c73eb730f50d1f176358",
+    "00-coordinator/APPROVALS.json": "eec0025f96b1df594f3ec3b815d790b00a035130",
+    "00-coordinator/TECHNICAL_GATE_R4.json": "ee4978218631c356d328fdb982aa400877cd8450",
+    "09-assembly/MANIFEST.json": "7d4a651e644093f3f2acba86aee1f693c99d0f6e",
+    "09-assembly/REVIEW_INVENTORY_R3.json": "dbb7bb3c77752e81360616b1fa2d08add4c62179",
+    "09-assembly/R4_COMPLETE_SNAPSHOT.json": "896a19bf956101a5936a4946b76cdc3272889e28",
+    "09-assembly/REVIEW_INVENTORY_R4.json": "dedfdfb7072536e3e5e4132ad080b37e717b7f75"
+  },
+  "baseInventoryBlob": "8e29b29f222d41305f9ef753c6b97a643e82b966",
+  "observationBlob": "926ac691ce7b9db7b04fd5acd721f036c6924b4b",
+  "userApprovedIds": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "027",
+    "028",
+    "043",
+    "044",
+    "057",
+    "058",
+    "095",
+    "096",
+    "113",
+    "114",
+    "128",
+    "129",
+    "139",
+    "140"
+  ],
+  "activeLocks": [
+    {
+      "id": "001",
+      "revision": 1,
+      "entry": "001.js"
+    },
+    {
+      "id": "002",
+      "revision": 1,
+      "entry": "002.js"
+    },
+    {
+      "id": "003",
+      "revision": 3,
+      "entry": "003-r3.js"
+    },
+    {
+      "id": "004",
+      "revision": 1,
+      "entry": "004.js"
+    },
+    {
+      "id": "005",
+      "revision": 2,
+      "entry": "005-r2.js"
+    }
+  ],
+  "newStudies": [
+    {
+      "id": "008",
+      "pr": 19,
+      "owner": "01-front",
+      "kind": "geometry",
+      "observedHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+      "status": "source-pinned-review-only",
+      "sourceFiles": [
+        {
+          "path": "01-front/parts/008-r1.js",
+          "blobSha": "0acbba35377afeb49a62a295cb99e96e417fb082",
+          "sha256": "8a8d9f5f4b960aee590e4faf2bf008299a2c83dcd0da4852132e5d9435b7a55e",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/007-r1.js",
+          "blobSha": "e7d1cbfee9fc568af15f1cab6a01f9d52af00675",
+          "sha256": "a09f78a0949d6e828e9348d362f21ab99ccc0b003b2362c7ce572d14d37081a0",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/001.js",
+          "blobSha": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+          "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/002.js",
+          "blobSha": "9785e9adfc301ba801b337052e106eebf75518c5",
+          "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/003-r3.js",
+          "blobSha": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+          "sha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/corner-revision.js",
+          "blobSha": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+          "sha256": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/003-approved.js",
+          "blobSha": "7d0e3698d659bf4d5f93294be37071b2fba11111",
+          "sha256": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/003.js",
+          "blobSha": "6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+          "sha256": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/003-variants.js",
+          "blobSha": "f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+          "sha256": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/005.js",
+          "blobSha": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+          "sha256": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/005-r2.js",
+          "blobSha": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+          "sha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/004-r2.js",
+          "blobSha": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+          "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/mirror.js",
+          "blobSha": "88e3562d0dae9b9d45ccb56f0f7a8e9b84ac55b9",
+          "sha256": "99bbe830485364c5e6e7ae0a1c88bd7bdba8e56fb1bdb76ba9dce04811a04ba5",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        },
+        {
+          "path": "01-front/parts/006.js",
+          "blobSha": "94fcc6b151b844b32f962552b013eeb76775caee",
+          "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1",
+          "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+          "verifiedTestHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+        }
+      ],
+      "meshEvidence": [
+        {
+          "variant": "A",
+          "triangles": 384,
+          "raw": "47e3e864b71a3d5d91d6d2a9fa9388035b3267c94070a109ce669027367f3400",
+          "canonical": "6cf3f9b905e52cc72aae2d551c36de9838e68db43a02e718c01678353e7fcdf8",
+          "normal": 3.045770258225389e-8,
+          "degenerate": 0,
+          "minDot": 0.9999998631832695,
+          "mirrorGapM": 0,
+          "offsetErrorM": 1.1622647289044608e-16,
+          "sha256": "47e3e864b71a3d5d91d6d2a9fa9388035b3267c94070a109ce669027367f3400",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        },
+        {
+          "variant": "B",
+          "triangles": 384,
+          "raw": "de28bde128a05e32406fb0c2d24ef015a8f1b67eb1a050d41fc4ca80c9952545",
+          "canonical": "9c46a6d4bb95da4ebc57a4b2fcc19a317de92d39b910a7f071d456b7726f06fa",
+          "normal": 3.1927578358903475e-8,
+          "degenerate": 0,
+          "minDot": 0.999999959939921,
+          "mirrorGapM": 0,
+          "offsetErrorM": 1.1839487723541708e-16,
+          "sha256": "de28bde128a05e32406fb0c2d24ef015a8f1b67eb1a050d41fc4ca80c9952545",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        }
+      ],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null,
+      "testedHead": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1",
+      "primaryPath": "01-front/parts/008-r1.js",
+      "diagnosticEvidence": "tests/edge-r5-evidence.json"
+    },
+    {
+      "id": "029",
+      "pr": 18,
+      "owner": "02-side-and-doors",
+      "kind": "geometry",
+      "observedHead": "a84fa8e8561538c86d1b365a80919620d057b669",
+      "status": "source-pinned-review-only",
+      "sourceFiles": [
+        {
+          "path": "02-side-and-doors/parts/029-r1.js",
+          "blobSha": "56cdf3e2ee2e6d3847006445a5d87992dd6b2a2b",
+          "sha256": "0480dc211188480bcdf988ff2c1f959fc6a6575bc4bb016b75904ffd77d17570",
+          "head": "a84fa8e8561538c86d1b365a80919620d057b669",
+          "verifiedTestHead": "9cd404c738b9e25c7663c8a051333768248c031e"
+        },
+        {
+          "path": "02-side-and-doors/parts/027-r21.js",
+          "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+          "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b",
+          "head": "a84fa8e8561538c86d1b365a80919620d057b669",
+          "verifiedTestHead": "9cd404c738b9e25c7663c8a051333768248c031e"
+        }
+      ],
+      "meshEvidence": [
+        {
+          "variant": "A",
+          "triangles": 16384,
+          "raw": "454586b211decc0a879c38748bb508daa4668c709df33ea473d3d2cb53cec64e",
+          "canonical": "d05b513d5fd4a65fbcae9a1b886cb6ab6a8afb88a6c5f05e3d551cabc101efa6",
+          "normal": 3.0449772925322804e-8,
+          "degenerate": 0,
+          "minDot": 0.9999955395977272,
+          "edgeGapM": 0,
+          "sha256": "454586b211decc0a879c38748bb508daa4668c709df33ea473d3d2cb53cec64e",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        },
+        {
+          "variant": "B",
+          "triangles": 16384,
+          "raw": "6dbe1979d6e0584b132f0a163c8526db7e1cc7cd03259b709a334b33658c2fbc",
+          "canonical": "1f3b4c131c712fe4836b3f0db27de75f15c244fd2b3c32bf3a916ca4e62ed498",
+          "normal": 3.2409537498168106e-8,
+          "degenerate": 0,
+          "minDot": 0.9999791639655328,
+          "edgeGapM": 0,
+          "sha256": "6dbe1979d6e0584b132f0a163c8526db7e1cc7cd03259b709a334b33658c2fbc",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        }
+      ],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null,
+      "testedHead": "9cd404c738b9e25c7663c8a051333768248c031e",
+      "primaryPath": "02-side-and-doors/parts/029-r1.js",
+      "diagnosticEvidence": "tests/candidate-r5-first-evidence.json"
+    },
+    {
+      "id": "045",
+      "pr": 17,
+      "owner": "03-roof-and-glass",
+      "kind": "geometry",
+      "observedHead": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+      "status": "source-pinned-review-only",
+      "sourceFiles": [
+        {
+          "path": "03-roof-and-glass/parts/045-r5.mjs",
+          "blobSha": "31930e5221f7b10e1492cdd0262ecae74b40309b",
+          "sha256": "9a06c99856aa4850e410468b8431ddd774996cc1f7283039bbd73b9770177cbf",
+          "head": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+          "verifiedTestHead": "8a8860ca0e2ea808e9ba42827e398e8d51e42667"
+        },
+        {
+          "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+          "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+          "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9",
+          "head": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+          "verifiedTestHead": "8a8860ca0e2ea808e9ba42827e398e8d51e42667"
+        },
+        {
+          "path": "03-roof-and-glass/parts/044-r4.mjs",
+          "blobSha": "81ed42535e96be58665b22d750ce294ae757dadf",
+          "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69",
+          "head": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+          "verifiedTestHead": "8a8860ca0e2ea808e9ba42827e398e8d51e42667"
+        }
+      ],
+      "meshEvidence": [
+        {
+          "variant": "A",
+          "triangles": 1536,
+          "raw": "816349411233f59163fd07d1680e0fbdfbfe871244124fcebba2ce660d5d6efd",
+          "canonical": "bc501c96b5830687d37b5eca5cf69e72e7bf1fd29d8b272298f0d99f53ee9922",
+          "normal": 4.07419955550381e-8,
+          "degenerate": 0,
+          "minDot": 0.9964659747226444,
+          "edgeGapM": 0,
+          "sha256": "816349411233f59163fd07d1680e0fbdfbfe871244124fcebba2ce660d5d6efd",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        },
+        {
+          "variant": "B",
+          "triangles": 1536,
+          "raw": "7966f46250c2dba597e7684830206ff12fae03bb646570461ec11bab38ae6202",
+          "canonical": "9c81179695c1e3c93bffec1673538d45faffb17fbecc891b600f9efed368ad1b",
+          "normal": 3.455608477143102e-8,
+          "degenerate": 0,
+          "minDot": 0.9963480530775622,
+          "edgeGapM": 0,
+          "sha256": "7966f46250c2dba597e7684830206ff12fae03bb646570461ec11bab38ae6202",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        }
+      ],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null,
+      "testedHead": "8a8860ca0e2ea808e9ba42827e398e8d51e42667",
+      "primaryPath": "03-roof-and-glass/parts/045-r5.mjs",
+      "diagnosticEvidence": "tests/candidate-r5-first-evidence.json"
+    },
+    {
+      "id": "059",
+      "pr": 15,
+      "owner": "04-rear-and-spoiler",
+      "kind": "geometry",
+      "observedHead": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+      "status": "source-pinned-review-only",
+      "sourceFiles": [
+        {
+          "path": "04-rear-and-spoiler/parts/059-r5.js",
+          "blobSha": "bff7161a6ad22b7603fc93dcb5de0676e603c640",
+          "sha256": "b144388dca5d739e1500a597b1f531594b8803651a85356b5e56968ec72e1704",
+          "head": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+          "verifiedTestHead": "0a74f7f14d42d3b404849f3695201fb0660fc48a"
+        },
+        {
+          "path": "04-rear-and-spoiler/parts/057-r2.js",
+          "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+          "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220",
+          "head": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+          "verifiedTestHead": "0a74f7f14d42d3b404849f3695201fb0660fc48a"
+        }
+      ],
+      "meshEvidence": [
+        {
+          "variant": "sharedR2/margin40",
+          "triangles": 6000,
+          "raw": "4a2258abb1bcc64525b35ac22b41b4ca6032b01931e7e197df6c09daa204b1a9",
+          "canonical": "90827060f9571f251d7efaea964483b3643447f29831a721581c6914ee70007f",
+          "normal": 3.260145375882928e-8,
+          "degenerate": 0,
+          "minDot": 0.9998550936808425,
+          "edgeGapM": 0,
+          "sha256": "4a2258abb1bcc64525b35ac22b41b4ca6032b01931e7e197df6c09daa204b1a9",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        },
+        {
+          "variant": "sharedR2/margin60",
+          "triangles": 6000,
+          "raw": "4a20bc3b2c54f9c9f1777cf74a7ea2f14cbb8b39cde49af5905055c02c064179",
+          "canonical": "4f6b566dbc49215d3a73b3c6aee3b4cf9c2d82e3cadf49edb7eb169e5dcbc3c3",
+          "normal": 3.9262493700675805e-8,
+          "degenerate": 0,
+          "minDot": 0.9992051773450128,
+          "edgeGapM": 0,
+          "sha256": "4a20bc3b2c54f9c9f1777cf74a7ea2f14cbb8b39cde49af5905055c02c064179",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        },
+        {
+          "variant": "sideR1/margin40",
+          "triangles": 6000,
+          "raw": "6de1b95199010eea6f6cd975b2f4da8810aa5f7f598e82fcf9b6adf596e70d7d",
+          "canonical": "048de7827aac96fb2e11acfcc6bdde65ad666968657a26883f9ea98ed569a1d3",
+          "normal": 3.15400430217494e-8,
+          "degenerate": 0,
+          "minDot": 0.9995627683738542,
+          "edgeGapM": 0,
+          "sha256": "6de1b95199010eea6f6cd975b2f4da8810aa5f7f598e82fcf9b6adf596e70d7d",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        },
+        {
+          "variant": "sideR1/margin60",
+          "triangles": 6000,
+          "raw": "804cb31fdf5eef22f5e10fb9339a9ede36c0187f861562fb5bfef9513e78d9e5",
+          "canonical": "d3919dbb7d1ac57f72da25dc18a39e86ba4a2eda9a5ebd99f94b3496f6387b92",
+          "normal": 4.120341623448098e-8,
+          "degenerate": 0,
+          "minDot": 0.999553082579902,
+          "edgeGapM": 0,
+          "sha256": "804cb31fdf5eef22f5e10fb9339a9ede36c0187f861562fb5bfef9513e78d9e5",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        }
+      ],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null,
+      "testedHead": "0a74f7f14d42d3b404849f3695201fb0660fc48a",
+      "primaryPath": "04-rear-and-spoiler/parts/059-r5.js",
+      "diagnosticEvidence": "tests/edge-r5-evidence.json"
+    },
+    {
+      "id": "097",
+      "pr": 14,
+      "owner": "05-wheels",
+      "kind": "geometry",
+      "observedHead": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+      "status": "source-pinned-review-only",
+      "sourceFiles": [
+        {
+          "path": "05-wheels/parts/097-r5.js",
+          "blobSha": "5494edbb5f7997ca0f21320955e5aa7832136f64",
+          "sha256": "ac2c7b3948c33dc30675b31d727f417c198a571fa979dae99d36f5e6c6b858e8",
+          "head": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+          "verifiedTestHead": "ca26a706d9ce2cf328235d652fe745e5e466414c"
+        },
+        {
+          "path": "05-wheels/parts/095.js",
+          "blobSha": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+          "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb",
+          "head": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+          "verifiedTestHead": "ca26a706d9ce2cf328235d652fe745e5e466414c"
+        },
+        {
+          "path": "05-wheels/parts/096-r4.js",
+          "blobSha": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+          "sha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341",
+          "head": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+          "verifiedTestHead": "ca26a706d9ce2cf328235d652fe745e5e466414c"
+        }
+      ],
+      "meshEvidence": [
+        {
+          "variant": "left-local",
+          "triangles": 4896,
+          "raw": "4bf092fd88970495f25fe03851c64daffeff7e2c44b485bb584fc593efe02392",
+          "canonical": "ee71babe5ed1952d9859b559d158255c65d570660b6dd5d018f3cfdc1239a328",
+          "normal": 4.1284745067038386e-8,
+          "degenerate": 0,
+          "minDot": 0.9981745684725101,
+          "boundaryEdges": 0,
+          "sha256": "4bf092fd88970495f25fe03851c64daffeff7e2c44b485bb584fc593efe02392",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        },
+        {
+          "variant": "right-local",
+          "triangles": 4896,
+          "raw": "0973e9a30ee231e2796e09e2140b48facbec86927df8f4e4edd873452b1d2739",
+          "canonical": "28e1f77e3a5ae46a8111fe964f36904064fc4dcfde8c223c8ec74acdfbf35f18",
+          "normal": 4.1284745067038386e-8,
+          "degenerate": 0,
+          "minDot": 0.9981745684725101,
+          "boundaryEdges": 0,
+          "sha256": "0973e9a30ee231e2796e09e2140b48facbec86927df8f4e4edd873452b1d2739",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        }
+      ],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null,
+      "testedHead": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+      "primaryPath": "05-wheels/parts/097-r5.js",
+      "diagnosticEvidence": "tests/spoke-r5-evidence.json"
+    },
+    {
+      "id": "115",
+      "pr": 13,
+      "owner": "06-interior",
+      "kind": "geometry",
+      "observedHead": "995572a910a438bf664fc6c8235465efde53487a",
+      "status": "source-pinned-review-only",
+      "sourceFiles": [
+        {
+          "path": "06-interior/parts/115-r5.js",
+          "blobSha": "f8ce252f7c118d1d7b5c10b0e9dda0b5f0dbf8ad",
+          "sha256": "c50c9caf9d53b70c63e8c86ec427a6473863a8135840169b669a1de8ffbf330c",
+          "head": "995572a910a438bf664fc6c8235465efde53487a",
+          "verifiedTestHead": "995572a910a438bf664fc6c8235465efde53487a"
+        },
+        {
+          "path": "06-interior/parts/114-r4.js",
+          "blobSha": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+          "sha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf",
+          "head": "995572a910a438bf664fc6c8235465efde53487a",
+          "verifiedTestHead": "995572a910a438bf664fc6c8235465efde53487a"
+        },
+        {
+          "path": "06-interior/parts/113-r1.js",
+          "blobSha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+          "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c",
+          "head": "995572a910a438bf664fc6c8235465efde53487a",
+          "verifiedTestHead": "995572a910a438bf664fc6c8235465efde53487a"
+        },
+        {
+          "path": "06-interior/parts/113-r3.js",
+          "blobSha": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c",
+          "sha256": "23105d6f95140293422f7faaeb76a003f9b559e53b3dbbaa6813912bfc3c9294",
+          "head": "995572a910a438bf664fc6c8235465efde53487a",
+          "verifiedTestHead": "995572a910a438bf664fc6c8235465efde53487a"
+        }
+      ],
+      "meshEvidence": [
+        {
+          "variant": "local",
+          "triangles": 4640,
+          "raw": "c3f69c7d480fc46cf0e0267ee156685a4c12dc89b348bfe1e4494b31a82c5c42",
+          "canonical": "060db8e214a0abfcd3c598a64268a2cb34ac30863af699218e7157e6f7dbed03",
+          "normal": 4.0781956700541855e-8,
+          "degenerate": 0,
+          "minDot": 0.5916524494238308,
+          "lo": [
+            -0.24400000274181366,
+            0.0016093750018626451,
+            -0.3100000023841858
+          ],
+          "hi": [
+            0.24400000274181366,
+            0.699999988079071,
+            0.35606250166893005
+          ],
+          "sha256": "c3f69c7d480fc46cf0e0267ee156685a4c12dc89b348bfe1e4494b31a82c5c42",
+          "runtime": "Node v22.22.1 / V8 12.4.254.21-node.35"
+        }
+      ],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null,
+      "testedHead": "995572a910a438bf664fc6c8235465efde53487a",
+      "primaryPath": "06-interior/parts/115-r5.js",
+      "diagnosticEvidence": "tests/seat-r5-evidence.json"
+    },
+    {
+      "id": "130",
+      "pr": 12,
+      "owner": "07-materials",
+      "kind": "material",
+      "observedHead": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+      "status": "source-pinned-review-only",
+      "sourceFiles": [
+        {
+          "path": "07-materials/parts/130-glass.mjs",
+          "blobSha": "384d5ddf0452284907d843d527d2afa81b73448f",
+          "sha256": "420fe65103561332a52343ca0c709b113853181dda0fdbe8e605113921def348",
+          "head": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+          "verifiedTestHead": "a9582cfc27fc938fd7941b411ec6e6733e882d02"
+        }
+      ],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null,
+      "testedHead": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+      "primaryPath": "07-materials/parts/130-glass.mjs",
+      "diagnosticEvidence": "tests/bind-r5-evidence.json"
+    },
+    {
+      "id": "141",
+      "pr": 11,
+      "owner": "08-animations",
+      "kind": "animation",
+      "observedHead": "71852341c125b897051eaf7ecf856413618d8043",
+      "status": "source-pinned-review-only",
+      "sourceFiles": [
+        {
+          "path": "08-animations/parts/141.mjs",
+          "blobSha": "238eb39d30b2206883594720f513ef29fb5e6c4e",
+          "sha256": "11e83326a4bb3de431285eb13addcf844fb5afda66d451b7331bfcdea4005cae",
+          "head": "71852341c125b897051eaf7ecf856413618d8043",
+          "verifiedTestHead": "71852341c125b897051eaf7ecf856413618d8043"
+        },
+        {
+          "path": "08-animations/parts/139.mjs",
+          "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+          "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56",
+          "head": "71852341c125b897051eaf7ecf856413618d8043",
+          "verifiedTestHead": "71852341c125b897051eaf7ecf856413618d8043"
+        }
+      ],
+      "meshEvidence": [],
+      "userApproval": false,
+      "technicalRelease": false,
+      "active": false,
+      "variantSelected": null,
+      "materialBinding": null,
+      "animationBinding": null,
+      "collisionBinding": null,
+      "testedHead": "71852341c125b897051eaf7ecf856413618d8043",
+      "primaryPath": "08-animations/parts/141.mjs",
+      "diagnosticEvidence": "tests/bind-r5-evidence.json"
+    }
+  ],
+  "productionReady": false
+}
