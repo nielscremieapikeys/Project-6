@@ -1,0 +1,22 @@
+{
+  "samplesPerVariant": 1001,
+  "variants": {
+    "A": {
+      "r1ToSharedSeamM": 1.5700924586837752e-16,
+      "sharedAdaptedRearG0M": 1.5700924586837752e-16,
+      "sharedAdaptedRearG1Deg": 0.0005313086289619478,
+      "rawRearSameStationG0M": 0.25661259036731543,
+      "correctedToSharedR21SeamM": 0.2946234885408833
+    },
+    "B": {
+      "r1ToSharedSeamM": 1.5700924586837752e-16,
+      "sharedAdaptedRearG0M": 1.5700924586837752e-16,
+      "sharedAdaptedRearG1Deg": 0.0005219755902285827,
+      "rawRearSameStationG0M": 0.25661259036731543,
+      "correctedToSharedR21SeamM": 0.2946234885408833
+    }
+  },
+  "sharedSeamZ": 1.045,
+  "alternativeR2StationZ": 0.85,
+  "interpretation": "Shared R2.1 adapted rear is a proposal, not owner 057 geometry. Both alternatives preserved; no final selection."
+}

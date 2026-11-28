@@ -1,0 +1,31 @@
+{
+  "r1": {
+    "ref": "6ecf8d6a4cb29089554e5d8b6d418754ae572664",
+    "path": "02-side-and-doors/parts/027-candidate.js",
+    "exports": "surface",
+    "blob": "6b6fd4b97521603c518066549df7a38ef6a81a18"
+  },
+  "corrected": {
+    "ref": "6ecf8d6a4cb29089554e5d8b6d418754ae572664",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "exports": "surface",
+    "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+  },
+  "rear": {
+    "ref": "e1e6966bab8c122b2a91115e11dcdd235192e8f2",
+    "path": "04-rear-and-spoiler/parts/057-candidate.js",
+    "exports": "surface,controls",
+    "blob": "4557d7e0a564ec1745228cb2542ff7117b54e64c"
+  },
+  "shared": {
+    "ref": "5f8194d221d2899204f7a3aef79375dd501511fe",
+    "path": "shared/prototypes/interface-r2.1.mjs",
+    "exports": "sidePoint,seam,rearProposal,rearAtZ",
+    "blob": "eaffe3b61e5b85e42f7c4f56e5052f093afbaebe"
+  },
+  "data": {
+    "ref": "5f8194d221d2899204f7a3aef79375dd501511fe",
+    "path": "shared/INTERFACE_PROPOSALS_R2_1.json",
+    "blob": "5865f99a3cbb832b40948597fcb61a46c6aa33e8"
+  }
+}

@@ -3,3 +3,5 @@
 R1: 027 A/B prototype, mock front/rear/glass tests and SVG projections created. Awaiting coordinator review; no activation. See 027-R1-STUDY.md. 028–042 untouched.
 
 R2.1: 027 corrected to Shared R2 stations; actual 057/043 diagnostics and sweep. Awaiting owner agreement.
+
+Parallel Shared R2.1 alternative (original z=1.045 seam) tested read-only; passes proposed adapted rear join, actual owner 057 still mismatches. Explicit selection required. See 027-SHARED-R21-ADDENDUM.md.
