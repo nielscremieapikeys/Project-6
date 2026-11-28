@@ -1,0 +1,15 @@
+# 058 R4 — right rear shoulder (new candidate)
+
+Main read: a8e92d031c35927de93f768430dc96f48f84b41a; own parent 85fac01c8d3984da2cb7081d79c8901047a75c07. WORK_RELEASE_R4/R3_COORDINATOR_REVIEW/USER_APPROVALS_R1/CONCURRENCY/PROGRESS and latest PR #15 comment read. Main-only changes are coordinator metadata/review gate, no relevant source dependency change. 057 reviewed R2 and R3 technical sources preserved; no approval transfer. New 058 module offers four explicit combinations: sharedR2 and sideR1, each with reviewed-source and r3-technical mesh revision. Label reviewed-source describes provenance of LEFT source only; 058 is entirely non-approved. No default/variant selection. No new dimensions.
+
+## Geometry
+X and normal X negated, Y/Z/tone preserved, triangle order [0,2,1] reverses winding. Analytic surface mirrors exact source. Float32 buffers double-reflect exactly including signed zero. Four mesh SHA-256 hashes (canonical little endian Float32), dimensions, normals, winding, triangle counts and open perimeter in tests/058-r4-results.json. All 95220 assertions executed in JS isolate using actual pinned source function bodies (only import/export adaptation). No native Node wrapper or WebGL executed here; wrapper independently hashes inputs and compares mesh SHA-256. Run `node 04-rear-and-spoiler/tests/058-r4-cross.mjs '{"15":"/path/rear-R3","18":"/path/side-R3","20":"/path/shared-R3","14":"/path/wheel-R3"}'` from branch root using exact snapshots. SHA256 self-check abc passed. Four geometry-derived shaded SVG views, no photorealistic production render.
+
+## IF05
+Actual 027-r21 A/B and 057 sharedR2 R3: 13/13 skin edge points, analytic max G0 1.1102230246251565e-16 m, exterior normal delta 0.0002155746243912284°. Reflected 058 same parity with reflected actual 027; right test is a reference, not actual 028. 028 not present at pinned #18 R3 head. Original 027 A/B and sideR1 technical: 9/9. Wrong family gap 0.2946234885408833 m. Reviewed-source sharedR2 still 5/13; 057-r3 remains separately not user-reviewed. Skin triangle ordering used to exclude backing/walls/endcaps, not remove or approve them. No watertight full assembly, wall collision, glass seal or physical gap assertion. No variant chosen.
+
+## IF07
+Actual Shared R3 rear radius .386, width .29, right center [.815,.386,1.478]; actual wheel R3 packaging ±50 mm travel and .01 m pad only hypotheses. Conservative positive static triangle vertical separation and dense sample distance; padded continuous AABB candidates and 3 sampled static heave configurations are diagnostics only, not collision proof. Rear tire, arch, final suspension/camber/offset null; 061–064 not released. See JSON. IF06 actual rear glass absent; no new glass model. Tone 1, silver-paint proposed semantic zone only.
+
+## Coordination
+#18 comment 7245515594 requested actual 028 source; #20 7245515889 proposed both mirrored boundaries without selection; #14 7245516270 wheel assumptions. No next part, merge, deployment, main or other-map modifications. New 058 not user-approved or active. Pending actual 028 recheck when published.

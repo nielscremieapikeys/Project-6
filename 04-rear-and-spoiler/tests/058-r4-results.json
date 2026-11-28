@@ -1,0 +1,340 @@
+{
+  "checks": 95220,
+  "models": {
+    "sharedR2/reviewed-source": {
+      "triangles": 8000,
+      "vertexRecords": 24000,
+      "sha256Float32LE": "140c2f8231a166be1c989bc733282908eff429d32dd87040f76d4d802fa6f56a",
+      "leftSha256Float32LE": "66dfccb37fe6f2006516e76f0d302a336fc24019f9b3bab52be027b983d332ba",
+      "bounds": {
+        "min": [
+          0.5179182291030884,
+          0.7799999713897705,
+          0.8500000238418579
+        ],
+        "max": [
+          0.9708086252212524,
+          0.9399999976158142,
+          2.0999999046325684
+        ]
+      },
+      "minTriangleAreaM2": 0.00004321643233826897,
+      "minFaceNormalDot": 0.9999999694065572,
+      "maxUnitNormalError": 3.058504904895898e-8,
+      "boundaryEdges": 314,
+      "maxMirrorSurfaceErrorM": 0
+    },
+    "sharedR2/r3-technical": {
+      "triangles": 3000,
+      "vertexRecords": 9000,
+      "sha256Float32LE": "c0db6d02e5217fcb8ee535a36ab77a5294c1176e4ef6e299951ef90d01e621c1",
+      "leftSha256Float32LE": "f62d615b32ef35b3e8e4a042876e5061be212c8d52ad8bc3ef0d502d34c7d754",
+      "bounds": {
+        "min": [
+          0.5179182291030884,
+          0.7799999713897705,
+          0.8500000238418579
+        ],
+        "max": [
+          0.9708086252212524,
+          0.9399999976158142,
+          2.0999999046325684
+        ]
+      },
+      "minTriangleAreaM2": 0.00011524452051444143,
+      "minFaceNormalDot": 0.9999674864946804,
+      "maxUnitNormalError": 3.024296180154096e-8,
+      "boundaryEdges": 274,
+      "maxMirrorSurfaceErrorM": 0
+    },
+    "sideR1/reviewed-source": {
+      "triangles": 8000,
+      "vertexRecords": 24000,
+      "sha256Float32LE": "b93b557a8bbaf50cd5514708014ac559238e921a1a3f7ac5e3fc8ba28c004bb3",
+      "leftSha256Float32LE": "dd3f333f3a42492faaf2ac69918d1cf85d655b1fc73f24f70cd9f9fa45089b27",
+      "bounds": {
+        "min": [
+          0.5179182291030884,
+          0.7799999713897705,
+          1.0449999570846558
+        ],
+        "max": [
+          0.9611636400222778,
+          0.8858045339584351,
+          2.0999999046325684
+        ]
+      },
+      "minTriangleAreaM2": 0.000005790656262722296,
+      "minFaceNormalDot": 0.9999999676359274,
+      "maxUnitNormalError": 3.218063127086168e-8,
+      "boundaryEdges": 314,
+      "maxMirrorSurfaceErrorM": 0
+    },
+    "sideR1/r3-technical": {
+      "triangles": 2000,
+      "vertexRecords": 6000,
+      "sha256Float32LE": "6be3aefe889fdd1893aa0d7037fd8180b3351a8e06527b03835a1e7fa607a359",
+      "leftSha256Float32LE": "c3fa980a441a6402894df396193e37f1f67417bfd7f335088ce3a35c5b2fe8c7",
+      "bounds": {
+        "min": [
+          0.5179182291030884,
+          0.7799999713897705,
+          1.0449999570846558
+        ],
+        "max": [
+          0.9611636400222778,
+          0.8858045339584351,
+          2.0999999046325684
+        ]
+      },
+      "minTriangleAreaM2": 0.000023162485595233497,
+      "minFaceNormalDot": 0.9998296855937899,
+      "maxUnitNormalError": 3.210715193713298e-8,
+      "boundaryEdges": 266,
+      "maxMirrorSurfaceErrorM": 0
+    }
+  },
+  "seams": {
+    "sharedR2/reviewed-source/A": {
+      "leftActual027GapM": 1.1102230246251565e-16,
+      "rightMirrored027ReferenceGapM": 1.1102230246251565e-16,
+      "leftExactVertices": 5,
+      "rightMirroredReferenceExactVertices": 5,
+      "expectedVertices": 13,
+      "leftExteriorNormalDeltaDeg": 0.2211508305182371,
+      "rightMirroredReferenceNormalDeltaDeg": 0.2211508305182371,
+      "actual028Tested": false,
+      "closedSideWallsExcluded": true
+    },
+    "sharedR2/reviewed-source/B": {
+      "leftActual027GapM": 1.1102230246251565e-16,
+      "rightMirrored027ReferenceGapM": 1.1102230246251565e-16,
+      "leftExactVertices": 5,
+      "rightMirroredReferenceExactVertices": 5,
+      "expectedVertices": 13,
+      "leftExteriorNormalDeltaDeg": 0.22114527790822927,
+      "rightMirroredReferenceNormalDeltaDeg": 0.22114527790822927,
+      "actual028Tested": false,
+      "closedSideWallsExcluded": true
+    },
+    "sharedR2/r3-technical/A": {
+      "leftActual027GapM": 1.1102230246251565e-16,
+      "rightMirrored027ReferenceGapM": 1.1102230246251565e-16,
+      "leftExactVertices": 13,
+      "rightMirroredReferenceExactVertices": 13,
+      "expectedVertices": 13,
+      "leftExteriorNormalDeltaDeg": 0.0002155746243912284,
+      "rightMirroredReferenceNormalDeltaDeg": 0.0002155746243912284,
+      "actual028Tested": false,
+      "closedSideWallsExcluded": true
+    },
+    "sharedR2/r3-technical/B": {
+      "leftActual027GapM": 1.1102230246251565e-16,
+      "rightMirrored027ReferenceGapM": 1.1102230246251565e-16,
+      "leftExactVertices": 13,
+      "rightMirroredReferenceExactVertices": 13,
+      "expectedVertices": 13,
+      "leftExteriorNormalDeltaDeg": 0.0002155746243912284,
+      "rightMirroredReferenceNormalDeltaDeg": 0.0002155746243912284,
+      "actual028Tested": false,
+      "closedSideWallsExcluded": true
+    },
+    "sideR1/reviewed-source/A": {
+      "leftActual027GapM": 1.5700924586837752e-16,
+      "rightMirrored027ReferenceGapM": 1.5700924586837752e-16,
+      "leftExactVertices": 9,
+      "rightMirroredReferenceExactVertices": 9,
+      "expectedVertices": 9,
+      "leftExteriorNormalDeltaDeg": 0.5405389579655487,
+      "rightMirroredReferenceNormalDeltaDeg": 0.5405389579655487,
+      "actual028Tested": false,
+      "closedSideWallsExcluded": true
+    },
+    "sideR1/reviewed-source/B": {
+      "leftActual027GapM": 1.5700924586837752e-16,
+      "rightMirrored027ReferenceGapM": 1.5700924586837752e-16,
+      "leftExactVertices": 9,
+      "rightMirroredReferenceExactVertices": 9,
+      "expectedVertices": 9,
+      "leftExteriorNormalDeltaDeg": 0.5405055156667995,
+      "rightMirroredReferenceNormalDeltaDeg": 0.5405055156667995,
+      "actual028Tested": false,
+      "closedSideWallsExcluded": true
+    },
+    "sideR1/r3-technical/A": {
+      "leftActual027GapM": 1.5700924586837752e-16,
+      "rightMirrored027ReferenceGapM": 1.5700924586837752e-16,
+      "leftExactVertices": 9,
+      "rightMirroredReferenceExactVertices": 9,
+      "expectedVertices": 9,
+      "leftExteriorNormalDeltaDeg": 0.0007821021240749868,
+      "rightMirroredReferenceNormalDeltaDeg": 0.0007821021240749868,
+      "actual028Tested": false,
+      "closedSideWallsExcluded": true
+    },
+    "sideR1/r3-technical/B": {
+      "leftActual027GapM": 1.5700924586837752e-16,
+      "rightMirrored027ReferenceGapM": 1.5700924586837752e-16,
+      "leftExactVertices": 9,
+      "rightMirroredReferenceExactVertices": 9,
+      "expectedVertices": 9,
+      "leftExteriorNormalDeltaDeg": 0.0007486607843034314,
+      "rightMirroredReferenceNormalDeltaDeg": 0.0007486607843034314,
+      "actual028Tested": false,
+      "closedSideWallsExcluded": true
+    }
+  },
+  "clearance": {
+    "sharedR2/reviewed-source": {
+      "staticUnpaddedMinSampleM": 0.07690199971464645,
+      "staticMeshVerticalLowerBoundM": 0.03699268388748167,
+      "paddedSweepAABB": {
+        "min": [
+          0.6599999999999999,
+          -0.06,
+          1.0819999999999999
+        ],
+        "max": [
+          0.97,
+          0.8320000000000001,
+          1.874
+        ]
+      },
+      "broadPhaseTriangleCandidates": 447,
+      "samples": [
+        {
+          "heaveM": -0.05,
+          "minSampledSignedDistanceM": 0.11668294844709104,
+          "insideSamples": 0
+        },
+        {
+          "heaveM": 0,
+          "minSampledSignedDistanceM": 0.06690199971464644,
+          "insideSamples": 0
+        },
+        {
+          "heaveM": 0.05,
+          "minSampledSignedDistanceM": 0.017118772263970072,
+          "insideSamples": 0
+        }
+      ],
+      "paddingM": 0.01,
+      "actualTravelApproved": false
+    },
+    "sharedR2/r3-technical": {
+      "staticUnpaddedMinSampleM": 0.07690199971464645,
+      "staticMeshVerticalLowerBoundM": 0.03699268388748167,
+      "paddedSweepAABB": {
+        "min": [
+          0.6599999999999999,
+          -0.06,
+          1.0819999999999999
+        ],
+        "max": [
+          0.97,
+          0.8320000000000001,
+          1.874
+        ]
+      },
+      "broadPhaseTriangleCandidates": 186,
+      "samples": [
+        {
+          "heaveM": -0.05,
+          "minSampledSignedDistanceM": 0.11668294844709104,
+          "insideSamples": 0
+        },
+        {
+          "heaveM": 0,
+          "minSampledSignedDistanceM": 0.06690199971464644,
+          "insideSamples": 0
+        },
+        {
+          "heaveM": 0.05,
+          "minSampledSignedDistanceM": 0.017118772263970072,
+          "insideSamples": 0
+        }
+      ],
+      "paddingM": 0.01,
+      "actualTravelApproved": false
+    },
+    "sideR1/reviewed-source": {
+      "staticUnpaddedMinSampleM": 0.07060842402606654,
+      "staticMeshVerticalLowerBoundM": 0.03645642089843748,
+      "paddedSweepAABB": {
+        "min": [
+          0.6599999999999999,
+          -0.06,
+          1.0819999999999999
+        ],
+        "max": [
+          0.97,
+          0.8320000000000001,
+          1.874
+        ]
+      },
+      "broadPhaseTriangleCandidates": 505,
+      "samples": [
+        {
+          "heaveM": -0.05,
+          "minSampledSignedDistanceM": 0.11051127918708092,
+          "insideSamples": 0
+        },
+        {
+          "heaveM": 0,
+          "minSampledSignedDistanceM": 0.06060842402606653,
+          "insideSamples": 0
+        },
+        {
+          "heaveM": 0.05,
+          "minSampledSignedDistanceM": 0.010702134031237376,
+          "insideSamples": 0
+        }
+      ],
+      "paddingM": 0.01,
+      "actualTravelApproved": false
+    },
+    "sideR1/r3-technical": {
+      "staticUnpaddedMinSampleM": 0.07060842402606654,
+      "staticMeshVerticalLowerBoundM": 0.03645642089843748,
+      "paddedSweepAABB": {
+        "min": [
+          0.6599999999999999,
+          -0.06,
+          1.0819999999999999
+        ],
+        "max": [
+          0.97,
+          0.8320000000000001,
+          1.874
+        ]
+      },
+      "broadPhaseTriangleCandidates": 146,
+      "samples": [
+        {
+          "heaveM": -0.05,
+          "minSampledSignedDistanceM": 0.11051127918708092,
+          "insideSamples": 0
+        },
+        {
+          "heaveM": 0,
+          "minSampledSignedDistanceM": 0.06060842402606653,
+          "insideSamples": 0
+        },
+        {
+          "heaveM": 0.05,
+          "minSampledSignedDistanceM": 0.010702134031237376,
+          "insideSamples": 0
+        }
+      ],
+      "paddingM": 0.01,
+      "actualTravelApproved": false
+    }
+  },
+  "wrongFamilyMaxGapM": 0.2946234885408833,
+  "limitations": [
+    "Right seam uses mirrored actual 027 geometry as reference only; actual 028 not present at pinned #18 head.",
+    "Skin triangles isolated from actual 027 source order; closed walls/backing/endcaps not removed; no watertight assembly or collision proof.",
+    "Shared dynamic packaging is hypothetical, padded sweep AABB broad phase only. No rear tire or arch mesh, final travel/camber unknown.",
+    "No variant selected, no new user approval."
+  ]
+}

@@ -19,3 +19,9 @@
 - 027 endcap, walls and backing remain; actual full shell closure/interference not established.
 - Shared R2.1 competing adaptation differs from reviewed sideR1 shape; owners/coordinator must decide. IF-06 rear glass and IF-07 actual rear tire/arch/dynamic sweep remain open. Hypothetical +100 mm upward cylinder intersects both candidate surfaces at sampled points; +75 mm intersects sideR1. Not actual suspension travel.
 - R3 Node wrapper/WebGL not executed here; independent review required.
+
+## R4
+- 058 right shoulder four exact mirrored candidates; no selected family, user approval or activation. Actual 028 absent at pinned and rechecked #18 head a3cd80d; right seam test uses mirrored actual 027 only. Retest actual 028 once available.
+- SharedR2 R3 gives 13/13 exact skin vertices; reviewed-source 5/13. sideR1 matches original 027 only (9/9). Closed side walls/backing/endcaps excluded from skin normal comparison; not removed or accepted. Wrong family gap 294.623 mm. IF05 physical gap/full shell and IF06 rear glass unresolved.
+- IF07 actual Shared rear nominal cylinder and wheel R3 padded ±50 mm hypothesis: static separation proven for unpadded shoulder mesh; padded broad-phase AABB still overlaps triangles, no intrusion at sampled configurations, no full sweep proof. Actual rear tire/arch/offset/camber/travel unknown. 059–094 not released.
+- Native Node wrapper and production WebGL/photoreal renderer not run here; JS isolate tests and shaded SVG evidence only.

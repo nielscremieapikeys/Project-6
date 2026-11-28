@@ -4,7 +4,7 @@ Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast
 | Part | Taak | Status |
 |---|---|---|
 | 057 | Linker achterste schouder | R2.1 kandidaten / cross-PR review; finale IF-05/06/07 open |
-| 058 | Rechter achterste schouder | Nog te doen |
+| 058 | Rechter achterste schouder | R4 vier spiegelkandidaten; review / echte 028-test open |
 | 059 | Linker achterspatbord | Nog te doen |
 | 060 | Rechter achterspatbord | Nog te doen |
 | 061 | Linker achterwielkast | Nog te doen |
