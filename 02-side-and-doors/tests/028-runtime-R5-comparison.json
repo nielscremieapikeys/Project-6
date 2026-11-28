@@ -1,0 +1,92 @@
+{
+  "runtime": "JavaScript tool V8 isolate; exact engine build not exposed",
+  "nativeRuntime": {
+    "node": "22.16.0",
+    "v8": "12.4.254.21-node.26",
+    "architecture": "local native Node"
+  },
+  "sourcePins": {
+    "027-r21.js": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+    "028-r1.js": "7d7c83b2d0e4bca868cb145829217a8951fd0a83"
+  },
+  "results": {
+    "A": {
+      "raw": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba",
+      "leftRaw": "c1b6732214a2f158bb4cf64e649f04723d82748cebecec94b4b1d5875a133013",
+      "doorRaw": "f5519f5e258075991363ef8eda83b7d65f64a82f12c036c9f7c8c4d3301a20b7",
+      "canonical": [
+        "d6e5b5ff2b3db709777515244c1ff45f925436df0e93af2a76e70842cfb7558e",
+        "c8c47a37e7a4614645daa62d471d8fafd3d3b7efe94ddaef6ed6fb9b1120305b",
+        "6bae457f7bdf792144c693f63c7b0692100ad283c30fe6a1788d3fd1eee18bf1"
+      ],
+      "components": [
+        "78c6b9eadc0a77249a9b4415a6547574ee0f2d7a41bda167d1e87577b2baf243",
+        "fee5770addf92195ffa5ac54ee3180985c76116e1d460b9f2233f7268e71467d",
+        "fda436f90d57d6d40d133308a07de43d75eedac49526105b85fe2b60d167a896",
+        "003452ed742d3b5750a674bdb717f8d7f3a90e099ea8a5ab375242a82f779e35",
+        "79ecabe8db70a67c652f4d67f72602ca50d61afce2f510e21fd799668ccf8be6",
+        "6ffd8aadb296e86b4a03b787048403a9146570f85075ded3906797f3d5367d43",
+        "e7c7d14dbd20c795638a5615c77907f62cd1363e0ecbd0a60167c150b3689bb7"
+      ]
+    },
+    "B": {
+      "raw": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622",
+      "leftRaw": "e82bc15e433ab18697f98639db031666977464046214f39f2f99bf4f0d3bb4c4",
+      "doorRaw": "6dbe1979d6e0584b132f0a163c8526db7e1cc7cd03259b709a334b33658c2fbc",
+      "canonical": [
+        "ec00a82a3200379d38cb2ad9ce40fb12c5555ae22db7a2b65b0028326ecec717",
+        "052b8cd2e50565571230f1004c3a8f5d77e6d1bad9d520d26f2d040f87167d34",
+        "26cd87a5e5f94850de9e5f9e68f4aedc029acca7b3d7a115c71612885553dd94"
+      ],
+      "components": [
+        "a8581bec896f1d33117e4e0d8a8a4b34bde9e8fd8c6b44e29bc14975c0eaa0e7",
+        "fee5770addf92195ffa5ac54ee3180985c76116e1d460b9f2233f7268e71467d",
+        "fda436f90d57d6d40d133308a07de43d75eedac49526105b85fe2b60d167a896",
+        "860604efddcf15a52863a4abf5fd8bfc33f7b407b09e5a83298422de83301bb3",
+        "46021f35b7ebab9888fdf9e09d8d52e63b40913509f3a44ae6af9fb32565d4d9",
+        "c5b6ef5b5ed6593985e12e2b660aae5bd479fb40ce61196f0f7253b5fd8b29f4",
+        "e7c7d14dbd20c795638a5615c77907f62cd1363e0ecbd0a60167c150b3689bb7"
+      ]
+    }
+  },
+  "comparison": {
+    "A": {
+      "rawMatchesNative": true,
+      "leftRawMatchesNative": true,
+      "doorRawMatchesNative": false,
+      "canonicalMatches": [
+        true,
+        true,
+        true
+      ],
+      "componentMatches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "B": {
+      "rawMatchesNative": false,
+      "leftRawMatchesNative": false,
+      "doorRawMatchesNative": true,
+      "canonicalMatches": [
+        true,
+        true,
+        true
+      ],
+      "componentMatches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    }
+  }
+}
