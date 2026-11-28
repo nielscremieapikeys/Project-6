@@ -1,0 +1,50 @@
+{
+  "id": "140",
+  "revision": 1,
+  "status": "candidate-not-user-approved",
+  "technicalRelease": false,
+  "productionActivation": false,
+  "sourceMain": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "release": "WORK_RELEASE_R4",
+  "interfaces": [
+    "IF-07",
+    "IF-11"
+  ],
+  "units": {
+    "distance": "m",
+    "time": "s",
+    "angle": "rad"
+  },
+  "mock": {
+    "radiusM": 0.386,
+    "widthM": 0.29,
+    "left": [
+      -0.815,
+      0.386,
+      1.478
+    ],
+    "right": [
+      0.815,
+      0.386,
+      1.478
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ]
+  },
+  "dependencies": {
+    "rearRim": "102",
+    "rearAssembly": "112",
+    "rearTire": "105/106",
+    "rearDisc": "108",
+    "rearCaliper": "110",
+    "actualHubPivot": null,
+    "actualRollingRadius": null,
+    "actualTravel": null,
+    "actualCamber": null,
+    "actualSteering": null
+  },
+  "note": "Rear radius .386 provisional rolling radius; no physical rear rim. Reuses approved 139 primitives; no source change."
+}

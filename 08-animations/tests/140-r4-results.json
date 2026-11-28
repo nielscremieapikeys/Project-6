@@ -1,0 +1,923 @@
+{
+  "round": "R4",
+  "reviewMain": "a8e92d031c35927de93f768430dc96f48f84b41a",
+  "approved139Head": "1e24c403cae94239d6567f372b40d88e8f84d834",
+  "pins": [
+    {
+      "path": "08-animations/parts/139.mjs",
+      "ref": "0da653db7a63cc5ea460b3d0e40016699e2a56b6",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+    },
+    {
+      "path": "01-front/parts/001.js",
+      "ref": "991b06ebe39546166e5e10a76c296e9538bf9941",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+    },
+    {
+      "path": "01-front/parts/002.js",
+      "ref": "991b06ebe39546166e5e10a76c296e9538bf9941",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5"
+    },
+    {
+      "path": "05-wheels/parts/095.js",
+      "ref": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+    },
+    {
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "ref": "85fac01c8d3984da2cb7081d79c8901047a75c07",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71"
+    },
+    {
+      "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+      "ref": "85fac01c8d3984da2cb7081d79c8901047a75c07",
+      "blob": "feea6172d018d2e18aed8bd15727a4e45461edbc"
+    },
+    {
+      "path": "05-wheels/parts/095-interface-r3.json",
+      "ref": "3237d31e56ab947e9d306ea9d70cea62ad7a9955",
+      "blob": "37c6a709ecc731030d7a1ae01d4af62850b28d4b"
+    },
+    {
+      "path": "shared/INTERFACE_PROPOSALS_R3.json",
+      "ref": "aa4ea804591690a0f5ea6941f809ddb605c409ca",
+      "blob": "c1e3293198d8d7307596e87ffe01d0eaffd2df1c"
+    }
+  ],
+  "execution": "V8 exact fetched module declarations executed via export/import mapping; same core serialized; native Node runner not executed here",
+  "unit": {
+    "tests": [
+      {
+        "name": "rear-only datum and wheelbase",
+        "status": "PASS"
+      },
+      {
+        "name": "forward reverse and zero",
+        "status": "PASS"
+      },
+      {
+        "name": "one circumference one negative revolution",
+        "status": "PASS"
+      },
+      {
+        "name": "independent opposite travel and one side stopped",
+        "status": "PASS"
+      },
+      {
+        "name": "explicit unequal radii",
+        "status": "PASS"
+      },
+      {
+        "name": "24 FPS",
+        "status": "PASS"
+      },
+      {
+        "name": "30 FPS",
+        "status": "PASS"
+      },
+      {
+        "name": "60 FPS",
+        "status": "PASS"
+      },
+      {
+        "name": "144 FPS",
+        "status": "PASS"
+      },
+      {
+        "name": "240 FPS",
+        "status": "PASS"
+      },
+      {
+        "name": "irregular dt",
+        "status": "PASS"
+      },
+      {
+        "name": "zero dt reset independent front state",
+        "status": "PASS"
+      },
+      {
+        "name": "invalid distances and radii",
+        "status": "PASS"
+      },
+      {
+        "name": "invalid time speed angle",
+        "status": "PASS"
+      },
+      {
+        "name": "unwrapped interpolation",
+        "status": "PASS"
+      },
+      {
+        "name": "fixed pivots and ground contact sign",
+        "status": "PASS"
+      },
+      {
+        "name": "rear caliper fixed and spin groups",
+        "status": "PASS"
+      },
+      {
+        "name": "custom pivot no front default",
+        "status": "PASS"
+      },
+      {
+        "name": "synthetic rear ring local vehicle rigid equivalence",
+        "status": "PASS"
+      }
+    ],
+    "metrics": {
+      "fps": {
+        "24": {
+          "left": -51.81347150259065,
+          "right": 15.54404145077719,
+          "errorRad": 2.1316282072803006e-14
+        },
+        "30": {
+          "left": -51.81347150259061,
+          "right": 15.544041450777229,
+          "errorRad": 6.394884621840902e-14
+        },
+        "60": {
+          "left": -51.813471502590595,
+          "right": 15.544041450777243,
+          "errorRad": 7.815970093361102e-14
+        },
+        "144": {
+          "left": -51.81347150259077,
+          "right": 15.544041450777176,
+          "errorRad": 9.947598300641403e-14
+        },
+        "240": {
+          "left": -51.81347150259058,
+          "right": 15.544041450777048,
+          "errorRad": 1.545430450278218e-13
+        }
+      },
+      "radiusM": 0.386,
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "pivots": {
+        "left": [
+          -0.815,
+          0.386,
+          1.478
+        ],
+        "right": [
+          0.815,
+          0.386,
+          1.478
+        ]
+      },
+      "mock": {
+        "vertexComparisons": 1024,
+        "maxSpaceErrorM": 2.482534153247273e-16,
+        "realRearMesh": false
+      }
+    }
+  },
+  "clearance": {
+    "tests": [
+      {
+        "name": "actual 095 and Shared 05 datums agree; limits not approved",
+        "status": "PASS"
+      },
+      {
+        "name": "left reproduce R3 unpadded 002 witness",
+        "status": "PASS"
+      },
+      {
+        "name": "left continuous envelope and actual rim sampled poses",
+        "status": "PASS"
+      },
+      {
+        "name": "right reproduce R3 unpadded 002 witness",
+        "status": "PASS"
+      },
+      {
+        "name": "right continuous envelope and actual rim sampled poses",
+        "status": "PASS"
+      },
+      {
+        "name": "rear proxy vs all actual 057 alternatives separately",
+        "status": "PASS"
+      },
+      {
+        "name": "hood source byte-identical",
+        "status": "PASS"
+      }
+    ],
+    "report": {
+      "reproduced": [
+        {
+          "side": "left",
+          "steerDeg": -30,
+          "heaveM": 0.05,
+          "possibleTriangles": 27,
+          "insideVertexOccurrences": 42,
+          "minimumLowerBoundM": 0,
+          "firstWitness": {
+            "triangle": 6082,
+            "vertex": 2,
+            "vehicle": [
+              -0.5874999761581421,
+              0.6213124990463257,
+              -1.613124966621399
+            ],
+            "wheelLocal": [
+              0.09595831669791495,
+              0.2123124990463257,
+              -0.2887953677541421
+            ]
+          }
+        },
+        {
+          "side": "right",
+          "steerDeg": 30,
+          "heaveM": 0.05,
+          "possibleTriangles": 28,
+          "insideVertexOccurrences": 42,
+          "minimumLowerBoundM": 0,
+          "firstWitness": {
+            "triangle": 6238,
+            "vertex": 1,
+            "vehicle": [
+              0.5874999761581421,
+              0.6213124990463257,
+              -1.613124966621399
+            ],
+            "wheelLocal": [
+              -0.09595831669791495,
+              0.2123124990463257,
+              -0.2887953677541421
+            ]
+          }
+        }
+      ],
+      "frontGrid": [
+        {
+          "side": "left",
+          "steerDeg": -35,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.03508114103539578,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": -35,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 21,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": -35,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 68,
+          "insideVertexOccurrences": 78,
+          "minimumLowerBoundM": 0,
+          "firstWitness": {
+            "triangle": 6242,
+            "vertex": 2,
+            "vehicle": [
+              -0.5866666436195374,
+              0.624833345413208,
+              -1.5983333587646484
+            ],
+            "wheelLocal": [
+              0.0795897353285238,
+              0.21583334541320803,
+              -0.284421136648364
+            ]
+          }
+        },
+        {
+          "side": "left",
+          "steerDeg": -30,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.03532399192293055,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": -30,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 18,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.0009284002136329961,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": -30,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 54,
+          "insideVertexOccurrences": 42,
+          "minimumLowerBoundM": 0,
+          "firstWitness": {
+            "triangle": 6082,
+            "vertex": 2,
+            "vehicle": [
+              -0.5874999761581421,
+              0.6213124990463257,
+              -1.613124966621399
+            ],
+            "wheelLocal": [
+              0.09595831669791495,
+              0.2123124990463257,
+              -0.2887953677541421
+            ]
+          }
+        },
+        {
+          "side": "left",
+          "steerDeg": -15,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.053039264408041215,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": -15,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.032360557855622245,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": -15,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.018336312098217466,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 0,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0.05749999523162841,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.09954599096054306,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 0,
+          "heaveM": 0,
+          "paddedBoxGapM": 0.05749999523162841,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.09530331143201184,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 0,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0.05749999523162841,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.09292305762214373,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 15,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11735110434721285,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 15,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11735110434721285,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 15,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11735110434721285,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 30,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11051599387944444,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 30,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11051599387944444,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 30,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11051599387944444,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 35,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.10457752912731216,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 35,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.10457752912731216,
+          "firstWitness": null
+        },
+        {
+          "side": "left",
+          "steerDeg": 35,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.10457752912731216,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": -35,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.10457752912731216,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": -35,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.10457752912731216,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": -35,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.10457752912731216,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": -30,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11051599387944444,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": -30,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11051599387944444,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": -30,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11051599387944444,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": -15,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11735110434721285,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": -15,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11735110434721285,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": -15,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.11735110434721285,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 0,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0.05749999523162841,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.09954599096054306,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 0,
+          "heaveM": 0,
+          "paddedBoxGapM": 0.05749999523162841,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.09530331143201184,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 0,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0.05749999523162841,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.09292305762214373,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 15,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.053039264408041215,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 15,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.032360557855622245,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 15,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.018336312098217466,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 30,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.03532399192293055,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 30,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 19,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.0009284002136329961,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 30,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 53,
+          "insideVertexOccurrences": 42,
+          "minimumLowerBoundM": 0,
+          "firstWitness": {
+            "triangle": 6238,
+            "vertex": 1,
+            "vehicle": [
+              0.5874999761581421,
+              0.6213124990463257,
+              -1.613124966621399
+            ],
+            "wheelLocal": [
+              -0.09595831669791495,
+              0.2123124990463257,
+              -0.2887953677541421
+            ]
+          }
+        },
+        {
+          "side": "right",
+          "steerDeg": 35,
+          "heaveM": -0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 0,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0.03508114103539578,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 35,
+          "heaveM": 0,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 22,
+          "insideVertexOccurrences": 0,
+          "minimumLowerBoundM": 0,
+          "firstWitness": null
+        },
+        {
+          "side": "right",
+          "steerDeg": 35,
+          "heaveM": 0.05,
+          "paddedBoxGapM": 0,
+          "possibleTriangles": 67,
+          "insideVertexOccurrences": 78,
+          "minimumLowerBoundM": 0,
+          "firstWitness": {
+            "triangle": 6398,
+            "vertex": 1,
+            "vehicle": [
+              0.5866666436195374,
+              0.624833345413208,
+              -1.5983333587646484
+            ],
+            "wheelLocal": [
+              -0.0795897353285238,
+              0.21583334541320803,
+              -0.284421136648364
+            ]
+          }
+        }
+      ],
+      "continuous": {
+        "left": {
+          "box": {
+            "min": [
+              -1.135355826296872,
+              -0.06,
+              -1.8019688307460335
+            ],
+            "max": [
+              -0.49464417370312797,
+              0.778,
+              -1.0200311692539665
+            ]
+          },
+          "sampledPoseBoxes": 213,
+          "hoodGlobalGapM": 0
+        },
+        "right": {
+          "box": {
+            "min": [
+              0.49464417370312797,
+              -0.06,
+              -1.8019688307460335
+            ],
+            "max": [
+              1.135355826296872,
+              0.778,
+              -1.0200311692539665
+            ]
+          },
+          "sampledPoseBoxes": 213,
+          "hoodGlobalGapM": 0
+        }
+      },
+      "rim": {
+        "left": {
+          "triangles": 4096,
+          "sourceBytesUnchanged": true,
+          "maxOverflowM": 0,
+          "vertexChecks": 774144,
+          "actualFrontOnly": true
+        },
+        "right": {
+          "triangles": 4096,
+          "sourceBytesUnchanged": true,
+          "maxOverflowM": 0,
+          "vertexChecks": 774144,
+          "actualFrontOnly": true
+        }
+      },
+      "rear": [
+        {
+          "revision": "R2",
+          "variant": "sharedR2",
+          "triangles": 8000,
+          "records": [
+            {
+              "heaveM": -0.05,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.12575178312638446,
+              "firstWitness": null
+            },
+            {
+              "heaveM": 0,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.0759660760767561,
+              "firstWitness": null
+            },
+            {
+              "heaveM": 0.05,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.02619821316958787,
+              "firstWitness": null
+            }
+          ],
+          "sourceBytesUnchanged": true
+        },
+        {
+          "revision": "R2",
+          "variant": "sideR1",
+          "triangles": 8000,
+          "records": [
+            {
+              "heaveM": -0.05,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.12006643383889593,
+              "firstWitness": null
+            },
+            {
+              "heaveM": 0,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.0701565088847157,
+              "firstWitness": null
+            },
+            {
+              "heaveM": 0.05,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.0202678618658807,
+              "firstWitness": null
+            }
+          ],
+          "sourceBytesUnchanged": true
+        },
+        {
+          "revision": "R3-technical",
+          "variant": "sharedR2",
+          "triangles": 3000,
+          "records": [
+            {
+              "heaveM": -0.05,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.12575178312638446,
+              "firstWitness": null
+            },
+            {
+              "heaveM": 0,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.0759660760767561,
+              "firstWitness": null
+            },
+            {
+              "heaveM": 0.05,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.02619821316958787,
+              "firstWitness": null
+            }
+          ],
+          "sourceBytesUnchanged": true
+        },
+        {
+          "revision": "R3-technical",
+          "variant": "sideR1",
+          "triangles": 2000,
+          "records": [
+            {
+              "heaveM": -0.05,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.12006643383889593,
+              "firstWitness": null
+            },
+            {
+              "heaveM": 0,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.0701565088847157,
+              "firstWitness": null
+            },
+            {
+              "heaveM": 0.05,
+              "possibleTriangles": 0,
+              "insideVertexOccurrences": 0,
+              "minimumLowerBoundM": 0.0202678618658807,
+              "firstWitness": null
+            }
+          ],
+          "sourceBytesUnchanged": true
+        }
+      ],
+      "method": {
+        "frontYawDeg": [
+          -35,
+          35
+        ],
+        "frontTravelM": [
+          -0.05,
+          0.05
+        ],
+        "camberDeg": 0,
+        "paddingM": 0.01,
+        "continuous": "Exact union AABB for hypothetical centered solid cylinder yaw and heave; max a*cos(t)+b*sin(t) at min(limit,atan2(b,a)); not continuous narrow-phase clearance.",
+        "narrow": "Per-triangle local AABB Euclidean distance lower bound to unpadded solid cylinder; possible when <=pad+epsilon; strict inside vertices are proxy witnesses, not physical tire collisions; no containment or exact triangle/cylinder test.",
+        "rear": "Zero yaw diagnostic only, actual rear rim absent, only left rear skin exists; no variant choice or physical clearance."
+      }
+    }
+  },
+  "approval": {
+    "userApproved139": true,
+    "userApproved140": false,
+    "technicalRelease": false,
+    "active": false
+  }
+}

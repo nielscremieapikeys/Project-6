@@ -7,3 +7,5 @@ R2: 21/21 original and 17/17 actual 095 cross-tests passed. Source 139 unchanged
 R2.1: wheel owner and assembly confirmations received in PR #11; 095 R2 metadata 4/4 checks PASS, source geometry blob unchanged. Coordinate-space convention agreed for prototypes, final 111 binding and physical clearance not approved.
 
 R3: reviewed 139 snapshot definitively user-approved; technical lock pending. 11/11 new grouped diagnostics, 1,474,560 paired vertex transforms, 120 body/pose comparisons (118 separated, 2 unresolved 002 proxy overlaps). Exact approved 139 source preserved; no 140, no active binding.
+
+R4: 140 R1 rear controller candidate implemented; 19/19 unit and 7/7 diagnostic test groups passed in V8. 139 source unchanged and user-approved. 002 R3 proxy witnesses reproduced; expanded sweep 8/42 potential padded overlaps, 4/42 strict vertex-witness poses. 140 not user-approved/locked/active; no 141.

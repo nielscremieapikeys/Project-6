@@ -50,3 +50,6 @@ Main 6935add687bb14f035bc51cadfe1a18b515ba248; own source 748d1d14b1654e53ae0d96
 
 ## R3 diagnostic
 11/11 grouped checks PASS in V8 on exact pinned sources. 1,474,560 paired vertex transforms, max space error 7.445124e-8 m. 118/120 body/pose comparisons separated; two 002 unresolved proxy overlaps at inward yaw and +50 mm heave, 42 vertex occurrences per side. PASS means test execution/invariants, NOT clearance acceptance. Source bytes unchanged. Reproduce via 139-r3-clearance.test.mjs; detailed results JSON and review markdown. Native Node/CI not run by this department for R3.
+
+## R4 — 140 and 139/002 follow-up
+19/19 140 unit groups + 7/7 additional diagnostic groups PASS. 1024 synthetic rear vertex comparisons (no real rear rim), 1,548,288 real 095 front rim checks. 002 R3 counts exactly reproduced; expanded 42 poses, 8 potential padded bounds overlaps and 4 unpadded witness poses. 057 four separate rear skin alternatives x 3 states, all 12 separated by lower bound >10 mm under proxy assumptions. No physical clearance acceptance. Eight exact pinned source blobs, full report and standalone Node/snapshot runner in tests/140-r4*. V8 execution only for R4, native Node/CI pending.

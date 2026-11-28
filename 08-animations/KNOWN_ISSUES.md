@@ -6,3 +6,5 @@
 - 094 remains outside scope; final mechanical pivot and motion limits unresolved. 140 not started.
 
 R3: actual 095 and 002/005-r2/006/027 candidate meshes tested in hypothetical yaw/heave states. 002 has proxy overlap witnesses at +50 mm heave and inward 30-degree yaw on both sides. Not a real collision proof. Missing actual tire/arch/hub/caliper/kingpin/ride-height/travel; 50 mm below-ground proxy in negative heave is diagnostic, not approved motion. Full continuous clearance and production renderer binding remain blocked. No approved source change.
+
+R4: 140 real rear rim/assembly/hub/tire/caliper/steering-travel/renderer missing; mock only. 002 proxy overlap still open, expanded ±35 deg study adds unpadded witness poses; no actual collision or mechanical limit claim. Need full arches and actual kinematics, narrow-phase sweep and containment. No next part.
