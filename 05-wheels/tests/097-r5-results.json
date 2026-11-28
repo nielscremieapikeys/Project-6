@@ -1,0 +1,579 @@
+{
+  "runtime": {
+    "node": "v22.22.1",
+    "v8": "12.4.254.21-node.35",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "sources": {
+    "rim": {
+      "ref": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+    },
+    "hub": {
+      "ref": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "path": "05-wheels/parts/096-r4.js",
+      "blob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+      "sha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341"
+    },
+    "spin": {
+      "ref": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+      "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+    },
+    "nose": {
+      "ref": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+      "path": "01-front/parts/001.js",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+      "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+    },
+    "hood": {
+      "ref": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+      "path": "01-front/parts/002.js",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5",
+      "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+    },
+    "arch": {
+      "ref": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "path": "01-front/parts/arch-envelope-r4.js",
+      "blob": "e4515ff0236c6afcc147546fe411c2b8eade73d7",
+      "sha256": "2e1ed4f2e358ec15fbf00611f57e9bb5b377843d1a6ac6b391bc35d70fe289a3"
+    },
+    "shared": {
+      "ref": "ef9fda19f511c22f0bc04d527c4b1adb1f35dc0f",
+      "path": "shared/INTERFACE_PROPOSALS_R4.json",
+      "blob": "a867c7d54e205f9cecf5d2889d59d39caecf67d5",
+      "sha256": "d499242d65426b09f621a04fd8ad5f0202fc3f95fd4cb192a8b647d5f27fbc92"
+    }
+  },
+  "approved": {
+    "left": {
+      "rim": {
+        "raw": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec",
+        "historical": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec",
+        "canonical": "229faa68a2b8dd5be345c7ce9166aedc6d37b07c3477f82b4008658d3bbe7417",
+        "exactMatch": true
+      },
+      "hub": {
+        "raw": "8118297f942c6ea204f752cb64e06a658ea57cfe6f9f786eaea40a824f78dc2b",
+        "historical": "8118297f942c6ea204f752cb64e06a658ea57cfe6f9f786eaea40a824f78dc2b",
+        "canonical": "f58043891af1501ac2fd02a372ce72b9c3a39b5978c045a2a620f97d11e141a8",
+        "exactMatch": true
+      }
+    },
+    "right": {
+      "rim": {
+        "raw": "f75d461258151ea70da615c581236d4eb737c09dc4766cd19282df8e8d7ff068",
+        "historical": "f75d461258151ea70da615c581236d4eb737c09dc4766cd19282df8e8d7ff068",
+        "canonical": "2d01a138f5f8e3006b085a64b8ea5ee4258f18c062d68082014b6434de4e1dca",
+        "exactMatch": true
+      },
+      "hub": {
+        "raw": "46b52e7713570dce2ad6c4fa808044ad96eac7ac3587827aeeb1b1ed187b2b73",
+        "historical": "46b52e7713570dce2ad6c4fa808044ad96eac7ac3587827aeeb1b1ed187b2b73",
+        "canonical": "65ab9ec4555e4dbc0159f283bfb3ac50ee24e3fe4f96f0c04edf5cc3f3d04f29",
+        "exactMatch": true
+      }
+    }
+  },
+  "spoke": {
+    "left": {
+      "triangles": 4896,
+      "vertices": 14688,
+      "raw": "4bf092fd88970495f25fe03851c64daffeff7e2c44b485bb584fc593efe02392",
+      "canonical": "ee71babe5ed1952d9859b559d158255c65d570660b6dd5d018f3cfdc1239a328",
+      "vol": 0.00017040244564607703,
+      "minArea": 0.0000028892351153592523,
+      "minDot": 0.9980160068678919,
+      "maxNormal": 4.1284745067038386e-8,
+      "capSamples": 384,
+      "maxHubCapDistanceM": 4.763491628625419e-18,
+      "maxRimCapDistanceM": 1.943742269008073e-8,
+      "hostTriangles": {
+        "hub": 768,
+        "rim": 512
+      },
+      "rimSupportViolationM": 1.3205869509036461e-8,
+      "hubUnseparated": 0,
+      "minHubSupportM": -3.409787202590664e-9,
+      "checksPose": 616896,
+      "maxSpace": 0,
+      "maxNormalRotation": 4.1284745067038386e-8,
+      "maxArchViolation": 0
+    },
+    "right": {
+      "triangles": 4896,
+      "vertices": 14688,
+      "raw": "0973e9a30ee231e2796e09e2140b48facbec86927df8f4e4edd873452b1d2739",
+      "canonical": "28e1f77e3a5ae46a8111fe964f36904064fc4dcfde8c223c8ec74acdfbf35f18",
+      "vol": 0.00017040244564607703,
+      "minArea": 0.0000028892351153592523,
+      "minDot": 0.9980160068678919,
+      "maxNormal": 4.1284745067038386e-8,
+      "capSamples": 384,
+      "maxHubCapDistanceM": 4.763491628625419e-18,
+      "maxRimCapDistanceM": 1.943742269008073e-8,
+      "hostTriangles": {
+        "hub": 768,
+        "rim": 512
+      },
+      "rimSupportViolationM": 1.3205869509036461e-8,
+      "hubUnseparated": 0,
+      "minHubSupportM": -3.409787202590664e-9,
+      "checksPose": 616896,
+      "maxSpace": 0,
+      "maxNormalRotation": 4.1284745067038386e-8,
+      "maxArchViolation": 0
+    }
+  },
+  "hoodProxy": [
+    {
+      "side": "left",
+      "deg": -35,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": -35,
+      "dy": 0,
+      "possibleTriangles": 4,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": -35,
+      "dy": 0.05,
+      "possibleTriangles": 45,
+      "insideVertexOccurrences": 78,
+      "first": {
+        "triangle": 6242,
+        "pointM": [
+          -0.5866666436195374,
+          0.624833345413208,
+          -1.5983333587646484
+        ]
+      }
+    },
+    {
+      "side": "left",
+      "deg": -30,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": -30,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": -30,
+      "dy": 0.05,
+      "possibleTriangles": 27,
+      "insideVertexOccurrences": 42,
+      "first": {
+        "triangle": 6082,
+        "pointM": [
+          -0.5874999761581421,
+          0.6213124990463257,
+          -1.613124966621399
+        ]
+      }
+    },
+    {
+      "side": "left",
+      "deg": -15,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": -15,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": -15,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 0,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 0,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 0,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 15,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 15,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 15,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 30,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 30,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 30,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 35,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 35,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "left",
+      "deg": 35,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": -35,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": -35,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": -35,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": -30,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": -30,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": -30,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": -15,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": -15,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": -15,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 0,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 0,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 0,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 15,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 15,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 15,
+      "dy": 0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 30,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 30,
+      "dy": 0,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 30,
+      "dy": 0.05,
+      "possibleTriangles": 28,
+      "insideVertexOccurrences": 42,
+      "first": {
+        "triangle": 6238,
+        "pointM": [
+          0.5874999761581421,
+          0.6213124990463257,
+          -1.613124966621399
+        ]
+      }
+    },
+    {
+      "side": "right",
+      "deg": 35,
+      "dy": -0.05,
+      "possibleTriangles": 0,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 35,
+      "dy": 0,
+      "possibleTriangles": 4,
+      "insideVertexOccurrences": 0,
+      "first": null
+    },
+    {
+      "side": "right",
+      "deg": 35,
+      "dy": 0.05,
+      "possibleTriangles": 46,
+      "insideVertexOccurrences": 78,
+      "first": {
+        "triangle": 6398,
+        "pointM": [
+          0.5866666436195374,
+          0.624833345413208,
+          -1.5983333587646484
+        ]
+      }
+    }
+  ],
+  "limits": {
+    "mount": null,
+    "spokeCount": null,
+    "barrel": null,
+    "brakeFit": null,
+    "actualTire": null,
+    "archFinal": null,
+    "kingpin": null,
+    "offset": null,
+    "travel": null
+  },
+  "mirrorError": 0,
+  "hoodSummary": {
+    "triangles": 8032,
+    "raw": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+    "states": 42,
+    "witnesses": [
+      {
+        "side": "left",
+        "deg": -35,
+        "dy": 0.05,
+        "possibleTriangles": 45,
+        "insideVertexOccurrences": 78,
+        "first": {
+          "triangle": 6242,
+          "pointM": [
+            -0.5866666436195374,
+            0.624833345413208,
+            -1.5983333587646484
+          ]
+        }
+      },
+      {
+        "side": "left",
+        "deg": -30,
+        "dy": 0.05,
+        "possibleTriangles": 27,
+        "insideVertexOccurrences": 42,
+        "first": {
+          "triangle": 6082,
+          "pointM": [
+            -0.5874999761581421,
+            0.6213124990463257,
+            -1.613124966621399
+          ]
+        }
+      },
+      {
+        "side": "right",
+        "deg": 30,
+        "dy": 0.05,
+        "possibleTriangles": 28,
+        "insideVertexOccurrences": 42,
+        "first": {
+          "triangle": 6238,
+          "pointM": [
+            0.5874999761581421,
+            0.6213124990463257,
+            -1.613124966621399
+          ]
+        }
+      },
+      {
+        "side": "right",
+        "deg": 35,
+        "dy": 0.05,
+        "possibleTriangles": 46,
+        "insideVertexOccurrences": 78,
+        "first": {
+          "triangle": 6398,
+          "pointM": [
+            0.5866666436195374,
+            0.624833345413208,
+            -1.5983333587646484
+          ]
+        }
+      }
+    ]
+  },
+  "checks": 43,
+  "note": "Support planes exclude radial host penetration for this tessellation within 0.2 micron tolerance; intended endcaps coincide with portions of actual host facets. Not solid union, welded joint, final fit, fatigue or dynamic real-tire clearance. Canonical int32 round(value*1e6), little-endian, supplementary only."
+}

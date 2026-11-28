@@ -7,3 +7,5 @@
 - R3: 34 V8 assertions geslaagd op exacte gepinde bronnen; Node wrapper niet gedraaid in deze ronde. 122880 vertex-angle samples, 21 hypothesecases per voorzijde, beide body-varianten, analytische continue AABB en triangle broad-phase. Zie REVIEW_R3.md / tests/095-r3-results.json.
 
 - R4: 32 V8 assertions passed, actual 095/139/002, 30 proxy cases, both 002 witnesses reproduced; native Node wrapper provided not run. See REVIEW_R4.md and tests/096-r4-results.json.
+
+- R5: native Node 22.22.1 43+52+18 assertions; exact historical 095/096 raw hashes, 097 raw+canonical identical to second Node 22.16.0 geometry run. See REVIEW_R5 and results; no full CI or production lock.

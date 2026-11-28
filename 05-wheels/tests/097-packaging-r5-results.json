@@ -1,0 +1,192 @@
+{
+  "runtime": {
+    "node": "v22.22.1",
+    "v8": "12.4.254.21-node.35"
+  },
+  "variants": [
+    {
+      "label": "R3 disc full bounding solid",
+      "x": [
+        -0.055,
+        -0.025
+      ],
+      "inner": 0,
+      "outer": 0.17
+    },
+    {
+      "label": "R3 caliper full bounding solid",
+      "x": [
+        -0.075,
+        0.005
+      ],
+      "inner": 0,
+      "outer": 0.205
+    },
+    {
+      "label": "disc with hypothetical 95 mm radial bore",
+      "x": [
+        -0.055,
+        -0.025
+      ],
+      "inner": 0.095,
+      "outer": 0.17
+    },
+    {
+      "label": "caliper annular sensitivity, hypothetical 145 mm inner radius",
+      "x": [
+        -0.075,
+        0.005
+      ],
+      "inner": 0.145,
+      "outer": 0.205
+    }
+  ],
+  "rows": [
+    {
+      "side": "left",
+      "id": "096",
+      "label": "R3 disc full bounding solid",
+      "touch": 3840,
+      "strict": 3840,
+      "minRInSlab": 0.0219992630068821,
+      "maxRInSlab": 0.0656470359519917
+    },
+    {
+      "side": "left",
+      "id": "096",
+      "label": "R3 caliper full bounding solid",
+      "touch": 6144,
+      "strict": 6144,
+      "minRInSlab": 0.021999263006882097,
+      "maxRInSlab": 0.09000000357627869
+    },
+    {
+      "side": "left",
+      "id": "096",
+      "label": "disc with hypothetical 95 mm radial bore",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": 0.0219992630068821,
+      "maxRInSlab": 0.0656470359519917
+    },
+    {
+      "side": "left",
+      "id": "096",
+      "label": "caliper annular sensitivity, hypothetical 145 mm inner radius",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": 0.021999263006882097,
+      "maxRInSlab": 0.09000000357627869
+    },
+    {
+      "side": "left",
+      "id": "097",
+      "label": "R3 disc full bounding solid",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": null,
+      "maxRInSlab": 0
+    },
+    {
+      "side": "left",
+      "id": "097",
+      "label": "R3 caliper full bounding solid",
+      "touch": 563,
+      "strict": 563,
+      "minRInSlab": 0.08999698611638222,
+      "maxRInSlab": 0.12805635972965987
+    },
+    {
+      "side": "left",
+      "id": "097",
+      "label": "disc with hypothetical 95 mm radial bore",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": null,
+      "maxRInSlab": 0
+    },
+    {
+      "side": "left",
+      "id": "097",
+      "label": "caliper annular sensitivity, hypothetical 145 mm inner radius",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": 0.08999698611638222,
+      "maxRInSlab": 0.12805635972965987
+    },
+    {
+      "side": "right",
+      "id": "096",
+      "label": "R3 disc full bounding solid",
+      "touch": 3840,
+      "strict": 3840,
+      "minRInSlab": 0.0219992630068821,
+      "maxRInSlab": 0.0656470359519917
+    },
+    {
+      "side": "right",
+      "id": "096",
+      "label": "R3 caliper full bounding solid",
+      "touch": 6144,
+      "strict": 6144,
+      "minRInSlab": 0.021999263006882097,
+      "maxRInSlab": 0.09000000357627869
+    },
+    {
+      "side": "right",
+      "id": "096",
+      "label": "disc with hypothetical 95 mm radial bore",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": 0.0219992630068821,
+      "maxRInSlab": 0.0656470359519917
+    },
+    {
+      "side": "right",
+      "id": "096",
+      "label": "caliper annular sensitivity, hypothetical 145 mm inner radius",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": 0.021999263006882097,
+      "maxRInSlab": 0.09000000357627869
+    },
+    {
+      "side": "right",
+      "id": "097",
+      "label": "R3 disc full bounding solid",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": null,
+      "maxRInSlab": 0
+    },
+    {
+      "side": "right",
+      "id": "097",
+      "label": "R3 caliper full bounding solid",
+      "touch": 563,
+      "strict": 563,
+      "minRInSlab": 0.08999698611638222,
+      "maxRInSlab": 0.12805635972965987
+    },
+    {
+      "side": "right",
+      "id": "097",
+      "label": "disc with hypothetical 95 mm radial bore",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": null,
+      "maxRInSlab": 0
+    },
+    {
+      "side": "right",
+      "id": "097",
+      "label": "caliper annular sensitivity, hypothetical 145 mm inner radius",
+      "touch": 0,
+      "strict": 0,
+      "minRInSlab": 0.08999698611638222,
+      "maxRInSlab": 0.12805635972965987
+    }
+  ],
+  "checks": 18,
+  "limitations": "All brake packages are hypothetical axisymmetric solids or annuli, not physical brake meshes. No mounting, hat, central bore, caliper angular coverage, hub support, production fit or chosen dimensions. Triangle surface intersection only, not general solid containment. An annulus can only be a sensitivity proposal, not a brake clearance guarantee."
+}

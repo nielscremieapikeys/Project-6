@@ -1,0 +1,29 @@
+{
+  "sourceSHA256": "ac2c7b3948c33dc30675b31d727f417c198a571fa979dae99d36f5e6c6b858e8",
+  "platform": "linux x64",
+  "canonical": "int32 LE round(value*1e6); supplemental only",
+  "runs": [
+    {
+      "node": "v22.16.0",
+      "v8": "12.4.254.21-node.26",
+      "scope": "exact model source SHA256 verified in local container; geometry generation only"
+    },
+    {
+      "node": "v22.22.1",
+      "v8": "12.4.254.21-node.35",
+      "scope": "temporary read-only pinned source snapshot; full native tests"
+    }
+  ],
+  "identicalRawAndCanonicalAcrossTwoNodes": true,
+  "mesh": {
+    "left": {
+      "raw": "4bf092fd88970495f25fe03851c64daffeff7e2c44b485bb584fc593efe02392",
+      "canonical": "ee71babe5ed1952d9859b559d158255c65d570660b6dd5d018f3cfdc1239a328"
+    },
+    "right": {
+      "raw": "0973e9a30ee231e2796e09e2140b48facbec86927df8f4e4edd873452b1d2739",
+      "canonical": "28e1f77e3a5ae46a8111fe964f36904064fc4dcfde8c223c8ec74acdfbf35f18"
+    }
+  },
+  "approved095096": "all four historical raw geometry hashes reproduced on Node 22.22.1; no universal cross-engine guarantee"
+}

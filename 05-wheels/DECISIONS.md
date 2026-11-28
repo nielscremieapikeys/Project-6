@@ -8,3 +8,5 @@
 - R3: geen geometriecorrectie nodig voor geteste 139 binding; package/steer/veer uitsluitend hypotheses; definitieve maten null. Geen variantkeuze. Rim-zone expliciet, geen shaderbinding.
 
 - R4: lokale 096 annulaire naafstudie, r90/bore22 mm, x[-40,+25] mm, 384 segmenten, geen mounting/fastener claim. 095 behouden; nominal solid tire proxy gescheiden van rim/hub bounding solids; geen definitieve clearance.
+
+- R5: one swept local spoke, chord caps on actual 096/095 host surfaces; no count, welding, physical assembly, mounting or brake selection. Raw hashes preserved, canonical supplemental.

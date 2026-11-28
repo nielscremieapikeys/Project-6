@@ -1,0 +1,66 @@
+{
+  "part": "097",
+  "revision": 1,
+  "status": "candidate-not-approved",
+  "sourceMain": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "localOnly": true,
+  "spokeCount": null,
+  "variantSelection": null,
+  "approval": false,
+  "technicalRelease": false,
+  "productionActivation": false,
+  "hostPins": {
+    "rim": {
+      "ref": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+    },
+    "hub": {
+      "ref": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "path": "05-wheels/parts/096-r4.js",
+      "blob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4"
+    }
+  },
+  "datum": {
+    "hub": {
+      "radius": 0.09,
+      "hostSegments": 384,
+      "angleIndices": [
+        -12,
+        12
+      ],
+      "outwardX": [
+        -0.01,
+        0.008
+      ]
+    },
+    "rim": {
+      "radius": 0.276,
+      "hostSegments": 256,
+      "angleIndices": [
+        4,
+        12
+      ],
+      "outwardX": [
+        0.084,
+        0.104
+      ]
+    }
+  },
+  "geometry": "one swept curved spoke, angular width and crown design hypotheses; endcaps interpolate actual host polygon facets; no full rim, weld or count",
+  "unresolved": {
+    "barrel": null,
+    "brakeHat": null,
+    "brakeBore": null,
+    "caliper": null,
+    "beadSeat": null,
+    "tire": null,
+    "offset": null,
+    "kingpin": null,
+    "steerLimits": null,
+    "travel": null,
+    "arch": null,
+    "mount": null
+  },
+  "sweepMethod": "Actual 019/020 interface state/toLocal/probe: 42 discrete solid-cylinder states; 002 witnesses reproduced. Future continuous conservative interval broad phase + actual contour/triangle narrow phase, containment and tolerance tests; current no actual tire or arch solid. Need 141 steering axis explicit inputs; no released mechanical limits."
+}

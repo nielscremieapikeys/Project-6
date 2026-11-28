@@ -4,8 +4,8 @@ Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast
 | Part | Taak | Status |
 |---|---|---|
 | 095 | Voorste velgrand | Gebruiker definitief akkoord op R1-snapshot; R3 studie uitgevoerd; technische lock open |
-| 096 | Voorste velgnaaf | R4 lokale kandidaat; gebruikersreview en technische lock open |
-| 097 | Voorste velgspaak | Nog te doen |
+| 096 | Voorste velgnaaf | Definitief user-approved R4 snapshot; technische lock open |
+| 097 | Voorste velgspaak | R5 lokale kandidaat; review en technische lock open |
 | 098 | Complete voorvelg | Nog te doen |
 | 099 | Achterste velgrand | Nog te doen |
 | 100 | Achterste velgnaaf | Nog te doen |
