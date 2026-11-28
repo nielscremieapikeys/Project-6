@@ -1,12 +1,24 @@
 {
-  "status": "voorlopig, import vereist",
-  "interfaces": [
+  "status": "source-derived front contracts; other boundaries remain pending review",
+  "coordinates": "COORDINATES.json",
+  "activeModules": {
+    "001": "001.js",
+    "002": "002.js",
+    "003": "003-r3.js",
+    "004": "004.js",
+    "005": "005-r2.js"
+  },
+  "pendingModules": {
+    "004": "004-r2.js",
+    "006": "006.js"
+  },
+  "front": [
     {
       "parts": [
         "001",
         "002"
       ],
-      "edge": "hoodConnection",
+      "curve": "002.surface(0,v)",
       "left": [
         -0.62,
         0.488,
@@ -16,32 +28,111 @@
         0.62,
         0.488,
         -2.19
-      ],
-      "note": "bestaande aansluiting uit chat"
+      ]
     },
     {
       "parts": [
         "002",
-        "003",
+        "003"
+      ],
+      "curve": "002.surface(t,0) = 003-r3.surface(.06+.94*t,0)",
+      "note": "003 extension u<.06 follows 001 end profile; use actual source, not linear interpolation"
+    },
+    {
+      "parts": [
+        "002",
         "004"
       ],
-      "edge": "hood sides",
-      "status": "verifieer actuele revisies en randcurves"
+      "curve": "002.surface(t,1) = 004.surface(t,0)",
+      "pending": "004-r2 uses .06+.94*t instead"
     },
     {
       "parts": [
         "003",
         "005"
       ],
-      "status": "correctie A; importeer werkelijke surface-functies"
+      "curve": "003-r3.surface(u,1) = 005-r2.surface(u,0)",
+      "front": [
+        -0.65,
+        0.472,
+        -2.235
+      ],
+      "rear": [
+        -0.99,
+        0.742,
+        -1.6
+      ]
     },
     {
       "parts": [
         "004",
         "006"
       ],
-      "status": "gespiegelde correctie; verifieer actief"
+      "curve": "004-r2.surface(u,1) = 006.surface(u,0)",
+      "status": "pending approval of BOTH revisions",
+      "front": [
+        0.65,
+        0.472,
+        -2.235
+      ],
+      "rear": [
+        0.99,
+        0.742,
+        -1.6
+      ]
+    },
+    {
+      "parts": [
+        "002",
+        "front/glass"
+      ],
+      "curve": "002.surface(1,v)",
+      "left": [
+        -0.58,
+        0.657,
+        -1.48
+      ],
+      "right": [
+        0.58,
+        0.657,
+        -1.48
+      ],
+      "status": "existing hood rear edge verified; actual windshield interface still to design"
+    },
+    {
+      "parts": [
+        "005",
+        "side/front"
+      ],
+      "upperRear": [
+        -0.99,
+        0.742,
+        -1.6
+      ],
+      "lowerRear": [
+        -0.997,
+        0.19,
+        -2
+      ],
+      "status": "source endpoints; neighboring panel boundary still to design"
+    },
+    {
+      "parts": [
+        "006",
+        "side/front"
+      ],
+      "upperRear": [
+        0.99,
+        0.742,
+        -1.6
+      ],
+      "lowerRear": [
+        0.997,
+        0.19,
+        -2
+      ],
+      "status": "pending 006"
     }
   ],
-  "unknown": "Alle overige interfaces moeten met coördinator worden vastgesteld."
+  "other": "Use original photos and provisional outline to draft interface proposals. No final dimensions or geometry lock without coordinator approval."
 }

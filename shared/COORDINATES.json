@@ -3,10 +3,13 @@
   "origin": "midpoint of vehicle at ground level",
   "up": "+Y",
   "forward": "-Z",
-  "left": "-X volgens bestaande code",
+  "left": "-X (existing model convention)",
   "right": "+X",
-  "scaleStatus": "working estimate; verify against imported source",
-  "length": 4.5,
-  "width": 2,
-  "wheelbase": 2.889
+  "handedness": "right-handed XYZ",
+  "workingDimensions": {
+    "length": 4.5,
+    "width": 2,
+    "wheelbase": 2.889
+  },
+  "status": "confirmed against 001.js source; vehicle scale remains a reconstruction estimate"
 }

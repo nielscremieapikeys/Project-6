@@ -1,0 +1,8 @@
+{
+  "name": "project-6-roadster",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/check-front.mjs"
+  }
+}
