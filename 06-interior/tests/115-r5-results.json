@@ -1,0 +1,776 @@
+{
+  "status": "PASS_DIAGNOSTICS_ONLY",
+  "summary": "Transcribed compact native stdout evidence; full stdout reproducible using command. Both actual executions returned identical result JSON after removing runtime field.",
+  "runtime": {
+    "node": "v22.16.0",
+    "v8": "12.4.254.21-node.26",
+    "arch": "x64",
+    "platform": "linux"
+  },
+  "commands": [
+    "node 06-interior/tests/115-r5.test.mjs --snapshot",
+    "node --jitless 06-interior/tests/115-r5.test.mjs --snapshot"
+  ],
+  "mode": "verified-source-snapshot (exact source blobs plus SHA256 checked in test; no full clone/CI)",
+  "checksPerRun": 137380,
+  "stdoutSha256": {
+    "normal": "9bc3e63ae5ca1fabc61fcbc79e3ae7d6abd31dad08eec44fff2fe0b26b0d9500",
+    "jitless": "fbd0bb635c3549a80069212887ccc4dcf84faaf747405cdc0bfeab51c0a8640e"
+  },
+  "sameRawAndCanonicalAcrossJitModes": true,
+  "sources": {
+    "floor1": {
+      "ref": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "path": "06-interior/parts/113-r1.js",
+      "blob": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+      "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c"
+    },
+    "floor3": {
+      "ref": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "path": "06-interior/parts/113-r3.js",
+      "blob": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c",
+      "sha256": "23105d6f95140293422f7faaeb76a003f9b559e53b3dbbaa6813912bfc3c9294"
+    },
+    "driver": {
+      "ref": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "path": "06-interior/parts/114-r4.js",
+      "blob": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+      "sha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf"
+    },
+    "left": {
+      "ref": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+      "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+    },
+    "right": {
+      "ref": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "path": "02-side-and-doors/parts/028-r1.js",
+      "blob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83",
+      "sha256": "0f669aced79af1fc9ad52138bc9b0c50b4151cbd036b28255665021380377c93"
+    },
+    "contour": {
+      "ref": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+    },
+    "glass": {
+      "ref": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "path": "03-roof-and-glass/parts/044-r4.mjs",
+      "blob": "81ed42535e96be58665b22d750ce294ae757dadf",
+      "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+    }
+  },
+  "modelSha256": "c50c9caf9d53b70c63e8c86ec427a6473863a8135840169b669a1de8ffbf330c",
+  "testSha256": "29c6acd98d7da39fb8d9a968bc9b997d45161e470bf452384471cc5d38b59737",
+  "sharedConnectorCheck": {
+    "commit": "ef9fda19f511c22f0bc04d527c4b1adb1f35dc0f",
+    "path": "shared/INTERFACE_PROPOSALS_R4.json",
+    "gitBlob": "a867c7d54e205f9cecf5d2889d59d39caecf67d5",
+    "mockMatches113R1": true,
+    "contract": {
+      "owners": [
+        "02-side-and-doors",
+        "03-roof-and-glass",
+        "06-interior"
+      ],
+      "status": "proposed",
+      "floorStation": "[z,halfWidth,topY]; bottomY=topY-thickness",
+      "historicalR2Band": {
+        "topY": [
+          0.22,
+          0.24
+        ],
+        "binding": false
+      },
+      "reviewedR1": "A/B unchanged; z[-1.02,1.04]",
+      "newR3": "A/B × retain/r2-top, not user-reviewed; z[-1,.95], |X|<=.70",
+      "mockCabin": {
+        "min": [
+          -0.76,
+          0.23,
+          -1.08
+        ],
+        "max": [
+          0.76,
+          1.08,
+          1.08
+        ],
+        "note": "Rectangular hypothetical interior clearance, not a real shell"
+      },
+      "seat114": {
+        "coordinateSpace": "local",
+        "localOrigin": "proposed center of seat underside at support reference; +Y up,-Z forward",
+        "placement": "six separate floor placement alternatives",
+        "rails": null,
+        "headroom": null,
+        "seatAttachment": null
+      },
+      "actualSill": null,
+      "actualFirewall": null,
+      "roofInner": null,
+      "physicalClearance": null
+    },
+    "note": "R4 historical newR3 not-user-reviewed metadata superseded by main USER_APPROVALS_R4.json; interface remains proposed. Connector check separate from native seven-module tests."
+  },
+  "seats": {
+    "driver": {
+      "triangles": 4640,
+      "rawSha256": "151f146d749bd07905818b8681124097ffdd409912bbf9e0974ad0017aa91e13",
+      "canonicalSha256": "ac392ff5ee93083914db7d827abc88e5ee6f684fe69c0b5f6065eb1b94dd8f96"
+    },
+    "passenger": {
+      "triangles": 4640,
+      "rawSha256": "c3f69c7d480fc46cf0e0267ee156685a4c12dc89b348bfe1e4494b31a82c5c42",
+      "canonicalSha256": "060db8e214a0abfcd3c598a64268a2cb34ac30863af699218e7157e6f7dbed03"
+    },
+    "components": {
+      "cushion": {
+        "triangles": 2320,
+        "volumeM3": 0.03182513607774212,
+        "minAreaM2": 0.000020748723306693845,
+        "maxNormalError": 4.0781956700541855e-8,
+        "driverRaw": "4e5c35be79041b06643a8ead07d27343b1bcc3208e4a769d066784446f7eac82",
+        "passengerRaw": "9cf63aa218154fcbdfc5639643a252d55873d70ce5435430f0cd98a59bb287c7",
+        "driverCanonical": "62511d550eeccd6896d52afc97fc711ca3d05771aa7da85faa6db23fc6c1cb24",
+        "passengerCanonical": "1b77626d28fbf3009ec3df63d9ccc2245fd073e4ec293c1230b99af3737b3e16"
+      },
+      "back": {
+        "triangles": 2320,
+        "volumeM3": 0.017946118495114887,
+        "minAreaM2": 0.000009454542513508766,
+        "maxNormalError": 3.845473206531835e-8,
+        "driverRaw": "3ccb2e9bf4536a532f9dacebf32f404b698ddb24a3a098ed90279179fb37ab25",
+        "passengerRaw": "b41feb6ddfb11442a3fad087b1aa1369cc0064221f8b3a20ad3193309730d4a5",
+        "driverCanonical": "8751443f7dd6439a81cefec99253e00d1852a271f06041a7904dface8fae4b6a",
+        "passengerCanonical": "cdea37f4ee2d2f90800babb43a187874d36a0de6ec87a3aceb2110e140ffe197"
+      }
+    }
+  },
+  "localBounds": {
+    "min": [
+      -0.24400000274181366,
+      0.0016093750018626451,
+      -0.3100000023841858
+    ],
+    "max": [
+      0.24400000274181366,
+      0.699999988079071,
+      0.35606250166893005
+    ]
+  },
+  "owner": {
+    "027-A": {
+      "triangles": 6704,
+      "rawSha256": "c1b6732214a2f158bb4cf64e649f04723d82748cebecec94b4b1d5875a133013",
+      "canonicalSha256": "aad66b70272f1f351ef007322b4eeafa3dbc61697425c82c5356476e248276a0"
+    },
+    "028-A": {
+      "triangles": 6704,
+      "rawSha256": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba",
+      "canonicalSha256": "6bae457f7bdf792144c693f63c7b0692100ad283c30fe6a1788d3fd1eee18bf1"
+    },
+    "043-A": {
+      "triangles": 512,
+      "rawSha256": "526e4a1534b8f98baf384cf1683dc5bb151504b8d8d2fd0981a1c16b7b3f3bfa",
+      "canonicalSha256": "9ff3221f43d2eb3afc6e0fd96b9e5da0cbbc248b26b2e3718cbf24c289f949b9"
+    },
+    "044-A": {
+      "triangles": 40960,
+      "rawSha256": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+      "canonicalSha256": "a0355c70e7bb52141944e619dc776e323913ae87406e46fd9d04e25a190e89ac"
+    },
+    "027-B": {
+      "triangles": 6704,
+      "rawSha256": "e5b900c620d6af811feb418cf60ca9f062443916346d5c496c9a29a88c2c9253",
+      "canonicalSha256": "1c26d76c42203342cd2b0c6cb757f65350d6272f70652e695b2afc9fc7ddef5a"
+    },
+    "028-B": {
+      "triangles": 6704,
+      "rawSha256": "d2059518f929d053350e10e81a7a5e314693a0ed641c6a9dc9d09c5a40894acb",
+      "canonicalSha256": "26cd87a5e5f94850de9e5f9e68f4aedc029acca7b3d7a115c71612885553dd94"
+    },
+    "043-B": {
+      "triangles": 512,
+      "rawSha256": "1369312d4e6165f6c4fe597969ded3180c0a73ccd9df1079d44155e0fc59fe97",
+      "canonicalSha256": "362e64126a4ac7e6749d29999d1aff8465ead3b3005eadb493801fa92a8d7a22"
+    },
+    "044-B": {
+      "triangles": 40960,
+      "rawSha256": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+      "canonicalSha256": "5c8e71bd4f29af5e568bdb220e83088b6b6b0e76ec63ff18dc9b1104bb07a91a"
+    }
+  },
+  "floorHashesMatchRecordedR4AllSix": true,
+  "trialColumns": [
+    "translationXYZ_m",
+    "footprintEdgeGap_mm",
+    "floorGap_mm",
+    "maxTopResidual_mm",
+    "mockCeilingAboveSeat_mm",
+    "mockSillBoxGap_mm",
+    "minimumOwnerAabbAxisSeparation_mm"
+  ],
+  "pairColumns": [
+    "driver",
+    "passenger",
+    "seatXGap_mm",
+    "wholeFloorAndSeatsInsideMock",
+    "allOwnerAabbsSeparated"
+  ],
+  "floors": {
+    "R1-A": {
+      "rawSha256": "c80cf8cd01f1977b35bb441022bc8b7df50072bfd946aa89e1cff3d222bd25bd",
+      "canonicalSha256": "c61b229eedfa5d61cb5d3483b14d4d2f77add80cd81eac0eb0ae706cc694b389",
+      "baseIntrusionMm": 0,
+      "trials": {
+        "driver-P1": [
+          [
+            -0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          126,
+          25,
+          0,
+          56.6094,
+          166,
+          68.1762
+        ],
+        "driver-P2": [
+          [
+            -0.38,
+            0.32339062499813737,
+            0.16
+          ],
+          52.8237,
+          25,
+          0,
+          56.6094,
+          136,
+          73
+        ],
+        "passenger-P1": [
+          [
+            0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          126,
+          25,
+          0,
+          56.6094,
+          166,
+          68.1762
+        ],
+        "passenger-P2": [
+          [
+            0.38,
+            0.32339062499813737,
+            0.16
+          ],
+          52.8237,
+          25,
+          0,
+          56.6094,
+          136,
+          73
+        ]
+      },
+      "pairs": [
+        [
+          "P1",
+          "P1",
+          212,
+          true,
+          true
+        ],
+        [
+          "P1",
+          "P2",
+          242,
+          true,
+          true
+        ],
+        [
+          "P2",
+          "P1",
+          242,
+          true,
+          true
+        ],
+        [
+          "P2",
+          "P2",
+          272,
+          true,
+          true
+        ]
+      ]
+    },
+    "R3-A-retain": {
+      "rawSha256": "68f1b089795171c678245592e45a5acd376f22eb4f241f9cd3edb283c2d266d5",
+      "canonicalSha256": "8fb918830df967584bbf294bd309b6c855124777063af50a5155a4afd64448a1",
+      "baseIntrusionMm": 0,
+      "trials": {
+        "driver-P1": [
+          [
+            -0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          56.6094,
+          166,
+          68.1762
+        ],
+        "driver-P2": [
+          [
+            -0.38,
+            0.32339062499813737,
+            0.16
+          ],
+          52.8237,
+          25,
+          0,
+          56.6094,
+          136,
+          73
+        ],
+        "passenger-P1": [
+          [
+            0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          56.6094,
+          166,
+          68.1762
+        ],
+        "passenger-P2": [
+          [
+            0.38,
+            0.32339062499813737,
+            0.16
+          ],
+          52.8237,
+          25,
+          0,
+          56.6094,
+          136,
+          73
+        ]
+      },
+      "pairs": [
+        [
+          "P1",
+          "P1",
+          212,
+          true,
+          true
+        ],
+        [
+          "P1",
+          "P2",
+          242,
+          true,
+          true
+        ],
+        [
+          "P2",
+          "P1",
+          242,
+          true,
+          true
+        ],
+        [
+          "P2",
+          "P2",
+          272,
+          true,
+          true
+        ]
+      ]
+    },
+    "R3-A-r2-top": {
+      "rawSha256": "dbe42f84bf76790639fa9623e797fc38cf11d787d076445f34c1e2abfa4e5e0e",
+      "canonicalSha256": "ee8cf01ee8fe589a179433619beec25b8abefa532e521bbf9bfd81accf541221",
+      "baseIntrusionMm": 45,
+      "trials": {
+        "driver-P1": [
+          [
+            -0.35,
+            0.25339062499813736,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          126.6094,
+          166,
+          68.1762
+        ],
+        "driver-P2": [
+          [
+            -0.38,
+            0.25339062499813736,
+            0.16
+          ],
+          52.8237,
+          25,
+          0,
+          126.6094,
+          136,
+          73
+        ],
+        "passenger-P1": [
+          [
+            0.35,
+            0.25339062499813736,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          126.6094,
+          166,
+          68.1762
+        ],
+        "passenger-P2": [
+          [
+            0.38,
+            0.25339062499813736,
+            0.16
+          ],
+          52.8237,
+          25,
+          0,
+          126.6094,
+          136,
+          73
+        ]
+      },
+      "pairs": [
+        [
+          "P1",
+          "P1",
+          212,
+          false,
+          true
+        ],
+        [
+          "P1",
+          "P2",
+          242,
+          false,
+          true
+        ],
+        [
+          "P2",
+          "P1",
+          242,
+          false,
+          true
+        ],
+        [
+          "P2",
+          "P2",
+          272,
+          false,
+          true
+        ]
+      ]
+    },
+    "R1-B": {
+      "rawSha256": "60d3e05c845c8db3ec2fb78515d5b963355bf0498bea1be95ac7ac67ce6529c9",
+      "canonicalSha256": "7107b112e62efecfbd103a0a8ddf6828a0b644a5335e25ad3a0448afc3bd66d5",
+      "baseIntrusionMm": 0,
+      "trials": {
+        "driver-P1": [
+          [
+            -0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          56.6094,
+          166,
+          68.1762
+        ],
+        "driver-P2": [
+          [
+            -0.38,
+            0.33999687516503035,
+            0.16
+          ],
+          32.8237,
+          25,
+          0,
+          40.0031,
+          136,
+          73
+        ],
+        "passenger-P1": [
+          [
+            0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          56.6094,
+          166,
+          68.1762
+        ],
+        "passenger-P2": [
+          [
+            0.38,
+            0.33999687516503035,
+            0.16
+          ],
+          32.8237,
+          25,
+          0,
+          40.0031,
+          136,
+          73
+        ]
+      },
+      "pairs": [
+        [
+          "P1",
+          "P1",
+          212,
+          true,
+          true
+        ],
+        [
+          "P1",
+          "P2",
+          242,
+          true,
+          true
+        ],
+        [
+          "P2",
+          "P1",
+          242,
+          true,
+          true
+        ],
+        [
+          "P2",
+          "P2",
+          272,
+          true,
+          true
+        ]
+      ]
+    },
+    "R3-B-retain": {
+      "rawSha256": "89c58a2eab0722bbdf8594692738d2e72e8a7ccdfa8e3ca521e9e975135fc6b1",
+      "canonicalSha256": "7657fb0eeae87e488dca2a4ca6990208288c4020de023fbe79b5271542652da7",
+      "baseIntrusionMm": 0,
+      "trials": {
+        "driver-P1": [
+          [
+            -0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          56.6094,
+          166,
+          68.1762
+        ],
+        "driver-P2": [
+          [
+            -0.38,
+            0.33999687516503035,
+            0.16
+          ],
+          32.8237,
+          25,
+          0,
+          40.0031,
+          136,
+          73
+        ],
+        "passenger-P1": [
+          [
+            0.35,
+            0.32339062499813737,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          56.6094,
+          166,
+          68.1762
+        ],
+        "passenger-P2": [
+          [
+            0.38,
+            0.33999687516503035,
+            0.16
+          ],
+          32.8237,
+          25,
+          0,
+          40.0031,
+          136,
+          73
+        ]
+      },
+      "pairs": [
+        [
+          "P1",
+          "P1",
+          212,
+          true,
+          true
+        ],
+        [
+          "P1",
+          "P2",
+          242,
+          true,
+          true
+        ],
+        [
+          "P2",
+          "P1",
+          242,
+          true,
+          true
+        ],
+        [
+          "P2",
+          "P2",
+          272,
+          true,
+          true
+        ]
+      ]
+    },
+    "R3-B-r2-top": {
+      "rawSha256": "a2de0d99c5020c1809ee8d4fb7cd3dc99df1d182ab36084dd1874ae21aaffb2f",
+      "canonicalSha256": "d370841b2b3f5e661a02a07c122cacd356e5b017a9e91b98a3019dbc95dc6379",
+      "baseIntrusionMm": 65,
+      "trials": {
+        "driver-P1": [
+          [
+            -0.35,
+            0.24339062499813735,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          136.6094,
+          166,
+          68.1762
+        ],
+        "driver-P2": [
+          [
+            -0.38,
+            0.24708090281300246,
+            0.16
+          ],
+          32.8237,
+          25,
+          0,
+          132.9191,
+          136,
+          73
+        ],
+        "passenger-P1": [
+          [
+            0.35,
+            0.24339062499813735,
+            -0.12
+          ],
+          106,
+          25,
+          0,
+          136.6094,
+          166,
+          68.1762
+        ],
+        "passenger-P2": [
+          [
+            0.38,
+            0.24708090281300246,
+            0.16
+          ],
+          32.8237,
+          25,
+          0,
+          132.9191,
+          136,
+          73
+        ]
+      },
+      "pairs": [
+        [
+          "P1",
+          "P1",
+          212,
+          false,
+          true
+        ],
+        [
+          "P1",
+          "P2",
+          242,
+          false,
+          true
+        ],
+        [
+          "P2",
+          "P1",
+          242,
+          false,
+          true
+        ],
+        [
+          "P2",
+          "P2",
+          272,
+          false,
+          true
+        ]
+      ]
+    }
+  },
+  "pairCount": 24,
+  "wholeMockPass": 16,
+  "wholeMockConflict": 8,
+  "minSeatPairXGapMm": 212,
+  "maxSeatPairXGapMm": 272,
+  "actualFloorRayProbes": 1944,
+  "minSeatFloorGapMm": 25,
+  "minOwnerAabbSeparationMm": 68.1762,
+  "runtimeComparison": {
+    "historical114IsolatedV8Raw": "2be257e010f74f2b1b1a98b17fe901b9213f0414f1ad8f9e1d8acc8fa6d21cb4",
+    "coordinatorR4Node22221Raw": "151f146d749bd07905818b8681124097ffdd409912bbf9e0974ad0017aa91e13",
+    "currentNodeRawMatchesCoordinator": true,
+    "historical114CanonicalMatches": true,
+    "historical028BIsolatedV8Raw": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622",
+    "coordinator028BRaw": "d2059518f929d053350e10e81a7a5e314693a0ed641c6a9dc9d09c5a40894acb",
+    "current028BMatchesCoordinator": true,
+    "limits": "No isolated historical raw buffer available for byte-diff; mismatch cause not established. JITless comparison same runtime version, not independent second Node version. Canonical never replaces raw."
+  }
+}

@@ -35,3 +35,6 @@
 
 ## R4
 114: 22,024 isolated cross-PR diagnostic assertions PASS; Node 22.16.0 native local 16/16 PASS after identifying runtime-specific raw Float32 hash mismatch and verifying matching 1e-6 canonical fingerprint. Full native cross-PR wrapper not run; source hashes and outputs pinned. See tests/114-r4-results.json and tests/114-r4-native-results.json.
+
+## R5
+Native Node v22.16.0/V8 12.4.254.21-node.26 on verified exact-source snapshot: normal and --jitless each 137,380 PASS, identical result fields except runtime. Exact source/mesh SHA256 and historical raw/canonical comparisons in tests/115-r5-results.json. No full-clone or CI run. 16/24 whole-mock fit; eight conflicts retained. No physical clearance.

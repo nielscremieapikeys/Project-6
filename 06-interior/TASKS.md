@@ -4,8 +4,8 @@ R1-vrijgave staat voorlopige studies toe; geen definitieve geometrie met onbeken
 | Part | Taak | Status |
 |---|---|---|
 | 113 | Interieurvloer | R1 A/B gebruikersgoedgekeurd; R3 kandidaatstudie, technisch geblokkeerd |
-| 114 | Bestuurdersstoel | R4 lokale kandidaat, geen technische vrijgave |
-| 115 | Passagiersstoel | Nog te doen |
+| 114 | Bestuurdersstoel | R4 gebruikersgoedgekeurde lokale studie, technisch geblokkeerd |
+| 115 | Passagiersstoel | R5 lokale spiegelkandidaat, geen technische vrijgave |
 | 116 | Hoofdsteunen | Nog te doen |
 | 117 | Veiligheidsgordels | Nog te doen |
 | 118 | Dashboard | Nog te doen |
