@@ -1,0 +1,124 @@
+{
+  "runtime": {
+    "node": "v22.16.0",
+    "v8": "12.4.254.21-node.26",
+    "arch": "x64",
+    "platform": "linux"
+  },
+  "source": {
+    "side": {
+      "commit": "9cd404c738b9e25c7663c8a051333768248c031e",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+      "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+    },
+    "door": {
+      "commit": "9cd404c738b9e25c7663c8a051333768248c031e",
+      "path": "02-side-and-doors/parts/029-r1.js",
+      "blob": "56cdf3e2ee2e6d3847006445a5d87992dd6b2a2b",
+      "sha256": "0480dc211188480bcdf988ff2c1f959fc6a6575bc4bb016b75904ffd77d17570"
+    },
+    "roof": {
+      "commit": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+    },
+    "glass": {
+      "commit": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+      "path": "03-roof-and-glass/parts/044-r4.mjs",
+      "blob": "81ed42535e96be58665b22d750ce294ae757dadf",
+      "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+    },
+    "pillar": {
+      "commit": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+      "path": "03-roof-and-glass/parts/045-r5.mjs",
+      "blob": "31930e5221f7b10e1492cdd0262ecae74b40309b",
+      "sha256": "9a06c99856aa4850e410468b8431ddd774996cc1f7283039bbd73b9770177cbf"
+    }
+  },
+  "checks": 12,
+  "result": [
+    {
+      "variant": "A",
+      "doorUpperG0M": 0,
+      "beltReferenceG0M": 0,
+      "pillarGlassG0M": 0,
+      "pillarRootG0M": 0,
+      "doorOuterToBeltRangeM": [
+        0.20396078054371136,
+        0.27658633371878666
+      ],
+      "unmodelledGuideM": 0.44742526705585134,
+      "doorFrontToPillarRootM": 0.5393126825877544,
+      "doorSharedVertices": 129,
+      "pillarSharedVertices": 65,
+      "door": {
+        "triangles": 16384,
+        "rawSha256": "454586b211decc0a879c38748bb508daa4668c709df33ea473d3d2cb53cec64e",
+        "quantizedSha256": "d05b513d5fd4a65fbcae9a1b886cb6ab6a8afb88a6c5f05e3d551cabc101efa6",
+        "normalMax": 3.0449772925322804e-8,
+        "negative": 0,
+        "degenerate": 0
+      },
+      "pillar": {
+        "triangles": 1536,
+        "rawSha256": "816349411233f59163fd07d1680e0fbdfbfe871244124fcebba2ce660d5d6efd",
+        "quantizedSha256": "bc501c96b5830687d37b5eca5cf69e72e7bf1fd29d8b272298f0d99f53ee9922",
+        "normalMax": 4.07419955550381e-8,
+        "negative": 0,
+        "degenerate": 0
+      },
+      "glass": {
+        "triangles": 40960,
+        "rawSha256": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+        "quantizedSha256": "a0355c70e7bb52141944e619dc776e323913ae87406e46fd9d04e25a190e89ac",
+        "normalMax": 3.32229999067124e-8,
+        "negative": 0,
+        "degenerate": 0
+      },
+      "physicalJoint": null
+    },
+    {
+      "variant": "B",
+      "doorUpperG0M": 0,
+      "beltReferenceG0M": 0,
+      "pillarGlassG0M": 0,
+      "pillarRootG0M": 0,
+      "doorOuterToBeltRangeM": [
+        0.20396078054371136,
+        0.282881296837971
+      ],
+      "unmodelledGuideM": 0.3660038382312402,
+      "doorFrontToPillarRootM": 0.4758020697727154,
+      "doorSharedVertices": 129,
+      "pillarSharedVertices": 65,
+      "door": {
+        "triangles": 16384,
+        "rawSha256": "6dbe1979d6e0584b132f0a163c8526db7e1cc7cd03259b709a334b33658c2fbc",
+        "quantizedSha256": "1f3b4c131c712fe4836b3f0db27de75f15c244fd2b3c32bf3a916ca4e62ed498",
+        "normalMax": 3.2409537498168106e-8,
+        "negative": 0,
+        "degenerate": 0
+      },
+      "pillar": {
+        "triangles": 1536,
+        "rawSha256": "7966f46250c2dba597e7684830206ff12fae03bb646570461ec11bab38ae6202",
+        "quantizedSha256": "9c81179695c1e3c93bffec1673538d45faffb17fbecc891b600f9efed368ad1b",
+        "normalMax": 3.455608477143102e-8,
+        "negative": 0,
+        "degenerate": 0
+      },
+      "glass": {
+        "triangles": 40960,
+        "rawSha256": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+        "quantizedSha256": "5c8e71bd4f29af5e568bdb220e83088b6b6b0e76ec63ff18dc9b1104bb07a91a",
+        "normalMax": 3.296216899428828e-8,
+        "negative": 0,
+        "degenerate": 0
+      },
+      "physicalJoint": null
+    }
+  ],
+  "execution": "Native Node on exact source copies in isolated ESM directory, source Git blob SHA-1 verified before imports, SHA256 computed. command node new-r5.mjs; stored runner takes checkout roots."
+}
