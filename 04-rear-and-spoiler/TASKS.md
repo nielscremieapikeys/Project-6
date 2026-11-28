@@ -3,7 +3,7 @@ Verantwoordelijkheid: 057–094. Branch: `parts/04-rear-and-spoiler`.
 Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast als blokkade; vraag de coördinator om bevestiging.
 | Part | Taak | Status |
 |---|---|---|
-| 057 | Linker achterste schouder | Nog te doen |
+| 057 | Linker achterste schouder | R1 kandidaat / review; finale IF-05/06/07 open |
 | 058 | Rechter achterste schouder | Nog te doen |
 | 059 | Linker achterspatbord | Nog te doen |
 | 060 | Rechter achterspatbord | Nog te doen |

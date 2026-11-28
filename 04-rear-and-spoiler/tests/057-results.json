@@ -1,0 +1,27 @@
+{
+  "assertions": 13841,
+  "triangles": 1536,
+  "vertices": 4608,
+  "boundaryEdges": 152,
+  "bounds": {
+    "min": [
+      -0.9624829292297363,
+      0.8100000023841858,
+      0.6399999856948853
+    ],
+    "max": [
+      -0.6299999952316284,
+      0.9085620045661926,
+      2.140000104904175
+    ]
+  },
+  "minArea": 0.0001468621135955957,
+  "minNormalY": 0.9669017195701599,
+  "maxNormalError": 3.04635372483375e-8,
+  "g0SideM": 2.482534153247273e-16,
+  "g0GlassDeckM": 9.019494489765868e-16,
+  "g1SideTangentDeg": 0.000015272767283331423,
+  "staticClearanceLowerBoundM": 0.038000000000000034,
+  "wheelTopM": 0.772,
+  "limitations": "Mock only; no actual 02/03 seams, dynamic clearance, calibrated photos, WebGL or assembled vehicle."
+}
