@@ -10,3 +10,6 @@ Review response implemented: external registry gate; native GLES verification; r
 
 ## R4
 129 separate black-paint candidate developed and tested. 128 remains user-approved, unchanged and not active; 129 not user-reviewed. 79/79 + 116/116 Node checks, 12 silver render metric regressions, 12 three-way native GLES views and 8 exact fallback pairs. Browser WebGL blocked. See parts/129-R4-REVIEW.md.
+
+## R5
+128 and 129 user-approved, neither active. 130 tinted glass candidate tested on both actual 044 variants, registry invalidation prototype, 1,802,299 native assertions; GLES transparency/depth diagnostics passed. Browser WebGL blocked. See parts/130-R5-REVIEW.md.

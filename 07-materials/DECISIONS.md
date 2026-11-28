@@ -7,3 +7,5 @@ R2: keep R1 revision intact, add explicit caller-owned registry gate. No product
 R3: preserve 128 reviewed snapshot unchanged; read-only active/candidate geometry comparisons, no variant choice or production integration. User approval and technical release are distinct.
 
 R4: separate 129 black_paint descriptor with trusted black-paint zone; keep all 128 source bytes and legacy shader unchanged. No assignment based on dark color or tone alone. No 130.
+
+R5: separate 130 opt-in windshield-preview binding; keep both 044 variants and existing 128/129 source bytes. Display alpha only, no physical transmission claim; opaque first, one-sided depth-tested transparent pass without depth writes. Separate review registry, no production integration.

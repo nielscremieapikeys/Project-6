@@ -50,3 +50,6 @@ Node v22.16.0: 38 assertions, all passed, 4 real meshes. Native EGL/Mesa llvmpip
 
 ## R4
 Executed native Node 22.16.0 R3 export (79/79) and 129 tests (116/116), actual eight pinned meshes. Three shaders compiled native GLES; 12 three-way render comparisons, 12 independent R3 silver metrics matched, 8 fallback pairs zero pixel difference. Both Chromium WebGL context probes returned null. See tests/129-r4-results.json; no production WebGL/hardware claim.
+
+## R5
+Node 22.16.0: 1,802,299 assertions, four exact 044 owner raw hashes matched, actual hood hash matched, GLES both variants transparency/depth/culling diagnostics passed. Chromium 144 WebGL contexts null; localhost navigation for runtime replay blocked. 128/129 guard tests use spy delegates, not full original paint replay. See tests/130-r5-results.json. Prior results retained.

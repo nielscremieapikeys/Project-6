@@ -13,3 +13,6 @@ Native GLES baseline comparison complete within tested scope. Browser WebGL stil
 
 ## R4
 129 proposed parameters and black zone require review; no production assignments inferred. Both browser context probes failed; production integration, hardware performance, full car light/photo calibration and shell clearance remain open. No new approval inferred; 128 existing approval preserved.
+
+## R5
+130 is review-only; unknown physical thickness/transmission, B cowl, full glass sorting/linear compositing/physical clearance, production browser WebGL and registry/GPU lifecycle. Source registry prototype checks hashes synchronously; production caching/invalidation requires approval. No full paint renderer rerun in R5. No 131.

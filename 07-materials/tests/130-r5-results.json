@@ -1,0 +1,71 @@
+{
+  "node": "22.16.0",
+  "v8": "12.4.254.21-node.26",
+  "checks": 1802299,
+  "sourcePins": {
+    "03-roof-and-glass/parts/044-r4.mjs": "81ed42535e96be58665b22d750ce294ae757dadf",
+    "03-roof-and-glass/parts/043-study-r2.mjs": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+    "01-front/parts/001.js": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+    "01-front/parts/002.js": "9785e9adfc301ba801b337052e106eebf75518c5"
+  },
+  "hoodSha256": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+  "variants": {
+    "A": {
+      "clay": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+      "preview": "5b5eaa73be39ca46e7f3bfb054e57a21990976d4db3300a1606e99a591447116",
+      "maxNormal": 3.32229999067124e-8,
+      "minWinding": 0.99999382047549,
+      "maxGapM": 1.1102230246251565e-16,
+      "triangles": 40960
+    },
+    "B": {
+      "clay": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+      "preview": "7fcd984b0268a60305450bf1270f7be800d052d99208813e55cd045da8c6b13d",
+      "maxNormal": 3.296216899428828e-8,
+      "minWinding": 0.9999938182957524,
+      "maxGapM": 0.1030776406404416,
+      "triangles": 40960
+    }
+  },
+  "gles": {
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "version": "OpenGL ES 3.2 Mesa 25.0.7-2",
+    "resolution": [
+      480,
+      320
+    ],
+    "rows": [
+      {
+        "variant": "A",
+        "visibleChangedPixels": 56412,
+        "foregroundPixelsPreserved": 8140,
+        "depthWriteDifferencePixels": 56412,
+        "backgroundContributes": true,
+        "backfaceCulled": true
+      },
+      {
+        "variant": "B",
+        "visibleChangedPixels": 51305,
+        "foregroundPixelsPreserved": 8140,
+        "depthWriteDifferencePixels": 51305,
+        "backgroundContributes": true,
+        "backfaceCulled": true
+      }
+    ]
+  },
+  "browser": [
+    {
+      "angle": "swiftshader",
+      "chromium": "144.0.7559.96",
+      "webgl": null
+    },
+    {
+      "angle": "swiftshader-webgl",
+      "chromium": "144.0.7559.96",
+      "webgl": null
+    }
+  ],
+  "browserMeshReplay": "blocked by administrator on localhost navigation; not independently replayed",
+  "comparisonPngSha256": "f8dfb183b8fd3fe2ad30053f43972c473ba8c73824f37c5b63336f74f47e622e",
+  "limitations": "Paint guard tested with spy delegate on real hood, not full R4 paint resolver or GPU replay in R5. Source bytes preserved. No physical transmission, multilayer sort, collision/solid or production WebGL claim."
+}
