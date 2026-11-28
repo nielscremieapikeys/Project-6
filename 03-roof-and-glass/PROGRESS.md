@@ -12,3 +12,6 @@ R3: definitive user approval of pinned 043 A/B recorded centrally; no new approv
 
 ## R4
 044 R4: A/B midsurface candidates delivered, separate from preserved user-approved 043; no approval transfer, no variant selected.
+
+## R4 actual 028 addendum
+Actual 028 now independently tested as read-only; no change to 044.

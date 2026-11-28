@@ -1,0 +1,27 @@
+{
+  "roof": {
+    "ref": "cbc05cb0c8cb1b48ca54d6203b79bb5928d58468",
+    "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+    "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8"
+  },
+  "glass": {
+    "ref": "cbc05cb0c8cb1b48ca54d6203b79bb5928d58468",
+    "path": "03-roof-and-glass/parts/044-r4.mjs",
+    "blob": "81ed42535e96be58665b22d750ce294ae757dadf"
+  },
+  "left": {
+    "ref": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725"
+  },
+  "right": {
+    "ref": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+    "path": "02-side-and-doors/parts/028-r1.js",
+    "blob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83"
+  },
+  "proposal": {
+    "ref": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+    "path": "02-side-and-doors/IF04-029-030-R4-PROPOSAL.json",
+    "blob": "203e9b2f738aeffc8c9394692c05bbbfcc67da43"
+  }
+}

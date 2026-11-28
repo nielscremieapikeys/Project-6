@@ -12,3 +12,6 @@ R3: two incompatible contract families remain; owner consensus required. No actu
 
 ## R4
 044: physical glass thickness/tint/seal, B cowl, actual door/side/roof inner surfaces, hinge/sweep and headroom unknown. 043 contract-family decision still open. Native Node replay/WebGL not run this turn; no physical clearance claim.
+
+## R4 actual 028 addendum
+028 source available and endpoint verified; physical doors/sideglass and dynamic clearance still unknown.

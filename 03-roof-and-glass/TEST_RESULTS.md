@@ -84,3 +84,6 @@ R3: 6210 assertions in V8 on exact source function bodies, full pinned JSON; ESM
 
 ## R4
 044 R4: 820775 assertions in V8 on actual source functions with full JSON. Four exact boundaries per variant; 40,960 triangles each; mesh topology/normals/opt-in regression, 256/256 043 centerline stations, A 41/41 actual common hood stations, B 0/41 by design; actual 027 belt and Shared endpoints. SHA256 and native replay in tests/044-r4-*; no full repo/renderer execution.
+
+## R4 actual 028 addendum
+281579 assertions passed; actual 028 belt mirror and 129/129 vertices, guide endpoint zero; sampled ordering only. See 044-r4-028-results.json; native replay not executed.
