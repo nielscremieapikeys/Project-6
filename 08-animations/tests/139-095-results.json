@@ -239,5 +239,43 @@
     "095 is only a rim ring, not 111; no hub, tire, real caliper, steering/suspension or collision clearance test",
     "Source coordinates provisional; .359 rolling radius is not .295 rim radius",
     "No renderer binding or model approval"
-  ]
+  ],
+  "coordinationR2": {
+    "wheelCommit": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+    "interfaceBlob": "eaffac6b578a57b98fa8d7032e65542ab9a4be78",
+    "geometrySourceBlob": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+    "geometrySourceUnchangedVerified": true,
+    "reportedIndependentTests": {
+      "wheel": "Node v22.16.0 28+24 assertions, reported by 05-wheels, not independently rerun here",
+      "assembly": "read-only 139+095 confirmation, reported by 09-assembly"
+    },
+    "comments": {
+      "wheelRequest": 7244740022,
+      "wheelConfirmation": 7244750177,
+      "wheelR2": 7244774468,
+      "assemblyConfirmation": 7244780498
+    },
+    "metadataTests": {
+      "passed": 4,
+      "rows": [
+        {
+          "name": "R2 remains proposed, source geometry R1 pinned",
+          "status": "PASS"
+        },
+        {
+          "name": "same local/vehicle translation rule",
+          "status": "PASS"
+        },
+        {
+          "name": "same spin axis, rolling radius and caliper parent",
+          "status": "PASS"
+        },
+        {
+          "name": "unresolved final dependencies remain null",
+          "status": "PASS"
+        }
+      ]
+    },
+    "finalApproval": false
+  }
 }
