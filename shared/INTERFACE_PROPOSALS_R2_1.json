@@ -1,0 +1,395 @@
+{
+  "revision": "2.1",
+  "status": "proposed",
+  "activation": false,
+  "mainReviewed": "6935add687bb14f035bc51cadfe1a18b515ba248",
+  "previousSharedHead": "9fce6d103abb36bf3959f610d1777bbf2595f01b",
+  "units": "m",
+  "inputs": {
+    "side": {
+      "pr": 18,
+      "commit": "93ee5db4625ae4bd60a87a39bffdc65a14c96775",
+      "path": "02-side-and-doors/parts/027-candidate.js",
+      "exports": [
+        "variants",
+        "shoulder",
+        "surface",
+        "glassBoundary",
+        "geometry"
+      ],
+      "blob": "6b6fd4b97521603c518066549df7a38ef6a81a18"
+    },
+    "rear": {
+      "pr": 15,
+      "commit": "e1e6966bab8c122b2a91115e11dcdd235192e8f2",
+      "path": "04-rear-and-spoiler/parts/057-candidate.js",
+      "exports": [
+        "controls",
+        "surface",
+        "geometry",
+        "wheel"
+      ],
+      "blob": "4557d7e0a564ec1745228cb2542ff7117b54e64c"
+    },
+    "roof": {
+      "pr": 17,
+      "commit": "78299f76d87a74c9fd76867a340af00eca7e7899",
+      "path": "03-roof-and-glass/parts/043-study.mjs",
+      "exports": [
+        "datum",
+        "lower",
+        "upper",
+        "pillar",
+        "geometry"
+      ],
+      "blob": "c708eaca9c25836b5dbd5c876b929e821246a6f6"
+    },
+    "floor": {
+      "pr": 13,
+      "commit": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "path": "06-interior/parts/113-r1.js",
+      "exports": [
+        "variants",
+        "geometry",
+        "mockCabin",
+        "segmentBoxes"
+      ],
+      "blob": "defc7cc11501482c4b7f556866cfe7163d644e4a"
+    },
+    "nose": {
+      "commit": "6935add687bb14f035bc51cadfe1a18b515ba248",
+      "path": "01-front/parts/001.js",
+      "exports": [
+        "part"
+      ],
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+    },
+    "hood": {
+      "commit": "6935add687bb14f035bc51cadfe1a18b515ba248",
+      "path": "01-front/parts/002.js",
+      "exports": [
+        "surface"
+      ],
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5"
+    }
+  },
+  "shoulder": {
+    "seamZ": 1.045,
+    "sideVariants": {
+      "A": {
+        "start": [
+          -0.935,
+          0.755,
+          -1.045
+        ],
+        "end": [
+          -0.955,
+          0.845,
+          1.045
+        ],
+        "d0": [
+          0.1,
+          0.055,
+          2.09
+        ],
+        "d1": [
+          -0.12,
+          0.12,
+          2.09
+        ],
+        "bulge": 0
+      },
+      "B": {
+        "start": [
+          -0.935,
+          0.755,
+          -1.045
+        ],
+        "end": [
+          -0.955,
+          0.845,
+          1.045
+        ],
+        "d0": [
+          0.1,
+          0.055,
+          2.09
+        ],
+        "d1": [
+          -0.12,
+          0.12,
+          2.09
+        ],
+        "bulge": 0.035
+      }
+    },
+    "seam": {
+      "p0": [
+        -0.955,
+        0.845,
+        1.045
+      ],
+      "p1": [
+        -0.9069999999999999,
+        0.863,
+        1.045
+      ],
+      "parameter": "v=0 outer, v=1 inner; same v both owners",
+      "longitudinalDz": [
+        -0.05741626794258373,
+        0.05741626794258373,
+        1
+      ],
+      "rearCorrectionEndZ": 1.345
+    },
+    "frontAnchor": [
+      -0.935,
+      0.755,
+      -1.045
+    ],
+    "frontInner": [
+      -0.887,
+      0.773,
+      -1.045
+    ],
+    "rearSourceControls": {
+      "outer": [
+        [
+          -0.87,
+          0.83,
+          0.64
+        ],
+        [
+          -0.98,
+          0.87,
+          1.13
+        ],
+        [
+          -0.99,
+          0.88,
+          1.76
+        ],
+        [
+          -0.91,
+          0.81,
+          2.14
+        ]
+      ],
+      "inner": [
+        [
+          -0.63,
+          0.87,
+          0.64
+        ],
+        [
+          -0.66,
+          0.93,
+          1.13
+        ],
+        [
+          -0.69,
+          0.92,
+          1.76
+        ],
+        [
+          -0.72,
+          0.84,
+          2.14
+        ]
+      ]
+    },
+    "decision": "Preserve 027 A/B endpoints. 025 absent. Trim rear to z=1.045, explicit candidate correction over .30m; no owner model edit."
+  },
+  "glass": {
+    "lowerA": {
+      "base": [
+        -0.58,
+        0.657,
+        -1.48
+      ],
+      "width": 1.16
+    },
+    "lowerB": {
+      "offsetY": [
+        0.022,
+        0.008
+      ],
+      "offsetZ": [
+        0.07,
+        0.01
+      ]
+    },
+    "upper": {
+      "halfWidth": 0.46,
+      "y": 1.1,
+      "yBow": 0.045,
+      "z": -0.45,
+      "zBow": -0.06
+    },
+    "pillar": {
+      "sideBulge": 0.012,
+      "yBulge": 0.01,
+      "zBulge": 0.015
+    },
+    "decision": "Preserve both actual 043 lower variants and bowed upper contour. No A/B choice. 027 glassBoundary is separate belt datum, not 043 A-pillar."
+  },
+  "cabin": {
+    "variants": {
+      "A": {
+        "label": "Vlakke lage vloer",
+        "thickness": 0.045,
+        "stations": [
+          [
+            -1.02,
+            0.57,
+            0.3
+          ],
+          [
+            -0.65,
+            0.72,
+            0.3
+          ],
+          [
+            0.35,
+            0.72,
+            0.3
+          ],
+          [
+            0.85,
+            0.59,
+            0.3
+          ],
+          [
+            1.04,
+            0.47,
+            0.3
+          ]
+        ]
+      },
+      "B": {
+        "label": "Geprofileerde hogere vloer",
+        "thickness": 0.055,
+        "stations": [
+          [
+            -1.02,
+            0.55,
+            0.36
+          ],
+          [
+            -0.65,
+            0.7,
+            0.3
+          ],
+          [
+            0.35,
+            0.7,
+            0.3
+          ],
+          [
+            0.85,
+            0.57,
+            0.35
+          ],
+          [
+            1.04,
+            0.45,
+            0.39
+          ]
+        ]
+      }
+    },
+    "designEnvelope": {
+      "min": [
+        -0.76,
+        0.23,
+        -1.08
+      ],
+      "max": [
+        0.76,
+        1.08,
+        1.08
+      ],
+      "note": "Rectangular hypothetical interior clearance, not a real shell"
+    },
+    "definition": "stations [z,halfWidth,TOP y]; bottom y=top-thickness; piecewise linear z; mock box only, A/B open."
+  },
+  "wheels": {
+    "status": "provisional static only",
+    "front": {
+      "z": -1.411,
+      "r": 0.359,
+      "w": 0.255,
+      "x": 0.815
+    },
+    "rear": {
+      "z": 1.478,
+      "r": 0.386,
+      "w": 0.29,
+      "x": 0.815
+    },
+    "rimODVariant": 0.59,
+    "hub": null,
+    "offset": null,
+    "beadSeat": null,
+    "camber": null,
+    "steeringRange": null,
+    "suspensionTravel": null
+  },
+  "contracts": {
+    "IF-02": {
+      "owners": [
+        "01",
+        "02"
+      ],
+      "status": "proposed",
+      "note": "F source from approved 005 remains, 025 absent, actual 027 front station recorded."
+    },
+    "IF-04": {
+      "owners": [
+        "02",
+        "03",
+        "08"
+      ],
+      "status": "proposed",
+      "note": "027 inner glassBoundary and 043 pillar/upper separate; 047/048/053/054 absent."
+    },
+    "IF-05": {
+      "owners": [
+        "02",
+        "04"
+      ],
+      "status": "proposed",
+      "note": "Full cross-edge z=1.045; canonical seam and rear correction."
+    },
+    "IF-06": {
+      "owners": [
+        "03",
+        "04"
+      ],
+      "status": "proposed",
+      "note": "Adapted rear inner longitudinal edge is candidate for future glass guide; 052/067 seam absent."
+    },
+    "IF-07": {
+      "owners": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "08"
+      ],
+      "status": "proposed",
+      "note": "Same static tire envelope; no dynamic clearance."
+    },
+    "IF-08": {
+      "owners": [
+        "01",
+        "02",
+        "03",
+        "05",
+        "06"
+      ],
+      "status": "proposed",
+      "note": "113 actual A/B station curves; shell absent."
+    }
+  }
+}

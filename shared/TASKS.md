@@ -1,8 +1,6 @@
 # Taken
 
-- [x] R1 audit; PR #1 gemerged als documentatie.
-- [x] R2 werkvrijgave en review-gate gelezen.
-- [x] Zes gepaarde interfacevoorstellen, pure JS prototype, mock tests en SVG.
-- [x] Coördinator baseline npm 9/9 en R1 1/1; roof #8 meldt 6/6 fotohashes.
-- [ ] Onafhankelijke Node R2 runner en eigenaarsovereenstemming.
-- [ ] Werkelijke mesh/naad/sweep en definitieve goedkeuring.
+- [x] R1/R2 and PR #20 review.
+- [x] R2.1 actual cross-PR comparisons, canonical seam, 043 A/B, 113 top/bottom, invalid-input tests.
+- [ ] Owner consensus #18/#15/#17/#13; independent Node replay and actual corrected owner meshes.
+- [ ] Physical seams, shell, sweep and final approval.

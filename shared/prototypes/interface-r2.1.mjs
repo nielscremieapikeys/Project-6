@@ -1,0 +1,38 @@
+function checkT(t){if(!Number.isFinite(t)||t<0||t>1)throw new RangeError("invalid t");}
+
+function checkSide(s){if(s!==1&&s!==-1)throw new RangeError("invalid side");}
+
+function mix(a,b,t){return a.map((x,i)=>x+(b[i]-x)*t);}
+
+function sub(a,b){return a.map((x,i)=>x-b[i]);}
+
+function dist(a,b){return Math.hypot(...sub(a,b));}
+
+function variant(d,v){if(v!=="A"&&v!=="B")throw new RangeError("invalid variant");return d.shoulder.sideVariants[v];}
+
+function sidePoint(d,t,v=0,which="A",side=1){checkT(t);checkT(v);checkSide(side);const a=variant(d,which),h=[2*t**3-3*t*t+1,t**3-2*t*t+t,-2*t**3+3*t*t,t**3-t*t];const p=a.start.map((x,i)=>h[0]*x+h[1]*a.d0[i]+h[2]*a.end[i]+h[3]*a.d1[i]);p[0]-=a.bulge*Math.sin(Math.PI*t)**2;p[0]+=.048*v;p[1]+=.018*v;p[0]*=side;return p;}
+
+function seam(d,v,side=1){checkT(v);checkSide(side);const p=mix(d.shoulder.seam.p0,d.shoulder.seam.p1,v);p[0]*=side;return p;}
+
+function bezierDerivative(p,u){const a=p.slice(0,-1).map((x,i)=>sub(p[i+1],x).map(q=>3*q));return mix(mix(a[0],a[1],u),mix(a[1],a[2],u),u);}
+
+function rearAtZ(rear,z,v){checkT(v);const loZ=rear.surface(0,v)[2],hiZ=rear.surface(1,v)[2];if(!Number.isFinite(z)||z<loZ-1e-12||z>hiZ+1e-12)throw new RangeError("z outside rear");let a=0,b=1;for(let i=0;i<45;i++){const m=(a+b)/2;if(rear.surface(m,v)[2]<z)a=m;else b=m;}const u=(a+b)/2,p=rear.surface(u,v),q=mix(bezierDerivative(rear.controls.outer,u),bezierDerivative(rear.controls.inner,u),v);return {p,s:q.map(x=>x/q[2])};}
+
+function rearProposal(d,rear,t,v,side=1){checkT(t);checkT(v);checkSide(side);const z0=d.shoulder.seamZ,z1=rear.surface(1,v)[2],z=z0+(z1-z0)*t,L=d.shoulder.seam.rearCorrectionEndZ-z0;const raw=rearAtZ(rear,z,v),start=rearAtZ(rear,z0,v),target=seam(d,v),dp=sub(target,start.p),ds=sub(d.shoulder.seam.longitudinalDz,start.s),q=Math.min(1,(z-z0)/L),h00=2*q**3-3*q*q+1,h10=q**3-2*q*q+q;const p=raw.p.map((x,i)=>i===2?z:x+h00*dp[i]+h10*L*ds[i]);p[0]*=side;return p;}
+
+function lower(d,which,t){checkT(t);if(which!=="A"&&which!=="B")throw new RangeError("invalid variant");const q=2*t-1,p=[-.58+1.16*t,.657,-1.48];if(which==="B"){p[1]+=d.glass.lowerB.offsetY[0]+d.glass.lowerB.offsetY[1]*(1-q*q);p[2]+=d.glass.lowerB.offsetZ[0]+d.glass.lowerB.offsetZ[1]*(1-q*q);}return p;}
+
+function upper(d,t){checkT(t);const q=2*t-1,g=d.glass.upper;return [g.halfWidth*q,g.y+g.yBow*(1-q*q),g.z+g.zBow*(1-q*q)];}
+
+function pillar(d,which,side,t){checkT(t);checkSide(side);const k=side===1?0:1,p=mix(lower(d,which,k),upper(d,k),t),w=4*t*(1-t),g=d.glass.pillar;return p.map((x,i)=>x+[-side*g.sideBulge,g.yBulge,g.zBulge][i]*w);}
+
+function floorEdge(d,which,z,side=1,face="top"){checkSide(side);if(!["top","bottom"].includes(face)||!["A","B"].includes(which)||!Number.isFinite(z))throw new RangeError("invalid floor input");const a=d.cabin.variants[which],s=a.stations;if(z<s[0][0]||z>s.at(-1)[0])throw new RangeError("floor station");const i=s.findIndex((p,j)=>j>0&&z<=p[0]),p=mix(s[i-1],s[i],(z-s[i-1][0])/(s[i][0]-s[i-1][0]));return [-side*p[1],p[2]-(face==="bottom"?a.thickness:0),z];}
+
+function audit(d,old,r2,mods){const {side,rear,roof,floor,hood}=mods;let checks=0;const ok=(b,m)=>{checks++;if(!b)throw Error(m);};const near=(a,b,m)=>ok(dist(a,b)<=1e-9,m);const max=f=>{let m=0;for(let i=0;i<=1000;i++)m=Math.max(m,f(i/1000));return m;};const invalid=[()=>r2.tangent(old,"sideShoulder",NaN),()=>r2.tangent(old,"sideShoulder",-.1),()=>r2.tangent(old,"sideShoulder",1.1),()=>r2.tangent(old,"sideShoulder",.5,0),()=>r2.tangent(old,"sideShoulder",.5,"1"),()=>r2.tire(old,"bogus"),()=>r2.tire(old,null),()=>r2.tire(old,"constructor"),()=>r2.tire(old,"front",0),()=>seam(d,-.1),()=>rearProposal(d,rear,.2,NaN),()=>floorEdge(d,"A",0,1,"mid")];for(const fn of invalid){let good=false;try{fn()}catch(e){good=true;}ok(good,"invalid input");}
+const report={sideStartOldMm:1000*dist(side.shoulder(0,"A"),r2.evalCurve(old,"sideShoulder",0)),sideEndOldMm:1000*dist(side.shoulder(1,"A"),r2.evalCurve(old,"sideShoulder",1)),rearStartOldMm:1000*dist(rear.surface(0,0),r2.evalCurve(old,"rearShoulder",0)),oldEndpointGapMm:1000*dist(side.surface(1,0,"A"),rear.surface(0,0)),oldOverlapM:side.shoulder(1,"A")[2]-rear.surface(0,0)[2],rawRearAtSameZMaxMm:1000*max(v=>dist(side.surface(1,v,"A"),rearAtZ(rear,d.shoulder.seamZ,v).p)),roofBvsR2MaxMm:1000*max(t=>dist(roof.lower("B",t),r2.line(old,"hoodB",t))),roofUpperVsR2MaxMm:1000*max(t=>dist(roof.upper(t),r2.line(old,"windshieldTop",t)))};
+let maxG0=0,maxG1=0,maxSide=0,maxRoof=0,minVertical=Infinity,rawMinVertical=Infinity;
+for(const which of ["A","B"]){for(let i=0;i<=1000;i++){const t=i/1000;for(const v of [0,.25,.5,.75,1]){const delta=dist(sidePoint(d,t,v,which),side.surface(t,v,which));maxSide=Math.max(maxSide,delta);ok(delta<=1e-9,"actual side function");}const a=side.surface(1,t,which),b=rearProposal(d,rear,0,t),g=dist(a,b);maxG0=Math.max(maxG0,g);ok(g<=1e-9,"proposed full seam");near(seam(d,t),a,"canonical seam");const z0=d.shoulder.seamZ,z1=rear.surface(1,t)[2],h=1e-6,q=sub(rearProposal(d,rear,h/(z1-z0),t),rearProposal(d,rear,0,t)).map(x=>x/h),err=dist(q,d.shoulder.seam.longitudinalDz);maxG1=Math.max(maxG1,err);ok(err<1e-5,"dz tangent");for(const [x,y] of [[lower(d,which,t),roof.lower(which,t)],[upper(d,t),roof.upper(t)],[pillar(d,which,1,t),roof.pillar(which,"L",t)],[pillar(d,which,-1,t),roof.pillar(which,"R",t)],[lower(d,"A",t),hood(1,t)]]){const e=dist(x,y);maxRoof=Math.max(maxRoof,e);ok(e<=1e-9,"actual 043/002 datum");}}}
+for(let i=0;i<=1000;i++){const t=i/1000;for(const v of [0,.25,.5,.75,1]){const p=rearProposal(d,rear,t,v);ok(p.every(Number.isFinite)&&Math.abs(p[0])<=1&&p[1]>=0&&p[1]<=1.172,"rear bounds");if(p[2]>=rear.wheel.center[2]-rear.wheel.radius&&p[2]<=rear.wheel.center[2]+rear.wheel.radius&&Math.abs(p[0]-rear.wheel.center[0])<=rear.wheel.width/2)minVertical=Math.min(minVertical,p[1]-2*rear.wheel.radius);const raw=rear.surface(t,v);if(raw[2]>=rear.wheel.center[2]-rear.wheel.radius&&raw[2]<=rear.wheel.center[2]+rear.wheel.radius&&Math.abs(raw[0]-rear.wheel.center[0])<=rear.wheel.width/2)rawMinVertical=Math.min(rawMinVertical,raw[1]-2*rear.wheel.radius);if(p[2]>=d.shoulder.seam.rearCorrectionEndZ)near(p,rearAtZ(rear,p[2],v).p,"rear unchanged after blend");}}
+const floors={};for(const which of ["A","B"]){const mesh=floor.geometry(which);ok(mesh.length===36*21&&mesh.every(Number.isFinite),"actual floor mesh");const s=d.cabin.variants[which],bmin=[Infinity,Infinity,Infinity],bmax=[-Infinity,-Infinity,-Infinity];for(let i=0;i<mesh.length;i+=7){for(let j=0;j<3;j++){bmin[j]=Math.min(bmin[j],mesh[i+j]);bmax[j]=Math.max(bmax[j],mesh[i+j]);}const z=Math.max(s.stations[0][0],Math.min(s.stations.at(-1)[0],mesh[i+2])),a=floorEdge(d,which,z),b=floorEdge(d,which,z,1,"bottom");ok(Math.abs(Math.abs(mesh[i])-Math.abs(a[0]))<1e-6&&Math.min(Math.abs(mesh[i+1]-a[1]),Math.abs(mesh[i+1]-b[1]))<1e-6,"floor vertex");}floors[which]={triangles:mesh.length/21,bmin,bmax,thickness:s.thickness,frontStaticZGapM:s.stations[0][0]-(-1.052),rearStaticZGapM:1.092-s.stations.at(-1)[0],outsideR2Z:[old.cabin.z[0]-s.stations[0][0],s.stations.at(-1)[0]-old.cabin.z[1]],maxWidth:s.stations.reduce((m,p)=>Math.max(m,p[1]),0)};}
+return {status:"PASS_DIAGNOSTICS_ONLY",checks,invalidInputs:invalid.length,baselineR2:r2.validate(old),actualCrossPr:report,maxActualSideAgreementM:maxSide,maxActualRoofAndHoodAgreementM:maxRoof,maxAdaptedSeamG0M:maxG0,maxAdaptedDzDerivativeError:maxG1,sampledRearVerticalMarginAboveFullTireM:minVertical,rawSampledRearMarginM:rawMinVertical,floors,limitations:"Adapted rear is proposed, not corrected owner mesh; no owner consensus, physical seam or continuous collision proof."};}
+export {sidePoint,seam,rearAtZ,rearProposal,lower,upper,pillar,floorEdge,audit};

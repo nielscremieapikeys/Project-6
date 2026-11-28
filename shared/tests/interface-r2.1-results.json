@@ -1,0 +1,147 @@
+{
+  "status": "PASS_DIAGNOSTICS_ONLY",
+  "checks": 34896,
+  "invalidInputs": 12,
+  "baselineR2": {
+    "status": "PASS",
+    "assertions": 49075,
+    "curves": 11,
+    "samplesPerCurve": 1001,
+    "transverseLines": 4,
+    "maxMirrorErrorM": 0,
+    "maxMockG0M": 1.1102230246251565e-16,
+    "maxMockTangentVectorDifference": 0,
+    "staticCabinFrontZGapM": 0.052000000000000046,
+    "staticCabinRearZGapM": 0.14200000000000013
+  },
+  "actualCrossPr": {
+    "sideStartOldMm": 69.82120021884462,
+    "sideEndOldMm": 198.68316486305534,
+    "rearStartOldMm": 237.90754506740635,
+    "oldEndpointGapMm": 414.0953996363639,
+    "oldOverlapM": 0.4049999999999999,
+    "rawRearAtSameZMaxMm": 256.6125903673154,
+    "roofBvsR2MaxMm": 30.149626863362695,
+    "roofUpperVsR2MaxMm": 86.02325267042626
+  },
+  "maxActualSideAgreementM": 1.121270291988505e-15,
+  "maxActualRoofAndHoodAgreementM": 1.1102230246251565e-16,
+  "maxAdaptedSeamG0M": 1.5700924586837752e-16,
+  "maxAdaptedDzDerivativeError": 0.000008540744814887313,
+  "sampledRearVerticalMarginAboveFullTireM": 0.07264499305924299,
+  "rawSampledRearMarginM": 0.07266644480000006,
+  "floors": {
+    "A": {
+      "triangles": 36,
+      "bmin": [
+        -0.7200000286102295,
+        0.2549999952316284,
+        -1.0199999809265137
+      ],
+      "bmax": [
+        0.7200000286102295,
+        0.30000001192092896,
+        1.0399999618530273
+      ],
+      "thickness": 0.045,
+      "frontStaticZGapM": 0.03200000000000003,
+      "rearStaticZGapM": 0.052000000000000046,
+      "outsideR2Z": [
+        0.020000000000000018,
+        0.09000000000000008
+      ],
+      "maxWidth": 0.72
+    },
+    "B": {
+      "triangles": 36,
+      "bmin": [
+        -0.699999988079071,
+        0.24500000476837158,
+        -1.0199999809265137
+      ],
+      "bmax": [
+        0.699999988079071,
+        0.38999998569488525,
+        1.0399999618530273
+      ],
+      "thickness": 0.055,
+      "frontStaticZGapM": 0.03200000000000003,
+      "rearStaticZGapM": 0.052000000000000046,
+      "outsideR2Z": [
+        0.020000000000000018,
+        0.09000000000000008
+      ],
+      "maxWidth": 0.7
+    }
+  },
+  "limitations": "Adapted rear is proposed, not corrected owner mesh; no owner consensus, physical seam or continuous collision proof.",
+  "execution": "V8 actual fetched source function bodies; ESM wrappers adapted",
+  "sourceInputs": {
+    "side": {
+      "pr": 18,
+      "commit": "93ee5db4625ae4bd60a87a39bffdc65a14c96775",
+      "path": "02-side-and-doors/parts/027-candidate.js",
+      "exports": [
+        "variants",
+        "shoulder",
+        "surface",
+        "glassBoundary",
+        "geometry"
+      ],
+      "blob": "6b6fd4b97521603c518066549df7a38ef6a81a18"
+    },
+    "rear": {
+      "pr": 15,
+      "commit": "e1e6966bab8c122b2a91115e11dcdd235192e8f2",
+      "path": "04-rear-and-spoiler/parts/057-candidate.js",
+      "exports": [
+        "controls",
+        "surface",
+        "geometry",
+        "wheel"
+      ],
+      "blob": "4557d7e0a564ec1745228cb2542ff7117b54e64c"
+    },
+    "roof": {
+      "pr": 17,
+      "commit": "78299f76d87a74c9fd76867a340af00eca7e7899",
+      "path": "03-roof-and-glass/parts/043-study.mjs",
+      "exports": [
+        "datum",
+        "lower",
+        "upper",
+        "pillar",
+        "geometry"
+      ],
+      "blob": "c708eaca9c25836b5dbd5c876b929e821246a6f6"
+    },
+    "floor": {
+      "pr": 13,
+      "commit": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "path": "06-interior/parts/113-r1.js",
+      "exports": [
+        "variants",
+        "geometry",
+        "mockCabin",
+        "segmentBoxes"
+      ],
+      "blob": "defc7cc11501482c4b7f556866cfe7163d644e4a"
+    },
+    "nose": {
+      "commit": "6935add687bb14f035bc51cadfe1a18b515ba248",
+      "path": "01-front/parts/001.js",
+      "exports": [
+        "part"
+      ],
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+    },
+    "hood": {
+      "commit": "6935add687bb14f035bc51cadfe1a18b515ba248",
+      "path": "01-front/parts/002.js",
+      "exports": [
+        "surface"
+      ],
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5"
+    }
+  }
+}

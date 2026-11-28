@@ -149,5 +149,13 @@
     "baseline": "ef9b4f5f277a0f40941997a4d655317e0bd47212",
     "prototype": "prototypes/interface-r2.mjs",
     "note": "Additive study. R1 and existing active/pending entries remain unchanged."
+  },
+  "r21ProposalIndex": {
+    "status": "proposed",
+    "activation": false,
+    "file": "INTERFACE_PROPOSALS_R2_1.json",
+    "prototype": "prototypes/interface-r2.1.mjs",
+    "mainReviewed": "6935add687bb14f035bc51cadfe1a18b515ba248",
+    "note": "Cross-PR candidate coordination; R2 data retained."
   }
 }

@@ -1,3 +1,3 @@
 # Voortgang
 
-R1 PR #1 gemerged als voorstel. R2 zes interfacevoorstellen, 11 herbruikbare curves, 4 dwarslijnen, wiel-envelop en mock cabin, tests in JS runtime PASS, orthografische SVG. Geen actieve revisie of definitieve maat gewijzigd. Eigenaarsovereenstemming en onafhankelijke Node-run open.
+R1/R2 preserved. R2.1 real cross-PR source comparison, canonical seam, actual 043 curves and 113 top/bottom, guards, evidence and Node runner. Owner consensus and independent Node run open. No activation.
