@@ -1,0 +1,2 @@
+# R5 native geometry review
+Run node render-export-r5.mjs <snapshot-root> then python3 render-r5.py <snapshot-root>. Snapshot root contains r5-new-pins.json copied from tests/candidate-r5-first-pins.json and snap/<commit>/<path>, with package.json type=module at each commit root. Four separate actual A/B views, no full car assembly; CPU orthographic projection and flat shading, not photorealistic. Exact node-generated geometry SHA256 prefixes shown. Image generated in temporary isolated sandbox; no website/project changes.

@@ -1,0 +1,3 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {resolve} from 'node:path';import {pathToFileURL} from 'node:url';import {createHash} from 'node:crypto';
+const root=process.argv[2]??'.',pins=JSON.parse(readFileSync(resolve(root,'r5-new-pins.json'),'utf8'));for(const [id,p] of Object.entries(pins)){for(const f of p.files){const b=readFileSync(resolve(root,'snap',p.ref,f.path));if(createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')!==f.blobSha)throw Error('pin '+f.path)}const m=await import(pathToFileURL(resolve(root,'snap',p.ref,p.path)).href);for(const v of ['A','B']){const b=m.geometry(v);writeFileSync(resolve(root,id+'-'+v+'.bin'),Buffer.from(b.buffer,b.byteOffset,b.byteLength))}}
