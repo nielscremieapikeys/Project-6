@@ -1,0 +1,568 @@
+{
+  "main": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "heads": {
+    "11": "71852341c125b897051eaf7ecf856413618d8043",
+    "12": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+    "13": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+    "14": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+    "15": "42d66fad437d40bd38b4cbb618425990025948d2",
+    "17": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+    "18": "a84fa8e8561538c86d1b365a80919620d057b669",
+    "19": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+    "20": "7663e5a3b8a11d0e895b4388103b00ae786924c9"
+  },
+  "rows": [
+    {
+      "id": "004",
+      "round": "R1",
+      "reviewedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "observedHead": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "files": [
+        {
+          "path": "01-front/parts/004-r2.js",
+          "blobSha": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+          "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "006",
+      "round": "R1",
+      "reviewedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+      "observedHead": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "files": [
+        {
+          "path": "01-front/parts/006.js",
+          "blobSha": "94fcc6b151b844b32f962552b013eeb76775caee",
+          "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "027",
+      "round": "R1",
+      "reviewedHead": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+      "observedHead": "a84fa8e8561538c86d1b365a80919620d057b669",
+      "files": [
+        {
+          "path": "02-side-and-doors/parts/027-r21.js",
+          "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+          "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "057",
+      "round": "R1",
+      "reviewedHead": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+      "observedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "files": [
+        {
+          "path": "04-rear-and-spoiler/parts/057-r2.js",
+          "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+          "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "043",
+      "round": "R1",
+      "reviewedHead": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+      "observedHead": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+      "files": [
+        {
+          "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+          "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+          "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "095",
+      "round": "R1",
+      "reviewedHead": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+      "observedHead": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "files": [
+        {
+          "path": "05-wheels/parts/095.js",
+          "blobSha": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+          "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "139",
+      "round": "R1",
+      "reviewedHead": "1e24c403cae94239d6567f372b40d88e8f84d834",
+      "observedHead": "71852341c125b897051eaf7ecf856413618d8043",
+      "files": [
+        {
+          "path": "08-animations/parts/139.mjs",
+          "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+          "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "113",
+      "round": "R1",
+      "reviewedHead": "658e106f4b84807b29424eb18e6b2936d8a29dd5",
+      "observedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "files": [
+        {
+          "path": "06-interior/parts/113-r1.js",
+          "blobSha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+          "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "128",
+      "round": "R1",
+      "reviewedHead": "534bcfa58dced3a7bd69273fd726958ff4bf4d62",
+      "observedHead": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+      "files": [
+        {
+          "path": "07-materials/parts/128-binding-r2.mjs",
+          "blobSha": "910714b5c23ee11eb21e2d7a9494fcd17d82b51f",
+          "sha256": "b5e6c6db0a432a99962a6502acd53b2cde34b4263eb7ea54a1b6f21eb44040b4"
+        },
+        {
+          "path": "07-materials/parts/128-silver.mjs",
+          "blobSha": "1ea49b55d6003434745a2db44935209384327449",
+          "sha256": "05de78439f567735dc5d1f60d03ba5ced8dba0a2bad6798b38fcb929914746e8"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "007",
+      "round": "R4",
+      "kind": "new-part",
+      "reviewedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "observedHead": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "files": [
+        {
+          "path": "01-front/parts/007-r1.js",
+          "blobSha": "e7d1cbfee9fc568af15f1cab6a01f9d52af00675",
+          "sha256": "a09f78a0949d6e828e9348d362f21ab99ccc0b003b2362c7ce572d14d37081a0"
+        },
+        {
+          "path": "01-front/parts/001.js",
+          "blobSha": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+          "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+        },
+        {
+          "path": "01-front/parts/003-r3.js",
+          "blobSha": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+          "sha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab"
+        },
+        {
+          "path": "01-front/parts/002.js",
+          "blobSha": "9785e9adfc301ba801b337052e106eebf75518c5",
+          "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+        },
+        {
+          "path": "01-front/parts/corner-revision.js",
+          "blobSha": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+          "sha256": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+        },
+        {
+          "path": "01-front/parts/003-approved.js",
+          "blobSha": "7d0e3698d659bf4d5f93294be37071b2fba11111",
+          "sha256": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa"
+        },
+        {
+          "path": "01-front/parts/003-variants.js",
+          "blobSha": "f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+          "sha256": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91"
+        },
+        {
+          "path": "01-front/parts/003.js",
+          "blobSha": "6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+          "sha256": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c"
+        },
+        {
+          "path": "01-front/parts/005-r2.js",
+          "blobSha": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+          "sha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741"
+        },
+        {
+          "path": "01-front/parts/005.js",
+          "blobSha": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+          "sha256": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "028",
+      "round": "R4",
+      "kind": "new-part",
+      "reviewedHead": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "observedHead": "a84fa8e8561538c86d1b365a80919620d057b669",
+      "files": [
+        {
+          "path": "02-side-and-doors/parts/028-r1.js",
+          "blobSha": "7d7c83b2d0e4bca868cb145829217a8951fd0a83",
+          "sha256": "0f669aced79af1fc9ad52138bc9b0c50b4151cbd036b28255665021380377c93"
+        },
+        {
+          "path": "02-side-and-doors/parts/027-r21.js",
+          "blobSha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+          "sha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "044",
+      "round": "R4",
+      "kind": "new-part",
+      "reviewedHead": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "observedHead": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3",
+      "files": [
+        {
+          "path": "03-roof-and-glass/parts/044-r4.mjs",
+          "blobSha": "81ed42535e96be58665b22d750ce294ae757dadf",
+          "sha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+        },
+        {
+          "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+          "blobSha": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+          "sha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "058",
+      "round": "R4",
+      "kind": "new-part",
+      "reviewedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "observedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "files": [
+        {
+          "path": "04-rear-and-spoiler/parts/058-r4.js",
+          "blobSha": "2721b701e842a0838b352c6df5525b6a7b4af0bf",
+          "sha256": "c4084f2786dc8d1fa97da8ddf38ebeb1d494253f9f713ac14eb3179763b3c471"
+        },
+        {
+          "path": "04-rear-and-spoiler/parts/057-r2.js",
+          "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+          "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+        },
+        {
+          "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+          "blobSha": "feea6172d018d2e18aed8bd15727a4e45461edbc",
+          "sha256": "8b2b307ea1152e76a2e79ba5c8a6ec3c2b52635905f3cf4b74a1ebfc948a99e4"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "096",
+      "round": "R4",
+      "kind": "new-part",
+      "reviewedHead": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "observedHead": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "files": [
+        {
+          "path": "05-wheels/parts/096-r4.js",
+          "blobSha": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+          "sha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "114",
+      "round": "R4",
+      "kind": "new-part",
+      "reviewedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "observedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "files": [
+        {
+          "path": "06-interior/parts/114-r4.js",
+          "blobSha": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+          "sha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "129",
+      "round": "R4",
+      "kind": "new-part",
+      "reviewedHead": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+      "observedHead": "a9582cfc27fc938fd7941b411ec6e6733e882d02",
+      "files": [
+        {
+          "path": "07-materials/parts/129-black.mjs",
+          "blobSha": "7432d55c40d29bbcbb33ce8086d1432fb93d18e9",
+          "sha256": "51e55ece7044ba2562e2e844a1afcf7dcb725b89d491ab051cfed88de197093a"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "140",
+      "round": "R4",
+      "kind": "new-part",
+      "reviewedHead": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+      "observedHead": "71852341c125b897051eaf7ecf856413618d8043",
+      "files": [
+        {
+          "path": "08-animations/parts/140.mjs",
+          "blobSha": "ec13b29e14bac90408a6961cb21f8491c1736b5e",
+          "sha256": "0712464f311e7a60cd4f59bf6de0723b3c3624973e0144727d2ef89e1d227cb6"
+        },
+        {
+          "path": "08-animations/parts/139.mjs",
+          "blobSha": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+          "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "005",
+      "round": "R4",
+      "kind": "revision-study",
+      "reviewedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "observedHead": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "files": [
+        {
+          "path": "01-front/parts/001.js",
+          "blobSha": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+          "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+        },
+        {
+          "path": "01-front/parts/002.js",
+          "blobSha": "9785e9adfc301ba801b337052e106eebf75518c5",
+          "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+        },
+        {
+          "path": "01-front/parts/003-r3.js",
+          "blobSha": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+          "sha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab"
+        },
+        {
+          "path": "01-front/parts/003-approved.js",
+          "blobSha": "7d0e3698d659bf4d5f93294be37071b2fba11111",
+          "sha256": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa"
+        },
+        {
+          "path": "01-front/parts/003-variants.js",
+          "blobSha": "f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+          "sha256": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91"
+        },
+        {
+          "path": "01-front/parts/003.js",
+          "blobSha": "6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+          "sha256": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c"
+        },
+        {
+          "path": "01-front/parts/005.js",
+          "blobSha": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+          "sha256": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677"
+        },
+        {
+          "path": "01-front/parts/corner-revision.js",
+          "blobSha": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+          "sha256": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+        },
+        {
+          "path": "01-front/parts/004.js",
+          "blobSha": "40b86755f5d1772256801170dda44a76bbe25820",
+          "sha256": "dbe3cd3f3509ff9886d9fb7d7898278f8dfd0bba43f98dc82608275224312617"
+        },
+        {
+          "path": "01-front/parts/005-r2.js",
+          "blobSha": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+          "sha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741"
+        },
+        {
+          "path": "01-front/parts/004-r2.js",
+          "blobSha": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+          "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7"
+        },
+        {
+          "path": "01-front/parts/mirror.js",
+          "blobSha": "88e3562d0dae9b9d45ccb56f0f7a8e9b84ac55b9",
+          "sha256": "99bbe830485364c5e6e7ae0a1c88bd7bdba8e56fb1bdb76ba9dce04811a04ba5"
+        },
+        {
+          "path": "01-front/parts/006.js",
+          "blobSha": "94fcc6b151b844b32f962552b013eeb76775caee",
+          "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1"
+        },
+        {
+          "path": "01-front/parts/if01-miter-r4.js",
+          "blobSha": "8959eea1f1fe16550624913135714f63850d315a",
+          "sha256": "f4f1a73841f3a4d3772d9d649ba854e506b3ac683c74d428625caa6b3fddcdde"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "006",
+      "round": "R4",
+      "kind": "revision-study",
+      "reviewedHead": "d12fee30a56c90f3fddbf6956f8150ebd114061c",
+      "observedHead": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "files": [
+        {
+          "path": "01-front/parts/001.js",
+          "blobSha": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+          "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+        },
+        {
+          "path": "01-front/parts/002.js",
+          "blobSha": "9785e9adfc301ba801b337052e106eebf75518c5",
+          "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+        },
+        {
+          "path": "01-front/parts/003-r3.js",
+          "blobSha": "bbd3f7d67e2e89831cd194b43d1ab522c5bb90b5",
+          "sha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab"
+        },
+        {
+          "path": "01-front/parts/003-approved.js",
+          "blobSha": "7d0e3698d659bf4d5f93294be37071b2fba11111",
+          "sha256": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa"
+        },
+        {
+          "path": "01-front/parts/003-variants.js",
+          "blobSha": "f7bb4145fb289cb3bc38294e70a82be27805d4c0",
+          "sha256": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91"
+        },
+        {
+          "path": "01-front/parts/003.js",
+          "blobSha": "6076a5bd53524b96e774fcdabb5d8973b69a95b9",
+          "sha256": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c"
+        },
+        {
+          "path": "01-front/parts/005.js",
+          "blobSha": "2dd100e7bf7062b5a2ba9a74453631b45a1c6bab",
+          "sha256": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677"
+        },
+        {
+          "path": "01-front/parts/corner-revision.js",
+          "blobSha": "0d5c667af2ddcaca0d50d6b0e5862501c88b90b2",
+          "sha256": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+        },
+        {
+          "path": "01-front/parts/004.js",
+          "blobSha": "40b86755f5d1772256801170dda44a76bbe25820",
+          "sha256": "dbe3cd3f3509ff9886d9fb7d7898278f8dfd0bba43f98dc82608275224312617"
+        },
+        {
+          "path": "01-front/parts/005-r2.js",
+          "blobSha": "7f3b13f9c8bde77e4ab65c312d58aa81c1e2f0de",
+          "sha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741"
+        },
+        {
+          "path": "01-front/parts/004-r2.js",
+          "blobSha": "e831ea63024b5ed52d25f8f0e675010a76cc36e5",
+          "sha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7"
+        },
+        {
+          "path": "01-front/parts/mirror.js",
+          "blobSha": "88e3562d0dae9b9d45ccb56f0f7a8e9b84ac55b9",
+          "sha256": "99bbe830485364c5e6e7ae0a1c88bd7bdba8e56fb1bdb76ba9dce04811a04ba5"
+        },
+        {
+          "path": "01-front/parts/006.js",
+          "blobSha": "94fcc6b151b844b32f962552b013eeb76775caee",
+          "sha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1"
+        },
+        {
+          "path": "01-front/parts/if01-miter-r4.js",
+          "blobSha": "8959eea1f1fe16550624913135714f63850d315a",
+          "sha256": "f4f1a73841f3a4d3772d9d649ba854e506b3ac683c74d428625caa6b3fddcdde"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "057",
+      "round": "R4",
+      "kind": "revision-study",
+      "reviewedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "observedHead": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "files": [
+        {
+          "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+          "blobSha": "feea6172d018d2e18aed8bd15727a4e45461edbc",
+          "sha256": "8b2b307ea1152e76a2e79ba5c8a6ec3c2b52635905f3cf4b74a1ebfc948a99e4"
+        },
+        {
+          "path": "04-rear-and-spoiler/parts/057-r2.js",
+          "blobSha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+          "sha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+        }
+      ],
+      "unchanged": true
+    },
+    {
+      "id": "113",
+      "round": "R4",
+      "kind": "revision-study",
+      "reviewedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "observedHead": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "files": [
+        {
+          "path": "06-interior/parts/113-r3.js",
+          "blobSha": "5ff90e6fa9820dddfa1921b1d04084af219bfa5c",
+          "sha256": "23105d6f95140293422f7faaeb76a003f9b559e53b3dbbaa6813912bfc3c9294"
+        },
+        {
+          "path": "06-interior/parts/113-r1.js",
+          "blobSha": "defc7cc11501482c4b7f556866cfe7163d644e4a",
+          "sha256": "b1c1b119d4e432df535f463cf7bfe40e36cd61aa3b28e0b7c6eb085602a4283c"
+        }
+      ],
+      "unchanged": true
+    }
+  ],
+  "candidatePaths": {
+    "115": [],
+    "130": [
+      {
+        "path": "07-materials/parts/130-glass.mjs",
+        "blobSha": "384d5ddf0452284907d843d527d2afa81b73448f"
+      }
+    ],
+    "141": [
+      {
+        "path": "08-animations/parts/141.mjs",
+        "blobSha": "238eb39d30b2206883594720f513ef29fb5e6c4e"
+      }
+    ],
+    "008": [],
+    "029": [
+      {
+        "path": "02-side-and-doors/parts/029-r1.js",
+        "blobSha": "56cdf3e2ee2e6d3847006445a5d87992dd6b2a2b"
+      }
+    ],
+    "045": [
+      {
+        "path": "03-roof-and-glass/parts/045-r5.mjs",
+        "blobSha": "31930e5221f7b10e1492cdd0262ecae74b40309b"
+      }
+    ],
+    "059": [],
+    "097": []
+  },
+  "method": "Exact Git blob IDs at observed PR trees, compared with preserved historical pins. SHA256 carried forward from earlier exact source verification; not recalculated for every current tree entry. New PR heads do not inherit approval."
+}
