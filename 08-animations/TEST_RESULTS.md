@@ -47,3 +47,6 @@ Main 6935add687bb14f035bc51cadfe1a18b515ba248; own source 748d1d14b1654e53ae0d96
 - PASS right: wrong zero vehicle pivot / double local translation detected
 - PASS right: controller distance uses tire radius, not rim radius
 - PASS right: source geometry SHA-256 unchanged after all transforms
+
+## R3 diagnostic
+11/11 grouped checks PASS in V8 on exact pinned sources. 1,474,560 paired vertex transforms, max space error 7.445124e-8 m. 118/120 body/pose comparisons separated; two 002 unresolved proxy overlaps at inward yaw and +50 mm heave, 42 vertex occurrences per side. PASS means test execution/invariants, NOT clearance acceptance. Source bytes unchanged. Reproduce via 139-r3-clearance.test.mjs; detailed results JSON and review markdown. Native Node/CI not run by this department for R3.

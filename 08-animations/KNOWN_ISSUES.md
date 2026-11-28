@@ -4,3 +4,5 @@
 - Mock radius .359 m and pivots ±.815/.359/-1.411 m are provisional static IF-07 values, not official or measured Tesla dimensions. No actual wheel mesh, clearance sweep, source mesh mutation or renderer integration performed.
 - Parent transform integration and renderer mapping are not yet validated; logical separation and mock point transforms tested only. Slip and tire deformation not simulated.
 - 094 remains outside scope; final mechanical pivot and motion limits unresolved. 140 not started.
+
+R3: actual 095 and 002/005-r2/006/027 candidate meshes tested in hypothetical yaw/heave states. 002 has proxy overlap witnesses at +50 mm heave and inward 30-degree yaw on both sides. Not a real collision proof. Missing actual tire/arch/hub/caliper/kingpin/ride-height/travel; 50 mm below-ground proxy in negative heave is diagnostic, not approved motion. Full continuous clearance and production renderer binding remain blocked. No approved source change.

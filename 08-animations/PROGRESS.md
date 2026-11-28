@@ -5,3 +5,5 @@ Part 139 R1: independent pure-JS prototype implemented under WORK_RELEASE_R1. Te
 R2: 21/21 original and 17/17 actual 095 cross-tests passed. Source 139 unchanged; 095 four mesh hashes preserved. PR #14 comment 7244740022 requests coordinate/hub binding confirmation. Final 111, real caliper, sweep and renderer remain open. No next part or production activation.
 
 R2.1: wheel owner and assembly confirmations received in PR #11; 095 R2 metadata 4/4 checks PASS, source geometry blob unchanged. Coordinate-space convention agreed for prototypes, final 111 binding and physical clearance not approved.
+
+R3: reviewed 139 snapshot definitively user-approved; technical lock pending. 11/11 new grouped diagnostics, 1,474,560 paired vertex transforms, 120 body/pose comparisons (118 separated, 2 unresolved 002 proxy overlaps). Exact approved 139 source preserved; no 140, no active binding.
