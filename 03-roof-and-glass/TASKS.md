@@ -19,3 +19,6 @@ Start geen definitieve geometrie met onbekende aansluitpunten. R1 geeft alleen 0
 | 056 | Rechter overgang naar achterdek | Nog te doen |
 
 R2.1: 043 new review-only candidate and cross-PR tests delivered, pending owner consensus and variant choice. 044–056 remain not started.
+
+## R3
+R3: 043 user-approved reviewed snapshot remains unchanged; technical interface proposal and cross-source diagnostics delivered. No final variant, technical lock or new part.

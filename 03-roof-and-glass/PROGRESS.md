@@ -6,3 +6,6 @@ Baseline ef9b4f5f277a0f40941997a4d655317e0bd47212; latest reviewed main f4cea6b6
 
 ## R2.1
 PR #17: corrected new candidate, 10 Node test groups, actual 002 and 027 sources; Shared and 02 notified. R1 unchanged; 027 mismatch remains open.
+
+## R3
+R3: definitive user approval of pinned 043 A/B recorded centrally; no new approval requested. Cross-family diagnostics and IF-04 proposal delivered; technical lock not granted.

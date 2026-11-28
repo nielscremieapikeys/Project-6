@@ -1,0 +1,61 @@
+{
+  "part": "043",
+  "status": "interface-proposal-only",
+  "userApprovedHead": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+  "technicalRelease": false,
+  "variantSelected": null,
+  "mainReviewed": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+  "contractFamilies": [
+    {
+      "id": "bowed",
+      "roof": "043-study.mjs",
+      "shared": "R2.1",
+      "side": "027-candidate.js",
+      "status": "study only"
+    },
+    {
+      "id": "straight",
+      "roof": "043-study-r2.mjs",
+      "shared": "R2",
+      "side": "027-r21.js",
+      "status": "study only"
+    }
+  ],
+  "pairingNote": "Family correspondence is for comparisons, not a selected vehicle assembly.",
+  "interfaces": {
+    "IF03": {
+      "A": "exact 002 datum; no physical join proven",
+      "B": "cowl region is unmodelled; proposed offsets in report, no physical gap fixed"
+    },
+    "IF04": {
+      "root": "lower(v,side endpoint)",
+      "top": "upper(side endpoint)",
+      "pillar": "pillar(v,side,t)",
+      "belt": "027 actual glassBoundary(t,variant), distinct from 043 contour",
+      "bridge": "proposed linear guide root→beltStart only; not geometry; tangent discontinuity recorded",
+      "right": "reflected X only; no actual 028",
+      "fixedMovingSplit": null,
+      "hinge": null,
+      "sweep": null,
+      "sealGap": null,
+      "glassThickness": null
+    },
+    "IF06": {
+      "rearGlassDeck": null
+    },
+    "IF08": {
+      "cabinClearance": null
+    },
+    "IF10": {
+      "transmission": null
+    }
+  },
+  "notAuthorized": [
+    "044 glass surface",
+    "045/046 pillar solid",
+    "047/048 glass",
+    "cowl mesh",
+    "activation",
+    "variant choice"
+  ]
+}

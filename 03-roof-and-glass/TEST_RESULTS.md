@@ -78,3 +78,6 @@ SVG generated from same 043 curves (three orthographic projections). No actual g
 
 ## R2.1 actual Node run
 10/10 groups completed, see tests/043-r2-results.json; exact source imports 001/002/Shared evaluator/027, reduced exact field extraction from pinned Shared JSON. 41/41 real hood mesh datum stations, not shared ribbon vertices. 027 seam checks explicitly rejected both. Source/test SHA256 recorded. No full repo test or WebGL claim.
+
+## R3
+R3: 6210 assertions in V8 on exact source function bodies, full pinned JSON; ESM syntax adapted, native Node replay not run here. 41 hood stations, 129 belt stations; 4 debug ribbons 512 triangles each. See tests/043-r3-results.json for full diagnostic matrix. No continuous collision proof.

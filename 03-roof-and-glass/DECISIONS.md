@@ -7,3 +7,6 @@
 
 ## R2.1 (proposed)
 Adopt Shared R2 hoodB and windshieldTop for review only; preserve A and separate G0 guide; straighten unapproved bows in new revision only. No selection, no G1 claim.
+
+## R3
+R3: keep both historical contour sources byte-identical. Bowed R1 matches Shared R2.1; straight R2 matches Shared R2. Belt families separate; linear bridge guide is only a proposed datum, no selected variant or geometry change.
