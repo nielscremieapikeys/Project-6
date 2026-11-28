@@ -46,7 +46,7 @@ function cr(p, t) {
 }
 
 function loft(ctrl, L, radial, T, texWorldLen) {
-  const M = 56;
+  const M = 72;
   const pos = [], uv = [], idx = [];
   const zs = ctrl.map(c => c[0] * L);
   const zMin = Math.min(...zs), zMax = Math.max(...zs);
@@ -149,13 +149,40 @@ function buildInterior(g, K, prof, seatMat) {
   g.add(box(K.W * 0.82, 0.05, cabZ1 - cabZ0 - 0.2, wellMat, 0, prof.belt - 0.14, cz));
   const dashZ = cabZ0 + 0.42;
   g.add(box(K.W * 0.84, 0.34, 0.5, dashMat, 0, prof.belt + 0.08, dashZ));
-  const screen = box(0.34, 0.16, 0.03, new THREE.MeshStandardMaterial({ color: 0x0a0f14, emissive: 0x3a78b8, emissiveIntensity: 1.4, roughness: 0.2 }), -K.W * 0.14, prof.belt + 0.22, dashZ - 0.2);
+  const dashTop = box(K.W * 0.84, 0.05, 0.54, seatMat, 0, prof.belt + 0.26, dashZ - 0.02);
+  dashTop.rotation.x = -0.12;
+  g.add(dashTop);
+  for (const s of [-1, 1]) {
+    const vent = box(0.11, 0.05, 0.02, trimMat, s * K.W * 0.26, prof.belt + 0.2, dashZ - 0.26);
+    vent.rotation.x = -0.3;
+    g.add(vent);
+  }
+  const screen = box(0.36, 0.18, 0.025, new THREE.MeshStandardMaterial({ color: 0x0a0f14, emissive: 0x3a78b8, emissiveIntensity: 1.4, roughness: 0.2 }), -K.W * 0.13, prof.belt + 0.22, dashZ - 0.2);
   screen.rotation.x = -0.2;
   g.add(screen);
-  const wheelRim = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.022, 8, 20), dashMat);
-  wheelRim.position.set(-K.W * 0.28, prof.belt + 0.16, dashZ - 0.32);
-  wheelRim.rotation.x = 1.1;
-  g.add(wheelRim);
+  const cluster = box(0.3, 0.13, 0.02, new THREE.MeshStandardMaterial({ color: 0x0a0d12, emissive: 0x66b0ff, emissiveIntensity: 1.1, roughness: 0.25 }), K.W * 0.26, prof.belt + 0.2, dashZ - 0.24);
+  cluster.rotation.x = -0.22;
+  g.add(cluster);
+  const wheelG = new THREE.Group();
+  wheelG.position.set(-K.W * 0.28, prof.belt + 0.14, dashZ - 0.34);
+  wheelG.rotation.x = 1.12;
+  wheelG.rotation.z = 0.25;
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(0.155, 0.024, 10, 28), dashMat);
+  wheelG.add(rim);
+  for (let s = 0; s < 3; s++) {
+    const g2 = new THREE.Group();
+    g2.rotation.z = s * Math.PI * 2 / 3;
+    const sp2 = box(0.028, 0.15, 0.02, dashMat, 0, 0.072, 0);
+    g2.add(sp2);
+    wheelG.add(g2);
+  }
+  wheelG.add(cyl(0.045, 0.05, 0.05, 12, trimMat, 0, 0, 0, Math.PI / 2));
+  g.add(wheelG);
+  const mirror = box(0.2, 0.09, 0.02, dashMat, 0, prof.belt + 0.52, (cabZ0 + cabZ1) / 2 + (cabZ0 - cabZ1) * 0.12);
+  g.add(mirror);
+  const shifter = box(0.03, 0.1, 0.03, trimMat, 0, prof.belt + 0.02, cz + 0.32);
+  g.add(shifter);
+  g.add(cyl(0.035, 0.045, 0.03, 10, chromeMat, 0, prof.belt - 0.02, cz + 0.32));
   for (const s of [-1, 1]) {
     const sx = s * K.W * 0.27;
     g.add(box(0.42, 0.14, 0.5, seatMat, sx, prof.belt - 0.08, cz + 0.25));
@@ -164,6 +191,12 @@ function buildInterior(g, K, prof, seatMat) {
     g.add(back);
     const headrest = box(0.24, 0.14, 0.1, seatMat, sx, prof.belt + 0.5, cz + 0.56);
     g.add(headrest);
+    const bolster = box(0.08, 0.3, 0.4, seatMat, sx + s * 0.2, prof.belt + 0.02, cz + 0.4);
+    g.add(bolster);
+    const card = box(0.04, 0.34, 1.1, dashMat, s * (K.W / 2 - 0.09), prof.belt + 0.08, cz + 0.1);
+    g.add(card);
+    const armrest = box(0.1, 0.04, 0.22, trimMat, s * (K.W / 2 - 0.13), prof.belt - 0.04, cz + 0.2);
+    g.add(armrest);
   }
   g.add(box(0.22, 0.24, 0.7, dashMat, 0, prof.belt - 0.02, cz + 0.2));
 }
@@ -183,10 +216,12 @@ export function buildVehicleMesh(kind, colorHex, T = null) {
   });
   const headMat = new THREE.MeshStandardMaterial({ color: 0xe8e8e8, emissive: 0xfff2cc, emissiveIntensity: 0 });
   const tailMat = new THREE.MeshStandardMaterial({ color: 0x30060a, emissive: 0xff1a1a, emissiveIntensity: 0.25 });
+  const indLMatV = indLMat.clone(), indRMatV = indRMat.clone();
   const wheels = [], steerWheels = [];
   let rotor = null, tailRotor = null;
   let doorL = null, doorR = null;
-  const radial = 64;
+  let glows = null;
+  const radial = 80;
 
   const addWheel = (x, z, steer) => {
     const { steerG, spinG } = buildWheel(T, K.wheelR, kind === 'bike' ? 0.16 : 0.28, steer, colorHex);
@@ -355,9 +390,9 @@ export function buildVehicleMesh(kind, colorHex, T = null) {
     for (const s of [-1, 1]) {
       const hl = box(0.4, 0.16, 0.1, headMat, s * K.W * 0.3, prof.belt - 0.28, K.L / 2 - 0.02);
       const led = box(0.34, 0.03, 0.02, ledWhiteMat, s * K.W * 0.3, prof.belt - 0.19, K.L / 2 + 0.03);
-      const indF = box(0.09, 0.05, 0.03, s < 0 ? indLMat : indRMat, s * K.W * 0.42, prof.belt - 0.28, K.L / 2 - 0.04);
+      const indF = box(0.09, 0.05, 0.03, s < 0 ? indLMatV : indRMatV, s * K.W * 0.42, prof.belt - 0.28, K.L / 2 - 0.04);
       const tl = box(0.42, 0.14, 0.08, tailMat, s * K.W * 0.28, prof.belt - 0.22, -K.L / 2 - 0.02);
-      const indR2 = box(0.09, 0.05, 0.03, s < 0 ? indLMat : indRMat, s * K.W * 0.42, prof.belt - 0.22, -K.L / 2 - 0.03);
+      const indR2 = box(0.09, 0.05, 0.03, s < 0 ? indLMatV : indRMatV, s * K.W * 0.42, prof.belt - 0.22, -K.L / 2 - 0.03);
       bodyG.add(hl, led, indF, tl, indR2);
       const mirArm = box(0.06, 0.03, 0.05, trimMat, s * (K.W / 2 + 0.05), prof.belt + 0.1, prof.cabin[0][0] * K.L + 0.15);
       const mirHead = box(0.06, 0.14, 0.2, trimMat, s * (K.W / 2 + 0.12), prof.belt + 0.12, prof.cabin[0][0] * K.L + 0.15);
@@ -396,9 +431,30 @@ export function buildVehicleMesh(kind, colorHex, T = null) {
       bodyG.add(hinge);
       if (s < 0) doorL = hinge; else doorR = hinge;
     }
+    for (const s of [-1, 1]) {
+      bodyG.add(box(0.06, 0.09, K.L * 0.4, trimMat, s * (K.W / 2 - 0.03), 0.24, -K.L * 0.05));
+    }
+    const antenna = cyl(0.008, 0.012, 0.42, 5, trimMat, K.W * 0.3, prof.belt + 0.12, -K.L * 0.32);
+    antenna.rotation.x = -0.25;
+    bodyG.add(antenna);
+    bodyG.add(box(0.09, 0.02, 0.02, chromeMat, 0, prof.belt - 0.42, K.L / 2 + 0.02));
+    bodyG.add(box(0.26, 0.035, 0.03, new THREE.MeshStandardMaterial({ color: 0x30060a, emissive: 0xff1a1a, emissiveIntensity: 0.25 }), 0, prof.belt + 0.58, -K.L * 0.12));
+    const headGlowMat = new THREE.SpriteMaterial({ map: T.glowWarm, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0 });
+    const tailGlowMat = new THREE.SpriteMaterial({ map: T.glowRed, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0.12 });
+    for (const s of [-1, 1]) {
+      const hs = new THREE.Sprite(headGlowMat);
+      hs.position.set(s * K.W * 0.3, prof.belt - 0.28, K.L / 2 + 0.16);
+      hs.scale.set(0.85, 0.85, 1);
+      bodyG.add(hs);
+      const ts = new THREE.Sprite(tailGlowMat);
+      ts.position.set(s * K.W * 0.28, prof.belt - 0.22, -K.L / 2 - 0.18);
+      ts.scale.set(0.7, 0.7, 1);
+      bodyG.add(ts);
+    }
+    glows = { headGlowMat, tailGlowMat };
   }
   g.traverse(o => { if (o.isMesh) { o.castShadow = true; } });
-  return { group: g, bodyG, wheels, steerWheels, headMat, tailMat, rotor, tailRotor, bodyMat: paint, doorL, doorR };
+  return { group: g, bodyG, wheels, steerWheels, headMat, tailMat, rotor, tailRotor, bodyMat: paint, doorL, doorR, indLMat: indLMatV, indRMat: indRMatV, glows };
 }
 
 export class Vehicle {
@@ -418,6 +474,9 @@ export class Vehicle {
     this.bodyMat = built.bodyMat;
     this.doorL = built.doorL;
     this.doorR = built.doorR;
+    this.indLMat = built.indLMat || indLMat;
+    this.indRMat = built.indRMat || indRMat;
+    this.glows = built.glows;
     this.pos = new THREE.Vector3(x, 0, z);
     this.heading = heading;
     this.speed = 0;
@@ -507,9 +566,13 @@ export class Vehicle {
       if (this.tailRotor) this.tailRotor.rotation.x += dt * (this.lightsOn ? 40 : 0.5);
     }
     const blink = (elapsed * 2.5) % 1 < 0.5;
-    indLMat.emissiveIntensity = this.steerInput < 0 && blink ? 3 : 0;
-    indRMat.emissiveIntensity = this.steerInput > 0 && blink ? 3 : 0;
+    this.indLMat.emissiveIntensity = this.steerInput < 0 && blink ? 3 : 0;
+    this.indRMat.emissiveIntensity = this.steerInput > 0 && blink ? 3 : 0;
     this.tailMat.emissiveIntensity = this.braking ? 3.2 : (this.lightsOn ? 0.9 : 0.25);
+    if (this.glows) {
+      this.glows.headGlowMat.opacity = this.lightsOn ? 0.85 : 0;
+      this.glows.tailGlowMat.opacity = this.braking ? 0.95 : (this.lightsOn ? 0.5 : 0.1);
+    }
     if (this.doorL || this.doorR) {
       if (this.doorOpenT > 0) this.doorOpenT = Math.max(0, this.doorOpenT - dt * 1.1);
       const a = Math.min(1, this.doorOpenT) * 0.85;
@@ -521,6 +584,13 @@ export class Vehicle {
   setLights(on) {
     this.lightsOn = on;
     this.headMat.emissiveIntensity = on ? 2.4 : 0;
+  }
+
+  setWet(w) {
+    const p = this.bodyMat;
+    p.roughness = 0.34 - w * 0.15;
+    p.clearcoatRoughness = 0.06 - w * 0.035;
+    p.envMapIntensity = 1.9 + w * 0.7;
   }
 }
 
@@ -560,6 +630,7 @@ export class Traffic {
     v.speed = 8 + Math.random() * 6;
     v.ai = { axis, dir, line, target: v.speed, turnCd: 0 };
     v.setLights(this.world.night > 0.4);
+    v.setWet(this.world.wet || 0);
     this.scene.add(v.mesh);
     this.cars.push(v);
   }
@@ -568,6 +639,7 @@ export class Traffic {
     const r = Math.random();
     const kind = r < 0.5 ? 'sedan' : r < 0.75 ? 'suv' : r < 0.92 ? 'sports' : 'super';
     const v = new Vehicle(kind, spawn.x, spawn.z, spawn.heading, null, this.T);
+    v.setWet(this.world.wet || 0);
     this.scene.add(v.mesh);
     this.parked.push(v);
   }

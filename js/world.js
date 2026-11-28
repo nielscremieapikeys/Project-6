@@ -114,10 +114,14 @@ export class World {
     M.white = new THREE.MeshStandardMaterial({ color: 0xf0f0f0, roughness: 0.4 });
     M.billboards = T.billboards.map(t => new THREE.MeshStandardMaterial({ map: t, emissiveMap: t, emissive: 0xffffff, emissiveIntensity: 0.12, roughness: 0.5 }));
     M.neons = T.neons.map(t => new THREE.MeshStandardMaterial({ map: t, emissiveMap: t, emissive: 0xffffff, emissiveIntensity: 0.4, transparent: true, roughness: 0.4 }));
+    M.lightCone = new THREE.MeshBasicMaterial({ color: 0xffd9a0, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false });
+    M.puddle = new THREE.MeshStandardMaterial({ color: 0x0d1216, roughness: 0.04, metalness: 0.92, transparent: true, opacity: 0, envMapIntensity: 2.2 });
     this.M = M;
     this.windowMats = [M.towerA, M.towerB];
     this.roadMats = [M.roadV, M.roadH, M.asphalt];
     this.neonMats = M.neons;
+    this.puddleMat = M.puddle;
+    this.lightConeMat = M.lightCone;
 
     const windPatch = (mat, strength) => {
       mat.onBeforeCompile = (shader) => {
@@ -173,11 +177,11 @@ export class World {
 
   buildWater() {
     const water = new Water(new THREE.PlaneGeometry(3400, 7000), {
-      textureWidth: 512, textureHeight: 512,
+      textureWidth: 1024, textureHeight: 1024,
       waterNormals: this.T.waterNormals,
       sunDirection: new THREE.Vector3(0, 1, 0),
-      sunColor: 0xffffff, waterColor: 0x0e4a5e,
-      distortionScale: 3.2, fog: true,
+      sunColor: 0xffffff, waterColor: 0x0d4658,
+      distortionScale: 4.2, fog: true,
     });
     water.rotation.x = -Math.PI / 2;
     water.position.set(2000 + 1700, 0.02, 0);
@@ -264,8 +268,9 @@ export class World {
       if (!merged) continue;
       geoms.forEach(g => g.dispose());
       const mesh = new THREE.Mesh(merged, mat);
-      mesh.castShadow = mat !== this.M.roadV && mat !== this.M.roadH && mat !== this.M.asphalt;
-      mesh.receiveShadow = true;
+      mesh.castShadow = mat !== this.M.roadV && mat !== this.M.roadH && mat !== this.M.asphalt
+        && mat !== this.M.lightCone && mat !== this.M.puddle && mat !== this.M.grassTuft;
+      mesh.receiveShadow = mat !== this.M.lightCone;
       group.add(mesh);
     }
     this.scene.add(group);
@@ -332,6 +337,17 @@ export class World {
         ch.translate(lx + s * (wV / 2 + 2.4) - x0, 0.032, lz - z0);
         push(M.crosswalk, ch);
       }
+      const pr = mulberry((lx * 7919) ^ (lz * 104729));
+      if (pr() < 0.55) {
+        for (let p = 0; p < 2 + (pr() * 2 | 0); p++) {
+          const pgx = lx + (pr() - 0.5) * 22, pgz = lz + (pr() - 0.5) * 22;
+          const puddle = new THREE.CircleGeometry(1.2 + pr() * 2.2, 14);
+          puddle.rotateX(-Math.PI / 2);
+          puddle.scale(1 + pr() * 0.8, 1, 0.55 + pr() * 0.5);
+          puddle.translate(pgx - x0, 0.036, pgz - z0);
+          push(M.puddle, puddle);
+        }
+      }
       const px = lx + wV / 2 + 2.0, pz = lz + wH / 2 + 2.0;
       const pole = new THREE.CylinderGeometry(0.11, 0.16, 6.6, 8);
       pole.translate(px - x0, 3.3, pz - z0);
@@ -388,6 +404,9 @@ export class World {
       push(M.darkMetal, ag);
       const hg = new THREE.BoxGeometry(0.9, 0.22, 0.4); hg.translate(sx + 1.8 - x0, 7.4, sz - z0);
       push(M.lamp, hg);
+      const cone = new THREE.CylinderGeometry(0.55, 3.4, 7.3, 12, 1, true);
+      cone.translate(sx + 1.8 - x0, 3.7, sz - z0);
+      push(M.lightCone, cone);
       if (this.lampPositions.length < 4000) this.lampPositions.push(new THREE.Vector3(sx + 1.8, 7.3, sz));
       if (roadSideX !== null) {
         const sx2 = sx, sz2 = bz + 88;
@@ -398,6 +417,9 @@ export class World {
         push(M.darkMetal, ag2);
         const hg2 = new THREE.BoxGeometry(0.9, 0.22, 0.4); hg2.translate(sx2 - 1.8 - x0, 7.4, sz2 - z0);
         push(M.lamp, hg2);
+        const cone2 = new THREE.CylinderGeometry(0.55, 3.4, 7.3, 12, 1, true);
+        cone2.translate(sx2 - 1.8 - x0, 3.7, sz2 - z0);
+        push(M.lightCone, cone2);
         if (this.lampPositions.length < 4000) this.lampPositions.push(new THREE.Vector3(sx2 - 1.8, 7.3, sz2));
       }
     }
@@ -441,6 +463,25 @@ export class World {
             np.translate(x + side * (w / 2 + 0.62) - x0, 6.4, z + (R() - 0.5) * dep * 0.4 - z0);
             push(nm, np);
           }
+        }
+        if (h > 50) {
+          const side = R() < 0.5 ? 1 : -1;
+          const nB = Math.min(12, Math.floor((h - 24) / 4));
+          for (let b = 0; b < nB; b++) {
+            const by = 7 + b * 4;
+            if (by > h - 4) break;
+            const slab = new THREE.BoxGeometry(w * 0.5, 0.18, 1.3);
+            slab.translate(x + side * (w / 2 + 0.6) - x0, by, z - z0);
+            push(M.roofFlat, slab);
+            const rail = new THREE.BoxGeometry(w * 0.5, 0.7, 0.05);
+            rail.translate(x + side * (w / 2 + 1.2) - x0, by + 0.45, z - z0);
+            push(M.darkMetal, rail);
+          }
+        }
+        if (R() < 0.3) {
+          const tank = new THREE.CylinderGeometry(1.6, 1.6, 2.6, 12);
+          tank.translate(x + (R() - 0.5) * w * 0.4 - x0, h + 1.3, z + (R() - 0.5) * dep * 0.4 - z0);
+          push(M.metal, tank);
         }
         if (i === 0 && bx > -400 && bx < 100 && bz > -400 && bz < 200 && R() < 0.7) {
           const bbMat = M.billboards[(R() * M.billboards.length) | 0];
@@ -750,6 +791,7 @@ export class World {
     this.M.lamp.emissiveIntensity = f * 2.4;
     for (const b of this.M.billboards) b.emissiveIntensity = 0.12 + f * 1.3;
     for (const n of this.neonMats) n.emissiveIntensity = 0.4 + f * 2.4;
+    this.M.lightCone.opacity = f * 0.15;
   }
   setWet(w) {
     this.wet = w;
@@ -758,6 +800,10 @@ export class World {
       m.metalness = THREE.MathUtils.lerp(0.0, 0.28, w);
       m.envMapIntensity = THREE.MathUtils.lerp(0.25, 1.5, w);
     }
+    this.M.puddle.opacity = w * 0.85;
+    this.M.puddle.envMapIntensity = 1.6 + w * 1.2;
+    this.M.sidewalk.roughness = THREE.MathUtils.lerp(0.85, 0.45, w);
+    this.M.asphalt.roughness = THREE.MathUtils.lerp(0.94, 0.35, w);
   }
   zoneName(x, z) { return ZONE_NAMES[districtAt(x, z)] || 'Palma City'; }
 }

@@ -474,6 +474,22 @@ function makeCarBody() {
     x.fillRect(S * 0.935, S * (hy - 0.012), 40, 3);
     x.fillRect(S * 0.445, S * (hy - 0.012), 40, 3);
   }
+  x.strokeStyle = 'rgba(18,18,22,0.45)';
+  x.lineWidth = 3;
+  x.beginPath(); x.moveTo(S * 0.5, S * 0.06); x.lineTo(S * 0.98, S * 0.06); x.stroke();
+  x.beginPath(); x.moveTo(S * 0.5, S * 0.92); x.lineTo(S * 0.98, S * 0.92); x.stroke();
+  x.beginPath(); x.moveTo(S * 0.02, S * 0.12); x.lineTo(S * 0.48, S * 0.12); x.stroke();
+  x.beginPath(); x.moveTo(S * 0.02, S * 0.88); x.lineTo(S * 0.48, S * 0.88); x.stroke();
+  x.beginPath(); x.arc(S * 0.815, S * 0.62, 16, 0, 7); x.stroke();
+  x.beginPath(); x.arc(S * 0.815, S * 0.62, 10, 0, 7); x.stroke();
+  const grime = x.createLinearGradient(0, S * 0.7, 0, S);
+  grime.addColorStop(0, 'rgba(40,36,30,0)');
+  grime.addColorStop(1, 'rgba(40,36,30,0.28)');
+  x.fillStyle = grime; x.fillRect(0, S * 0.7, S, S * 0.3);
+  for (let i = 0; i < 60; i++) {
+    x.fillStyle = `rgba(30,28,24,${0.04 + Math.random() * 0.09})`;
+    x.beginPath(); x.ellipse(Math.random() * S, S * 0.75 + Math.random() * S * 0.25, 8 + Math.random() * 30, 4 + Math.random() * 10, 0, 0, 7); x.fill();
+  }
   return c;
 }
 
@@ -553,6 +569,14 @@ function makeContainer() {
   return { map: c, normal: heightToNormal(hFn, S, 2.8) };
 }
 
+function makeGlow(stops) {
+  const S = 128, c = cnv(S, S), x = c.getContext('2d');
+  const g = x.createRadialGradient(S / 2, S / 2, 0, S / 2, S / 2, S / 2);
+  for (const [p, col] of stops) g.addColorStop(p, col);
+  x.fillStyle = g; x.fillRect(0, 0, S, S);
+  return c;
+}
+
 const T = {};
 export function buildTextures() {
   const a = makeAsphalt();
@@ -598,5 +622,8 @@ export function buildTextures() {
   T.wood = tex(makeWood());
   const ct = makeContainer();
   T.container = tex(ct.map); T.containerN = tex(ct.normal, 1, false);
+  T.glowWarm = tex(makeGlow([[0, 'rgba(255,242,205,1)'], [0.22, 'rgba(255,224,160,0.6)'], [0.55, 'rgba(255,210,130,0.18)'], [1, 'rgba(255,200,120,0)']]), 1, false);
+  T.glowRed = tex(makeGlow([[0, 'rgba(255,70,45,1)'], [0.28, 'rgba(255,45,30,0.5)'], [0.6, 'rgba(255,35,25,0.15)'], [1, 'rgba(255,30,20,0)']]), 1, false);
+  T.glowAmber = tex(makeGlow([[0, 'rgba(255,175,60,1)'], [0.3, 'rgba(255,155,50,0.5)'], [1, 'rgba(255,145,40,0)']]), 1, false);
   return T;
 }

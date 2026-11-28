@@ -40,7 +40,9 @@ export function buildHumanoid(scale = 1) {
   const style = pick(STYLES);
   const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.135, 14, 10, 0, Math.PI * 2, 0, Math.PI / 1.7), hair);
   hairCap.position.y = 0.12;
-  head.add(hairCap);
+  const hairInner = new THREE.Mesh(new THREE.SphereGeometry(0.132, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2.4), hair);
+  hairInner.position.y = 0.125;
+  head.add(hairInner, hairCap);
   if (style === 'long') {
     const back = new THREE.Mesh(new THREE.SphereGeometry(0.125, 10, 8, 0, Math.PI * 2, Math.PI * 0.35, Math.PI * 0.5), hair);
     back.scale.set(1, 1.6, 0.8);
@@ -59,9 +61,15 @@ export function buildHumanoid(scale = 1) {
   const eyeL = new THREE.Mesh(new THREE.SphereGeometry(0.018, 6, 6), dark);
   eyeL.position.set(-0.045, 0.1, 0.115);
   const eyeR = eyeL.clone(); eyeR.position.x = 0.045;
+  const browMat = new THREE.MeshStandardMaterial({ color: hair.color.getHex(), roughness: 0.95 });
+  const browL = new THREE.Mesh(new THREE.BoxGeometry(0.045, 0.008, 0.015), browMat);
+  browL.position.set(-0.045, 0.135, 0.118);
+  const browR = browL.clone(); browR.position.x = 0.045;
+  const lips = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.014, 0.012), new THREE.MeshStandardMaterial({ color: 0xa05a4a, roughness: 0.55 }));
+  lips.position.set(0, 0.028, 0.118);
   const nose = new THREE.Mesh(new THREE.ConeGeometry(0.02, 0.05, 6), skin);
   nose.rotation.x = Math.PI / 2; nose.position.set(0, 0.07, 0.13);
-  head.add(jaw, earL, earR, eyeL, eyeR, nose);
+  head.add(jaw, earL, earR, eyeL, eyeR, browL, browR, lips, nose);
   if (Math.random() < 0.3) {
     const shades = new THREE.MeshStandardMaterial({ color: 0x0a0a0c, roughness: 0.15, metalness: 0.6, envMapIntensity: 1.6 });
     const bar = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.035, 0.03), shades);

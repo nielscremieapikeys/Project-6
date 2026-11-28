@@ -95,15 +95,19 @@ export class Environment {
 
   makeClouds() {
     const arr = [];
-    for (let i = 0; i < 22; i++) {
-      const m = new THREE.SpriteMaterial({ map: this.world.T.cloud, transparent: true, opacity: 0.35, depthWrite: false, fog: false });
-      const s = new THREE.Sprite(m);
-      const ang = Math.random() * Math.PI * 2, r = 400 + Math.random() * 2400;
-      s.position.set(Math.cos(ang) * r, 480 + Math.random() * 420, Math.sin(ang) * r);
-      const sc = 380 + Math.random() * 480;
-      s.scale.set(sc, sc * 0.42, 1);
-      s.userData.speed = 3 + Math.random() * 5;
-      arr.push(s);
+    for (let layer = 0; layer < 2; layer++) {
+      const count = layer === 0 ? 18 : 14;
+      for (let i = 0; i < count; i++) {
+        const m = new THREE.SpriteMaterial({ map: this.world.T.cloud, transparent: true, opacity: 0.35, depthWrite: false, fog: false });
+        const s = new THREE.Sprite(m);
+        const ang = Math.random() * Math.PI * 2, r = 400 + Math.random() * 2400;
+        const h = layer === 0 ? 480 + Math.random() * 420 : 780 + Math.random() * 500;
+        s.position.set(Math.cos(ang) * r, h, Math.sin(ang) * r);
+        const sc = (layer === 0 ? 380 + Math.random() * 480 : 700 + Math.random() * 900);
+        s.scale.set(sc, sc * 0.42, 1);
+        s.userData.speed = (3 + Math.random() * 5) * (layer === 0 ? 1 : 0.6);
+        arr.push(s);
+      }
     }
     return arr;
   }
@@ -169,6 +173,7 @@ export class Environment {
     const elev = Math.sin(sunAngle);
     const azim = Math.cos(sunAngle);
     const sunDir = new THREE.Vector3(azim * 0.6, elev, azim * 0.8 + 0.25).normalize();
+    this.sunDirVec = sunDir.clone();
 
     const warm = 1 - THREE.MathUtils.clamp(Math.abs(elev) * 2.6, 0, 1);
     this.sky.material.uniforms.sunPosition.value.copy(sunDir);
@@ -186,6 +191,7 @@ export class Environment {
     this.sun.target.position.copy(playerPos);
     this.sun.intensity = Math.max(0, elev) * 3.2 * this.cur.sunDim;
     this.sun.color.setHSL(0.018 + 0.075 * THREE.MathUtils.clamp(elev * 2.2, 0, 1), 0.52 + warm * 0.33, 0.52);
+    this.godrayStrength = Math.max(0, elev) * (1 - this.cur.cloud * 0.7) * 0.5 + this.lightning * 0.1;
     this.sun.visible = elev > -0.05 && this.cur.sunDim > 0.3;
     this.moon.position.copy(playerPos).add(new THREE.Vector3(-sunDir.x * 300, Math.max(120, -elev * 300), -sunDir.z * 300));
     this.moon.target.position.copy(playerPos);

@@ -67,7 +67,44 @@ const vignette = new ShaderPass({
       gl_FragColor = c;
     }`,
 });
+const grade = new ShaderPass({
+  uniforms: { tDiffuse: { value: null }, uStrength: { value: 0.55 } },
+  vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float uStrength; varying vec2 vUv;
+    void main(){
+      vec3 c = texture2D(tDiffuse, vUv).rgb;
+      float l = dot(c, vec3(0.2126, 0.7152, 0.0722));
+      c = mix(vec3(l), c, 1.06);
+      c = pow(c, vec3(0.985));
+      c += (smoothstep(0.55, 1.0, l) * 0.035 - smoothstep(0.4, 0.0, l) * 0.02) * uStrength;
+      c.r *= 1.008; c.b *= 0.995;
+      gl_FragColor = vec4(c, 1.0);
+    }`,
+});
+composer.addPass(grade);
 composer.addPass(vignette);
+const godrays = new ShaderPass({
+  uniforms: { tDiffuse: { value: null }, uSun: { value: new THREE.Vector2(0.5, 0.5) }, uStrength: { value: 0 }, uTint: { value: new THREE.Vector3(1.0, 0.85, 0.6) } },
+  vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
+  fragmentShader: `uniform sampler2D tDiffuse; uniform vec2 uSun; uniform float uStrength; uniform vec3 uTint; varying vec2 vUv;
+    void main(){
+      vec4 base = texture2D(tDiffuse, vUv);
+      if (uStrength <= 0.001) { gl_FragColor = base; return; }
+      vec2 dir = (uSun - vUv) / 26.0;
+      vec2 uv = vUv; float illum = 1.0; vec3 acc = vec3(0.0);
+      for (int i = 0; i < 24; i++) {
+        uv += dir;
+        vec3 s = texture2D(tDiffuse, clamp(uv, 0.0, 1.0)).rgb;
+        acc += s * illum;
+        illum *= 0.93;
+      }
+      acc /= 24.0;
+      float d = distance(vUv, uSun);
+      float falloff = exp(-d * 2.2);
+      gl_FragColor = vec4(base.rgb + acc * uTint * uStrength * falloff * 2.4, base.a);
+    }`,
+});
+composer.addPass(godrays);
 const smaaPass = new SMAAPass(window.innerWidth, window.innerHeight);
 smaaPass.enabled = false;
 composer.addPass(smaaPass);
@@ -267,6 +304,20 @@ function animate() {
 
     if (env.headlightsNeeded() !== player.headlightsNeeded) player.setHeadlights(env.headlightsNeeded());
     updateHeadLights();
+
+    if (world.water && env.sunDirVec) {
+      world.water.material.uniforms.sunDirection.value.copy(env.sunDirVec);
+      world.water.material.uniforms.sunColor.value.copy(env.sun.color);
+    }
+    const sunWorld = env.sunDirVec ? env.sunDirVec.clone().multiplyScalar(900).add(player.pos) : null;
+    if (sunWorld) {
+      const sp = sunWorld.project(camera);
+      godrays.uniforms.uSun.value.set(sp.x * 0.5 + 0.5, sp.y * 0.5 + 0.5);
+      const behind = sp.z > 1;
+      const onScreen = sp.x > -0.7 && sp.x < 1.7 && sp.y > -0.7 && sp.y < 1.7;
+      godrays.uniforms.uStrength.value = (!behind && onScreen) ? (env.godrayStrength || 0) : 0;
+    } else godrays.uniforms.uStrength.value = 0;
+    if (player.vehicle && typeof player.vehicle.setWet === 'function') player.vehicle.setWet(world.wet);
 
     const veh = player.vehicle;
     audio.engine(veh ? Math.abs(veh.speed) : 0, veh ? veh.kind : null, dt);
