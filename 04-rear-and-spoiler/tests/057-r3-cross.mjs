@@ -1,0 +1,43 @@
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+import * as tech from '../parts/057-r3-tessellation.js';
+const pins=JSON.parse(await readFile(new URL('./057-r3-inputs.json',import.meta.url),'utf8')),roots=JSON.parse(process.argv[2]??'{}'),m={};
+for(const p of pins){if(!roots[p.pr])throw Error('missing PR root '+p.pr);const path=resolve(roots[p.pr],p.path),b=await readFile(path);if(createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')!==p.sha)throw Error('blob mismatch '+p.path);m[p.key]=p.exports?await import(pathToFileURL(path).href):JSON.parse(b);}
+const reviewed=await readFile(new URL('../parts/057-r2.js',import.meta.url));if(createHash('sha1').update('blob '+reviewed.length+'\0').update(reviewed).digest('hex')!==pins[0].sha)throw Error('reviewed source modified');
+function sub(a,b){return a.map((x,i)=>x-b[i])}
+
+function cross(a,b){return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]}
+
+function dot(a,b){return a.reduce((s,x,i)=>s+x*b[i],0)}
+
+function unit(a){const l=Math.hypot(...a);if(!(l>1e-24))throw Error("degenerate");return a.map(x=>x/l)}
+
+function audit(m,tech){
+ let checks=0;const ok=(x,s)=>{if(!x)throw Error(s);checks++},dist=(a,b)=>Math.hypot(...sub(a,b)),angle=(a,b)=>Math.atan2(Math.hypot(...cross(unit(a),unit(b))),dot(unit(a),unit(b)))*180/Math.PI,pt=(a,i)=>Array.from(a.slice(i,i+3)),f32=p=>p.map(Math.fround),key=p=>f32(p).join(","),h=1e-6;
+ const {rear,side,oldSide,shared,data,alt,altData,oldRear,wheel}=m;
+ // Actual 027 source writes two skin triangles then two backing triangles per cell, followed by wall/endcaps.
+ function edgeMap(mesh,z,sideM=0){const s=new Map();for(let i=0;i<mesh.length;i+=21){const t=i/21;if(sideM&&(t>=128*sideM*4||t%4>=2))continue;for(let j=0;j<3;j++){const p=pt(mesh,i+j*7),n=pt(mesh,i+j*7+3);if(Math.abs(p[2]-z)<1e-6){const k=key(p),r=s.get(k)||[];if(!r.some(q=>dist(q,n)<1e-8))r.push(n);s.set(k,r)}}}return s}
+ function polyDist(p,pts){return Math.min(...pts.slice(1).map((b,i)=>{const a=pts[i],d=sub(b,a),t=Math.max(0,Math.min(1,dot(sub(p,a),d)/dot(d,d)));return dist(p,a.map((x,k)=>x+t*d[k]))}))}
+ const metrics={},meshReport={},clearance={};const tire=shared.tire(data,"rear");ok(tire.radius===.386&&tire.width===.29&&dist(tire.center,[-.815,.386,1.478])<1e-12,"actual shared rear tire");ok(wheel.profile.hub===null&&wheel.profile.archClearance===null,"wheel unknowns");
+ for(const [w,smod,z,N] of [["sharedR2",side,.85,12],["sideR1",oldSide,1.045,8]]){
+ const a=rear.geometry(w),b=tech.geometry(w),am=edgeMap(a,z),bm=edgeMap(b,z);ok(am.size===33&&bm.size===N+1,"rear actual edge counts");
+ for(const v of ["A","B"]){const sm=smod.geometry(v),smap=edgeMap(sm,z,N),sp=t=>smod.surface(1,t,v),rp=t=>rear.surface(0,t,w),se=Array.from({length:N+1},(_,j)=>f32(sp(j/N))),ae=Array.from({length:33},(_,j)=>f32(rp(j/32))),be=Array.from({length:N+1},(_,j)=>f32(rp(j/N)));let g0=0,tangent=0,normal=0,oldMatches=0,newMatches=0,oldNormal=0,newNormal=0;ok(smap.size===N+1,"actual side skin count");
+ for(let j=0;j<=1000;j++){const t=j/1000,p=sp(t),q=rp(t),ds=sub(p,smod.surface(1-h,t,v)),dr=sub(rear.surface(h,t,w),q);g0=Math.max(g0,dist(p,q));tangent=Math.max(tangent,angle(ds,dr));normal=Math.max(normal,angle(cross(ds,sub(sp(Math.min(1,t+h)),sp(Math.max(0,t-h)))),cross(dr,sub(rp(Math.min(1,t+h)),rp(Math.max(0,t-h))))));ok(dist(tech.surface(t,t,w),rear.surface(t,t,w))===0,"same analytic surface");}
+ for(const p of se){const k=key(p),sn=smap.get(k);ok(!!sn,"actual side vertex");for(const [map,isNew] of [[am,false],[bm,true]])if(map.has(k)){let max=0;for(const n of map.get(k))for(const q of sn)max=Math.max(max,angle(n,q));if(isNew){newMatches++;newNormal=Math.max(newNormal,max)}else{oldMatches++;oldNormal=Math.max(oldNormal,max)}}}
+ const oldGap=Math.max(...se.map(p=>polyDist(p,ae)),...ae.map(p=>polyDist(p,se))),newGap=Math.max(...se.map(p=>polyDist(p,be)),...be.map(p=>polyDist(p,se)));
+ ok(g0<=1e-9&&tangent<.002&&normal<.002,"analytical pair");ok(newMatches===N+1&&newGap<1e-7,"conforming vertex correspondence");ok(oldGap<.00025,"reviewed positional tolerance");ok(newNormal<oldNormal,"outer skin normal improvement");
+ metrics[w+"_"+v]={g0M:g0,tangentDeg:tangent,analyticNormalDeg:normal,reviewedCommonVertices:oldMatches,technicalCommonVertices:newMatches,neighborVertices:N+1,reviewedPolylineGapM:oldGap,technicalPolylineGapM:newGap,reviewedActualSkinNormalDeltaDeg:oldNormal,technicalActualSkinNormalDeltaDeg:newNormal,sideTriangles:sm.length/21};}
+ const edges=new Map();let minArea=Infinity,minDot=1,maxUnitError=0;ok(b.length===125*N*2*21&&b.every(Number.isFinite),"valid buffer");for(let i=0;i<b.length;i+=21){const p=[0,7,14].map(j=>pt(b,i+j)),cr=cross(sub(p[1],p[0]),sub(p[2],p[0]));minArea=Math.min(minArea,Math.hypot(...cr)/2);for(let j=0;j<3;j++){const n=pt(b,i+j*7+3),k=key(p[j]),l=key(p[(j+1)%3]),id=k<l?k+"|"+l:l+"|"+k,r=edges.get(id)||[0,0];r[0]++;r[1]+=k<l?1:-1;edges.set(id,r);minDot=Math.min(minDot,dot(unit(cr),n));maxUnitError=Math.max(maxUnitError,Math.abs(Math.hypot(...n)-1));ok(b[i+j*7+6]===1,"legacy tone");}}let perimeter=0;for(const [n,orientation] of edges.values()){ok(n===1||(n===2&&orientation===0),"oriented mesh edges");if(n===1)perimeter++;}ok(perimeter===2*(125+N)&&minArea>1e-10&&minDot>.98&&maxUnitError<1e-6,"mesh quality");meshReport[w]={reviewedTriangles:a.length/21,technicalTriangles:b.length/21,perimeter,minAreaM2:minArea,minFaceNormalDot:minDot,maxUnitError,closed:false};
+ clearance[w]=[];const base=tire.center;for(const dy of [0,.025,.05,.075,.1]){const c=[base[0],base[1]+dy,base[2]],top=c[1]+tire.radius,zlo=c[2]-tire.radius,zhi=c[2]+tire.radius;let meshLower=Infinity,inside=0,signedMin=Infinity;
+ for(const mesh of [a,b])for(let i=0;i<mesh.length;i+=21){const p=[0,7,14].map(k=>pt(mesh,i+k)),z=p.map(q=>q[2]),x=p.map(q=>q[0]);if(Math.max(...z)>=zlo&&Math.min(...z)<=zhi&&Math.max(...x)>=c[0]-tire.width/2&&Math.min(...x)<=c[0]+tire.width/2)meshLower=Math.min(meshLower,Math.min(...p.map(q=>q[1]))-top);}
+ // Exact extrema of piecewise cubic Y on ruled outer/inner curves over tire Z range.
+ let analyticLower=Infinity;const start=rear.surface(0,0,w)[2],end=rear.surface(1,0,w)[2],split=rear.datums.G2.p[2];for(const v of [0,1])for(const [za,zb] of [[start,split],[split,end]]){const lo=Math.max(za,zlo),hi=Math.min(zb,zhi);if(hi<lo)continue;const y=t=>rear.surface((za+(zb-za)*t-start)/(end-start),v,w)[1],p0=y(0),p1=y(1/3),p2=y(2/3),p3=y(1),C=(-11*p0+18*p1-9*p2+2*p3)/2,B=(18*p0-45*p1+36*p2-9*p3)/2,A=(-9*p0+27*p1-27*p2+9*p3)/2,l=(lo-za)/(zb-za),r=(hi-za)/(zb-za),ts=[l,r],disc=4*B*B-12*A*C;if(Math.abs(A)<1e-12){if(Math.abs(B)>1e-12)ts.push(-C/(2*B));}else if(disc>=0){ts.push((-2*B+Math.sqrt(disc))/(6*A),(-2*B-Math.sqrt(disc))/(6*A));}for(const t of ts)if(t>=l&&t<=r)analyticLower=Math.min(analyticLower,y(t)-top);}
+ for(let i=0;i<=500;i++)for(let j=0;j<=40;j++){const p=rear.surface(i/500,j/40,w),ax=Math.abs(p[0]-c[0])-tire.width/2,rad=Math.hypot(p[1]-c[1],p[2]-c[2])-tire.radius,d=Math.hypot(Math.max(0,ax),Math.max(0,rad))+Math.min(Math.max(ax,rad),0);signedMin=Math.min(signedMin,d);if(d<0)inside++;}
+ if(dy===0)ok(meshLower>0&&analyticLower>0&&inside===0,"static clearance proof");clearance[w].push({hypotheticalUpM:dy,analyticVerticalLowerM:analyticLower,meshVerticalLowerM:meshLower,sampledSignedMinM:signedMin,insideSamples:inside,status:meshLower>0&&analyticLower>0?"vertical separation proven":inside>0?"sampled intrusion into hypothetical cylinder":"inconclusive vertical bound"});}
+ }
+ let mismatch=0,altGap=0,altDiff=0;for(let i=0;i<=1000;i++){const v=i/1000;mismatch=Math.max(mismatch,dist(side.surface(1,v,"A"),rear.surface(0,v,"sideR1")));altGap=Math.max(altGap,dist(alt.seam(altData,v),oldSide.surface(1,v,"A")));for(const t of [0,.25,.5,.75,1]){const z=1.045+(2.1-1.045)*t;altDiff=Math.max(altDiff,dist(alt.rearProposal(altData,oldRear,(z-1.045)/(2.14-1.045),v),rear.surface(t,v,"sideR1")));}}ok(mismatch>.00025&&altGap<1e-9&&altDiff>1e-5,"distinct alternatives");
+ return {checks,metrics,meshReport,tire,clearance,wrongPairMaxGapM:mismatch,sharedR21Alternative:{seamGapM:altGap,shapeDifferenceVsReviewedSideR1M:altDiff,notSelected:true},limitations:["Actual 027 exterior triangles only; backing, longitudinal walls and endcaps excluded from normal comparison, not removed. Full shell collision/closure unresolved.","Pure vertical translations are hypothetical not suspension travel; no actual rear tire mesh, arch, camber, offset or dynamics.","No real rear glass neighbor. No variant choice or activation."]};
+}
+console.log(JSON.stringify(audit(m,tech),null,2));

@@ -4,3 +4,6 @@
 
 ## R2.1 cross-PR
 24337 assertions passed in JS isolate, exact pinned source function bodies. Shared-compatible outer/glass curves pass but real 027 R1 seam fails as expected. Alternative matches 027 A/B at 9/9 edge vertices. Both static cylinder tests pass. Node wrapper not run. See tests/057-r2-results.json and tests/057-inputs.json.
+
+## R3
+26,849 assertions passed in JS isolate using pinned actual source functions. Actual 027-r21 A/B to reviewed sharedR2 G0 1.11e-16 m; 5/13 reviewed edge points, 13/13 separate R3. R3 normals A 0.000216° vs reviewed 0.221151°. Old 027 to sideR1 9/9. Both actual Shared static cylinder and hypothetical +25 mm vertical separation proven. +50 mm inconclusive; +75 mm sampled intrusion sideR1; +100 mm both. Full shell and actual suspension unresolved. Earlier two test attempts aborted (small numerical derivative threshold and wall/skin normal mixing); final audit corrected. Reproduction wrapper not executed here. See tests/057-r3-results.json.

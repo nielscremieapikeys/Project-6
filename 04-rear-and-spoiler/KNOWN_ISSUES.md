@@ -13,3 +13,9 @@
 - Actual 027 R1 and Shared R2 disagree on station and full seam width; two candidates tested. Owner agreement and corrected actual 027 module pending; see PR #18/#20. Shared-compatible variant not joined to actual 027. Side-compatible alternative not at Shared R.
 - Actual Shared static tire cylinder checked with continuous hull proof and dense sampling. Actual rear tire geometry/dynamic sweep unavailable. 043 front contour not a rear mating surface.
 - R1 candidate preserved. No final geometry, G1 surface continuity, shell collision or photorealistic review.
+
+## R3
+- Actual 027-r21 and 057 sharedR2 positional match but reviewed mesh uses 32 vs 12 edge intervals. Separate R3 sampling proposal resolves correspondence, no variant selection or user approval transfer.
+- 027 endcap, walls and backing remain; actual full shell closure/interference not established.
+- Shared R2.1 competing adaptation differs from reviewed sideR1 shape; owners/coordinator must decide. IF-06 rear glass and IF-07 actual rear tire/arch/dynamic sweep remain open. Hypothetical +100 mm upward cylinder intersects both candidate surfaces at sampled points; +75 mm intersects sideR1. Not actual suspension travel.
+- R3 Node wrapper/WebGL not executed here; independent review required.

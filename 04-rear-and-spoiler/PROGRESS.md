@@ -5,3 +5,5 @@
 - Candidate entry `parts/057-candidate.js`, not production `057.js`. No active registry changes.
 
 - R2.1: original mismatch reproduced with pinned cross-PR sources. Two 057 alternatives tested; existing R1 preserved. Shared R2 alignment proposal sent to #18/#20, #17 and #14 informed. Review PR #15 remains open. 058 untouched.
+
+- R3: 057 reviewed snapshot c919cfd definitively user-approved, revisitable; variant unselected, technical release false. 1/38 user-approved, 0/38 active. Separate R3 technical candidate and actual 027/Shared seam/normal/tire tests, 26,849 assertions passed in JS isolate. 058 untouched; PR #15 remains open.

@@ -1,0 +1,96 @@
+[
+  {
+    "key": "rear",
+    "pr": 15,
+    "ref": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+    "path": "04-rear-and-spoiler/parts/057-r2.js",
+    "sha": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+    "exports": [
+      "surface",
+      "geometry",
+      "gridU",
+      "datums"
+    ]
+  },
+  {
+    "key": "side",
+    "pr": 18,
+    "ref": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+    "path": "02-side-and-doors/parts/027-r21.js",
+    "sha": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+    "exports": [
+      "surface",
+      "geometry",
+      "normal"
+    ]
+  },
+  {
+    "key": "oldSide",
+    "pr": 18,
+    "ref": "830f3043eba0837571bb98a3441d3dbe08eb7f1d",
+    "path": "02-side-and-doors/parts/027-candidate.js",
+    "sha": "6b6fd4b97521603c518066549df7a38ef6a81a18",
+    "exports": [
+      "surface",
+      "geometry",
+      "normal"
+    ]
+  },
+  {
+    "key": "shared",
+    "pr": 20,
+    "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+    "path": "shared/prototypes/interface-r2.mjs",
+    "sha": "60fce6c371ec9c51b277a7614e490ffbb8b704f0",
+    "exports": [
+      "tire",
+      "evalCurve"
+    ]
+  },
+  {
+    "key": "data",
+    "pr": 20,
+    "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+    "path": "shared/INTERFACE_PROPOSALS_R2.json",
+    "sha": "b112b891a708fb1715402a13741c32e1a56c3feb",
+    "exports": null
+  },
+  {
+    "key": "alt",
+    "pr": 20,
+    "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+    "path": "shared/prototypes/interface-r2.1.mjs",
+    "sha": "eaffe3b61e5b85e42f7c4f56e5052f093afbaebe",
+    "exports": [
+      "seam",
+      "rearProposal"
+    ]
+  },
+  {
+    "key": "altData",
+    "pr": 20,
+    "ref": "d660d33c5ebd12aa30cb00b154cd17fd50980d58",
+    "path": "shared/INTERFACE_PROPOSALS_R2_1.json",
+    "sha": "5865f99a3cbb832b40948597fcb61a46c6aa33e8",
+    "exports": null
+  },
+  {
+    "key": "oldRear",
+    "pr": 15,
+    "ref": "c919cfd524d2df418d5e53bc714fd0b1c1deb837",
+    "path": "04-rear-and-spoiler/parts/057-candidate.js",
+    "sha": "4557d7e0a564ec1745228cb2542ff7117b54e64c",
+    "exports": [
+      "surface",
+      "controls"
+    ]
+  },
+  {
+    "key": "wheel",
+    "pr": 14,
+    "ref": "fe016753fdedd7a8a1da264e36050325280cf6bd",
+    "path": "05-wheels/parts/095-interface-r2.json",
+    "sha": "eaffac6b578a57b98fa8d7032e65542ab9a4be78",
+    "exports": null
+  }
+]
