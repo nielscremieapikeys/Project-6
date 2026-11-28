@@ -1,0 +1,471 @@
+{
+  "connectorRuntime": "V8 version unavailable",
+  "status": "PASS_DIAGNOSTICS_ONLY",
+  "checks": 28,
+  "meshes": {
+    "114": {
+      "triangles": 4640,
+      "rawSha256": "2be257e010f74f2b1b1a98b17fe901b9213f0414f1ad8f9e1d8acc8fa6d21cb4",
+      "quantizedSha256": "ac392ff5ee93083914db7d827abc88e5ee6f684fe69c0b5f6065eb1b94dd8f96",
+      "min": [
+        -0.24400000274181366,
+        0.0016093750018626451,
+        -0.3100000023841858
+      ],
+      "max": [
+        0.24400000274181366,
+        0.699999988079071,
+        0.35606250166893005
+      ],
+      "normalMax": 4.0781956700541855e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    "028-A": {
+      "triangles": 6704,
+      "rawSha256": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba",
+      "quantizedSha256": "6bae457f7bdf792144c693f63c7b0692100ad283c30fe6a1788d3fd1eee18bf1",
+      "min": [
+        0.6970000267028809,
+        0.8199999928474426,
+        -1.0499999523162842
+      ],
+      "max": [
+        0.9700000286102295,
+        0.9511166214942932,
+        0.8500000238418579
+      ],
+      "normalMax": 3.264519432555346e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    "044-A": {
+      "triangles": 40960,
+      "rawSha256": "f9645dcedcda6c14977a1cfeae32d991ff83d32918ca0ccc58d5117df61e6576",
+      "quantizedSha256": "a0355c70e7bb52141944e619dc776e323913ae87406e46fd9d04e25a190e89ac",
+      "min": [
+        -0.5799999833106995,
+        0.6570000052452087,
+        -1.4800000190734863
+      ],
+      "max": [
+        0.5799999833106995,
+        1.100000023841858,
+        -0.5
+      ],
+      "normalMax": 3.32229999067124e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    "028-B": {
+      "triangles": 6704,
+      "rawSha256": "20ec1e312d568ee669d60609eabd4be49370731d9afbd28469fbec99c56c6622",
+      "quantizedSha256": "26cd87a5e5f94850de9e5f9e68f4aedc029acca7b3d7a115c71612885553dd94",
+      "min": [
+        0.6970000267028809,
+        0.8199999928474426,
+        -1.0499999523162842
+      ],
+      "max": [
+        0.9941818714141846,
+        0.9511166214942932,
+        0.8500000238418579
+      ],
+      "normalMax": 3.2573380548406305e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    "044-B": {
+      "triangles": 40960,
+      "rawSha256": "732f6b5b0dbf218986cb87fb0b8a8d4e8be40cd06b82b6853691c73546f4dad5",
+      "quantizedSha256": "5c8e71bd4f29af5e568bdb220e83088b6b6b0e76ec63ff18dc9b1104bb07a91a",
+      "min": [
+        -0.5799999833106995,
+        0.6819999814033508,
+        -1.3799999952316284
+      ],
+      "max": [
+        0.5799999833106995,
+        1.100000023841858,
+        -0.5
+      ],
+      "normalMax": 3.296216899428828e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    "095-left": {
+      "triangles": 4096,
+      "rawSha256": "ad64c7abafe313f5c4a6286e8878b391cf0279e71a2bc2b2b80ceff313061d67",
+      "quantizedSha256": "c89501dd7e1f54870944abd011604442c4464d97019e355fee7347115b06984a",
+      "min": [
+        -0.11500000208616257,
+        -0.29499998688697815,
+        -0.29499998688697815
+      ],
+      "max": [
+        -0.07500000298023224,
+        0.29499998688697815,
+        0.29499998688697815
+      ],
+      "normalMax": 3.6982463980095304e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    "096-left": {
+      "triangles": 13056,
+      "rawSha256": "8118297f942c6ea204f752cb64e06a658ea57cfe6f9f786eaea40a824f78dc2b",
+      "quantizedSha256": "f58043891af1501ac2fd02a372ce72b9c3a39b5978c045a2a620f97d11e141a8",
+      "min": [
+        -0.02500000037252903,
+        -0.09000000357627869,
+        -0.09000000357627869
+      ],
+      "max": [
+        0.03999999910593033,
+        0.09000000357627869,
+        0.09000000357627869
+      ],
+      "normalMax": 4.1351953861124e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    "095-right": {
+      "triangles": 4096,
+      "rawSha256": "d3a4730af03c47bad54599e4c4f67bc1d08be80a7f55f7eed76df235319b88ee",
+      "quantizedSha256": "ee8fd14c092b233e28559cff19952a462d198afe41c1ca76a37f154aaf441014",
+      "min": [
+        0.07500000298023224,
+        -0.29499998688697815,
+        -0.29499998688697815
+      ],
+      "max": [
+        0.11500000208616257,
+        0.29499998688697815,
+        0.29499998688697815
+      ],
+      "normalMax": 3.6982463980095304e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    },
+    "096-right": {
+      "triangles": 13056,
+      "rawSha256": "46b52e7713570dce2ad6c4fa808044ad96eac7ac3587827aeeb1b1ed187b2b73",
+      "quantizedSha256": "65ab9ec4555e4dbc0159f283bfb3ac50ee24e3fe4f96f0c04edf5cc3f3d04f29",
+      "min": [
+        -0.03999999910593033,
+        -0.09000000357627869,
+        -0.09000000357627869
+      ],
+      "max": [
+        0.02500000037252903,
+        0.09000000357627869,
+        0.09000000357627869
+      ],
+      "normalMax": 4.1351953861124e-8,
+      "negativeWinding": 0,
+      "degenerate": 0
+    }
+  },
+  "caps": [
+    {
+      "side": "L",
+      "variant": "A",
+      "capTriangles": 24,
+      "outerVertices": 13,
+      "innerVertices": 13,
+      "matchedSkin": 13,
+      "matchedInner": 0,
+      "capAreaM2": 0.00017999992489770023,
+      "rearBoundaryVertices": 13,
+      "physicalFit": false
+    },
+    {
+      "side": "R",
+      "variant": "A",
+      "capTriangles": 24,
+      "outerVertices": 13,
+      "innerVertices": 13,
+      "matchedSkin": 13,
+      "matchedInner": 0,
+      "capAreaM2": 0.00017999992489770023,
+      "rearBoundaryVertices": 13,
+      "physicalFit": false
+    },
+    {
+      "side": "L",
+      "variant": "B",
+      "capTriangles": 24,
+      "outerVertices": 13,
+      "innerVertices": 13,
+      "matchedSkin": 13,
+      "matchedInner": 0,
+      "capAreaM2": 0.00017999992489770023,
+      "rearBoundaryVertices": 13,
+      "physicalFit": false
+    },
+    {
+      "side": "R",
+      "variant": "B",
+      "capTriangles": 24,
+      "outerVertices": 13,
+      "innerVertices": 13,
+      "matchedSkin": 13,
+      "matchedInner": 0,
+      "capAreaM2": 0.00017999992489770023,
+      "rearBoundaryVertices": 13,
+      "physicalFit": false
+    }
+  ],
+  "glass": [
+    {
+      "variant": "A",
+      "boundaryMaxM": 0,
+      "hoodMaxM": 1.1102230246251565e-16,
+      "guideToBeltM": 0,
+      "physicalSeal": null
+    },
+    {
+      "variant": "B",
+      "boundaryMaxM": 0,
+      "hoodMaxM": 0.1030776406404416,
+      "guideToBeltM": 0,
+      "physicalSeal": null
+    }
+  ],
+  "rearGuide": [
+    {
+      "family": "sharedR2",
+      "side": "L",
+      "start": [
+        -0.7,
+        0.94,
+        0.85
+      ],
+      "mid": [
+        -0.5484107370626822,
+        0.8875748223396501,
+        1.475
+      ],
+      "end": [
+        -0.58,
+        0.82,
+        2.1
+      ],
+      "glassCounterpart": null
+    },
+    {
+      "family": "sharedR2",
+      "side": "R",
+      "start": [
+        0.7,
+        0.94,
+        0.85
+      ],
+      "mid": [
+        0.5484107370626822,
+        0.8875748223396501,
+        1.475
+      ],
+      "end": [
+        0.58,
+        0.82,
+        2.1
+      ],
+      "glassCounterpart": null
+    },
+    {
+      "family": "sideR1",
+      "side": "L",
+      "start": [
+        -0.9069999999999999,
+        0.863,
+        1.045
+      ],
+      "mid": [
+        -0.5256026226521414,
+        0.8777432373215628,
+        1.5725
+      ],
+      "end": [
+        -0.58,
+        0.82,
+        2.1
+      ],
+      "glassCounterpart": null
+    },
+    {
+      "family": "sideR1",
+      "side": "R",
+      "start": [
+        0.9069999999999999,
+        0.863,
+        1.045
+      ],
+      "mid": [
+        0.5256026226521414,
+        0.8777432373215628,
+        1.5725
+      ],
+      "end": [
+        0.58,
+        0.82,
+        2.1
+      ],
+      "glassCounterpart": null
+    }
+  ],
+  "wheel": [
+    {
+      "side": "left",
+      "rimMinR": 0.2759999869578234,
+      "hubMaxR": 0.09000000357627869,
+      "radialGapM": 0.18599998338154472
+    },
+    {
+      "side": "right",
+      "rimMinR": 0.2759999869578234,
+      "hubMaxR": 0.09000000357627869,
+      "radialGapM": 0.18599998338154472
+    }
+  ],
+  "sweep": {
+    "front": {
+      "xHalf": 0.320355826296872,
+      "zHalf": 0.39096883074603356,
+      "yHalf": 0.419,
+      "assumption": "center yaw, zero camber, symmetric heave; conservative continuous AABB, not physical clearance"
+    },
+    "rear": {
+      "xHalf": 0.155,
+      "zHalf": 0.396,
+      "yHalf": 0.446,
+      "assumption": "center yaw, zero camber, symmetric heave; conservative continuous AABB, not physical clearance"
+    }
+  },
+  "binding": "synthetic gate test only, no actual candidate activated",
+  "pins": {
+    "side": {
+      "commit": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+      "sourceSha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+    },
+    "right": {
+      "commit": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "path": "02-side-and-doors/parts/028-r1.js",
+      "blob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83",
+      "sourceSha256": "0f669aced79af1fc9ad52138bc9b0c50b4151cbd036b28255665021380377c93"
+    },
+    "rear": {
+      "commit": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+      "sourceSha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+    },
+    "technical": {
+      "commit": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+      "blob": "feea6172d018d2e18aed8bd15727a4e45461edbc",
+      "sourceSha256": "8b2b307ea1152e76a2e79ba5c8a6ec3c2b52635905f3cf4b74a1ebfc948a99e4"
+    },
+    "rightRear": {
+      "commit": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "path": "04-rear-and-spoiler/parts/058-r4.js",
+      "blob": "2721b701e842a0838b352c6df5525b6a7b4af0bf",
+      "sourceSha256": "c4084f2786dc8d1fa97da8ddf38ebeb1d494253f9f713ac14eb3179763b3c471"
+    },
+    "roof": {
+      "commit": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sourceSha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+    },
+    "glass": {
+      "commit": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "path": "03-roof-and-glass/parts/044-r4.mjs",
+      "blob": "81ed42535e96be58665b22d750ce294ae757dadf",
+      "sourceSha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+    },
+    "seat": {
+      "commit": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "path": "06-interior/parts/114-r4.js",
+      "blob": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+      "sourceSha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf"
+    },
+    "rim": {
+      "commit": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sourceSha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+    },
+    "hub": {
+      "commit": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "path": "05-wheels/parts/096-r4.js",
+      "blob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+      "sourceSha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341"
+    },
+    "nose": {
+      "commit": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+      "path": "01-front/parts/001.js",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+      "sourceSha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+    },
+    "hood": {
+      "commit": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+      "path": "01-front/parts/002.js",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5",
+      "sourceSha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+    }
+  },
+  "native": {
+    "runtime": {
+      "node": "22.16.0",
+      "v8": "12.4.254.21-node.26"
+    },
+    "source": {
+      "side": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b",
+      "right": "0f669aced79af1fc9ad52138bc9b0c50b4151cbd036b28255665021380377c93",
+      "seat": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf"
+    },
+    "meshes": {
+      "114": {
+        "rawSha256": "151f146d749bd07905818b8681124097ffdd409912bbf9e0974ad0017aa91e13",
+        "quantizedSha256": "ac392ff5ee93083914db7d827abc88e5e6f684fe69c0b5f6065eb1b94dd8f96",
+        "triangles": 4640,
+        "normalMax": 4.0781956700541855e-8
+      },
+      "028-A": {
+        "rawSha256": "e9cd4be222aa59cf52f8b3d9a14de01006466fab811d56b7b641e35502f360ba",
+        "quantizedSha256": "6bae457f7bdf792144c693f63c7b0692100ad283c30fe6a1788d3fd1eee18bf1",
+        "triangles": 6704,
+        "normalMax": 3.264519432555346e-8
+      },
+      "028-B": {
+        "rawSha256": "d2059518f929d053350e10e81a7a5e314693a0ed641c6a9dc9d09c5a40894acb",
+        "quantizedSha256": "26cd87a5e5f94850de9e5f9e68f4aedc029acca7b3d7a115c71612885553dd94",
+        "triangles": 6704,
+        "normalMax": 3.2573380548406305e-8
+      }
+    },
+    "command": "node runtime.mjs on isolated exact source copies; Git blob verified; ESM package type module",
+    "windingNegative": 0,
+    "degenerate": 0
+  },
+  "comparison": {
+    "114": {
+      "rawEqual": false,
+      "quantizedEqual": false,
+      "meaning": "ordered 7 channels round *1e6 int32 LE; supplemental only"
+    },
+    "028-A": {
+      "rawEqual": true,
+      "quantizedEqual": true,
+      "meaning": "ordered 7 channels round *1e6 int32 LE; supplemental only"
+    },
+    "028-B": {
+      "rawEqual": false,
+      "quantizedEqual": true,
+      "meaning": "ordered 7 channels round *1e6 int32 LE; supplemental only"
+    }
+  }
+}

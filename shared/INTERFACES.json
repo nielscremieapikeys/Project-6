@@ -173,5 +173,12 @@
     "prototype": "prototypes/interface-r4.mjs",
     "mainReviewed": "a8e92d031c35927de93f768430dc96f48f84b41a",
     "note": "Separate R4 proposals; older families preserved."
+  },
+  "r5ProposalIndex": {
+    "status": "proposed",
+    "activation": false,
+    "file": "INTERFACE_PROPOSALS_R5.json",
+    "prototype": "prototypes/interface-r5.mjs",
+    "mainReviewed": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e"
   }
 }

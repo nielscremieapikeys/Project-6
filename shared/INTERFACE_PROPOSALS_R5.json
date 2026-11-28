@@ -1,0 +1,406 @@
+{
+  "revision": "R5",
+  "status": "proposed",
+  "activation": false,
+  "variantSelection": null,
+  "mainReviewed": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "previousShared": "ef9fda19f511c22f0bc04d527c4b1adb1f35dc0f",
+  "approval": {
+    "userApprovedIds": 21,
+    "activeLocked": 5,
+    "additionalBlocked": 16,
+    "transfer": false,
+    "registers": {
+      "R1": "2da1828a7b2e578387791010e08f64b8db70c7f5",
+      "R4": "b282a65526b1528b4583c73eb730f50d1f176358",
+      "active": "eec0025f96b1df594f3ec3b815d790b00a035130"
+    },
+    "r4EntriesPrimaryBlobCheck": "12/12 latest reviewed heads match (separate connector fetch)"
+  },
+  "pins": {
+    "side": {
+      "commit": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "path": "02-side-and-doors/parts/027-r21.js",
+      "blob": "d4ba3c80f693295a901a0432cbdd88b1327fb725",
+      "sourceSha256": "2eff42b044178080cff38a65a1ae1e19cdfac90b518bcb6816d5fd1a1e89e60b"
+    },
+    "right": {
+      "commit": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+      "path": "02-side-and-doors/parts/028-r1.js",
+      "blob": "7d7c83b2d0e4bca868cb145829217a8951fd0a83",
+      "sourceSha256": "0f669aced79af1fc9ad52138bc9b0c50b4151cbd036b28255665021380377c93"
+    },
+    "rear": {
+      "commit": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "path": "04-rear-and-spoiler/parts/057-r2.js",
+      "blob": "328158654d4f4f4e529e3b5e5afc069dc277cf71",
+      "sourceSha256": "1683618d010df78fd68c7d933a59deea3aeee082f4e06948c74c8023aeee1220"
+    },
+    "technical": {
+      "commit": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "path": "04-rear-and-spoiler/parts/057-r3-tessellation.js",
+      "blob": "feea6172d018d2e18aed8bd15727a4e45461edbc",
+      "sourceSha256": "8b2b307ea1152e76a2e79ba5c8a6ec3c2b52635905f3cf4b74a1ebfc948a99e4"
+    },
+    "rightRear": {
+      "commit": "42d66fad437d40bd38b4cbb618425990025948d2",
+      "path": "04-rear-and-spoiler/parts/058-r4.js",
+      "blob": "2721b701e842a0838b352c6df5525b6a7b4af0bf",
+      "sourceSha256": "c4084f2786dc8d1fa97da8ddf38ebeb1d494253f9f713ac14eb3179763b3c471"
+    },
+    "roof": {
+      "commit": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "path": "03-roof-and-glass/parts/043-study-r2.mjs",
+      "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+      "sourceSha256": "5c3293d2f5b954ffd2b565a9e92f22bb448a723f32c01eda2f6a8cb4f7b956f9"
+    },
+    "glass": {
+      "commit": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+      "path": "03-roof-and-glass/parts/044-r4.mjs",
+      "blob": "81ed42535e96be58665b22d750ce294ae757dadf",
+      "sourceSha256": "c0194916ff116edc6675f8d9db17c98bc9c99da8c6d9cc59d8a44256c401da69"
+    },
+    "seat": {
+      "commit": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+      "path": "06-interior/parts/114-r4.js",
+      "blob": "bbe1e72537d33a11eee8569353cf47b45446e4ec",
+      "sourceSha256": "f42685ba6bf0cb75f3c0070937e44ba5ff31ded15fe8d51bdfcc4fcb5ba48ebf"
+    },
+    "rim": {
+      "commit": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sourceSha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+    },
+    "hub": {
+      "commit": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "path": "05-wheels/parts/096-r4.js",
+      "blob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+      "sourceSha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341"
+    },
+    "nose": {
+      "commit": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+      "path": "01-front/parts/001.js",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+      "sourceSha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+    },
+    "hood": {
+      "commit": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+      "path": "01-front/parts/002.js",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5",
+      "sourceSha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd"
+    }
+  },
+  "newR5SourcesAtInitialPins": {
+    "115": null,
+    "130": null,
+    "141": null,
+    "008": null,
+    "029": null,
+    "045": null,
+    "059": null,
+    "097": null
+  },
+  "contracts": {
+    "IF-01": {
+      "owners": [
+        "01",
+        "09"
+      ],
+      "miterR4": "coordinator 0 strict cheek pairs, 392 coplanar pairs each, .409603mm sampled min; hood/diagonal 105 strict per side open",
+      "proposal": "paired face IDs, opposed normals, both-direction containment, exact exterior records; no overlap waiver",
+      "minPhysicalThickness": null,
+      "allowedPenetration": null,
+      "contactTolerance": null,
+      "008": "reflect 007 A/B debug guide, offset 1.5mm diagnostic; no panel cut"
+    },
+    "IF-04": {
+      "owners": [
+        "02",
+        "03",
+        "08"
+      ],
+      "family": "straight 043-r2/044 A/B; bowed separate",
+      "actualGlass": [
+        {
+          "variant": "A",
+          "boundaryMaxM": 0,
+          "hoodMaxM": 1.1102230246251565e-16,
+          "guideToBeltM": 0,
+          "physicalSeal": null
+        },
+        {
+          "variant": "B",
+          "boundaryMaxM": 0,
+          "hoodMaxM": 0.1030776406404416,
+          "guideToBeltM": 0,
+          "physicalSeal": null
+        }
+      ],
+      "045": "044.surface(u,0,v) and 043.pillar(v,L,u), separate sideGuide",
+      "029": "exact 027 glassBoundary(t) upper datum, sill/lower/vertical hypothesis only",
+      "sealGap": null,
+      "glassThickness": null,
+      "doorThickness": null,
+      "movingFixedSplit": null,
+      "hinge": null,
+      "cowlSurface": null
+    },
+    "IF-05": {
+      "owners": [
+        "02",
+        "04"
+      ],
+      "family": "sharedR2 027/028 with 057/058 technical; preserve sideR1",
+      "actualCap": [
+        {
+          "side": "L",
+          "variant": "A",
+          "capTriangles": 24,
+          "outerVertices": 13,
+          "innerVertices": 13,
+          "matchedSkin": 13,
+          "matchedInner": 0,
+          "capAreaM2": 0.00017999992489770023,
+          "rearBoundaryVertices": 13,
+          "physicalFit": false
+        },
+        {
+          "side": "R",
+          "variant": "A",
+          "capTriangles": 24,
+          "outerVertices": 13,
+          "innerVertices": 13,
+          "matchedSkin": 13,
+          "matchedInner": 0,
+          "capAreaM2": 0.00017999992489770023,
+          "rearBoundaryVertices": 13,
+          "physicalFit": false
+        },
+        {
+          "side": "L",
+          "variant": "B",
+          "capTriangles": 24,
+          "outerVertices": 13,
+          "innerVertices": 13,
+          "matchedSkin": 13,
+          "matchedInner": 0,
+          "capAreaM2": 0.00017999992489770023,
+          "rearBoundaryVertices": 13,
+          "physicalFit": false
+        },
+        {
+          "side": "R",
+          "variant": "B",
+          "capTriangles": 24,
+          "outerVertices": 13,
+          "innerVertices": 13,
+          "matchedSkin": 13,
+          "matchedInner": 0,
+          "capAreaM2": 0.00017999992489770023,
+          "rearBoundaryVertices": 13,
+          "physicalFit": false
+        }
+      ],
+      "proposal": "side cap 3mm X offset is prototype only, rear skin open. Future paired inner edge or separate seam/cap with containment/manifold proof and contact IDs.",
+      "rearWallThickness": null,
+      "physicalGap": null,
+      "allowedContact": null
+    },
+    "IF-06": {
+      "owners": [
+        "03",
+        "04"
+      ],
+      "rearInnerGuides": [
+        {
+          "family": "sharedR2",
+          "side": "L",
+          "start": [
+            -0.7,
+            0.94,
+            0.85
+          ],
+          "mid": [
+            -0.5484107370626822,
+            0.8875748223396501,
+            1.475
+          ],
+          "end": [
+            -0.58,
+            0.82,
+            2.1
+          ],
+          "glassCounterpart": null
+        },
+        {
+          "family": "sharedR2",
+          "side": "R",
+          "start": [
+            0.7,
+            0.94,
+            0.85
+          ],
+          "mid": [
+            0.5484107370626822,
+            0.8875748223396501,
+            1.475
+          ],
+          "end": [
+            0.58,
+            0.82,
+            2.1
+          ],
+          "glassCounterpart": null
+        },
+        {
+          "family": "sideR1",
+          "side": "L",
+          "start": [
+            -0.9069999999999999,
+            0.863,
+            1.045
+          ],
+          "mid": [
+            -0.5256026226521414,
+            0.8777432373215628,
+            1.5725
+          ],
+          "end": [
+            -0.58,
+            0.82,
+            2.1
+          ],
+          "glassCounterpart": null
+        },
+        {
+          "family": "sideR1",
+          "side": "R",
+          "start": [
+            0.9069999999999999,
+            0.863,
+            1.045
+          ],
+          "mid": [
+            0.5256026226521414,
+            0.8777432373215628,
+            1.5725
+          ],
+          "end": [
+            0.58,
+            0.82,
+            2.1
+          ],
+          "glassCounterpart": null
+        }
+      ],
+      "proposal": "057/058 inner edge v=1 same family; actual rear glass/deck missing; 059 separate",
+      "rearGlassDeck": null,
+      "seal": null,
+      "deckThickness": null
+    },
+    "IF-07": {
+      "owners": [
+        "01",
+        "04",
+        "05",
+        "08"
+      ],
+      "sweep": {
+        "front": {
+          "xHalf": 0.320355826296872,
+          "zHalf": 0.39096883074603356,
+          "yHalf": 0.419,
+          "assumption": "center yaw, zero camber, symmetric heave; conservative continuous AABB, not physical clearance"
+        },
+        "rear": {
+          "xHalf": 0.155,
+          "zHalf": 0.396,
+          "yHalf": 0.446,
+          "assumption": "center yaw, zero camber, symmetric heave; conservative continuous AABB, not physical clearance"
+        }
+      },
+      "nominalFront": {
+        "r": 0.359,
+        "width": 0.255
+      },
+      "nominalRear": {
+        "r": 0.386,
+        "width": 0.29
+      },
+      "059": "057 family outer edge, rear envelope only",
+      "097": "actual 095 lip r .276; actual 096 max .09; local rotating group, count/fit/barrel unknown",
+      "steeringAxis": null,
+      "actualTire": null,
+      "arch": null,
+      "actualTravel": null,
+      "brakeClearance": null
+    },
+    "IF-08": {
+      "115": "local seat frame; separate mirror/design and mock placements relative to 114, no rail or occupant fit",
+      "owners": [
+        "02",
+        "03",
+        "06"
+      ],
+      "floor": "113 station Y=top, bottom=top-thickness; six options incl R2-top mock penetration",
+      "headroom": null,
+      "actualSill": null,
+      "firewall": null,
+      "roofInner": null,
+      "rail": null
+    },
+    "IF-10": {
+      "130": "actual 044 A/B; explicit opt-in glass zone; depth test on, depth write off preview only; no measured tint",
+      "owners": [
+        "03",
+        "07",
+        "09"
+      ],
+      "registry": "exact buffer identity and raw content hash, source/zone/runtime; mutation invalidates, fail closed",
+      "transmission": null,
+      "productionWebGL": null,
+      "blendPolicy": null
+    },
+    "IF-11": {
+      "141": "explicit steer axis/pivot/travel inputs; spin +X then steer then heave, independent sides, caliper no spin; actual limits null",
+      "owners": [
+        "05",
+        "08",
+        "09"
+      ],
+      "frontRadius": 0.359,
+      "rearRadius": 0.386,
+      "steerAxis": null,
+      "steerRange": null,
+      "travel": null,
+      "continuousNarrowPhase": null
+    },
+    "IF-12": {
+      "owners": [
+        "09",
+        "shared"
+      ],
+      "policy": "raw Float32 SHA256 exact ordered LE stream; source SHA256 + Git blob + commit + runtime/arch/endian + options. Quantized fingerprint separate, never approval identity. Fail closed on stale source, runtime, zone, variant or release.",
+      "runtimeComparison": {
+        "114": {
+          "rawEqual": false,
+          "quantizedEqual": false,
+          "meaning": "ordered 7 channels round *1e6 int32 LE; supplemental only"
+        },
+        "028-A": {
+          "rawEqual": true,
+          "quantizedEqual": true,
+          "meaning": "ordered 7 channels round *1e6 int32 LE; supplemental only"
+        },
+        "028-B": {
+          "rawEqual": false,
+          "quantizedEqual": true,
+          "meaning": "ordered 7 channels round *1e6 int32 LE; supplemental only"
+        }
+      },
+      "productionBinding": null,
+      "collisionModel": null
+    }
+  }
+}
