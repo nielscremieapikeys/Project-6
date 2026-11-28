@@ -1,0 +1,193 @@
+{
+  "kind": "summary of actual stdout; full examples reproduced by test",
+  "main": "1c0275af10c0f7c89e5ba82f0b784a8be621fd83",
+  "parent": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+  "userApprovedReviewedHead": "e432fcce3ea7633d3fb44773670ce21a5a65ac0f",
+  "technicalRelease": false,
+  "node": "22.16.0",
+  "npmTest": {
+    "exit": 0,
+    "scripts": 12
+  },
+  "crossPr": {
+    "exit": 0,
+    "pin": "a6340d856e7b30f5823a80852fa952b7a5b90c82",
+    "blob": "fc583a035254fa119f18e1f7b203d2903d312fd8",
+    "samples": 1001,
+    "AmaxM": 1.1102230246251565e-16,
+    "BminM": 0.1030776406404416,
+    "BmaxM": 0.1030776406404416,
+    "debugRibbonTriangles": [
+      512,
+      512
+    ],
+    "note": "A datum matches; B cowl offset is intentional study, no physical glass shell"
+  },
+  "geometryHashes": {
+    "001": "321c494a7763806df4280b65405d38bd0da29854ac543eef44407a3e124d03e0",
+    "002": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+    "003-r3": "a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c",
+    "004": "c8e4abacb515c742d4ff4f20d8cacb5c5bc3cc88275add01c5bdb10b2401ba14",
+    "004-r2": "dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953",
+    "005-r2": "b85309b57e4adda14508adf1827852ae6fa88b188b3572ae5cf9b46eb333ec84",
+    "006": "8182ae3e6c65709dcba7010d4dd87f517563460d8ffc10acd9e55d788c2cf2d5"
+  },
+  "classification": {
+    "strictPairs": 2141,
+    "outerOuter": 0,
+    "outerOther": 1102,
+    "internalOnly": 1039
+  },
+  "diagnosticBandM": 0.008,
+  "pairs": [
+    {
+      "pair": "002/003-r3",
+      "strictPairs": 105,
+      "outerOuter": 0,
+      "outerOther": 54,
+      "internalOnly": 51,
+      "facePairs": {
+        "outer/wall-v0": 9,
+        "inner/inner": 3,
+        "wall-v0/outer": 45,
+        "wall-v0/inner": 48
+      },
+      "minDistanceMm": 0.000007918215070203652,
+      "maxDistanceMm": 3.891622767109759,
+      "pointsOutside8mm": 0,
+      "strictPoints": 140,
+      "witness": null
+    },
+    {
+      "pair": "003-r3/005-r2",
+      "strictPairs": 707,
+      "outerOuter": 0,
+      "outerOther": 350,
+      "internalOnly": 357,
+      "facePairs": {
+        "outer/inner": 346,
+        "outer/wall-u1": 4,
+        "wall-v1/inner": 339,
+        "wall-v1/wall-u1": 5,
+        "wall-u0/inner": 13
+      },
+      "minDistanceMm": 0.000032456702823947324,
+      "maxDistanceMm": 3.879091822133248,
+      "pointsOutside8mm": 0,
+      "strictPoints": 1410,
+      "witness": {
+        "pointM": [
+          -0.9857498947251844,
+          0.7393028824648692,
+          -1.605040995425237
+        ],
+        "stepM": 0.001,
+        "clearanceMm": [
+          0.1458010276358269,
+          0.145695392618014
+        ],
+        "triangleA": 9405,
+        "triangleB": 13974
+      }
+    },
+    {
+      "pair": "004/006",
+      "strictPairs": 517,
+      "outerOuter": 0,
+      "outerOther": 294,
+      "internalOnly": 223,
+      "facePairs": {
+        "outer/inner": 215,
+        "outer/wall-v0": 45,
+        "outer/wall-u1": 4,
+        "wall-v1/inner": 215,
+        "wall-v1/outer": 30,
+        "wall-v1/wall-v0": 4,
+        "wall-v1/wall-u1": 4
+      },
+      "minDistanceMm": 0.000010332257817792267,
+      "maxDistanceMm": 1.5411399270804973,
+      "pointsOutside8mm": 0,
+      "strictPoints": 980,
+      "witness": {
+        "pointM": [
+          0.9705708914535196,
+          0.7281997102444906,
+          -1.6308308617630858
+        ],
+        "stepM": 0.0005,
+        "clearanceMm": [
+          0.12179643472075795,
+          0.21480472633262931
+        ],
+        "triangleA": 3255,
+        "triangleB": 13395
+      }
+    },
+    {
+      "pair": "002/004-r2",
+      "strictPairs": 105,
+      "outerOuter": 0,
+      "outerOther": 54,
+      "internalOnly": 51,
+      "facePairs": {
+        "outer/wall-v0": 9,
+        "inner/inner": 3,
+        "wall-v1/outer": 45,
+        "wall-v1/inner": 48
+      },
+      "minDistanceMm": 0.000007918215070203652,
+      "maxDistanceMm": 3.891622767109759,
+      "pointsOutside8mm": 0,
+      "strictPoints": 140,
+      "witness": null
+    },
+    {
+      "pair": "004-r2/006",
+      "strictPairs": 707,
+      "outerOuter": 0,
+      "outerOther": 350,
+      "internalOnly": 357,
+      "facePairs": {
+        "outer/inner": 346,
+        "outer/wall-u1": 4,
+        "wall-v1/inner": 339,
+        "wall-v1/wall-u1": 5,
+        "wall-u0/inner": 13
+      },
+      "minDistanceMm": 0.000032456702823947324,
+      "maxDistanceMm": 3.879091822133248,
+      "pointsOutside8mm": 0,
+      "strictPoints": 1410,
+      "witness": {
+        "pointM": [
+          0.9857498947251844,
+          0.7393028824648692,
+          -1.605040995425237
+        ],
+        "stepM": 0.001,
+        "clearanceMm": [
+          0.1458010276358269,
+          0.145695392618014
+        ],
+        "triangleA": 9405,
+        "triangleB": 13974
+      }
+    }
+  ],
+  "independentClearanceCheck": {
+    "method": "trimesh.proximity.closest_point_naive on previously hash-verified R2 buffers",
+    "leftMm": [
+      0.14580102763579322,
+      0.1456953926179572
+    ],
+    "rightMm": [
+      0.14580102763579322,
+      0.1456953926179572
+    ],
+    "oldMm": [
+      0.121796434720766,
+      0.2148047263324979
+    ]
+  }
+}

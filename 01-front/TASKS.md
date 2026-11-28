@@ -31,3 +31,5 @@ Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast
 | 026 | Rechter overgang naar deur | Nog te doen |
 
 R2 review: shell-interference diagnostics completed; clean joint gate blocked. CPU PBR/photo comparison and isolated 004-r2/006/group views delivered; calibrated overlay/GPU and explicit approval open. No 007 final.
+
+R3 004-r2/006: user-approved reviewed versions; technical shell gate blocked. 005-r2/003-r3 active unchanged. R3 diagnostic and 043 cross-test complete; no 007 final. Await coordinator joint-policy/technical release decision, not duplicate user approval.
