@@ -1,0 +1,1626 @@
+{
+  "schemaVersion": 1,
+  "interface": "IF-12/R1",
+  "baseline": "ef9b4f5f277a0f40941997a4d655317e0bd47212",
+  "mode": "validation-only",
+  "coordinates": {
+    "unit": "m",
+    "up": "+Y",
+    "forward": "-Z",
+    "left": "-X",
+    "length": 4.5,
+    "width": 2,
+    "wheelbase": 2.889
+  },
+  "slots": [
+    {
+      "id": "001",
+      "name": "Centrale neusrand",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "approved",
+      "active": {
+        "revision": 1,
+        "source": "01-front/parts/001.js",
+        "sourceSha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b",
+        "geometrySha256": null,
+        "dependencies": {},
+        "coordinateSpace": "vehicle",
+        "vertexStride": 7,
+        "transform": "identity"
+      },
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "002",
+      "name": "Centrale motorkapplaat",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "approved",
+      "active": {
+        "revision": 1,
+        "source": "01-front/parts/002.js",
+        "sourceSha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd",
+        "geometrySha256": null,
+        "dependencies": {
+          "01-front/parts/001.js": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b"
+        },
+        "coordinateSpace": "vehicle",
+        "vertexStride": 7,
+        "transform": "identity"
+      },
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "003",
+      "name": "Linker diagonale motorkapplaat",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "approved",
+      "active": {
+        "revision": 3,
+        "source": "01-front/parts/003-r3.js",
+        "sourceSha256": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab",
+        "geometrySha256": "a54caa0bba5202a25dfeef03ce8b6bc652b63e2963bfa06db180f36652989e9c",
+        "dependencies": {
+          "01-front/parts/001.js": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b",
+          "01-front/parts/002.js": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd",
+          "01-front/parts/003-approved.js": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa",
+          "01-front/parts/003-variants.js": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91",
+          "01-front/parts/003.js": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c",
+          "01-front/parts/005.js": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677",
+          "01-front/parts/corner-revision.js": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+        },
+        "coordinateSpace": "vehicle",
+        "vertexStride": 7,
+        "transform": "identity"
+      },
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "004",
+      "name": "Rechter diagonale motorkapplaat",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "approved",
+      "active": {
+        "revision": 1,
+        "source": "01-front/parts/004.js",
+        "sourceSha256": "dbe3cd3f3509ff9886d9fb7d7898278f8dfd0bba43f98dc82608275224312617",
+        "geometrySha256": "c8e4abacb515c742d4ff4f20d8cacb5c5bc3cc88275add01c5bdb10b2401ba14",
+        "dependencies": {
+          "01-front/parts/001.js": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b",
+          "01-front/parts/002.js": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd",
+          "01-front/parts/003-approved.js": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa",
+          "01-front/parts/003-variants.js": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91",
+          "01-front/parts/003.js": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c"
+        },
+        "coordinateSpace": "vehicle",
+        "vertexStride": 7,
+        "transform": "identity"
+      },
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "005",
+      "name": "Linker buitenste neusplaat",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "approved",
+      "active": {
+        "revision": 2,
+        "source": "01-front/parts/005-r2.js",
+        "sourceSha256": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741",
+        "geometrySha256": "b85309b57e4adda14508adf1827852ae6fa88b188b3572ae5cf9b46eb333ec84",
+        "dependencies": {
+          "01-front/parts/001.js": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b",
+          "01-front/parts/002.js": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd",
+          "01-front/parts/003-approved.js": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa",
+          "01-front/parts/003-variants.js": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91",
+          "01-front/parts/003.js": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c",
+          "01-front/parts/005.js": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677",
+          "01-front/parts/corner-revision.js": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc"
+        },
+        "coordinateSpace": "vehicle",
+        "vertexStride": 7,
+        "transform": "identity"
+      },
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "006",
+      "name": "Rechter buitenste neusplaat",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "007",
+      "name": "Linker koplampuitsparing",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "008",
+      "name": "Rechter koplampuitsparing",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "009",
+      "name": "Linker koplamp",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "010",
+      "name": "Rechter koplamp",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "011",
+      "name": "Horizontale lichtstrip",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "012",
+      "name": "Zwarte centrale frontplaat",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "013",
+      "name": "Onderste luchtopening",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "014",
+      "name": "Onderste splitter",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "015",
+      "name": "Linker bumperhoek",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "016",
+      "name": "Rechter bumperhoek",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "017",
+      "name": "Linker spatbord bovenoppervlak",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "018",
+      "name": "Rechter spatbord bovenoppervlak",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "019",
+      "name": "Linker wielkastopening",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "020",
+      "name": "Rechter wielkastopening",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "021",
+      "name": "Linker wielkastrand",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "022",
+      "name": "Rechter wielkastrand",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "023",
+      "name": "Linker overgang naar motorkap",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "024",
+      "name": "Rechter overgang naar motorkap",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "025",
+      "name": "Linker overgang naar deur",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "026",
+      "name": "Rechter overgang naar deur",
+      "owner": "01-front",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "027",
+      "name": "Linker schouderlijn",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "028",
+      "name": "Rechter schouderlijn",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "029",
+      "name": "Linker deurpaneel",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "030",
+      "name": "Rechter deurpaneel",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "031",
+      "name": "Linker zwarte onderzijde",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "032",
+      "name": "Rechter zwarte onderzijde",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "033",
+      "name": "Linker dorpel",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "034",
+      "name": "Rechter dorpel",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "035",
+      "name": "Linker deurnaad",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "036",
+      "name": "Rechter deurnaad",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "037",
+      "name": "Linker deurgreep",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "038",
+      "name": "Rechter deurgreep",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "039",
+      "name": "Linker zijmarker",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "040",
+      "name": "Rechter zijmarker",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "041",
+      "name": "Linker deurscharnier",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "042",
+      "name": "Rechter deurscharnier",
+      "owner": "02-side-and-doors",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "043",
+      "name": "Voorruitcontour",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "044",
+      "name": "Voorruitoppervlak",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "045",
+      "name": "Linker A-stijl",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "046",
+      "name": "Rechter A-stijl",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "047",
+      "name": "Linker zijruit",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "048",
+      "name": "Rechter zijruit",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "049",
+      "name": "Linker achterste zijruit",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "050",
+      "name": "Rechter achterste zijruit",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "051",
+      "name": "Dakglas",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "052",
+      "name": "Achterruit",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "053",
+      "name": "Linker zilveren dakrand",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "054",
+      "name": "Rechter zilveren dakrand",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "055",
+      "name": "Linker overgang naar achterdek",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "056",
+      "name": "Rechter overgang naar achterdek",
+      "owner": "03-roof-and-glass",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "057",
+      "name": "Linker achterste schouder",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "058",
+      "name": "Rechter achterste schouder",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "059",
+      "name": "Linker achterspatbord",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "060",
+      "name": "Rechter achterspatbord",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "061",
+      "name": "Linker achterwielkast",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "062",
+      "name": "Rechter achterwielkast",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "063",
+      "name": "Linker wielkastrand",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "064",
+      "name": "Rechter wielkastrand",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "065",
+      "name": "Linker overgang naar achterbumper",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "066",
+      "name": "Rechter overgang naar achterbumper",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "067",
+      "name": "Centraal achterdek",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "068",
+      "name": "Linker achterdekpaneel",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "069",
+      "name": "Rechter achterdekpaneel",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "070",
+      "name": "Achterlichtbehuizing",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "071",
+      "name": "Bovenste rode lichtstrip",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "072",
+      "name": "Onderste rode lichtstrip",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "073",
+      "name": "Zilveren achterpaneel",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "074",
+      "name": "Nummerplaatuitsparing",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "075",
+      "name": "Nummerplaat",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "076",
+      "name": "Linker zwarte bumperhoek",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "077",
+      "name": "Rechter zwarte bumperhoek",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "078",
+      "name": "Centrale zwarte achterplaat",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "079",
+      "name": "Eerste decoratieve ronde opening",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "080",
+      "name": "Tweede decoratieve ronde opening",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "081",
+      "name": "Derde decoratieve ronde opening",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "082",
+      "name": "Vierde decoratieve ronde opening",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "083",
+      "name": "Diffuserbasis",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "084",
+      "name": "Diffusercompartimenten",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "085",
+      "name": "Diffuservinnen",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "086",
+      "name": "Onderste achterlip",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "087",
+      "name": "Bovenoppervlak spoiler",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "088",
+      "name": "Onderoppervlak spoiler",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "089",
+      "name": "Linker eindplaat",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "090",
+      "name": "Rechter eindplaat",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "091",
+      "name": "Linker steun",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "092",
+      "name": "Rechter steun",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "093",
+      "name": "Spoileruitsparing",
+      "owner": "04-rear-and-spoiler",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "094",
+      "name": "Uitklapanimatie",
+      "owner": "04-rear-and-spoiler",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "095",
+      "name": "Voorste velgrand",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "096",
+      "name": "Voorste velgnaaf",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "097",
+      "name": "Voorste velgspaak",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "098",
+      "name": "Complete voorvelg",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "099",
+      "name": "Achterste velgrand",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "100",
+      "name": "Achterste velgnaaf",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "101",
+      "name": "Achterste velgspaak",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "102",
+      "name": "Complete achtervelg",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "103",
+      "name": "Voorste bandvorm",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "104",
+      "name": "Voorste bandenprofiel",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "105",
+      "name": "Achterste bandvorm",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "106",
+      "name": "Achterste bandenprofiel",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "107",
+      "name": "Voorste remschijf",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "108",
+      "name": "Achterste remschijf",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "109",
+      "name": "Voorste remklauw",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "110",
+      "name": "Achterste remklauw",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "111",
+      "name": "Complete voorwielassemblage",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "112",
+      "name": "Complete achterwielassemblage",
+      "owner": "05-wheels",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "113",
+      "name": "Interieurvloer",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "114",
+      "name": "Bestuurdersstoel",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "115",
+      "name": "Passagiersstoel",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "116",
+      "name": "Hoofdsteunen",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "117",
+      "name": "Veiligheidsgordels",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "118",
+      "name": "Dashboard",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "119",
+      "name": "Touchscreen",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "120",
+      "name": "Stuur",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "121",
+      "name": "Stuurkolom",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "122",
+      "name": "Middenconsole",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "123",
+      "name": "Gaspedaal",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "124",
+      "name": "Rempedaal",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "125",
+      "name": "Linker binnendeurpaneel",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "126",
+      "name": "Rechter binnendeurpaneel",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "127",
+      "name": "Binnenbekleding dak",
+      "owner": "06-interior",
+      "type": "geometry",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "128",
+      "name": "Zilveren carrosserielak",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "129",
+      "name": "Zwarte carrosserielak",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "130",
+      "name": "Getint glas",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "131",
+      "name": "Velgmateriaal",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "132",
+      "name": "Bandrubber",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "133",
+      "name": "Koolstofvezel",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "134",
+      "name": "Aluminiummateriaal",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "135",
+      "name": "Wit leder",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "136",
+      "name": "Zwart leder",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "137",
+      "name": "Witte ledverlichting",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "138",
+      "name": "Rode ledverlichting",
+      "owner": "07-materials",
+      "type": "material",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "139",
+      "name": "Rotatie voorwielen",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "140",
+      "name": "Rotatie achterwielen",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "141",
+      "name": "Stuurbeweging voorwielen",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "142",
+      "name": "Wielophanging",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "143",
+      "name": "Beweging carrosserie",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "144",
+      "name": "Opening linkerdeur",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "145",
+      "name": "Opening rechterdeur",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "146",
+      "name": "Stuurrotatie",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "147",
+      "name": "Gaspedaalbeweging",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "148",
+      "name": "Rempedaalbeweging",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "149",
+      "name": "Dynamische verlichting",
+      "owner": "08-animations",
+      "type": "animation",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    },
+    {
+      "id": "150",
+      "name": "Definitieve montage",
+      "owner": "09-assembly",
+      "type": "assembly",
+      "status": "missing",
+      "active": null,
+      "materialId": null,
+      "animationId": null
+    }
+  ],
+  "candidates": [
+    {
+      "id": "004",
+      "revision": 2,
+      "status": "awaiting-review",
+      "source": "01-front/parts/004-r2.js",
+      "sourceSha256": "e597ed07854c92ade55c355b308087182c2a12e2dbb16db87a6100d89a1d9df7",
+      "geometrySha256": "dab139f1757720c0a466ad1c866f71c8cd1a382fecc0b027320370749c2b4953",
+      "dependencies": {
+        "01-front/parts/001.js": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b",
+        "01-front/parts/002.js": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd",
+        "01-front/parts/003-approved.js": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa",
+        "01-front/parts/003-r3.js": "be870f3bf1a3286151dc6126c0d70c4bb5ba90f433e23ba68f776e18f6e5a7ab",
+        "01-front/parts/003-variants.js": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91",
+        "01-front/parts/003.js": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c",
+        "01-front/parts/005.js": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677",
+        "01-front/parts/corner-revision.js": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc",
+        "01-front/parts/mirror.js": "99bbe830485364c5e6e7ae0a1c88bd7bdba8e56fb1bdb76ba9dce04811a04ba5"
+      }
+    },
+    {
+      "id": "006",
+      "revision": 1,
+      "status": "awaiting-review",
+      "source": "01-front/parts/006.js",
+      "sourceSha256": "60e0baecf4451cc6cf5488456eb748b3d034956236af9f37286ad1d1a17544b1",
+      "geometrySha256": null,
+      "dependencies": {
+        "01-front/parts/001.js": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b",
+        "01-front/parts/002.js": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd",
+        "01-front/parts/003-approved.js": "2aaa89dd7777442b8f6092d2e899299bf2946a5fca1a00c217ff1fc8bdde7dfa",
+        "01-front/parts/003-variants.js": "482df90df0a236a2306059d0660f1c206699f2341bf7692b181315f87b52ad91",
+        "01-front/parts/003.js": "bc1680becf3b44577d34a5f3689f6ab36932a27002ad1264a604bb438267cb2c",
+        "01-front/parts/005-r2.js": "40b827c68e9d3880b1c3337b9a717760d362d8d3c2236cd9d37b020b1dd6f741",
+        "01-front/parts/005.js": "ca72d75dd547703da8a8b83ad29bac94955650bc66066018e93a541d828b9677",
+        "01-front/parts/corner-revision.js": "ac6b06a5ac5647ecb036447df1a38c0bc0bc9e0b17190a331250da6128799bbc",
+        "01-front/parts/mirror.js": "99bbe830485364c5e6e7ae0a1c88bd7bdba8e56fb1bdb76ba9dce04811a04ba5"
+      }
+    }
+  ]
+}
