@@ -1,0 +1,107 @@
+{
+  "execution": "V8 connector actual functions, ESM wrappers adapted; native runner supplied, not executed",
+  "pins": {
+    "rim": {
+      "commit": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+      "path": "05-wheels/parts/095.js",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sourceSha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+    },
+    "hub": {
+      "commit": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+      "path": "05-wheels/parts/096-r4.js",
+      "blob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+      "sourceSha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341"
+    },
+    "spoke": {
+      "commit": "ca26a706d9ce2cf328235d652fe745e5e466414c",
+      "path": "05-wheels/parts/097-r5.js",
+      "blob": "5494edbb5f7997ca0f21320955e5aa7832136f64",
+      "sourceSha256": "ac2c7b3948c33dc30675b31d727f417c198a571fa979dae99d36f5e6c6b858e8"
+    },
+    "spin": {
+      "commit": "71852341c125b897051eaf7ecf856413618d8043",
+      "path": "08-animations/parts/139.mjs",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+      "sourceSha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+    },
+    "steer": {
+      "commit": "71852341c125b897051eaf7ecf856413618d8043",
+      "path": "08-animations/parts/141.mjs",
+      "blob": "238eb39d30b2206883594720f513ef29fb5e6c4e",
+      "sourceSha256": "11e83326a4bb3de431285eb13addcf844fb5afda66d451b7331bfcdea4005cae"
+    }
+  },
+  "checks": 8,
+  "rows": [
+    {
+      "side": "left",
+      "triangles": 4896,
+      "rawSha256": "4bf092fd88970495f25fe03851c64daffeff7e2c44b485bb584fc593efe02392",
+      "quantizedSha256": "ee71babe5ed1952d9859b559d158255c65d570660b6dd5d018f3cfdc1239a328",
+      "min": [
+        -0.10455809533596039,
+        0.08827067166566849,
+        -0.01850546896457672
+      ],
+      "max": [
+        0.009999999776482582,
+        0.2746709883213043,
+        0.0801185742020607
+      ],
+      "normalMax": 4.1284745067038386e-8,
+      "negativeWinding": 0,
+      "degenerate": 0,
+      "endpointFacetDiagnostics": [
+        {
+          "host": "096",
+          "samples": 98,
+          "maxM": 3.5761590058231988e-9,
+          "hostFacets": 768
+        },
+        {
+          "host": "095",
+          "samples": 98,
+          "maxM": 1.2928513576892268e-8,
+          "hostFacets": 512
+        }
+      ],
+      "localVehicleTransformMaxM": 0
+    },
+    {
+      "side": "right",
+      "triangles": 4896,
+      "rawSha256": "0973e9a30ee231e2796e09e2140b48facbec86927df8f4e4edd873452b1d2739",
+      "quantizedSha256": "28e1f77e3a5ae46a8111fe964f36904064fc4dcfde8c223c8ec74acdfbf35f18",
+      "min": [
+        -0.009999999776482582,
+        0.08827067166566849,
+        -0.01850546896457672
+      ],
+      "max": [
+        0.10455809533596039,
+        0.2746709883213043,
+        0.0801185742020607
+      ],
+      "normalMax": 4.1284745067038386e-8,
+      "negativeWinding": 0,
+      "degenerate": 0,
+      "endpointFacetDiagnostics": [
+        {
+          "host": "096",
+          "samples": 98,
+          "maxM": 3.5761590058231988e-9,
+          "hostFacets": 768
+        },
+        {
+          "host": "095",
+          "samples": 98,
+          "maxM": 1.2928513576892268e-8,
+          "hostFacets": 512
+        }
+      ],
+      "localVehicleTransformMaxM": 0
+    }
+  ],
+  "limitations": "One spoke local study; sampled facet contact, no fused volume, actual mount, barrel/count/clearance or production binding."
+}
