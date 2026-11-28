@@ -1,3 +1,9 @@
 # Voortgang
 
-Higgsfield broncommit 3ffe38c3c570fd44241055e683b6c64506c921ae is geïmporteerd. 5/150 formeel goedgekeurd in bronregister. 006 en gerelateerde revisie 004-r2 zijn aanwezig maar wachten op expliciete registratie van goedkeuring. Zes originele foto's beschikbaar. Negen bronchecks geslaagd; GitHub-importtests moeten ook worden gedraaid. Afdelingen kunnen starten met de in CHAT_START.md beschreven verkennings- en interfaceopdrachten; geen definitieve modellen buiten afgesproken contracten.
+5/150 onderdelen formeel goedgekeurd; 004-r2 en 006 blijven kandidaten. Groep 001–005 inclusief correctieronde A blijft geregistreerd als goedgekeurd. Zie APPROVALS.json.
+- 2026-11-28: eerste audit opgeslagen; tien werkbranches, zes referenties.
+- PR #1 Shared gemerged als voorstel/documentatie, geen definitieve activatie. 12 contractgroepen beoordeeld; technische werkvrijgave in WORK_RELEASE_R1.md.
+- 9/9 baseline-tests en 1/1 Shared-test opnieuw geslaagd op exacte bronblobs; aanvullende meshdiagnostiek in TEST_RESULTS_2026-11-28.md.
+- Issues #2–#10 behandelen branchsync plus inhoudelijke blockers; per afdeling prototype/studie vrijgegeven. Definitieve interface- en gebruikersreview blijven open. Zie issuecomments voor actuele syncstatus.
+- CONCURRENCY R2 voorkomt blokkering bij louter coördinatordocumentatie.
+- Geen actieve modelgeometrie of goedkeuringsregister gewijzigd; geen Higgsfield-publicatie.
