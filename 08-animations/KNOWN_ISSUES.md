@@ -8,3 +8,5 @@
 R3: actual 095 and 002/005-r2/006/027 candidate meshes tested in hypothetical yaw/heave states. 002 has proxy overlap witnesses at +50 mm heave and inward 30-degree yaw on both sides. Not a real collision proof. Missing actual tire/arch/hub/caliper/kingpin/ride-height/travel; 50 mm below-ground proxy in negative heave is diagnostic, not approved motion. Full continuous clearance and production renderer binding remain blocked. No approved source change.
 
 R4: 140 real rear rim/assembly/hub/tire/caliper/steering-travel/renderer missing; mock only. 002 proxy overlap still open, expanded ±35 deg study adds unpadded witness poses; no actual collision or mechanical limit claim. Need full arches and actual kinematics, narrow-phase sweep and containment. No next part.
+
+R5: 141 actual steering axis, pivot, range/travel, rack linkage, knuckle, brakes/tire and actual arch unknown; 097 unavailable at checked head. 002 actual triangle vs solid proxy narrow phase detects 4 sample overlaps and continuous cells unresolved. No physical clearance, no final renderer binding. Full native adaptive wrapper pending; eight native subset groups passed. 139/140 preserved.

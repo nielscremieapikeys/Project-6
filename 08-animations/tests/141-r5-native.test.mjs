@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+const root=resolve(process.argv[2]??'.');
+const pins=[['08-animations/parts/139.mjs','7c6447fe1fec885aae260977b2a3f449d59cf84c'],['08-animations/parts/141.mjs','238eb39d30b2206883594720f513ef29fb5e6c4e'],['05-wheels/parts/095.js','92ef1883562fcfbb90cadf9f9dea20f81b271392'],['05-wheels/parts/096-r4.js','ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4'],['01-front/parts/001.js','b03c9c17b9ecf543419674459a5bdc4c05e3335b'],['01-front/parts/002.js','9785e9adfc301ba801b337052e106eebf75518c5']];
+const hash=b=>createHash('sha256').update(b).digest('hex'),sources={};
+for(const [p,b] of pins){const x=readFileSync(resolve(root,p));assert.equal(createHash('sha1').update('blob '+x.length+'\0').update(x).digest('hex'),b,p);sources[p]={blob:b,sha256:hash(x)}}
+const [A,T,W,H,N,F]=await Promise.all(pins.map(([p])=>import(pathToFileURL(resolve(root,p)).href)));
+const report={runtime:process.version,v8:process.versions.v8,sources,tests:[],mesh:{}};
+const check=(name,fn)=>{fn();report.tests.push({name,status:'PASS'})};
+const near=(a,b,t=1e-10)=>assert.ok(Math.abs(a-b)<=t,`${a} != ${b}`),p=(g,i)=>Array.from(g.subarray(i,i+3)),sub=(a,b)=>a.map((x,i)=>x-b[i]),dist=(a,b)=>Math.hypot(...sub(a,b)),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const cfg=side=>T.config({axis:[.12,1,.08],pivot:A.mock[side].map((x,i)=>x+[.023,-.03,.015][i]),center:A.mock[side],travelAxis:[0,1,0],minAngleRad:-.7,maxAngleRad:.7,minTravelM:-.05,maxTravelM:.05,rateRadPerSecond:1.2});
+check('native config/reset/invalid',()=>{const c=cfg('left');assert.deepEqual(T.reset(c),{angleRad:0,travelM:0});assert.throws(()=>T.config({...c,axis:[0,0,0]}));assert.throws(()=>T.state(c,.8,0));assert.throws(()=>T.advance(c,T.reset(c),{targetAngleRad:.1,travelM:0,dtSeconds:-1}));});
+check('native FPS and separate sides',()=>{for(const fps of [24,30,60,144,240]){let l=T.reset(cfg('left')),r=T.reset(cfg('right'));for(let i=0;i<fps;i++){l=T.advance(cfg('left'),l,{targetAngleRad:.5,travelM:.02,dtSeconds:1/fps});r=T.advance(cfg('right'),r,{targetAngleRad:-.3,travelM:0,dtSeconds:1/fps})}near(l.angleRad,.5);near(r.angleRad,-.3)}});
+check('native offset pivot and caliper',()=>{const c=cfg('left'),s=T.state(c,.4,.02),o={space:'vehicle',rotating:false,spinAngleRad:2};near(dist(T.transform(c,s,c.pivot,o),[c.pivot[0],c.pivot[1]+.02,c.pivot[2]]),0);const b=T.bindings(c,s,2);assert.equal(b.caliper.spinAngleRad,0);assert.ok(!b.spin.groups.includes('brakeCaliper'));near(dist(T.transform(c,s,[0,.1,0],{...o,space:'local'}),T.transform(c,s,[0,.1,0],{...o,space:'local',spinAngleRad:0})),0)});
+const fingerprint=g=>{const b=Buffer.alloc(g.length*4);for(let i=0;i<g.length;i++)b.writeInt32LE(Math.round(g[i]*1e6),i*4);return hash(b)};
+for(const side of ['left','right'])for(const [id,M] of [['095',W],['096',H]])check(side+' '+id+' native real geometry',()=>{const g=M.geometry({side,space:'local'}),c=cfg(side),s=T.state(c,.4,.03),o={space:'local',rotating:true,spinAngleRad:-1.3},raw=hash(new Uint8Array(g.buffer));let minDot=1,maxEdge=0,maxN=0;for(let i=0;i<g.length;i+=21){const q=[0,7,14].map(j=>T.transform(c,s,p(g,i+j),o)),ns=[0,7,14].map(j=>T.normal(c,s,p(g,i+j+3),o)),n=cross(sub(q[1],q[0]),sub(q[2],q[0]));for(let j=0;j<3;j++){minDot=Math.min(minDot,dot(n,ns[j])/(Math.hypot(...n)*Math.hypot(...ns[j])));maxEdge=Math.max(maxEdge,Math.abs(dist(q[j],q[(j+1)%3])-dist(p(g,i+j*7),p(g,i+(j+1)%3*7))));maxN=Math.max(maxN,Math.abs(Math.hypot(...ns[j])-Math.hypot(...p(g,i+j*7+3))))}}assert.ok(minDot>.99&&maxEdge<1e-10&&maxN<1e-10);assert.equal(hash(new Uint8Array(g.buffer)),raw);report.mesh[side+id]={triangles:g.length/21,rawSha256:raw,quantized1e6Sha256:fingerprint(g),minDot,maxEdge,maxN}});
+const hood=F.geometry();report.mesh.hood={rawSha256:hash(new Uint8Array(hood.buffer)),quantized1e6Sha256:fingerprint(hood),triangles:hood.length/21};
+check('native hood exact source and proxy vertex witnesses',()=>{for(const side of ['left','right']){const c=A.mock[side].map((x,i)=>x+(i===1?.05:0)),a=(side==='left'?-30:30)*Math.PI/180;let count=0;for(let i=0;i<hood.length;i+=7){const v=T.rotate(sub(p(hood,i),c),[0,1,0],-a);if(Math.abs(v[0])<.1275-2e-7&&Math.hypot(v[1],v[2])<.359-2e-7)count++}assert.equal(count,42)}assert.equal(hash(new Uint8Array(hood.buffer)),report.mesh.hood.rawSha256)});
+console.log(JSON.stringify(report,null,2));

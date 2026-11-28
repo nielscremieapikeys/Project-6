@@ -1,0 +1,1822 @@
+{
+  "round": "R5",
+  "sourceMain": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "runtime": "V8 tool isolate, exact fetched function bodies; native version not exposed",
+  "pins": [
+    {
+      "path": "08-animations/parts/139.mjs",
+      "ref": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c"
+    },
+    {
+      "path": "05-wheels/parts/095.js",
+      "ref": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392"
+    },
+    {
+      "path": "05-wheels/parts/096-r4.js",
+      "ref": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+      "blob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4"
+    },
+    {
+      "path": "01-front/parts/001.js",
+      "ref": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b"
+    },
+    {
+      "path": "01-front/parts/002.js",
+      "ref": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5"
+    },
+    {
+      "path": "01-front/parts/arch-envelope-r4.js",
+      "ref": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+      "blob": "e4515ff0236c6afcc147546fe411c2b8eade73d7"
+    }
+  ],
+  "source141SHA256": "11e83326a4bb3de431285eb13addcf844fb5afda66d451b7331bfcdea4005cae",
+  "rows": [
+    {
+      "name": "explicit config / invalid inputs / reset",
+      "status": "PASS"
+    },
+    {
+      "name": "FPS independence and independent left/right",
+      "status": "PASS"
+    },
+    {
+      "name": "rate before target; irregular time; explicit travel and no overshoot",
+      "status": "PASS"
+    },
+    {
+      "name": "offset inclined pivot invariant under steer; travel separate; caliper no spin",
+      "status": "PASS"
+    },
+    {
+      "name": "left 095 actual mesh composition, normals, winding and immutable buffers",
+      "status": "PASS"
+    },
+    {
+      "name": "left 096 actual mesh composition, normals, winding and immutable buffers",
+      "status": "PASS"
+    },
+    {
+      "name": "right 095 actual mesh composition, normals, winding and immutable buffers",
+      "status": "PASS"
+    },
+    {
+      "name": "right 096 actual mesh composition, normals, winding and immutable buffers",
+      "status": "PASS"
+    },
+    {
+      "name": "triangle/cylinder narrow phase negative and edge-only witnesses",
+      "status": "PASS"
+    },
+    {
+      "name": "actual 002 exact narrow-phase proxy and owner R4 witness counts",
+      "status": "PASS"
+    },
+    {
+      "name": "continuous 2D sweep cell classification, conservative motion bound",
+      "status": "PASS"
+    },
+    {
+      "name": "hood buffer unmodified and actual arch/kingpin unknown",
+      "status": "PASS"
+    }
+  ],
+  "metrics": {
+    "fps": {
+      "24": [
+        0.5,
+        -0.3
+      ],
+      "30": [
+        0.5,
+        -0.3
+      ],
+      "60": [
+        0.5,
+        -0.3
+      ],
+      "144": [
+        0.5,
+        -0.3
+      ],
+      "240": [
+        0.5,
+        -0.3
+      ]
+    },
+    "mesh": {
+      "left095": {
+        "triangles": 4096,
+        "vertexChecks": 36864,
+        "rawSha256": "ad64c7abafe313f5c4a6286e8878b391cf0279e71a2bc2b2b80ceff313061d67",
+        "vehicleRawSha256": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec",
+        "maxErrorM": 7.445123590423455e-8,
+        "maxNormalLengthError": 4.440892098500626e-16,
+        "minWindingDot": 0.9999246528219884,
+        "maxEdgeErrorM": 3.8163916471489756e-16,
+        "unchanged": true
+      },
+      "left096": {
+        "triangles": 13056,
+        "vertexChecks": 117504,
+        "rawSha256": "8118297f942c6ea204f752cb64e06a658ea57cfe6f9f786eaea40a824f78dc2b",
+        "vehicleRawSha256": null,
+        "maxErrorM": 1.1102230246251565e-16,
+        "maxNormalLengthError": 4.440892098500626e-16,
+        "minWindingDot": 0.9999664956955497,
+        "maxEdgeErrorM": 3.86843335142828e-16,
+        "unchanged": true
+      },
+      "right095": {
+        "triangles": 4096,
+        "vertexChecks": 36864,
+        "rawSha256": "d3a4730af03c47bad54599e4c4f67bc1d08be80a7f55f7eed76df235319b88ee",
+        "vehicleRawSha256": "f75d461258151ea70da615c581236d4eb737c09dc4766cd19282df8e8d7ff068",
+        "maxErrorM": 7.445123594220233e-8,
+        "maxNormalLengthError": 4.440892098500626e-16,
+        "minWindingDot": 0.9999246528219884,
+        "maxEdgeErrorM": 3.903127820947816e-16,
+        "unchanged": true
+      },
+      "right096": {
+        "triangles": 13056,
+        "vertexChecks": 117504,
+        "rawSha256": "46b52e7713570dce2ad6c4fa808044ad96eac7ac3587827aeeb1b1ed187b2b73",
+        "vehicleRawSha256": null,
+        "maxErrorM": 1.1102230246251565e-16,
+        "maxNormalLengthError": 4.440892098500626e-16,
+        "minWindingDot": 0.9999664956955505,
+        "maxEdgeErrorM": 3.885780586188048e-16,
+        "unchanged": true
+      }
+    },
+    "hood": {
+      "rawSha256": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+      "grid": [
+        {
+          "side": "left",
+          "deg": -35,
+          "y": -0.05,
+          "lowerBoundM": 0.03508114103539578,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": -35,
+          "y": 0,
+          "lowerBoundM": 0,
+          "possible": 4,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": -35,
+          "y": 0.05,
+          "lowerBoundM": 0,
+          "possible": 45,
+          "triangleHits": 44,
+          "insideVertexOccurrences": 78,
+          "firstTriangle": 6242
+        },
+        {
+          "side": "left",
+          "deg": -30,
+          "y": -0.05,
+          "lowerBoundM": 0.03532399192293055,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": -30,
+          "y": 0,
+          "lowerBoundM": 0.0009284002136329961,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": -30,
+          "y": 0.05,
+          "lowerBoundM": 0,
+          "possible": 27,
+          "triangleHits": 26,
+          "insideVertexOccurrences": 42,
+          "firstTriangle": 6082
+        },
+        {
+          "side": "left",
+          "deg": -15,
+          "y": -0.05,
+          "lowerBoundM": 0.053039264408041215,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": -15,
+          "y": 0,
+          "lowerBoundM": 0.032360557855622245,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": -15,
+          "y": 0.05,
+          "lowerBoundM": 0.018336312098217466,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 0,
+          "y": -0.05,
+          "lowerBoundM": 0.09954599096054306,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 0,
+          "y": 0,
+          "lowerBoundM": 0.09530331143201184,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 0,
+          "y": 0.05,
+          "lowerBoundM": 0.09292305762214373,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 15,
+          "y": -0.05,
+          "lowerBoundM": 0.11735110434721285,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 15,
+          "y": 0,
+          "lowerBoundM": 0.11735110434721285,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 15,
+          "y": 0.05,
+          "lowerBoundM": 0.11735110434721285,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 30,
+          "y": -0.05,
+          "lowerBoundM": 0.11051599387944444,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 30,
+          "y": 0,
+          "lowerBoundM": 0.11051599387944444,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 30,
+          "y": 0.05,
+          "lowerBoundM": 0.11051599387944444,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 35,
+          "y": -0.05,
+          "lowerBoundM": 0.10457752912731216,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 35,
+          "y": 0,
+          "lowerBoundM": 0.10457752912731216,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "left",
+          "deg": 35,
+          "y": 0.05,
+          "lowerBoundM": 0.10457752912731216,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": -35,
+          "y": -0.05,
+          "lowerBoundM": 0.10457752912731216,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": -35,
+          "y": 0,
+          "lowerBoundM": 0.10457752912731216,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": -35,
+          "y": 0.05,
+          "lowerBoundM": 0.10457752912731216,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": -30,
+          "y": -0.05,
+          "lowerBoundM": 0.11051599387944444,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": -30,
+          "y": 0,
+          "lowerBoundM": 0.11051599387944444,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": -30,
+          "y": 0.05,
+          "lowerBoundM": 0.11051599387944444,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": -15,
+          "y": -0.05,
+          "lowerBoundM": 0.11735110434721285,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": -15,
+          "y": 0,
+          "lowerBoundM": 0.11735110434721285,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": -15,
+          "y": 0.05,
+          "lowerBoundM": 0.11735110434721285,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 0,
+          "y": -0.05,
+          "lowerBoundM": 0.09954599096054306,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 0,
+          "y": 0,
+          "lowerBoundM": 0.09530331143201184,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 0,
+          "y": 0.05,
+          "lowerBoundM": 0.09292305762214373,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 15,
+          "y": -0.05,
+          "lowerBoundM": 0.053039264408041215,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 15,
+          "y": 0,
+          "lowerBoundM": 0.032360557855622245,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 15,
+          "y": 0.05,
+          "lowerBoundM": 0.018336312098217466,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 30,
+          "y": -0.05,
+          "lowerBoundM": 0.03532399192293055,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 30,
+          "y": 0,
+          "lowerBoundM": 0.0009284002136329961,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 30,
+          "y": 0.05,
+          "lowerBoundM": 0,
+          "possible": 28,
+          "triangleHits": 25,
+          "insideVertexOccurrences": 42,
+          "firstTriangle": 6238
+        },
+        {
+          "side": "right",
+          "deg": 35,
+          "y": -0.05,
+          "lowerBoundM": 0.03508114103539578,
+          "possible": 0,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 35,
+          "y": 0,
+          "lowerBoundM": 0,
+          "possible": 4,
+          "triangleHits": 0,
+          "insideVertexOccurrences": 0,
+          "firstTriangle": null
+        },
+        {
+          "side": "right",
+          "deg": 35,
+          "y": 0.05,
+          "lowerBoundM": 0,
+          "possible": 46,
+          "triangleHits": 43,
+          "insideVertexOccurrences": 78,
+          "firstTriangle": 6398
+        }
+      ],
+      "sweep": {
+        "left": {
+          "counts": {
+            "separated-all-poses": 17,
+            "unresolved": 13,
+            "contains-proxy-intersection": 2
+          },
+          "leaves": [
+            {
+              "yawDeg": [
+                -35,
+                -32.81249999999999
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615488,
+              "midpoint": {
+                "lowerBoundM": 0.02488048860918838,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -32.81249999999999,
+                -30.624999999999996
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.025036486805333186,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -35,
+                -32.81249999999999
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615488,
+              "midpoint": {
+                "lowerBoundM": 0.005494175750452625,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -32.81249999999999,
+                -30.624999999999996
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.006516390454494773,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -30.624999999999996,
+                -28.4375
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.02580931269690303,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -28.4375,
+                -26.249999999999996
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.027193651672613072,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -30.624999999999996,
+                -28.4375
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.008137572998697688,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -28.4375,
+                -26.249999999999996
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.010373657105599433,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -35,
+                -26.249999999999996
+              ],
+              "heaveM": [
+                0,
+                0.05
+              ],
+              "status": "contains-proxy-intersection",
+              "motionBoundM": 0.0540900769424619,
+              "midpoint": {
+                "lowerBoundM": 0,
+                "possible": 19,
+                "triangleHits": 16,
+                "insideVertexOccurrences": 24,
+                "firstTriangle": 6560
+              }
+            },
+            {
+              "yawDeg": [
+                -26.249999999999996,
+                -21.875000000000004
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.027045038471230944,
+              "midpoint": {
+                "lowerBoundM": 0.03023405489954648,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -26.249999999999996,
+                -24.062499999999996
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.013298522623608481,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -24.062499999999996,
+                -21.875000000000004
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.01697791418241427,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -21.875000000000004,
+                -17.5
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.027045038471230954,
+              "midpoint": {
+                "lowerBoundM": 0.03681128118136242,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -21.875000000000004,
+                -19.6875
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.021453136863365422,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -19.6875,
+                -17.5
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.026743799058059188,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -26.249999999999996,
+                -24.062499999999996
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0,
+                "possible": 2,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -24.062499999999996,
+                -21.875000000000004
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.004106975110970775,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -26.249999999999996,
+                -21.875000000000004
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "contains-proxy-intersection",
+              "motionBoundM": 0.027045038471230944,
+              "midpoint": {
+                "lowerBoundM": 0,
+                "possible": 10,
+                "triangleHits": 8,
+                "insideVertexOccurrences": 6,
+                "firstTriangle": 6082
+              }
+            },
+            {
+              "yawDeg": [
+                -21.875000000000004,
+                -19.6875
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.0097181855887725,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -19.6875,
+                -17.5
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.016125707072566716,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -21.875000000000004,
+                -19.6875
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.001430712517675653,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -19.6875,
+                -17.5
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.007709984921267961,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -17.5,
+                -13.124999999999998
+              ],
+              "heaveM": [
+                -0.05,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.03954503847123095,
+              "midpoint": {
+                "lowerBoundM": 0.04065933298549744,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -13.124999999999998,
+                -8.75
+              ],
+              "heaveM": [
+                -0.05,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.03954503847123095,
+              "midpoint": {
+                "lowerBoundM": 0.05431606038650063,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -17.5,
+                -13.124999999999998
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.02704503847123095,
+              "midpoint": {
+                "lowerBoundM": 0.027062724439927143,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -17.5,
+                -15.312499999999998
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.015713408002479206,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -15.312499999999998,
+                -13.124999999999998
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615474,
+              "midpoint": {
+                "lowerBoundM": 0.02459337979594804,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -13.124999999999998,
+                -8.75
+              ],
+              "heaveM": [
+                0,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.03954503847123095,
+              "midpoint": {
+                "lowerBoundM": 0.04121106823046733,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -8.75,
+                0
+              ],
+              "heaveM": [
+                -0.05,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.0540900769424619,
+              "midpoint": {
+                "lowerBoundM": 0.07871774765305632,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -8.75,
+                0
+              ],
+              "heaveM": [
+                0,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.0540900769424619,
+              "midpoint": {
+                "lowerBoundM": 0.07167814641087726,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                0,
+                17.5
+              ],
+              "heaveM": [
+                -0.05,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.1081801538849238,
+              "midpoint": {
+                "lowerBoundM": 0.11526148800361355,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                17.5,
+                35
+              ],
+              "heaveM": [
+                -0.05,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.1081801538849238,
+              "midpoint": {
+                "lowerBoundM": 0.1137830372894588,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            }
+          ],
+          "maxDepth": 7
+        },
+        "right": {
+          "counts": {
+            "separated-all-poses": 17,
+            "unresolved": 13,
+            "contains-proxy-intersection": 2
+          },
+          "leaves": [
+            {
+              "yawDeg": [
+                -35,
+                -17.5
+              ],
+              "heaveM": [
+                -0.05,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.1081801538849238,
+              "midpoint": {
+                "lowerBoundM": 0.1137830372894588,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                -17.5,
+                0
+              ],
+              "heaveM": [
+                -0.05,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.1081801538849238,
+              "midpoint": {
+                "lowerBoundM": 0.11526148800361355,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                0,
+                8.75
+              ],
+              "heaveM": [
+                -0.05,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.0540900769424619,
+              "midpoint": {
+                "lowerBoundM": 0.07871774765305632,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                0,
+                8.75
+              ],
+              "heaveM": [
+                0,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.0540900769424619,
+              "midpoint": {
+                "lowerBoundM": 0.07167814641087726,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                8.75,
+                13.124999999999998
+              ],
+              "heaveM": [
+                -0.05,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.03954503847123095,
+              "midpoint": {
+                "lowerBoundM": 0.05431606038650063,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                13.124999999999998,
+                17.5
+              ],
+              "heaveM": [
+                -0.05,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.03954503847123095,
+              "midpoint": {
+                "lowerBoundM": 0.04065933298549744,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                8.75,
+                13.124999999999998
+              ],
+              "heaveM": [
+                0,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.03954503847123095,
+              "midpoint": {
+                "lowerBoundM": 0.04121106823046733,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                13.124999999999998,
+                17.5
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.02704503847123095,
+              "midpoint": {
+                "lowerBoundM": 0.027062724439927143,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                13.124999999999998,
+                15.312499999999998
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615474,
+              "midpoint": {
+                "lowerBoundM": 0.02459337979594804,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                15.312499999999998,
+                17.5
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.015713408002479206,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                17.5,
+                21.875000000000004
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.027045038471230954,
+              "midpoint": {
+                "lowerBoundM": 0.03681128118136242,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                17.5,
+                19.6875
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.026743799058059188,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                19.6875,
+                21.875000000000004
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.021453136863365422,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                21.875000000000004,
+                26.249999999999996
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.027045038471230944,
+              "midpoint": {
+                "lowerBoundM": 0.03023405489954648,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                21.875000000000004,
+                24.062499999999996
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.01697791418241427,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                24.062499999999996,
+                26.249999999999996
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.013298522623608481,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                17.5,
+                19.6875
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.016125707072566716,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                19.6875,
+                21.875000000000004
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.0097181855887725,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                17.5,
+                19.6875
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.007709984921267961,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                19.6875,
+                21.875000000000004
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.001430712517675653,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                21.875000000000004,
+                24.062499999999996
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.004106975110970775,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                24.062499999999996,
+                26.249999999999996
+              ],
+              "heaveM": [
+                0,
+                0.025
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0,
+                "possible": 3,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                21.875000000000004,
+                26.249999999999996
+              ],
+              "heaveM": [
+                0.025,
+                0.05
+              ],
+              "status": "contains-proxy-intersection",
+              "motionBoundM": 0.027045038471230944,
+              "midpoint": {
+                "lowerBoundM": 0,
+                "possible": 10,
+                "triangleHits": 7,
+                "insideVertexOccurrences": 6,
+                "firstTriangle": 6238
+              }
+            },
+            {
+              "yawDeg": [
+                26.249999999999996,
+                28.4375
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.027193651672613072,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                28.4375,
+                30.624999999999996
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.02580931269690303,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                26.249999999999996,
+                28.4375
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615477,
+              "midpoint": {
+                "lowerBoundM": 0.010373657105599433,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                28.4375,
+                30.624999999999996
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.008137572998697688,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                30.624999999999996,
+                32.81249999999999
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.025036486805333186,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                32.81249999999999,
+                35
+              ],
+              "heaveM": [
+                -0.05,
+                -0.025
+              ],
+              "status": "separated-all-poses",
+              "motionBoundM": 0.019772519235615488,
+              "midpoint": {
+                "lowerBoundM": 0.02488048860918838,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                30.624999999999996,
+                32.81249999999999
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615467,
+              "midpoint": {
+                "lowerBoundM": 0.006516390454494773,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                32.81249999999999,
+                35
+              ],
+              "heaveM": [
+                -0.025,
+                0
+              ],
+              "status": "unresolved",
+              "motionBoundM": 0.019772519235615488,
+              "midpoint": {
+                "lowerBoundM": 0.005494175750452625,
+                "possible": 0,
+                "triangleHits": 0,
+                "insideVertexOccurrences": 0,
+                "firstTriangle": null
+              }
+            },
+            {
+              "yawDeg": [
+                26.249999999999996,
+                35
+              ],
+              "heaveM": [
+                0,
+                0.05
+              ],
+              "status": "contains-proxy-intersection",
+              "motionBoundM": 0.0540900769424619,
+              "midpoint": {
+                "lowerBoundM": 0,
+                "possible": 19,
+                "triangleHits": 16,
+                "insideVertexOccurrences": 24,
+                "firstTriangle": 6716
+              }
+            }
+          ],
+          "maxDepth": 7
+        }
+      }
+    }
+  },
+  "limits": "No tire/arch/knuckle mesh. Solid cylinder triangle intersection only; adaptive cells with midpoint witness not fully colliding, unresolved not accepted; no physical clearance."
+}

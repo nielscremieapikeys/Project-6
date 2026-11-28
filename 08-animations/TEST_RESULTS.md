@@ -55,3 +55,6 @@ Main 6935add687bb14f035bc51cadfe1a18b515ba248; own source 748d1d14b1654e53ae0d96
 19/19 140 unit groups + 7/7 additional diagnostic groups PASS. 1024 synthetic rear vertex comparisons (no real rear rim), 1,548,288 real 095 front rim checks. 002 R3 counts exactly reproduced; expanded 42 poses, 8 potential padded bounds overlaps and 4 unpadded witness poses. 057 four separate rear skin alternatives x 3 states, all 12 separated by lower bound >10 mm under proxy assumptions. No physical clearance acceptance. Eight exact pinned source blobs, full report and standalone Node/snapshot runner in tests/140-r4*. V8 execution only for R4, native Node/CI pending.
 
 Native R4 smoke: 11/11 PASS Node v22.16.0; both source Git blobs matched, SHA-256 recorded in R4 JSON. Full cross-PR wrapper still native pending; smoke overlaps unit cases and is not 11 additional unique requirements.
+
+## R5 — 141
+12/12 extended V8 groups, 8/8 native Node 22.16.0 groups; 308736 vertex comparisons, exact source hashes, five native/V8 raw mesh hashes equal. 42 hood/proxy states, four triangle/cylinder hits, continuous adaptive leaves per side 17 separated, 2 witness, 13 unresolved. No real clearance acceptance. Commands and limitations in parts/141-r5-review.md; exact evidence in tests/141-r5*.

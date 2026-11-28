@@ -1,0 +1,35 @@
+{
+  "id": "141",
+  "revision": 1,
+  "status": "candidate-not-user-approved",
+  "technicalRelease": false,
+  "productionActivation": false,
+  "sourceMain": "b2437ceb609b26da07320d5aa2a6b4fa5fde718e",
+  "interfaces": [
+    "IF-07",
+    "IF-11"
+  ],
+  "inputs": {
+    "axis": "explicit unit-normalized vector",
+    "pivot": "explicit vehicle-space",
+    "center": "explicit wheel center",
+    "travelAxis": "explicit vector",
+    "minAngleRad": null,
+    "maxAngleRad": null,
+    "minTravelM": null,
+    "maxTravelM": null,
+    "rateRadPerSecond": null
+  },
+  "dependencies": {
+    "approved139": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+    "approved140": "ec13b29e14bac90408a6961cb21f8491c1736b5e",
+    "actualKingpin": null,
+    "actualArch": null,
+    "actualTire": null,
+    "actualKnuckle": null,
+    "actualBrake": null,
+    "actualLimits": null,
+    "spoke097": null
+  },
+  "note": "No defaults for steering range, pivot, travel or rate; caller must explicitly supply hypothetical values."
+}

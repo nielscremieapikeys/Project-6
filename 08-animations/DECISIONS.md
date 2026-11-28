@@ -6,3 +6,5 @@ Baseline: ef9b4f5f277a0f40941997a4d655317e0bd47212. IF-07/IF-11 work release. Us
 R3: definitive user approval recorded for pinned 139 snapshot only; no technical release. Diagnostic parent order spin then yaw then translated center; wheel center yaw and +/-30 deg, +/-50 mm grid are hypotheses only, not limits. Preserve both 027 alternatives; no correction to approved 002. See 139-r3-review.md.
 
 R4: 140 separate candidate reuses immutable 139 primitives with rear-specific defaults/pivots and independent immutable state. No prior model change. Align broad-phase diagnostic with 05 R3 ±35 deg/+/-50 mm, 10 mm pad; not limits. Keep both 057 variants and technical tessellations separate. No automatic approval/activation.
+
+R5: 141 standalone opt-in steering, explicit user/caller configuration only, spin local +X then steer around vehicle pivot then travel translation; caliper no spin. Continuous proxy domain conservative cell classifier, no tolerance waiver; raw SHA256 authoritative, quantized fingerprint supplemental only. No approved 139/140 change.

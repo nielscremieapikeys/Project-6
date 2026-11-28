@@ -1,0 +1,117 @@
+{
+  "runtime": "v22.16.0",
+  "v8": "12.4.254.21-node.26",
+  "command": "node 08-animations/tests/141-r5-native.test.mjs [snapshot-root]",
+  "execution": "Native ES modules imported in a local isolated source snapshot, six exact Git blob SHA-1 values verified before execution. 8/8 groups PASS; full adaptive V8 suite not independently natively executed in this run.",
+  "sources": {
+    "08-animations/parts/139.mjs": {
+      "blob": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+      "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56",
+      "ref": "eb0c12dabbdf090028be87822c25fd74ad2c95f5"
+    },
+    "08-animations/parts/141.mjs": {
+      "blob": "238eb39d30b2206883594720f513ef29fb5e6c4e",
+      "sha256": "11e83326a4bb3de431285eb13addcf844fb5afda66d451b7331bfcdea4005cae",
+      "ref": "R5 candidate in this PR"
+    },
+    "05-wheels/parts/095.js": {
+      "blob": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb",
+      "ref": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3"
+    },
+    "05-wheels/parts/096-r4.js": {
+      "blob": "ceb89fa5ea5ab6e00ccdbc0f4ec4fd47fa371cd4",
+      "sha256": "c59ab829567b889fa238640b24ce04c2480966a7c198625faa9a6a5c401c9341",
+      "ref": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3"
+    },
+    "01-front/parts/001.js": {
+      "blob": "b03c9c17b9ecf543419674459a5bdc4c05e3335b",
+      "sha256": "8961f90eea6fc90bf913b6004e6e6110d642a3d56c7e74a3432df29d60c49c0b",
+      "ref": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd"
+    },
+    "01-front/parts/002.js": {
+      "blob": "9785e9adfc301ba801b337052e106eebf75518c5",
+      "sha256": "f51e4f4b61ad1f3bf557e61c4c0f7d887e448c24b0397016d547134e5ad756bd",
+      "ref": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd"
+    }
+  },
+  "tests": [
+    {
+      "name": "native config/reset/invalid",
+      "status": "PASS"
+    },
+    {
+      "name": "native FPS and separate sides",
+      "status": "PASS"
+    },
+    {
+      "name": "native offset pivot and caliper",
+      "status": "PASS"
+    },
+    {
+      "name": "left 095 native real geometry",
+      "status": "PASS"
+    },
+    {
+      "name": "left 096 native real geometry",
+      "status": "PASS"
+    },
+    {
+      "name": "right 095 native real geometry",
+      "status": "PASS"
+    },
+    {
+      "name": "right 096 native real geometry",
+      "status": "PASS"
+    },
+    {
+      "name": "native hood exact source and proxy vertex witnesses",
+      "status": "PASS"
+    }
+  ],
+  "mesh": {
+    "left095": {
+      "triangles": 4096,
+      "rawSha256": "ad64c7abafe313f5c4a6286e8878b391cf0279e71a2bc2b2b80ceff313061d67",
+      "quantized1e6Sha256": "c89501dd7e1f54870944abd011604442c4464d97019e355fee7347115b06984a",
+      "minDot": 0.9999246528219884,
+      "maxEdge": 3.8163916471489756e-16,
+      "maxN": 4.440892098500626e-16,
+      "matchesV8Raw": true
+    },
+    "left096": {
+      "triangles": 13056,
+      "rawSha256": "8118297f942c6ea204f752cb64e06a658ea57cfe6f9f786eaea40a824f78dc2b",
+      "quantized1e6Sha256": "f58043891af1501ac2fd02a372ce72b9c3a39b5978c045a2a620f97d11e141a8",
+      "minDot": 0.9999664956955497,
+      "maxEdge": 3.86843335142828e-16,
+      "maxN": 4.440892098500626e-16,
+      "matchesV8Raw": true
+    },
+    "right095": {
+      "triangles": 4096,
+      "rawSha256": "d3a4730af03c47bad54599e4c4f67bc1d08be80a7f55f7eed76df235319b88ee",
+      "quantized1e6Sha256": "ee8fd14c092b233e28559cff19952a462d198afe41c1ca76a37f154aaf441014",
+      "minDot": 0.9999246528219884,
+      "maxEdge": 3.903127820947816e-16,
+      "maxN": 4.440892098500626e-16,
+      "matchesV8Raw": true
+    },
+    "right096": {
+      "triangles": 13056,
+      "rawSha256": "46b52e7713570dce2ad6c4fa808044ad96eac7ac3587827aeeb1b1ed187b2b73",
+      "quantized1e6Sha256": "65ab9ec4555e4dbc0159f283bfb3ac50ee24e3fe4f96f0c04edf5cc3f3d04f29",
+      "minDot": 0.9999664956955505,
+      "maxEdge": 3.885780586188048e-16,
+      "maxN": 4.440892098500626e-16,
+      "matchesV8Raw": true
+    },
+    "hood": {
+      "triangles": 8032,
+      "rawSha256": "f0ca2ac07db0addd6b9fb5b7584fbcd801f29cf163ec2624bfafde02a07c54cc",
+      "quantized1e6Sha256": "a4e78bd5063c9b070f8e8d589fa804d38925d06e4178d32f7ac854b1639f643e",
+      "matchesV8Raw": true
+    }
+  },
+  "policy": "Raw SHA256 over exact Float32 bytes remains authoritative. Quantized fingerprint SHA256 over signed Int32 little-endian Math.round(Float32*1e6), all seven attributes and original ordering; supplementary only. Five native raw hashes exactly equal separately recorded V8 raw hashes, so same numeric records for these tested meshes; not a blanket runtime-equivalence claim. Tool isolate V8 version not exposed. Do not overwrite approved hash if a future runtime differs."
+}

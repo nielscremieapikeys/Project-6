@@ -4,8 +4,8 @@ Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast
 | Part | Taak | Status |
 |---|---|---|
 | 139 | Rotatie voorwielen | Definitief gebruikersgoedgekeurd, technische vrijloop open |
-| 140 | Rotatie achterwielen | R4 kandidaat, wacht op review |
-| 141 | Stuurbeweging voorwielen | Nog te doen |
+| 140 | Rotatie achterwielen | Definitief gebruikersgoedgekeurd, technische binding open |
+| 141 | Stuurbeweging voorwielen | R5 kandidaat, wacht op review |
 | 142 | Wielophanging | Nog te doen |
 | 143 | Beweging carrosserie | Nog te doen |
 | 144 | Opening linkerdeur | Nog te doen |
