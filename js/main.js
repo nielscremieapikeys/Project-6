@@ -257,28 +257,10 @@ for (const s of [-1, 1]) {
   headLights.push(sl);
 }
 
-const cubeRT = new THREE.WebGLCubeRenderTarget(256, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
-const cubeCam = new THREE.CubeCamera(0.5, 1500, cubeRT);
-scene.add(cubeCam);
-let cubeFrames = 0;
-let cubeBroken = false;
-function updateCubeReflections() {
-  cubeFrames++;
-  if (cubeFrames % 3 !== 0 || cubeBroken) return;
-  try {
-    cubeCam.position.set(player.pos.x, player.pos.y + 1.4, player.pos.z);
-    const hidden = [player.mesh, player.vehicle ? player.vehicle.mesh : null].filter(Boolean);
-    hidden.forEach(m => { m.visible = false; });
-    cubeCam.update(renderer, scene);
-    renderer.setRenderTarget(null);
-    hidden.forEach(m => { m.visible = true; });
-    if (player.vehicle && player.vehicle.bodyMat) player.vehicle.bodyMat.envMap = cubeRT.texture;
-    if (world.M.puddle.envMap !== cubeRT.texture) {
-      world.M.puddle.envMap = cubeRT.texture;
-      world.M.glassDark.envMap = cubeRT.texture;
-    }
-  } catch (e) { cubeBroken = true; }
-}
+canvas.addEventListener('webglcontextlost', (e) => {
+  e.preventDefault();
+  showFatal({ message: 'WebGL-context verloren \u2014 herlaad de pagina (F5)' });
+});
 
 const coneGeo = new THREE.CylinderGeometry(0.14, 1.7, 6.4, 14, 1, true);
 coneGeo.translate(0, -3.2, 0);
@@ -404,7 +386,6 @@ function frame(dt) {
       godrays.uniforms.uStrength.value = (!behind && onScreen) ? (env.godrayStrength || 0) : 0;
     } else godrays.uniforms.uStrength.value = 0;
     if (player.vehicle && typeof player.vehicle.setWet === 'function') player.vehicle.setWet(world.wet);
-    updateCubeReflections();
     droplets.uniforms.uTime.value = elapsed;
     droplets.uniforms.uStrength.value = Math.min(1, (info.rainRate || 0) * 1.3) * 0.8;
     droplets.uniforms.uAspect.value = camera.aspect;
