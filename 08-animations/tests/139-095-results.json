@@ -1,0 +1,243 @@
+{
+  "part": "139",
+  "revision": "R2-review",
+  "status": "candidate-test-only",
+  "mainReviewed": "6935add687bb14f035bc51cadfe1a18b515ba248",
+  "ownBaseline": "748d1d14b1654e53ae0d967aae729999bce7e42b",
+  "interfaces": [
+    "IF-07 R1",
+    "IF-11 R1"
+  ],
+  "execution": "V8 tool runtime: exact GitHub source text evaluated with ES export declarations removed; same test core as Node rerunner; no Node/CI run",
+  "sources": {
+    "animation": {
+      "commit": "748d1d14b1654e53ae0d967aae729999bce7e42b",
+      "path": "08-animations/parts/139.mjs",
+      "gitBlob": "7c6447fe1fec885aae260977b2a3f449d59cf84c",
+      "sha256": "7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56"
+    },
+    "wheel": {
+      "pr": 14,
+      "commit": "a6571c600b3f0aafd2f30d3a1802dfaf7fc83709",
+      "path": "05-wheels/parts/095.js",
+      "gitBlob": "92ef1883562fcfbb90cadf9f9dea20f81b271392",
+      "sha256": "54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb"
+    }
+  },
+  "hashEncoding": "Float32 little-endian, 7 values/vertex, including normals/tone; before/after within same run; cross-engine trig may change last bits",
+  "baselineTests": {
+    "passed": 21,
+    "rows": [
+      {
+        "name": "zero state and zero distance",
+        "status": "PASS"
+      },
+      {
+        "name": "forward negative +X spin",
+        "status": "PASS"
+      },
+      {
+        "name": "reverse positive +X spin",
+        "status": "PASS"
+      },
+      {
+        "name": "one revolution circumference",
+        "status": "PASS"
+      },
+      {
+        "name": "independent distances in turns",
+        "status": "PASS"
+      },
+      {
+        "name": "per-wheel radius",
+        "status": "PASS"
+      },
+      {
+        "name": "30 FPS over two seconds",
+        "status": "PASS"
+      },
+      {
+        "name": "60 FPS over two seconds",
+        "status": "PASS"
+      },
+      {
+        "name": "144 FPS over two seconds",
+        "status": "PASS"
+      },
+      {
+        "name": "irregular dt",
+        "status": "PASS"
+      },
+      {
+        "name": "forward then reverse",
+        "status": "PASS"
+      },
+      {
+        "name": "zero time and explicit reset",
+        "status": "PASS"
+      },
+      {
+        "name": "invalid radii and distances rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "invalid time, speed and state rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "unwrapped interpolation and bounds",
+        "status": "PASS"
+      },
+      {
+        "name": "both mock pivots invariant",
+        "status": "PASS"
+      },
+      {
+        "name": "identity, inverse, translation and unchanged source",
+        "status": "PASS"
+      },
+      {
+        "name": "normal rigid transform and unit length",
+        "status": "PASS"
+      },
+      {
+        "name": "rolling contact velocity zero at no slip",
+        "status": "PASS"
+      },
+      {
+        "name": "caliper excluded from spin groups both sides",
+        "status": "PASS"
+      },
+      {
+        "name": "mock caliper point stays fixed while rotor moves",
+        "status": "PASS"
+      }
+    ]
+  },
+  "crossTests": {
+    "passed": 17,
+    "rows": [
+      {
+        "name": "095 metadata: spaces, pivots and axis match IF-07/11",
+        "status": "PASS"
+      },
+      {
+        "name": "left: actual candidate buffers and default vehicle space",
+        "status": "PASS"
+      },
+      {
+        "name": "left: local and vehicle neutral coordinate equivalence",
+        "status": "PASS"
+      },
+      {
+        "name": "left: correct pivot fixed and axle points fixed",
+        "status": "PASS"
+      },
+      {
+        "name": "left: six spin states through actual 095 mesh, local/vehicle equivalent",
+        "status": "PASS"
+      },
+      {
+        "name": "left: triangle edges and winding preserved at forward quarter-turn",
+        "status": "PASS"
+      },
+      {
+        "name": "left: wrong zero vehicle pivot / double local translation detected",
+        "status": "PASS"
+      },
+      {
+        "name": "left: controller distance uses tire radius, not rim radius",
+        "status": "PASS"
+      },
+      {
+        "name": "left: source geometry SHA-256 unchanged after all transforms",
+        "status": "PASS"
+      },
+      {
+        "name": "right: actual candidate buffers and default vehicle space",
+        "status": "PASS"
+      },
+      {
+        "name": "right: local and vehicle neutral coordinate equivalence",
+        "status": "PASS"
+      },
+      {
+        "name": "right: correct pivot fixed and axle points fixed",
+        "status": "PASS"
+      },
+      {
+        "name": "right: six spin states through actual 095 mesh, local/vehicle equivalent",
+        "status": "PASS"
+      },
+      {
+        "name": "right: triangle edges and winding preserved at forward quarter-turn",
+        "status": "PASS"
+      },
+      {
+        "name": "right: wrong zero vehicle pivot / double local translation detected",
+        "status": "PASS"
+      },
+      {
+        "name": "right: controller distance uses tire radius, not rim radius",
+        "status": "PASS"
+      },
+      {
+        "name": "right: source geometry SHA-256 unchanged after all transforms",
+        "status": "PASS"
+      }
+    ]
+  },
+  "angleStatesRad": [
+    0,
+    1.5707963267948966,
+    -1.5707963267948966,
+    6.283185307179586,
+    0.37,
+    -3.9
+  ],
+  "tolerance": {
+    "spaceM": 2e-7,
+    "rigidMath": 1e-10
+  },
+  "metrics": {
+    "left": {
+      "triangles": 4096,
+      "vertices": 12288,
+      "vehicleSha256Before": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec",
+      "localSha256Before": "ad64c7abafe313f5c4a6286e8878b391cf0279e71a2bc2b2b80ceff313061d67",
+      "maxSpaceErrorM": 7.445123600758131e-8,
+      "maxRadiusErrorM": 2.220446049250313e-16,
+      "maxEdgeErrorM": 2.7755575615628914e-17,
+      "maxNormalLengthError": 4.440892098500626e-16,
+      "maxInverseErrorM": 2.482534153247273e-16,
+      "maxAxialErrorM": 0,
+      "maxNormalSpaceError": 0,
+      "minWindingDot": 0.9999245525420766,
+      "wrongPivotMaxErrorM": 2.0590298686517396,
+      "vehicleSha256After": "9ca2958047b69c4613409b1930f90f8b9012bae7f3e5e695de491d1024ff5bec",
+      "localSha256After": "ad64c7abafe313f5c4a6286e8878b391cf0279e71a2bc2b2b80ceff313061d67"
+    },
+    "right": {
+      "triangles": 4096,
+      "vertices": 12288,
+      "vehicleSha256Before": "f75d461258151ea70da615c581236d4eb737c09dc4766cd19282df8e8d7ff068",
+      "localSha256Before": "d3a4730af03c47bad54599e4c4f67bc1d08be80a7f55f7eed76df235319b88ee",
+      "maxSpaceErrorM": 7.445123600758131e-8,
+      "maxRadiusErrorM": 2.220446049250313e-16,
+      "maxEdgeErrorM": 2.7755575615628914e-17,
+      "maxNormalLengthError": 4.440892098500626e-16,
+      "maxInverseErrorM": 2.482534153247273e-16,
+      "maxAxialErrorM": 0,
+      "maxNormalSpaceError": 0,
+      "minWindingDot": 0.9999245525420766,
+      "wrongPivotMaxErrorM": 2.0590298686517396,
+      "vehicleSha256After": "f75d461258151ea70da615c581236d4eb737c09dc4766cd19282df8e8d7ff068",
+      "localSha256After": "d3a4730af03c47bad54599e4c4f67bc1d08be80a7f55f7eed76df235319b88ee"
+    }
+  },
+  "limitations": [
+    "095 is only a rim ring, not 111; no hub, tire, real caliper, steering/suspension or collision clearance test",
+    "Source coordinates provisional; .359 rolling radius is not .295 rim radius",
+    "No renderer binding or model approval"
+  ]
+}

@@ -1,0 +1,16 @@
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import * as A from '../parts/139.mjs';
+import {runCross} from './139-095-cross-core.mjs';
+const wheelCommit='a6571c600b3f0aafd2f30d3a1802dfaf7fc83709';
+const hash=b=>createHash('sha256').update(b).digest('hex');
+const repo=fileURLToPath(new URL('../../',import.meta.url));
+const raw=execFileSync('git',['show',wheelCommit+':05-wheels/parts/095.js'],{cwd:repo});
+const anim=readFileSync(new URL('../parts/139.mjs',import.meta.url));
+if(hash(raw)!=='54ddb1e14d4c79b2e1e17fcab9d73905321d8d410468fb6e865ee1279caf05bb'||hash(anim)!=='7f2c28c70eda8ca3d42ca4d14a74c1d2463d611f033bf7d7076ef225062bbf56')throw Error('Pinned source SHA-256 mismatch; update test explicitly after review');
+const W=await import('data:text/javascript;base64,'+raw.toString('base64'));
+const {cases,...report}=runCross(A,W,hash);
+console.log(JSON.stringify(report,null,2));
+if(report.rows.some(r=>r.status!=='PASS'))process.exitCode=1;

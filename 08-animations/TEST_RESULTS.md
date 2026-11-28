@@ -25,3 +25,25 @@ Executed 21 tests in JavaScript V8 tool runtime, using the same function declara
 - PASS rolling contact velocity zero at no slip
 - PASS caliper excluded from spin groups both sides
 - PASS mock caliper point stays fixed while rotor moves
+
+## R2 actual 095 cross-PR review
+
+Main 6935add687bb14f035bc51cadfe1a18b515ba248; own source 748d1d14b1654e53ae0d967aae729999bce7e42b; pinned 095 a6571c600b3f0aafd2f30d3a1802dfaf7fc83709. 21/21 original tests and 17/17 new tests passed using exact fetched sources in V8 (not Node/CI). 4096 triangles per side and space, six states, four Float32 LE geometry SHA-256 hashes equal before/after. Full measurements and source hashes: tests/139-095-results.json. Reproducible test commands and binding proposal: parts/139-r2-review.md. SVG actual rim vertex projection, not PBR or clearance validation.
+
+- PASS 095 metadata: spaces, pivots and axis match IF-07/11
+- PASS left: actual candidate buffers and default vehicle space
+- PASS left: local and vehicle neutral coordinate equivalence
+- PASS left: correct pivot fixed and axle points fixed
+- PASS left: six spin states through actual 095 mesh, local/vehicle equivalent
+- PASS left: triangle edges and winding preserved at forward quarter-turn
+- PASS left: wrong zero vehicle pivot / double local translation detected
+- PASS left: controller distance uses tire radius, not rim radius
+- PASS left: source geometry SHA-256 unchanged after all transforms
+- PASS right: actual candidate buffers and default vehicle space
+- PASS right: local and vehicle neutral coordinate equivalence
+- PASS right: correct pivot fixed and axle points fixed
+- PASS right: six spin states through actual 095 mesh, local/vehicle equivalent
+- PASS right: triangle edges and winding preserved at forward quarter-turn
+- PASS right: wrong zero vehicle pivot / double local translation detected
+- PASS right: controller distance uses tire radius, not rim radius
+- PASS right: source geometry SHA-256 unchanged after all transforms
