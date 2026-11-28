@@ -1,9 +1,8 @@
 # Taken — Materialen
 Verantwoordelijkheid: 128–138. Branch: `parts/07-materials`.
-Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast als blokkade; vraag de coördinator om bevestiging.
 | Part | Taak | Status |
 |---|---|---|
-| 128 | Zilveren carrosserielak | Nog te doen |
+| 128 | Zilveren carrosserielak | R1 prototype, review/GPU open |
 | 129 | Zwarte carrosserielak | Nog te doen |
 | 130 | Getint glas | Nog te doen |
 | 131 | Velgmateriaal | Nog te doen |

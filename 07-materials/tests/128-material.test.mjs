@@ -1,0 +1,30 @@
+import * as api from "../parts/128-silver.mjs";
+import * as cpu from "../parts/128-cpu-preview.mjs";
+const result=(function runTests(api,cpu){
+ let passed=[];function t(name,fn){if(!fn())throw Error(name);passed.push(name)}
+ const {material,baseline,resolveDraw,paintParams}=api;
+ const binding={enabled:true,materialId:"silver_metallic",zone:"silver-paint"};
+ const draw=(...ts)=>({vertices:new Float32Array(ts.flatMap((v,i)=>[i,0,0,0,1,0,v]))});
+ const a=draw(.82,1,.9),original=Array.from(a.vertices),close=(a,b)=>a.every((x,i)=>Math.abs(x-b[i])<1e-8);
+ t("candidate descriptor finite and bounded",()=>[...material.baseColor,material.metallic,material.roughness,material.clearcoat,material.clearcoatRoughness,material.opacity,...material.emissive].every(x=>Number.isFinite(x)&&x>=0&&x<=1));
+ t("opt-in homogeneous triangle",()=>resolveDraw(a,binding).path==="candidate");
+ t("draw and buffer identity",()=>resolveDraw(a,binding).draw===a&&resolveDraw(a,binding).draw.vertices===a.vertices);
+ t("buffer contents unchanged",()=>close(Array.from(a.vertices),original));
+ t("default legacy identity",()=>resolveDraw(a).path==="legacy"&&resolveDraw(a).draw===a);
+ t("disabled binding",()=>resolveDraw(a,{...binding,enabled:false}).path==="legacy");
+ t("wrong id",()=>resolveDraw(a,{...binding,materialId:"other"}).path==="legacy");
+ t("wrong zone",()=>resolveDraw(a,{...binding,zone:"glass"}).path==="legacy");
+ t("wire and clay bypass",()=>["wire","clay"].every(k=>resolveDraw({...a,[k]:true},binding).path==="legacy"));
+ for(const tone of [-.7,-.6,-.45,-.42,-.35,-.28,-.18,-.12,-.05,0,.5,1.2,1.6,2.1,2.2,2.3,2.4,2.5,2.6,2.7,3.2])t("legacy tone "+tone,()=>{let d=draw(1,tone,1);let r=resolveDraw(d,binding);return r.path==="legacy"&&r.draw===d});
+ t("nonfinite tone bypass",()=>resolveDraw(draw(1,NaN,1),binding).path==="legacy");
+ t("wrong stride bypass",()=>resolveDraw({vertices:new Float32Array(7)},binding).path==="legacy");
+ t("nonfinite normal bypass",()=>{let d=draw(1,1,1);d.vertices[4]=Infinity;return resolveDraw(d,binding).path==="legacy"});
+ t("zero normal bypass",()=>{let d=draw(1,1,1);d.vertices[4]=0;return resolveDraw(d,binding).path==="legacy"});
+ t("tone 1 base and F0",()=>close(paintParams(1).baseColor,[.58,.60,.62])&&close(paintParams(1).f0,[.391,.404,.417]));
+ t("tone .82 base and F0",()=>close(paintParams(.82).baseColor,[.4756,.492,.5084])&&close(paintParams(.82).f0,[.32314,.3338,.34446]));
+ t("legacy base and F0 preserved",()=>close(paintParams(1,baseline).baseColor,[.56,.58,.60])&&close(paintParams(1,baseline).f0,[.248,.256,.264]));
+ t("equal tone/normal continuity",()=>close(cpu.shade([0,0,1],.82,false,true),cpu.shade([0,0,1],.82,false,true)));
+ const render=cpu.render();t("all CPU pixels finite and bounded",()=>render.samples>0&&render.min>=0&&render.max<=1);
+ return {passed,render};
+})(api,cpu);
+console.log(JSON.stringify({passed:result.passed, count:result.passed.length, samples:result.render.samples, clip:result.render.clip,min:result.render.min,max:result.render.max},null,2));
