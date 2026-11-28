@@ -14,3 +14,7 @@
 - [x] R3 intake en aanvullende native diagnostiek; zie R3_COORDINATOR_REVIEW.md.
 - [x] R4 beperkte nieuwe kandidaatstudies en correcties vrijgegeven.
 - [ ] Beoordeel R4 opleveringen, nieuwe revisies en technische blokkades; geen activatie zonder release.
+
+- [x] R4 final intake, independent tests and technical gate across all 21 approved IDs.
+- [x] Release eight R5 candidate studies and assign remaining technical blockers.
+- [ ] R5 intake: review new studies and repairs; verify latest source pins and variant decisions, no new activation until all relevant gates pass.

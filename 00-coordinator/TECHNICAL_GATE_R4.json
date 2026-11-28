@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "reviewMain": "59a8867d2dc1c81aa3702d1ed2ed3216d4c94ce9",
+  "reviewedHeads": {
+    "11": "eb0c12dabbdf090028be87822c25fd74ad2c95f5",
+    "12": "4965e265751d1925b1b2d665efb948aa3db6cbce",
+    "13": "cd868f2c75a63de5124f1ef58316c0b5a7b523f6",
+    "14": "8ede406e4649a6d9e3aefe27e3cf7f7bf948dfd3",
+    "15": "42d66fad437d40bd38b4cbb618425990025948d2",
+    "16": "08aab7a8592a4d5451685532b1bf4ada4935135b",
+    "17": "cb839cc1feb996cf746cb0bda6f58342464413a9",
+    "18": "a1143c5c9890f027d2b040b861a6e918e1752e17",
+    "19": "46e0e1f5daf5e2ec07632f15e60e90468e2f36dd",
+    "20": "ef9fda19f511c22f0bc04d527c4b1adb1f35dc0f"
+  },
+  "userApprovalRegisters": {
+    "USER_APPROVALS_R1.json": "2da1828a7b2e578387791010e08f64b8db70c7f5",
+    "USER_APPROVALS_R4.json": "b282a65526b1528b4583c73eb730f50d1f176358"
+  },
+  "activeRegisterBlob": "eec0025f96b1df594f3ec3b815d790b00a035130",
+  "uniqueUserApprovedPartIds": 21,
+  "activeLockedCount": 5,
+  "newTechnicalActivations": 0,
+  "activeExisting": [
+    {
+      "id": "001",
+      "status": "preserve-existing-active",
+      "newTechnicalCertification": false
+    },
+    {
+      "id": "002",
+      "status": "preserve-existing-active",
+      "newTechnicalCertification": false
+    },
+    {
+      "id": "003",
+      "status": "preserve-existing-active",
+      "newTechnicalCertification": false
+    },
+    {
+      "id": "004",
+      "status": "preserve-existing-active",
+      "newTechnicalCertification": false
+    },
+    {
+      "id": "005",
+      "status": "preserve-existing-active",
+      "newTechnicalCertification": false
+    }
+  ],
+  "pending": [
+    {
+      "id": "006",
+      "owner": 19,
+      "block": "IF01: approved right cheek original overlaps, miter alternate has variable projected thickness and coplanar contact; active 004 R1 incompatible; unresolved hood joints and coherent pair selection.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "007",
+      "owner": 19,
+      "block": "A/B contour guide only; 1.5mm debug offset, no actual aperture, recess depth or final variant.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "027",
+      "owner": 18,
+      "block": "A/B choice open; IF04 actual door/glass/hinge and IF05 thickness/endcap unresolved.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "028",
+      "owner": 18,
+      "block": "A/B choice open; 13/13 skin seam only; runtime raw B mesh hash differs, actual door and physical wall unresolved.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "043",
+      "owner": 17,
+      "block": "A/B contour, not complete windshield joint; B needs cowl; IF04 physical seal/thickness open.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "044",
+      "owner": 17,
+      "block": "A/B choice; B 103.078mm offset; open glass skin, seal/physical thickness and renderer binding absent.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "057",
+      "owner": 15,
+      "block": "R2/R3 and family selection open; 13/13 R3 skin not physical wall fit; IF06/07 incomplete.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "058",
+      "owner": 15,
+      "block": "Four family/revision combinations, no selection; right skin alignment verified, physical wall/arch/glass missing.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "095",
+      "owner": 14,
+      "block": "Rim standalone mesh passes, final mounting/bead-seat/offset/brake/arch and actual wheel assembly unknown.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "096",
+      "owner": 14,
+      "block": "Local hub geometry passes; real mounting, spoke/barrel, brake bore/hat/clearance not established.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "113",
+      "owner": 13,
+      "block": "R1 A/B and four R3 options open; R2-top below mock base, real firewall/sill/floor and full cabin not known.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "114",
+      "owner": 13,
+      "block": "Seat local topology and placement diagnostics pass; rail/vehicle placement/closure/occupant geometry absent; raw hash runtime variance.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "128",
+      "owner": 12,
+      "block": "CPU binding and software GLES pass; actual production zone provenance, WebGL and source invalidation not accepted.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "129",
+      "owner": 12,
+      "block": "Same production binding gate; black paint study, no final zone assignment.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "139",
+      "owner": 11,
+      "block": "Pure spin core independently passes; actual tire radius/pivot/assembly and collision-free steering/suspension binding not established.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    },
+    {
+      "id": "140",
+      "owner": 11,
+      "block": "Pure rear spin core independently passes; rear rim/tire/assembly and actual rolling radius/pivot absent.",
+      "status": "user-approved-technical-release-blocked",
+      "productionActivation": false,
+      "variantSelected": null
+    }
+  ],
+  "pendingActivePartRevisions": [
+    {
+      "id": "004",
+      "revision": "004-r2",
+      "owner": 19,
+      "block": "IF01: must resolve complete paired shell with 006, preserve existing active 004 R1."
+    },
+    {
+      "id": "005",
+      "revision": "R4-miter",
+      "owner": 19,
+      "block": "0 strict detected but 392 mating coplanar pairs and .409603mm sampled projected min thickness; physical contact policy and hood seam remain open."
+    }
+  ],
+  "stableReadOnlyTestFixtures": [
+    "095",
+    "096",
+    "139",
+    "140",
+    "128",
+    "129"
+  ],
+  "fixtureMeaning": "Standalone diagnostics pass; frozen source pins can be used as read-only integration tests. Not a final technical lock or activation.",
+  "variantSelection": null,
+  "productionMergeAuthorized": false,
+  "productionReady": false
+}
