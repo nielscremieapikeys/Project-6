@@ -1,3 +1,9 @@
+# ACTIVE RELEASE: P1-A
+
+User authorized P1-A on 2026-11-29. Read `00-coordinator/WORK_RELEASE_P1.md` and `shared/p1/DATUM_CONTRACT.json` first. That release overrides the historical P0 modelling/branch restrictions below only for its expressly allowed provisional work. Canonical V3 assets are in main; the external ZIP is optional. The older 360-masterprompt image set is not proven equivalent to V2/V3. No old geometry, automatic approvals, locks or activation. Use new `p1/<department>` branches and scoped output paths from the release.
+
+---
+
 # Nieuwe reconstructie — Fase P0 (referenties eerst)
 
 Alle eerdere geometrie, gebruikersgoedkeuringen, actieve locks, varianten en technische releases zijn voor deze nieuwe reconstructie vervallen. De vorige versie blijft alleen historisch beschikbaar via archive/pre-rebuild-2026-11-29 en de oude branches. Gebruik geen oude modelcode als startpunt. 0/150 ontwikkeld, 0/150 goedgekeurd, 0/150 actief.
