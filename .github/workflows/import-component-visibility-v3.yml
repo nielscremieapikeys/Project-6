@@ -1,0 +1,116 @@
+name: Import Component Visibility Atlas V3
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/import-component-visibility-v3.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project6-visibility-v3-import
+  cancel-in-progress: false
+
+jobs:
+  import-atlas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Download and verify the published atlas
+        shell: bash
+        run: |
+          set -euo pipefail
+          URL="https://d2ol7oe51mr4n9.cloudfront.net/user_3MPy66MzkVDVyQUyUdGkcAuSg1J/75dea31e-b09c-469a-835e-b9124b8c2e38.zip"
+          EXPECTED_SHA256="d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935"
+          curl --fail --location --retry 3 --retry-delay 2 "$URL" -o /tmp/component-visibility-v3.zip
+          ACTUAL_SHA256="$(sha256sum /tmp/component-visibility-v3.zip | cut -d ' ' -f 1)"
+          echo "Downloaded archive SHA-256: $ACTUAL_SHA256"
+          test "$ACTUAL_SHA256" = "$EXPECTED_SHA256"
+          python - <<'PY'
+          import zipfile
+          p = "/tmp/component-visibility-v3.zip"
+          with zipfile.ZipFile(p) as z:
+              names = [i.filename for i in z.infolist() if not i.is_dir()]
+              assert len(names) == 320, f"Expected 320 files, found {len(names)}"
+              required = [
+                  "overview/frame_01_large.png",
+                  "component_sheets/frame_01_component_visibility.png",
+                  "component_visibility_index.json",
+                  "component_visibility_index.csv",
+                  "measurements.json",
+                  "features.csv",
+                  "segments.csv",
+                  "corners.csv",
+                  "SHA256SUMS.txt",
+              ]
+              missing = [n for n in required if n not in names]
+              assert not missing, f"Missing required archive entries: {missing}"
+              for name in names:
+                  assert not name.startswith("/") and ".." not in name.split("/"), f"Unsafe archive path: {name}"
+              print(f"Archive validation passed: {len(names)} files")
+          PY
+
+      - name: Extract verified image assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          DEST="shared/references/component-visibility-v3"
+          mkdir -p "$DEST"
+          python - <<'PY'
+          import zipfile
+          archive = "/tmp/component-visibility-v3.zip"
+          destination = "shared/references/component-visibility-v3"
+          with zipfile.ZipFile(archive) as z:
+              for info in z.infolist():
+                  if info.is_dir() or info.filename == "README.md":
+                      continue
+                  z.extract(info, destination)
+          PY
+          cd "$DEST"
+          sha256sum -c SHA256SUMS.txt
+          test "$(find overview -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
+          test "$(find component_sheets -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
+          test "$(find feature_crops -type f | wc -l)" -eq 247
+          test "$(find source -type f | wc -l)" -eq 16
+          test "$(find clean_source -type f | wc -l)" -eq 16
+
+      - name: Write import manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          DEST="shared/references/component-visibility-v3"
+          cat > "$DEST/IMPORT_MANIFEST.md" <<'EOF'
+          # Component Visibility Atlas V3 — GitHub import
+
+          - Source: the published V3 archive documented in this directory's README.
+          - Archive SHA-256: `d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935`
+          - Archive entries verified: 320 files.
+          - Included: 16 enlarged overview images, 16 component sheets, 247 feature crops, 16 source frames, 16 neutral-background cut-outs, measurement/index data and per-file checksums.
+          - The archive README was not used to overwrite the coordinator's canonical README.
+          - This import adds reference assets only. It does not change any part geometry, approval, active revision, lock state or production status.
+          EOF
+          echo "Imported file count: $(find "$DEST" -type f | wc -l)"
+          du -sh "$DEST"
+
+      - name: Commit and push atlas assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shared/references/component-visibility-v3
+          if git diff --cached --quiet; then
+            echo "No atlas asset changes to commit."
+            exit 0
+          fi
+          git commit -m "Add verified Component Visibility Atlas V3 assets"
+          git push origin HEAD:main
