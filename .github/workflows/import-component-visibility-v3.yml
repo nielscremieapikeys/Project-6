@@ -25,23 +25,38 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: Download and verify the published atlas
+      - name: Download, verify, extract and commit the atlas
         shell: bash
         run: |
-          set -euo pipefail
-          URL="https://d2ol7oe51mr4n9.cloudfront.net/user_3MPy66MzkVDVyQUyUdGkcAuSg1J/75dea31e-b09c-469a-835e-b9124b8c2e38.zip"
-          EXPECTED_SHA256="d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935"
-          curl --fail --location --retry 3 --retry-delay 2 "$URL" -o /tmp/component-visibility-v3.zip
-          ACTUAL_SHA256="$(sha256sum /tmp/component-visibility-v3.zip | cut -d ' ' -f 1)"
-          echo "Downloaded archive SHA-256: $ACTUAL_SHA256"
-          test "$ACTUAL_SHA256" = "$EXPECTED_SHA256"
           python - <<'PY'
+          import hashlib
+          import re
+          import shutil
+          import subprocess
+          import urllib.request
           import zipfile
-          p = "/tmp/component-visibility-v3.zip"
-          with zipfile.ZipFile(p) as z:
-              names = [i.filename for i in z.infolist() if not i.is_dir()]
-              assert len(names) == 320, f"Expected 320 files, found {len(names)}"
-              required = [
+          from pathlib import Path, PurePosixPath
+
+          url = "https://d2ol7oe51mr4n9.cloudfront.net/user_3MPy66MzkVDVyQUyUdGkcAuSg1J/75dea31e-b09c-469a-835e-b9124b8c2e38.zip"
+          expected_archive_sha256 = "d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935"
+          archive = Path("/tmp/component-visibility-v3.zip")
+          with urllib.request.urlopen(url, timeout=120) as response, archive.open("wb") as output:
+              shutil.copyfileobj(response, output)
+
+          actual_archive_sha256 = hashlib.sha256(archive.read_bytes()).hexdigest()
+          print("Archive SHA-256:", actual_archive_sha256)
+          if actual_archive_sha256 != expected_archive_sha256:
+              raise SystemExit("Published archive checksum does not match the coordinator README.")
+
+          destination = Path("shared/references/component-visibility-v3")
+          destination.mkdir(parents=True, exist_ok=True)
+
+          with zipfile.ZipFile(archive) as package:
+              entries = [item for item in package.infolist() if not item.is_dir()]
+              if len(entries) != 320:
+                  raise SystemExit(f"Expected 320 archive files, found {len(entries)}.")
+
+              required = {
                   "overview/frame_01_large.png",
                   "component_sheets/frame_01_component_visibility.png",
                   "component_visibility_index.json",
@@ -51,104 +66,86 @@ jobs:
                   "segments.csv",
                   "corners.csv",
                   "SHA256SUMS.txt",
-              ]
-              missing = [n for n in required if n not in names]
-              assert not missing, f"Missing required archive entries: {missing}"
-              for name in names:
-                  assert not name.startswith("/") and ".." not in name.split("/"), f"Unsafe archive path: {name}"
-              print(f"Archive validation passed: {len(names)} files")
-          PY
+              }
+              names = {item.filename for item in entries}
+              missing = sorted(required - names)
+              if missing:
+                  raise SystemExit(f"Missing required archive entries: {missing}")
 
-      - name: Extract verified image assets
-        shell: bash
-        run: |
-          set -euo pipefail
-          DEST="shared/references/component-visibility-v3"
-          mkdir -p "$DEST"
-          python - <<'PY'
-          import zipfile
-          archive = "/tmp/component-visibility-v3.zip"
-          destination = "shared/references/component-visibility-v3"
-          with zipfile.ZipFile(archive) as z:
-              for info in z.infolist():
-                  if info.is_dir() or info.filename == "README.md":
+              for item in entries:
+                  relative = PurePosixPath(item.filename)
+                  if relative.is_absolute() or ".." in relative.parts:
+                      raise SystemExit(f"Unsafe archive path: {item.filename}")
+                  if item.filename == "README.md":
                       continue
-                  z.extract(info, destination)
+                  target = destination.joinpath(*relative.parts)
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  with package.open(item) as source, target.open("wb") as output:
+                      shutil.copyfileobj(source, output)
+
+          checksum_file = destination / "SHA256SUMS.txt"
+          checksum_text = checksum_file.read_text(encoding="utf-8")
+          checksum_text = checksum_text.replace("\\n", "\n")
+          verified = 0
+          for line in checksum_text.splitlines():
+              match = re.match(r"^([0-9a-fA-F]{64})\s+(.+?)\s*$", line)
+              if not match:
+                  continue
+              expected, relative_name = match.groups()
+              relative_name = relative_name.lstrip("*")
+              if relative_name == "README.md":
+                  continue
+              target = destination / relative_name
+              if not target.is_file():
+                  raise SystemExit(f"Checksum target is missing: {relative_name}")
+              actual = hashlib.sha256(target.read_bytes()).hexdigest()
+              if actual.lower() != expected.lower():
+                  raise SystemExit(f"Checksum mismatch: {relative_name}")
+              verified += 1
+
+          if verified < 300:
+              raise SystemExit(f"Only {verified} per-file checksums were verified.")
+
+          counts = {
+              "overview": len(list((destination / "overview").glob("*.png"))),
+              "component_sheets": len(list((destination / "component_sheets").glob("*.png"))),
+              "feature_crops": len([p for p in (destination / "feature_crops").rglob("*") if p.is_file()]),
+              "source": len(list((destination / "source").glob("*.png"))),
+              "clean_source": len(list((destination / "clean_source").glob("*.png"))),
+          }
+          expected_counts = {
+              "overview": 16,
+              "component_sheets": 16,
+              "feature_crops": 247,
+              "source": 16,
+              "clean_source": 16,
+          }
+          if counts != expected_counts:
+              raise SystemExit(f"Image count mismatch: {counts}")
+
+          manifest = destination / "IMPORT_MANIFEST.md"
+          manifest.write_text(
+              "# Component Visibility Atlas V3 — GitHub import\n\n"
+              f"- Archive SHA-256: `{actual_archive_sha256}`\n"
+              "- Archive entries: 320\n"
+              f"- Per-file checksums verified: {verified}\n"
+              "- Images: 16 overview, 16 component sheets, 247 feature crops, "
+              "16 original source frames and 16 neutral-background cut-outs.\n"
+              "- Measurement/index files and checksum manifest included.\n"
+              "- Canonical coordinator README preserved.\n"
+              "- Reference assets only: no model geometry, approvals, active revisions, "
+              "lock states or production statuses were changed.\n",
+              encoding="utf-8",
+          )
+
+          subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+          subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
+          subprocess.run(["git", "add", "shared/references/component-visibility-v3"], check=True)
+          staged = subprocess.run(["git", "diff", "--cached", "--quiet"])
+          if staged.returncode == 0:
+              print("No new atlas assets to commit.")
+          else:
+              subprocess.run(["git", "commit", "-m", "Add verified Component Visibility Atlas V3 assets"], check=True)
+              subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)
+          print("Atlas import completed. Verified checksums:", verified, "Image counts:", counts)
           PY
-          cd "$DEST"
-          grep -v '  README.md
-          test "$(find overview -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
-          test "$(find component_sheets -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
-          test "$(find feature_crops -type f | wc -l)" -eq 247
-          test "$(find source -type f | wc -l)" -eq 16
-          test "$(find clean_source -type f | wc -l)" -eq 16
-
-      - name: Write import manifest
-        shell: bash
-        run: |
-          set -euo pipefail
-          DEST="shared/references/component-visibility-v3"
-          cat > "$DEST/IMPORT_MANIFEST.md" <<'EOF'
-          # Component Visibility Atlas V3 — GitHub import
-
-          - Source: the published V3 archive documented in this directory's README.
-          - Archive SHA-256: `d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935`
-          - Archive entries verified: 320 files.
-          - Included: 16 enlarged overview images, 16 component sheets, 247 feature crops, 16 source frames, 16 neutral-background cut-outs, measurement/index data and per-file checksums.
-          - The archive README was not used to overwrite the coordinator's canonical README.
-          - This import adds reference assets only. It does not change any part geometry, approval, active revision, lock state or production status.
-          EOF
-          echo "Imported file count: $(find "$DEST" -type f | wc -l)"
-          du -sh "$DEST"
-
-      - name: Commit and push atlas assets
-        shell: bash
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add shared/references/component-visibility-v3
-          if git diff --cached --quiet; then
-            echo "No atlas asset changes to commit."
-            exit 0
-          fi
-          git commit -m "Add verified Component Visibility Atlas V3 assets"
-          git push origin HEAD:main
- SHA256SUMS.txt | sha256sum -c -
-          test "$(find overview -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
-          test "$(find component_sheets -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
-          test "$(find feature_crops -type f | wc -l)" -eq 247
-          test "$(find source -type f | wc -l)" -eq 16
-          test "$(find clean_source -type f | wc -l)" -eq 16
-
-      - name: Write import manifest
-        shell: bash
-        run: |
-          set -euo pipefail
-          DEST="shared/references/component-visibility-v3"
-          cat > "$DEST/IMPORT_MANIFEST.md" <<'EOF'
-          # Component Visibility Atlas V3 — GitHub import
-
-          - Source: the published V3 archive documented in this directory's README.
-          - Archive SHA-256: `d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935`
-          - Archive entries verified: 320 files.
-          - Included: 16 enlarged overview images, 16 component sheets, 247 feature crops, 16 source frames, 16 neutral-background cut-outs, measurement/index data and per-file checksums.
-          - The archive README was not used to overwrite the coordinator's canonical README.
-          - This import adds reference assets only. It does not change any part geometry, approval, active revision, lock state or production status.
-          EOF
-          echo "Imported file count: $(find "$DEST" -type f | wc -l)"
-          du -sh "$DEST"
-
-      - name: Commit and push atlas assets
-        shell: bash
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add shared/references/component-visibility-v3
-          if git diff --cached --quiet; then
-            echo "No atlas asset changes to commit."
-            exit 0
-          fi
-          git commit -m "Add verified Component Visibility Atlas V3 assets"
-          git push origin HEAD:main
