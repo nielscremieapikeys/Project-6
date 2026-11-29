@@ -43,3 +43,6 @@ The validation script uses only Node built-ins. It checks source manifests, coun
 - No hidden/occluded panel or underbody geometry.
 - No live V3 website regression by this department; browser context exposed the legacy view and unauthenticated page access failed.
 - No production model, geometry, approval, active lock or technical gate.
+
+
+Additional V3 data checks: 150/150 selected feature instances are bound to their source feature number and closed/open flag from `features.csv`. The evidence matrix explicitly includes all native pixel anchors, each segment length and slope, and each corner turn/interior angle/local 2D radius. The 16 V3 overlays display the correct feature numbers and closed/open paths.
