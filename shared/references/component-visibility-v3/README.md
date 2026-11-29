@@ -27,7 +27,7 @@ Expand-Archive -Path "Project6_component_visibility_atlas_v3.zip" -DestinationPa
 Linux/macOS:
 
 ```bash
-curl -fL "https://d2ol7oe51mr4n9.cloudfront.net/user_3MPy66MzkVDVyQUyUdGkcAuSg1J/75dea31e-b09f-469a-835e-b9124b8c2e38.zip" -o Project6_component_visibility_atlas_v3.zip
+curl -fL "https://d2ol7oe51mr4n9.cloudfront.net/user_3MPy66MzkVDVyQUyUdGkcAuSg1J/75dea31e-b09c-469a-835e-b9124b8c2e38.zip" -o Project6_component_visibility_atlas_v3.zip
 unzip Project6_component_visibility_atlas_v3.zip -d Project6_component_visibility_atlas_v3
 ```
 
