@@ -1,0 +1,606 @@
+{
+  "epoch": "rebuild-2026-11-29",
+  "total": 150,
+  "parts": [
+    {
+      "id": "001",
+      "title": "Centrale neusrand"
+    },
+    {
+      "id": "002",
+      "title": "Centrale motorkapplaat"
+    },
+    {
+      "id": "003",
+      "title": "Linker diagonale motorkapplaat"
+    },
+    {
+      "id": "004",
+      "title": "Rechter diagonale motorkapplaat"
+    },
+    {
+      "id": "005",
+      "title": "Linker buitenste neusplaat"
+    },
+    {
+      "id": "006",
+      "title": "Rechter buitenste neusplaat"
+    },
+    {
+      "id": "007",
+      "title": "Linker koplampuitsparing"
+    },
+    {
+      "id": "008",
+      "title": "Rechter koplampuitsparing"
+    },
+    {
+      "id": "009",
+      "title": "Linker koplamp"
+    },
+    {
+      "id": "010",
+      "title": "Rechter koplamp"
+    },
+    {
+      "id": "011",
+      "title": "Horizontale lichtstrip"
+    },
+    {
+      "id": "012",
+      "title": "Zwarte centrale frontplaat"
+    },
+    {
+      "id": "013",
+      "title": "Onderste luchtopening"
+    },
+    {
+      "id": "014",
+      "title": "Onderste splitter"
+    },
+    {
+      "id": "015",
+      "title": "Linker bumperhoek"
+    },
+    {
+      "id": "016",
+      "title": "Rechter bumperhoek"
+    },
+    {
+      "id": "017",
+      "title": "Linker spatbord bovenoppervlak"
+    },
+    {
+      "id": "018",
+      "title": "Rechter spatbord bovenoppervlak"
+    },
+    {
+      "id": "019",
+      "title": "Linker wielkastopening"
+    },
+    {
+      "id": "020",
+      "title": "Rechter wielkastopening"
+    },
+    {
+      "id": "021",
+      "title": "Linker wielkastrand"
+    },
+    {
+      "id": "022",
+      "title": "Rechter wielkastrand"
+    },
+    {
+      "id": "023",
+      "title": "Linker overgang naar motorkap"
+    },
+    {
+      "id": "024",
+      "title": "Rechter overgang naar motorkap"
+    },
+    {
+      "id": "025",
+      "title": "Linker overgang naar deur"
+    },
+    {
+      "id": "026",
+      "title": "Rechter overgang naar deur"
+    },
+    {
+      "id": "027",
+      "title": "Linker schouderlijn"
+    },
+    {
+      "id": "028",
+      "title": "Rechter schouderlijn"
+    },
+    {
+      "id": "029",
+      "title": "Linker deurpaneel"
+    },
+    {
+      "id": "030",
+      "title": "Rechter deurpaneel"
+    },
+    {
+      "id": "031",
+      "title": "Linker zwarte onderzijde"
+    },
+    {
+      "id": "032",
+      "title": "Rechter zwarte onderzijde"
+    },
+    {
+      "id": "033",
+      "title": "Linker dorpel"
+    },
+    {
+      "id": "034",
+      "title": "Rechter dorpel"
+    },
+    {
+      "id": "035",
+      "title": "Linker deurnaad"
+    },
+    {
+      "id": "036",
+      "title": "Rechter deurnaad"
+    },
+    {
+      "id": "037",
+      "title": "Linker deurgreep"
+    },
+    {
+      "id": "038",
+      "title": "Rechter deurgreep"
+    },
+    {
+      "id": "039",
+      "title": "Linker zijmarker"
+    },
+    {
+      "id": "040",
+      "title": "Rechter zijmarker"
+    },
+    {
+      "id": "041",
+      "title": "Linker deurscharnier"
+    },
+    {
+      "id": "042",
+      "title": "Rechter deurscharnier"
+    },
+    {
+      "id": "043",
+      "title": "Voorruitcontour"
+    },
+    {
+      "id": "044",
+      "title": "Voorruitoppervlak"
+    },
+    {
+      "id": "045",
+      "title": "Linker A-stijl"
+    },
+    {
+      "id": "046",
+      "title": "Rechter A-stijl"
+    },
+    {
+      "id": "047",
+      "title": "Linker zijruit"
+    },
+    {
+      "id": "048",
+      "title": "Rechter zijruit"
+    },
+    {
+      "id": "049",
+      "title": "Linker achterste zijruit"
+    },
+    {
+      "id": "050",
+      "title": "Rechter achterste zijruit"
+    },
+    {
+      "id": "051",
+      "title": "Dakglas"
+    },
+    {
+      "id": "052",
+      "title": "Achterruit"
+    },
+    {
+      "id": "053",
+      "title": "Linker zilveren dakrand"
+    },
+    {
+      "id": "054",
+      "title": "Rechter zilveren dakrand"
+    },
+    {
+      "id": "055",
+      "title": "Linker overgang naar achterdek"
+    },
+    {
+      "id": "056",
+      "title": "Rechter overgang naar achterdek"
+    },
+    {
+      "id": "057",
+      "title": "Linker achterste schouder"
+    },
+    {
+      "id": "058",
+      "title": "Rechter achterste schouder"
+    },
+    {
+      "id": "059",
+      "title": "Linker achterspatbord"
+    },
+    {
+      "id": "060",
+      "title": "Rechter achterspatbord"
+    },
+    {
+      "id": "061",
+      "title": "Linker achterwielkast"
+    },
+    {
+      "id": "062",
+      "title": "Rechter achterwielkast"
+    },
+    {
+      "id": "063",
+      "title": "Linker wielkastrand"
+    },
+    {
+      "id": "064",
+      "title": "Rechter wielkastrand"
+    },
+    {
+      "id": "065",
+      "title": "Linker overgang naar achterbumper"
+    },
+    {
+      "id": "066",
+      "title": "Rechter overgang naar achterbumper"
+    },
+    {
+      "id": "067",
+      "title": "Centraal achterdek"
+    },
+    {
+      "id": "068",
+      "title": "Linker achterdekpaneel"
+    },
+    {
+      "id": "069",
+      "title": "Rechter achterdekpaneel"
+    },
+    {
+      "id": "070",
+      "title": "Achterlichtbehuizing"
+    },
+    {
+      "id": "071",
+      "title": "Bovenste rode lichtstrip"
+    },
+    {
+      "id": "072",
+      "title": "Onderste rode lichtstrip"
+    },
+    {
+      "id": "073",
+      "title": "Zilveren achterpaneel"
+    },
+    {
+      "id": "074",
+      "title": "Nummerplaatuitsparing"
+    },
+    {
+      "id": "075",
+      "title": "Nummerplaat"
+    },
+    {
+      "id": "076",
+      "title": "Linker zwarte bumperhoek"
+    },
+    {
+      "id": "077",
+      "title": "Rechter zwarte bumperhoek"
+    },
+    {
+      "id": "078",
+      "title": "Centrale zwarte achterplaat"
+    },
+    {
+      "id": "079",
+      "title": "Eerste decoratieve ronde opening"
+    },
+    {
+      "id": "080",
+      "title": "Tweede decoratieve ronde opening"
+    },
+    {
+      "id": "081",
+      "title": "Derde decoratieve ronde opening"
+    },
+    {
+      "id": "082",
+      "title": "Vierde decoratieve ronde opening"
+    },
+    {
+      "id": "083",
+      "title": "Diffuserbasis"
+    },
+    {
+      "id": "084",
+      "title": "Diffusercompartimenten"
+    },
+    {
+      "id": "085",
+      "title": "Diffuservinnen"
+    },
+    {
+      "id": "086",
+      "title": "Onderste achterlip"
+    },
+    {
+      "id": "087",
+      "title": "Bovenoppervlak spoiler"
+    },
+    {
+      "id": "088",
+      "title": "Onderoppervlak spoiler"
+    },
+    {
+      "id": "089",
+      "title": "Linker eindplaat"
+    },
+    {
+      "id": "090",
+      "title": "Rechter eindplaat"
+    },
+    {
+      "id": "091",
+      "title": "Linker steun"
+    },
+    {
+      "id": "092",
+      "title": "Rechter steun"
+    },
+    {
+      "id": "093",
+      "title": "Spoileruitsparing"
+    },
+    {
+      "id": "094",
+      "title": "Uitklapanimatie"
+    },
+    {
+      "id": "095",
+      "title": "Voorste velgrand"
+    },
+    {
+      "id": "096",
+      "title": "Voorste velgnaaf"
+    },
+    {
+      "id": "097",
+      "title": "Voorste velgspaak"
+    },
+    {
+      "id": "098",
+      "title": "Complete voorvelg"
+    },
+    {
+      "id": "099",
+      "title": "Achterste velgrand"
+    },
+    {
+      "id": "100",
+      "title": "Achterste velgnaaf"
+    },
+    {
+      "id": "101",
+      "title": "Achterste velgspaak"
+    },
+    {
+      "id": "102",
+      "title": "Complete achtervelg"
+    },
+    {
+      "id": "103",
+      "title": "Voorste bandvorm"
+    },
+    {
+      "id": "104",
+      "title": "Voorste bandenprofiel"
+    },
+    {
+      "id": "105",
+      "title": "Achterste bandvorm"
+    },
+    {
+      "id": "106",
+      "title": "Achterste bandenprofiel"
+    },
+    {
+      "id": "107",
+      "title": "Voorste remschijf"
+    },
+    {
+      "id": "108",
+      "title": "Achterste remschijf"
+    },
+    {
+      "id": "109",
+      "title": "Voorste remklauw"
+    },
+    {
+      "id": "110",
+      "title": "Achterste remklauw"
+    },
+    {
+      "id": "111",
+      "title": "Complete voorwielassemblage"
+    },
+    {
+      "id": "112",
+      "title": "Complete achterwielassemblage"
+    },
+    {
+      "id": "113",
+      "title": "Interieurvloer"
+    },
+    {
+      "id": "114",
+      "title": "Bestuurdersstoel"
+    },
+    {
+      "id": "115",
+      "title": "Passagiersstoel"
+    },
+    {
+      "id": "116",
+      "title": "Hoofdsteunen"
+    },
+    {
+      "id": "117",
+      "title": "Veiligheidsgordels"
+    },
+    {
+      "id": "118",
+      "title": "Dashboard"
+    },
+    {
+      "id": "119",
+      "title": "Touchscreen"
+    },
+    {
+      "id": "120",
+      "title": "Stuur"
+    },
+    {
+      "id": "121",
+      "title": "Stuurkolom"
+    },
+    {
+      "id": "122",
+      "title": "Middenconsole"
+    },
+    {
+      "id": "123",
+      "title": "Gaspedaal"
+    },
+    {
+      "id": "124",
+      "title": "Rempedaal"
+    },
+    {
+      "id": "125",
+      "title": "Linker binnendeurpaneel"
+    },
+    {
+      "id": "126",
+      "title": "Rechter binnendeurpaneel"
+    },
+    {
+      "id": "127",
+      "title": "Binnenbekleding dak"
+    },
+    {
+      "id": "128",
+      "title": "Zilveren carrosserielak"
+    },
+    {
+      "id": "129",
+      "title": "Zwarte carrosserielak"
+    },
+    {
+      "id": "130",
+      "title": "Getint glas"
+    },
+    {
+      "id": "131",
+      "title": "Velgmateriaal"
+    },
+    {
+      "id": "132",
+      "title": "Bandrubber"
+    },
+    {
+      "id": "133",
+      "title": "Koolstofvezel"
+    },
+    {
+      "id": "134",
+      "title": "Aluminiummateriaal"
+    },
+    {
+      "id": "135",
+      "title": "Wit leder"
+    },
+    {
+      "id": "136",
+      "title": "Zwart leder"
+    },
+    {
+      "id": "137",
+      "title": "Witte ledverlichting"
+    },
+    {
+      "id": "138",
+      "title": "Rode ledverlichting"
+    },
+    {
+      "id": "139",
+      "title": "Rotatie voorwielen"
+    },
+    {
+      "id": "140",
+      "title": "Rotatie achterwielen"
+    },
+    {
+      "id": "141",
+      "title": "Stuurbeweging voorwielen"
+    },
+    {
+      "id": "142",
+      "title": "Wielophanging"
+    },
+    {
+      "id": "143",
+      "title": "Beweging carrosserie"
+    },
+    {
+      "id": "144",
+      "title": "Opening linkerdeur"
+    },
+    {
+      "id": "145",
+      "title": "Opening rechterdeur"
+    },
+    {
+      "id": "146",
+      "title": "Stuurrotatie"
+    },
+    {
+      "id": "147",
+      "title": "Gaspedaalbeweging"
+    },
+    {
+      "id": "148",
+      "title": "Rempedaalbeweging"
+    },
+    {
+      "id": "149",
+      "title": "Dynamische verlichting"
+    },
+    {
+      "id": "150",
+      "title": "Definitieve montage"
+    }
+  ]
+}

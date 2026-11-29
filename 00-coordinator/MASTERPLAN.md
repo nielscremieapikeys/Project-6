@@ -1,6 +1,6 @@
 # Masterplan — Roadster concept
 150 onderdelen volgens de goedgekeurde taakverdeling. De referentie is het zilveren hoekige concept uit de aangeleverde foto’s, niet een geverifieerd productiemodel.
-Status: modelbestanden 001–006 zijn geïmporteerd. Parts 001–005 zijn volgens het bronregister goedgekeurd; 006 en 004-r2 wachten op registratie van expliciete goedkeuring. Zie APPROVALS.json.
+Status: nieuwe reconstructie; 0/150. Alleen de taakindeling blijft behouden. Geen oude modelgeometrie of approvals.
 
 ## Voorkant (01-front)
 - 001: Centrale neusrand

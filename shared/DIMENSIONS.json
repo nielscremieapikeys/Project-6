@@ -1,29 +1,10 @@
 {
-  "status": "working reconstruction; NOT official Tesla dimensions",
-  "confirmedWorkingFrame": {
-    "length_m": 4.5,
-    "width_m": 2,
-    "wheelbase_m": 2.889
-  },
-  "provisionalOutline": {
-    "height_m": 1.172,
-    "frontAxleZ_m": -1.411,
-    "rearAxleZ_m": 1.478,
-    "frontWheelRadius_m": 0.359,
-    "rearWheelRadius_m": 0.386,
-    "frontWheelWidth_m": 0.255,
-    "rearWheelWidth_m": 0.29,
-    "wheelCenterAbsX_m": 0.815,
-    "source": "previous roadster-outline.js; reference envelope only, requires approval before model locking"
-  },
-  "conflict": {
-    "oldWheelPrototype": {
-      "frontRadius": 0.3462,
-      "rearRadius": 0.3582,
-      "frontZ": -1.41,
-      "rearZ": 1.41,
-      "source": "roadster-wheel.js"
-    },
-    "resolution": "Use outline values only for provisional interface studies because their axle separation matches the existing frame; final wheel dimensions require coordinator approval. Do not import old wheel geometry as approved."
-  }
+  "status": "provisional design hypotheses from user masterprompt; not reference-calibrated",
+  "length_m": 4.5,
+  "width_m": 2,
+  "height_m": 1.172,
+  "wheelbase_m": 2.889,
+  "frontWheelRadius_m": 0.359,
+  "rearWheelRadius_m": 0.386,
+  "lockedInterfaces": []
 }

@@ -1,9 +1,5 @@
-# Taken
+# Fase P0 — shared
 
-- [x] Zes referentiefoto's bekeken en bronherkomst geïnventariseerd; SHA256-hercontrole open.
-- [x] Aansluitingen tussen afdelingen geïnventariseerd (IF-01–12).
-- [x] Eerste voorlopige contractvoorstellen vastgelegd; onbekende curves blijven blokkades.
-- [x] Conflicten en onzekerheden gedocumenteerd in technische audit.
-- [ ] Coördinator review en expliciete goedkeuring van voorstellen.
-- [ ] Voer npm test en shared/tests/interface-r1.mjs uit op actuele repo; controleer fotohashes.
-- [ ] Werk exacte ontbrekende curves uit met eigenaren; geen lock vóór goedkeuring.
+Shared: alle zes. Harmoniseer beeldcoördinaten, source hashes, pixelankers, verhoudingstabellen, cameraprojectie en ontbrekende maatvoering. Geen nieuwe bindende 3D-datums zonder coördinator en gebruikersreview.
+
+Lever brongebonden evidence matrix, gecorrigeerde pixeltraces en onzekerheden. Geen 3D-modellen.

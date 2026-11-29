@@ -1,15 +1,10 @@
 {
+  "status": "working convention only",
   "units": "m",
-  "origin": "midpoint of vehicle at ground level",
+  "origin": "vehicle midpoint at ground level",
   "up": "+Y",
   "forward": "-Z",
-  "left": "-X (existing model convention)",
+  "left": "-X",
   "right": "+X",
-  "handedness": "right-handed XYZ",
-  "workingDimensions": {
-    "length": 4.5,
-    "width": 2,
-    "wheelbase": 2.889
-  },
-  "status": "confirmed against 001.js source; vehicle scale remains a reconstruction estimate"
+  "handedness": "right-handed XYZ"
 }

@@ -1,0 +1,66 @@
+{
+  "epoch": "rebuild-2026-11-29",
+  "reason": "User requested all parts removed and full restart based on exact reference photo design",
+  "date": "2026-11-29",
+  "archivedMain": "7fe56c1bda525d03f32168c9ea7682710415125d",
+  "archiveBranch": "archive/pre-rebuild-2026-11-29",
+  "archivedPRs": [
+    {
+      "number": 20,
+      "branch": "parts/shared",
+      "head": "37b5bbe2cfdb7a97d535960d85ce35b09961582f"
+    },
+    {
+      "number": 19,
+      "branch": "parts/01-front",
+      "head": "1f1c889b1022b2e58f471dc972290f51ddbfa2a1"
+    },
+    {
+      "number": 18,
+      "branch": "parts/02-side-and-doors",
+      "head": "a84fa8e8561538c86d1b365a80919620d057b669"
+    },
+    {
+      "number": 17,
+      "branch": "parts/03-roof-and-glass",
+      "head": "779a4be4862f7eb2fe5eb01d61881c03a1ed0ef3"
+    },
+    {
+      "number": 16,
+      "branch": "parts/09-assembly",
+      "head": "759987075daa211b14261d7b12a01220d911add1"
+    },
+    {
+      "number": 15,
+      "branch": "parts/04-rear-and-spoiler",
+      "head": "0a74f7f14d42d3b404849f3695201fb0660fc48a"
+    },
+    {
+      "number": 14,
+      "branch": "parts/05-wheels",
+      "head": "ca26a706d9ce2cf328235d652fe745e5e466414c"
+    },
+    {
+      "number": 13,
+      "branch": "parts/06-interior",
+      "head": "995572a910a438bf664fc6c8235465efde53487a"
+    },
+    {
+      "number": 12,
+      "branch": "parts/07-materials",
+      "head": "a9582cfc27fc938fd7941b411ec6e6733e882d02"
+    },
+    {
+      "number": 11,
+      "branch": "parts/08-animations",
+      "head": "71852341c125b897051eaf7ecf856413618d8043"
+    }
+  ],
+  "archivedWebsiteCommit": "a5abd3cf2ecd235d0e1e12de9f7cd737f563828e",
+  "oldApprovalsHistorical": 21,
+  "oldActiveHistorical": 5,
+  "newApproved": 0,
+  "newActive": 0,
+  "newCandidates": 0,
+  "policy": "Previous work is history only; do not copy old geometry, variants, approval statuses or technical interfaces into new epoch. No force push or history deletion."
+}

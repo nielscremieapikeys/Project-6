@@ -1,31 +1,5 @@
-# Taken — Voorkant
-Verantwoordelijkheid: 001–026. Branch: `parts/01-front`.
-Start geen geometrie met onbekende aansluitpunten. Leg ontbrekende gegevens vast als blokkade; vraag de coördinator om bevestiging.
-| Part | Taak | Status |
-|---|---|---|
-| 001 | Centrale neusrand | Geïmporteerd; actieve revisie goedgekeurd |
-| 002 | Centrale motorkapplaat | Geïmporteerd; actieve revisie goedgekeurd |
-| 003 | Linker diagonale motorkapplaat | Geïmporteerd; actieve revisie goedgekeurd |
-| 004 | Rechter diagonale motorkapplaat | Geïmporteerd; actieve revisie goedgekeurd |
-| 005 | Linker buitenste neusplaat | Geïmporteerd; actieve revisie goedgekeurd |
-| 006 | Rechter buitenste neusplaat | Geïmporteerd; review 006 en 004-r2 vereist |
-| 007 | Linker koplampuitsparing | Nog te doen |
-| 008 | Rechter koplampuitsparing | Nog te doen |
-| 009 | Linker koplamp | Nog te doen |
-| 010 | Rechter koplamp | Nog te doen |
-| 011 | Horizontale lichtstrip | Nog te doen |
-| 012 | Zwarte centrale frontplaat | Nog te doen |
-| 013 | Onderste luchtopening | Nog te doen |
-| 014 | Onderste splitter | Nog te doen |
-| 015 | Linker bumperhoek | Nog te doen |
-| 016 | Rechter bumperhoek | Nog te doen |
-| 017 | Linker spatbord bovenoppervlak | Nog te doen |
-| 018 | Rechter spatbord bovenoppervlak | Nog te doen |
-| 019 | Linker wielkastopening | Nog te doen |
-| 020 | Rechter wielkastopening | Nog te doen |
-| 021 | Linker wielkastrand | Nog te doen |
-| 022 | Rechter wielkastrand | Nog te doen |
-| 023 | Linker overgang naar motorkap | Nog te doen |
-| 024 | Rechter overgang naar motorkap | Nog te doen |
-| 025 | Linker overgang naar deur | Nog te doen |
-| 026 | Rechter overgang naar deur | Nog te doen |
+# Fase P0 — 01-front
+
+Front: front/doors/top/side. Traceer neusbreedte, motorkap, diagonale vlakken, LED-strip, frontzone, splitter en voorste wielkast. Meet dezelfde ankers in meerdere foto's. Geen 001-geometrie.
+
+Lever brongebonden evidence matrix, gecorrigeerde pixeltraces en onzekerheden. Geen 3D-modellen.
