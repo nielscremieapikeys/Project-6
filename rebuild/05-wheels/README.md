@@ -7,6 +7,7 @@ The assigned catalogue range is 095–112 (18 parts). This package maps those pr
 
 ## Files
 - [EVIDENCE_MATRIX.json](EVIDENCE_MATRIX.json): complete source-linked evidence, coordinates, segments/corners, part mapping, cross-view comparison and hashes.
+- [V3_REVIEW_LOG.md](V3_REVIEW_LOG.md): latest-main V3 reference review, source/image-space anchors, cross-view comparison, interfaces and limitations.
 - [PART_EVIDENCE_MATRIX.csv](PART_EVIDENCE_MATRIX.csv): one row per assigned production part.
 - [FEATURE_VIEW_MATRIX.csv](FEATURE_VIEW_MATRIX.csv): 36 relevant feature instances across 13 V3 views.
 - [SEGMENTS.csv](SEGMENTS.csv): every measured projected segment and slope.
