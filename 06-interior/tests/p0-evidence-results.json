@@ -1,0 +1,20 @@
+{
+  "status": "PASS_CONNECTOR_RUNTIME",
+  "runtime": "isolated JavaScript V8 connector runtime (not Node)",
+  "assertions": {
+    "atlasImages": 6,
+    "annotations": 113,
+    "v3Frames": 16,
+    "v3FeatureIds": 45,
+    "v3Crops": 247,
+    "v3InteriorFeatures": 0,
+    "measurementFeatures": 263,
+    "segments": 1220,
+    "corners": 1001,
+    "parts": 15,
+    "physical3DClaims": 0
+  },
+  "sourceMainCommit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "sourceHashes": "Six original photo SHA-256/Git blobs, six SVG embedded-photo hashes, eight V3 crop SHA-256 and five V3 core manifest SHA-256 were independently verified from exact source bytes in the preceding source-integrity pass.",
+  "nodeScript": "Committed for reproducible local execution; not run in Node in this turn."
+}

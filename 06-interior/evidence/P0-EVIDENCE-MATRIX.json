@@ -1,0 +1,1378 @@
+{
+  "schema": "project6-06-interior-p0-evidence-matrix-v3",
+  "epoch": "rebuild-2026-11-29",
+  "department": "06-interior",
+  "mainCommit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "coordinateConventions": {
+    "originalPhotos": "origin top-left; x right, y down",
+    "v2V3": "354x257 source cut-outs; projected image-space",
+    "segmentDirection": "atan2(-dy,dx), from image +X",
+    "cornerTurn": "shortest signed change between adjacent segment directions",
+    "physical3D": "No calibration; physical angles, radii and millimetres remain null."
+  },
+  "referenceCoverage": {
+    "originalImages": [
+      {
+        "file": "roadster-front-photo.webp",
+        "dimensionsPx": [
+          275,
+          169
+        ],
+        "gitBlob": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+        "sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+        "annotations": 19,
+        "path": "shared/references/original/roadster-front-photo.webp",
+        "sha256Verified": true
+      },
+      {
+        "file": "01-side.webp",
+        "dimensionsPx": [
+          342,
+          130
+        ],
+        "gitBlob": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+        "sha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+        "annotations": 23,
+        "path": "shared/references/original/01-side.webp",
+        "sha256Verified": true
+      },
+      {
+        "file": "02-rear-quarter.webp",
+        "dimensionsPx": [
+          342,
+          123
+        ],
+        "gitBlob": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+        "sha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+        "annotations": 21,
+        "path": "shared/references/original/02-rear-quarter.webp",
+        "sha256Verified": true
+      },
+      {
+        "file": "03-doors-open.webp",
+        "dimensionsPx": [
+          658,
+          465
+        ],
+        "gitBlob": "2bb59552362194251c5258706001e6d870f13a9b",
+        "sha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+        "annotations": 18,
+        "path": "shared/references/original/03-doors-open.webp",
+        "sha256Verified": true
+      },
+      {
+        "file": "05-top.webp",
+        "dimensionsPx": [
+          288,
+          127
+        ],
+        "gitBlob": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+        "sha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+        "annotations": 16,
+        "path": "shared/references/original/05-top.webp",
+        "sha256Verified": true
+      },
+      {
+        "file": "06-rear.webp",
+        "dimensionsPx": [
+          179,
+          159
+        ],
+        "gitBlob": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+        "sha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+        "annotations": 16,
+        "path": "shared/references/original/06-rear.webp",
+        "sha256Verified": true
+      }
+    ],
+    "originalAnnotationCount": 113,
+    "v3Frames": 16,
+    "v3FeatureIds": 45,
+    "v3Crops": 247,
+    "v3InteriorFeatureIds": []
+  },
+  "commonImageRegions": [
+    {
+      "id": "DOORS-11",
+      "label": "Linker deurglas/donkere binnenzone",
+      "confidence": "visible visual estimate",
+      "pointsPx": [
+        [
+          160,
+          62
+        ],
+        [
+          234,
+          31
+        ],
+        [
+          271,
+          47
+        ],
+        [
+          274,
+          130
+        ],
+        [
+          248,
+          158
+        ],
+        [
+          164,
+          205
+        ]
+      ],
+      "bboxPx": {
+        "xMin": 160,
+        "xMax": 274,
+        "yMin": 31,
+        "yMax": 205,
+        "width": 114,
+        "height": 174,
+        "ratio": 0.6552
+      },
+      "perimeterPx": 481.11,
+      "segments": [
+        {
+          "number": 1,
+          "startPx": [
+            160,
+            62
+          ],
+          "endPx": [
+            234,
+            31
+          ],
+          "lengthPx": 80.23,
+          "directionDeg": 22.73
+        },
+        {
+          "number": 2,
+          "startPx": [
+            234,
+            31
+          ],
+          "endPx": [
+            271,
+            47
+          ],
+          "lengthPx": 40.31,
+          "directionDeg": -23.39
+        },
+        {
+          "number": 3,
+          "startPx": [
+            271,
+            47
+          ],
+          "endPx": [
+            274,
+            130
+          ],
+          "lengthPx": 83.05,
+          "directionDeg": -87.93
+        },
+        {
+          "number": 4,
+          "startPx": [
+            274,
+            130
+          ],
+          "endPx": [
+            248,
+            158
+          ],
+          "lengthPx": 38.21,
+          "directionDeg": -132.88
+        },
+        {
+          "number": 5,
+          "startPx": [
+            248,
+            158
+          ],
+          "endPx": [
+            164,
+            205
+          ],
+          "lengthPx": 96.25,
+          "directionDeg": -150.77
+        },
+        {
+          "number": 6,
+          "startPx": [
+            164,
+            205
+          ],
+          "endPx": [
+            160,
+            62
+          ],
+          "lengthPx": 143.06,
+          "directionDeg": 91.6
+        }
+      ]
+    },
+    {
+      "id": "DOORS-12",
+      "label": "Rechter deurglas/donkere binnenzone",
+      "confidence": "visible visual estimate",
+      "pointsPx": [
+        [
+          424,
+          30
+        ],
+        [
+          487,
+          56
+        ],
+        [
+          491,
+          203
+        ],
+        [
+          408,
+          158
+        ],
+        [
+          382,
+          130
+        ],
+        [
+          385,
+          47
+        ]
+      ],
+      "bboxPx": {
+        "xMin": 382,
+        "xMax": 491,
+        "yMin": 30,
+        "yMax": 203,
+        "width": 109,
+        "height": 173,
+        "ratio": 0.6301
+      },
+      "perimeterPx": 473.41,
+      "segments": [
+        {
+          "number": 1,
+          "startPx": [
+            424,
+            30
+          ],
+          "endPx": [
+            487,
+            56
+          ],
+          "lengthPx": 68.15,
+          "directionDeg": -22.43
+        },
+        {
+          "number": 2,
+          "startPx": [
+            487,
+            56
+          ],
+          "endPx": [
+            491,
+            203
+          ],
+          "lengthPx": 147.05,
+          "directionDeg": -88.44
+        },
+        {
+          "number": 3,
+          "startPx": [
+            491,
+            203
+          ],
+          "endPx": [
+            408,
+            158
+          ],
+          "lengthPx": 94.41,
+          "directionDeg": 151.53
+        },
+        {
+          "number": 4,
+          "startPx": [
+            408,
+            158
+          ],
+          "endPx": [
+            382,
+            130
+          ],
+          "lengthPx": 38.21,
+          "directionDeg": 132.88
+        },
+        {
+          "number": 5,
+          "startPx": [
+            382,
+            130
+          ],
+          "endPx": [
+            385,
+            47
+          ],
+          "lengthPx": 83.05,
+          "directionDeg": 87.93
+        },
+        {
+          "number": 6,
+          "startPx": [
+            385,
+            47
+          ],
+          "endPx": [
+            424,
+            30
+          ],
+          "lengthPx": 42.54,
+          "directionDeg": 23.55
+        }
+      ]
+    },
+    {
+      "id": "DOORS-16",
+      "label": "Cabine en stoelen sterk in schaduw; geen betrouwbare contouren",
+      "confidence": "low",
+      "pointsPx": [
+        [
+          223,
+          180
+        ],
+        [
+          435,
+          180
+        ],
+        [
+          476,
+          247
+        ],
+        [
+          180,
+          247
+        ]
+      ],
+      "bboxPx": {
+        "xMin": 180,
+        "xMax": 476,
+        "yMin": 180,
+        "yMax": 247,
+        "width": 296,
+        "height": 67,
+        "ratio": 4.4179
+      },
+      "perimeterPx": 666.16,
+      "segments": [
+        {
+          "number": 1,
+          "startPx": [
+            223,
+            180
+          ],
+          "endPx": [
+            435,
+            180
+          ],
+          "lengthPx": 212,
+          "directionDeg": 0
+        },
+        {
+          "number": 2,
+          "startPx": [
+            435,
+            180
+          ],
+          "endPx": [
+            476,
+            247
+          ],
+          "lengthPx": 78.55,
+          "directionDeg": -58.54
+        },
+        {
+          "number": 3,
+          "startPx": [
+            476,
+            247
+          ],
+          "endPx": [
+            180,
+            247
+          ],
+          "lengthPx": 296,
+          "directionDeg": -180
+        },
+        {
+          "number": 4,
+          "startPx": [
+            180,
+            247
+          ],
+          "endPx": [
+            223,
+            180
+          ],
+          "lengthPx": 79.61,
+          "directionDeg": 57.31
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "partId": 113,
+      "partName": "Interieurvloer",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "SILL-L",
+        "SILL-R"
+      ],
+      "contextOnlyV3Frames": [],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Geen vloeroppervlak zichtbaar; carrosserie en donkere cabine-opening blokkeren zicht.",
+      "hiddenOrUncertainZones": "Vloer, tunnel, voetruimte, firewall-aansluiting en achterste vloergrens onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Vloer, tunnel, voetruimte, firewall-aansluiting en achterste vloergrens onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Firewall",
+        "Dorpels",
+        "Stoelrails",
+        "Achterste cabinegrens"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 114,
+      "partName": "Bestuurdersstoel",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "WINDSHIELD",
+        "GLASS-SIDE-L",
+        "PILLAR-L",
+        "COWL"
+      ],
+      "contextOnlyV3Frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Alleen samengevoegde donkere cabine/stoelzone; geen stoelcontour.",
+      "hiddenOrUncertainZones": "Zitting, rugleuning, rails, hoogte en positie niet betrouwbaar zichtbaar.",
+      "confidence": "low",
+      "confidenceReason": "Alleen atlas-schaduw/donkere regio; geen betrouwbare partgrens.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Zitting, rugleuning, rails, hoogte en positie niet betrouwbaar zichtbaar.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Vloer/rails",
+        "Hoofdsteun 116",
+        "Gordel 117",
+        "Dashboard 118"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 115,
+      "partName": "Passagiersstoel",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "WINDSHIELD",
+        "GLASS-SIDE-R",
+        "PILLAR-R",
+        "COWL"
+      ],
+      "contextOnlyV3Frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Zelfde ongescheiden donkere cabinezone; linker/rechter zitplaats niet apart afleesbaar.",
+      "hiddenOrUncertainZones": "Geen afzonderlijke stoelrand, zitting, rugleuning, rail of positie.",
+      "confidence": "low",
+      "confidenceReason": "Alleen atlas-schaduw/donkere regio; geen betrouwbare partgrens.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Geen afzonderlijke stoelrand, zitting, rugleuning, rail of positie.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Vloer/rails",
+        "Hoofdsteun 116",
+        "Gordel 117"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 116,
+      "partName": "Hoofdsteunen",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "ROOF",
+        "PILLAR-L",
+        "PILLAR-R",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R"
+      ],
+      "contextOnlyV3Frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Geen afzonderlijke hoofdsteun herkenbaar.",
+      "hiddenOrUncertainZones": "Aantal, contour, hoogte, bevestiging en afstand tot dak onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Aantal, contour, hoogte, bevestiging en afstand tot dak onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Stoelen 114/115",
+        "Dakbekleding 127"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 117,
+      "partName": "Veiligheidsgordels",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "PILLAR-L",
+        "PILLAR-R",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R"
+      ],
+      "contextOnlyV3Frames": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Geen gordelband, gesp of ankerpunt betrouwbaar zichtbaar.",
+      "hiddenOrUncertainZones": "Bandloop, oproller, ankers en gesp onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Bandloop, oproller, ankers en gesp onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Stoelen 114/115",
+        "Zijstructuur",
+        "Vloer"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 118,
+      "partName": "Dashboard",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "COWL",
+        "WINDSHIELD",
+        "GLASS-L",
+        "GLASS-R"
+      ],
+      "contextOnlyV3Frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-07",
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Donkere massa achter voorruit; niet te scheiden van reflectie/cabineschaduw.",
+      "hiddenOrUncertainZones": "Bovenrand, breedte, hoogte, diepte, instrumenten en bevestigingen onbekend.",
+      "confidence": "low",
+      "confidenceReason": "Alleen atlas-schaduw/donkere regio; geen betrouwbare partgrens.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Bovenrand, breedte, hoogte, diepte, instrumenten en bevestigingen onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Voorruitvoet",
+        "Stuurkolom 121",
+        "Middenconsole 122"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 119,
+      "partName": "Touchscreen",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "COWL",
+        "WINDSHIELD"
+      ],
+      "contextOnlyV3Frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Geen afzonderlijk scherm of schermcontour herkenbaar.",
+      "hiddenOrUncertainZones": "Positie, diagonaal, aspectratio, oriëntatie, bezel en montage onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Positie, diagonaal, aspectratio, oriëntatie, bezel en montage onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Dashboard 118",
+        "Console"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 120,
+      "partName": "Stuur",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "WINDSHIELD",
+        "COWL"
+      ],
+      "contextOnlyV3Frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Geen herkenbaar stuurwiel; donkere vormen niet van reflecties te scheiden.",
+      "hiddenOrUncertainZones": "Buitenrand, naaf, spaken, diameter, tilt en positie onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Buitenrand, naaf, spaken, diameter, tilt en positie onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Stuurkolom 121",
+        "Dashboard 118",
+        "Stoel 114"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 121,
+      "partName": "Stuurkolom",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "COWL",
+        "WINDSHIELD"
+      ],
+      "contextOnlyV3Frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Niet afzonderlijk zichtbaar.",
+      "hiddenOrUncertainZones": "Lengte, as, hoek, telescopische positie en montage onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Lengte, as, hoek, telescopische positie en montage onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Stuur 120",
+        "Dashboard 118",
+        "Voetruimte"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 122,
+      "partName": "Middenconsole",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "COWL",
+        "WINDSHIELD"
+      ],
+      "contextOnlyV3Frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Geen afzonderlijke middenconsolecontour zichtbaar.",
+      "hiddenOrUncertainZones": "Breedte, hoogte, lengte, armsteun, bediening en vloerinterface onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Breedte, hoogte, lengte, armsteun, bediening en vloerinterface onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Dashboard 118",
+        "Stoelen 114/115",
+        "Vloer 113"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 123,
+      "partName": "Gaspedaal",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [],
+      "contextOnlyV3Frames": [],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Voetruimte en pedalen niet zichtbaar.",
+      "hiddenOrUncertainZones": "Pedaalvlak, scharnier, bedieningshoek, afstand en bevestiging onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Pedaalvlak, scharnier, bedieningshoek, afstand en bevestiging onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Vloer 113",
+        "Voetruimte",
+        "Rempedaal 124"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 124,
+      "partName": "Rempedaal",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [],
+      "contextOnlyV3Frames": [],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-16"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Voetruimte en pedalen niet zichtbaar.",
+      "hiddenOrUncertainZones": "Pedaalvlak, scharnier, bedieningshoek, afstand en bevestiging onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Pedaalvlak, scharnier, bedieningshoek, afstand en bevestiging onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Vloer 113",
+        "Gaspedaal 123",
+        "Firewall"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 125,
+      "partName": "Linker binnendeurpaneel",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "DOOR-F-L",
+        "DOOR-R-L",
+        "GLASS-SIDE-L",
+        "PILLAR-L"
+      ],
+      "contextOnlyV3Frames": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-11"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Donkere linker deurzone; atlas noemt dit deurglas/donkere binnenzone, geen bevestigd paneel.",
+      "hiddenOrUncertainZones": "Trimgrens, armsteun, handgreep, speaker, bekleding en bevestigingen onbekend.",
+      "confidence": "low",
+      "confidenceReason": "Alleen atlas-schaduw/donkere regio; geen betrouwbare partgrens.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Trimgrens, armsteun, handgreep, speaker, bekleding en bevestigingen onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Linker deurblad",
+        "Zijruit",
+        "Scharnier/slot",
+        "Dorpel"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 126,
+      "partName": "Rechter binnendeurpaneel",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "DOOR-F-R",
+        "DOOR-R-R",
+        "GLASS-SIDE-R",
+        "PILLAR-R"
+      ],
+      "contextOnlyV3Frames": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [
+        "DOORS-12"
+      ],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Donkere rechter deurzone; niet als binnendeurpaneel geclassificeerd.",
+      "hiddenOrUncertainZones": "Trimgrens, armsteun, handgreep, speaker, bekleding en bevestigingen onbekend.",
+      "confidence": "low",
+      "confidenceReason": "Alleen atlas-schaduw/donkere regio; geen betrouwbare partgrens.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Trimgrens, armsteun, handgreep, speaker, bekleding en bevestigingen onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Rechter deurblad",
+        "Zijruit",
+        "Scharnier/slot",
+        "Dorpel"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    },
+    {
+      "partId": 127,
+      "partName": "Binnenbekleding dak",
+      "featureIdMapping": "none-direct",
+      "directV3FeatureIds": [],
+      "contextOnlyV3FeatureIds": [
+        "ROOF",
+        "PILLAR-L",
+        "PILLAR-R",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R"
+      ],
+      "contextOnlyV3Frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "originalPhotoReferences": [
+        "03-doors-open.webp"
+      ],
+      "otherOriginalViewsReviewed": [
+        "roadster-front-photo.webp",
+        "01-side.webp",
+        "02-rear-quarter.webp",
+        "05-top.webp",
+        "06-rear.webp"
+      ],
+      "ambiguousRegions": [],
+      "anchorsPx": [],
+      "imageSpaceLengthPx": null,
+      "imageSpaceChordPx": null,
+      "imageSpaceWidthPx": null,
+      "imageSpaceHeightPx": null,
+      "imageSpaceRatio": null,
+      "segmentSlopesDeg": [],
+      "cornerChangesDeg": [],
+      "curvatureImagePx": null,
+      "physicalLengthMm": null,
+      "physicalWidthMm": null,
+      "physicalHeightMm": null,
+      "physicalAnglesDeg": null,
+      "visibleEvidence": "Geen dakbinnenkant zichtbaar; alleen buitenste dak/glaspanelen.",
+      "hiddenOrUncertainZones": "Binnenoppervlak, dikte, hemelcontour, zonnekleppen, bevestigingen en hoofdruimte onbekend.",
+      "confidence": "none",
+      "confidenceReason": "Geen herkenbaar onderdeeloppervlak.",
+      "viewAgreement": "Geen bevestigde interieurcorrespondentie tussen zes originele foto's en 16 V3-buitenaanzichten.",
+      "missingData": [
+        "Binnenoppervlak, dikte, hemelcontour, zonnekleppen, bevestigingen en hoofdruimte onbekend.",
+        "Heldere interieurfoto's of expliciete gebruikersbeslissing voor ontwerpvoorstellen"
+      ],
+      "requiredInterfaces": [
+        "Dakbinnenstructuur",
+        "A/B-stijlen",
+        "Glasafdichtingen",
+        "Hoofdsteunen 116"
+      ],
+      "designDecision": "Geen vorm, variant of maat gekozen; P0 referentie-inventaris uitsluitend."
+    }
+  ],
+  "globalFindings": [
+    "Only 03-doors-open.webp contains a direct cabin view; DOORS-16 is low-confidence shadow.",
+    "Other five original photographs show exterior views or dark glazing, not separable interior components.",
+    "All 16 V3 views show the exterior; 45 feature IDs contain no interior feature ID.",
+    "V3 door features are low-confidence possible exterior seams, not inner door trim or production part boundaries.",
+    "No physical interior dimension, 3D angle, CAD radius or final interface dimension is established."
+  ]
+}
