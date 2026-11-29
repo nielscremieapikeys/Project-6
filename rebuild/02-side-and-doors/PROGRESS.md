@@ -38,3 +38,10 @@ V3: oorsprong linksboven, X naar rechts, Y naar beneden; segmentrichting atan2(-
 Alleen rebuild/02-side-and-doors. Geen geometrie, goedkeuringen, locks, andere afdelingen, shared assets, main of Higgsfield gewijzigd.
 
 Status: alle 16 toegewezen productie-ID's opgenomen; geen 3D-model, approval of lock aangemaakt.
+
+## V3 full evidence verification update
+- Added `V3-REFERENCE-REVIEW.md`, full 101-row `feature-instance-matrix-v3.csv`, 18-feature `feature-summary-v3.csv`, and reproducible `tests/verify_v3_matrix.mjs`.
+- Revalidated 210 exact Git blob pins against current main tree, including 6/6 original photos and 101/101 selected V3 crop pins.
+- 1,882 in-session JS assertions passed: all 365 segment lengths/slopes/endpoints, 264 corner-angle records, 101 feature instances, null physical fields and all pinned source paths.
+- Code Mode V8 isolate validation only; local Node CLI execution remains pending and is not claimed.
+- Latest P0 PR #26 head `1ce02a58a2ba9055233e5790f2986623a88e5d89`; 46 files, all exclusively under `rebuild/02-side-and-doors/`.

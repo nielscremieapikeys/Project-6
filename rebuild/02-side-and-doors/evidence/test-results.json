@@ -1,38 +1,15 @@
 {
-  "status": "PASS_FOR_IN_SESSION_DATA_ASSERTIONS",
-  "execution_environment": "ChatGPT Code Mode V8 isolate; not local Node CLI",
-  "source_main_commit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
-  "original_photo_git_blob_pins": "6/6 match ATLAS.json",
-  "pixel_assertions": 1303,
-  "counts": {
-    "original_photos": 6,
-    "original_annotations": 113,
-    "v2": {
-      "frames": 16,
-      "features": 263,
-      "segments": 1220,
-      "corners": 1001
-    },
-    "v3": {
-      "frames": 16,
-      "features": 263,
-      "segments": 1220,
-      "corners": 1001,
-      "feature_ids": 45,
-      "crops": 247
-    },
-    "department": {
-      "parts": 16,
-      "feature_ids": 18,
-      "instances": 101,
-      "evidence_rows": 335,
-      "part_frame_rows": 256,
-      "segments": 365,
-      "corners": 264
-    }
-  },
-  "sha256_recomputed_in_chat": false,
-  "geometry_created": false,
-  "approvals_changed": false,
-  "locks_changed": false
+  "status": "PASS_IN_SESSION",
+  "runtime": "JavaScript V8 Code Mode isolate; not local Node CLI",
+  "assertions": 1882,
+  "checkedGitBlobPins": 210,
+  "originalPhotos": 6,
+  "selectedCrops": 101,
+  "instances": 101,
+  "segments": 365,
+  "corners": 264,
+  "featureIDs": 18,
+  "selectedFrames": 15,
+  "physicalAnglesOrRadiiInferred": 0,
+  "localNodeCliExecuted": false
 }
