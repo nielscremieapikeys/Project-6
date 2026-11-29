@@ -1,0 +1,11 @@
+source_key,source_path,source_width_px,source_height_px,id,category,label,path,confidence
+front,shared/references/original/roadster-front-photo.webp,275,169,FRONT-19,uncertain,Donkere zijranden: band/bumperdetails niet betrouwbaar scheidbaar,M28 139 L30 161 M241 139 L239 161,low
+side,shared/references/original/01-side.webp,342,130,SIDE-15,wheel,Voorste wielkastboog,M34 90 Q35 61 62 59 Q87 59 93 89,visible visual estimate
+side,shared/references/original/01-side.webp,342,130,SIDE-16,wheel,Achterste wielkastboog,M252 85 Q253 56 282 55 Q311 57 314 84,visible visual estimate
+side,shared/references/original/01-side.webp,342,130,SIDE-17,wheel,Voorband zichtbare omtrek,M62 61 A27 27 0 1 1 61.9 115 A27 27 0 0 1 62 61,visible visual estimate
+side,shared/references/original/01-side.webp,342,130,SIDE-18,wheel,Achterband zichtbare omtrek,M282 58 A28 28 0 1 1 281.9 114 A28 28 0 0 1 282 58,visible visual estimate
+side,shared/references/original/01-side.webp,342,130,SIDE-21,datum,Wielcentra en geprojecteerde wielbasis,M62 88 L282 86,approximate pixel estimate
+quarter,shared/references/original/02-rear-quarter.webp,342,123,QUARTER-17,wheel,Voorwiel en wielkast,M20 44 Q40 43 43 68 Q42 94 23 99 Q2 96 2 71 Q2 53 20 44,visible visual estimate
+quarter,shared/references/original/02-rear-quarter.webp,342,123,QUARTER-18,wheel,Achterwiel en wielkast,M180 57 Q204 54 207 82 Q207 113 185 116 Q159 112 159 86 Q159 64 180 57,visible visual estimate
+quarter,shared/references/original/02-rear-quarter.webp,342,123,QUARTER-19,wheel,Achtervelg: zichtbare spaakrichtingen,M183 86 L179 60 M183 86 L201 72 M183 86 L200 103 M183 86 L177 113 M183 86 L162 86,visible visual estimate
+quarter,shared/references/original/02-rear-quarter.webp,342,123,QUARTER-20,datum,"Geprojecteerde wielcentra, niet echte wielbasis",M22 72 L183 86,approximate pixel estimate
