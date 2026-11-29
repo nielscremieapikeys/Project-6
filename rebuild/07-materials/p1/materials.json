@@ -1,0 +1,606 @@
+{
+  "schema": "project6-p1a-material-preview-v1",
+  "revision": "R01",
+  "source_main": "020b778daa29d3f2c558ef4de007220ae9c34a2e",
+  "datum": "shared/p1/DATUM_CONTRACT.json",
+  "status": "UNAPPROVED_UNASSIGNED_ARTISTIC_PREVIEW",
+  "color_space": "scene-linear RGB; manually chosen, not sampled/calibrated",
+  "material_parameters": "artistic hypotheses only, not factory PBR or optical measurements",
+  "materials": [
+    {
+      "id": 128,
+      "part_name": "Zilveren carrosserielak",
+      "status": "PREVIEW_ONLY",
+      "feature_ids": [
+        "HOOD-L",
+        "HOOD-R",
+        "SHOULDER-L",
+        "SHOULDER-R",
+        "DOOR-F-L",
+        "DOOR-R-L",
+        "DOOR-F-R",
+        "DOOR-R-R",
+        "REAR-PANEL"
+      ],
+      "context_feature_ids": [
+        "ROOF",
+        "COWL",
+        "PILLAR-L",
+        "PILLAR-R",
+        "FASCIA-L",
+        "FASCIA-R",
+        "ARCH-F-L",
+        "ARCH-R-L",
+        "ARCH-F-R",
+        "ARCH-R-R",
+        "PLATE"
+      ],
+      "annotation_ids": [
+        "FRONT-04",
+        "FRONT-05",
+        "FRONT-06",
+        "FRONT-07",
+        "FRONT-08",
+        "FRONT-09",
+        "FRONT-10",
+        "FRONT-11",
+        "SIDE-09",
+        "SIDE-10",
+        "SIDE-11",
+        "SIDE-13",
+        "QUARTER-06",
+        "QUARTER-07",
+        "QUARTER-08",
+        "QUARTER-09",
+        "DOORS-02",
+        "DOORS-03",
+        "DOORS-04",
+        "DOORS-13",
+        "DOORS-14",
+        "TOP-02",
+        "TOP-03",
+        "TOP-08",
+        "TOP-09",
+        "TOP-10",
+        "TOP-11",
+        "REAR-03",
+        "REAR-04",
+        "REAR-05",
+        "REAR-06",
+        "REAR-08"
+      ],
+      "p0_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "observation": "Silver/grey exterior body appearance in all six originals; brightness and hue change with reflections and view angle. V3 traces are visual lines, not a production paint-zone partition.",
+      "limitations": "No calibrated colour target, RAW exposure, paint code, spectral reflectance, flake size, metallic/clearcoat parameters or definitive zone mesh.",
+      "name": "P6_P1A_M128_R01_silver_body",
+      "parameters": {
+        "base_color_linear": [
+          0.4,
+          0.43,
+          0.46
+        ],
+        "metallic": 0.78,
+        "roughness": 0.27,
+        "coat_weight": 0.3,
+        "emission_strength": 0,
+        "emission_color_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      "interface": "01/02/04: visible body only; no exact zone ownership"
+    },
+    {
+      "id": 129,
+      "part_name": "Zwarte carrosserielak",
+      "status": "PREVIEW_ONLY",
+      "feature_ids": [
+        "INTAKE",
+        "SPLITTER",
+        "SILL-L",
+        "SILL-R",
+        "DIFFUSER"
+      ],
+      "context_feature_ids": [
+        "FASCIA-L",
+        "FASCIA-R",
+        "REAR-PANEL",
+        "PLATE"
+      ],
+      "annotation_ids": [
+        "FRONT-15",
+        "FRONT-16",
+        "SIDE-14",
+        "QUARTER-12",
+        "QUARTER-13",
+        "QUARTER-15",
+        "QUARTER-16",
+        "DOORS-06",
+        "REAR-10",
+        "REAR-12"
+      ],
+      "p0_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "observation": "Dark lower/front/side/rear zones are visible; imagery cannot distinguish black paint from polymer, composite, glass or shadow at every edge.",
+      "limitations": "No material sample, paint code, gloss/roughness measurement or definitive separation from part 133.",
+      "name": "P6_P1A_M129_R01_dark_lower_region",
+      "parameters": {
+        "base_color_linear": [
+          0.025,
+          0.029,
+          0.033
+        ],
+        "metallic": 0.12,
+        "roughness": 0.38,
+        "coat_weight": 0.12,
+        "emission_strength": 0,
+        "emission_color_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      "interface": "01/02/04: intake/splitter/sill/diffuser only; not black paint identification"
+    },
+    {
+      "id": 130,
+      "part_name": "Getint glas",
+      "status": "PREVIEW_ONLY",
+      "feature_ids": [
+        "GLASS-L",
+        "GLASS-R",
+        "WINDSHIELD",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R",
+        "GLASS-TAIL-L",
+        "GLASS-TAIL-R",
+        "GLASS-REAR"
+      ],
+      "context_feature_ids": [
+        "ROOF",
+        "COWL",
+        "PILLAR-L",
+        "PILLAR-R"
+      ],
+      "annotation_ids": [
+        "FRONT-02",
+        "FRONT-03",
+        "SIDE-04",
+        "SIDE-05",
+        "SIDE-06",
+        "SIDE-07",
+        "SIDE-08",
+        "QUARTER-03",
+        "QUARTER-04",
+        "QUARTER-05",
+        "DOORS-07",
+        "DOORS-08",
+        "DOORS-11",
+        "DOORS-12",
+        "TOP-04",
+        "TOP-05",
+        "TOP-06",
+        "TOP-07",
+        "REAR-02"
+      ],
+      "p0_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "observation": "Dark glazed/cockpit regions are visible across front, side, top and rear projections. Reflections and cabin shadows obscure transmission and inner boundaries.",
+      "limitations": "No VLT/TSER, refractive index, thickness, coating, polarized reference or calibrated exposure.",
+      "name": "P6_P1A_M130_R01_dark_glazing_proxy",
+      "parameters": {
+        "base_color_linear": [
+          0.045,
+          0.035,
+          0.029
+        ],
+        "metallic": 0,
+        "roughness": 0.16,
+        "coat_weight": 0.18,
+        "emission_strength": 0,
+        "emission_color_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      "interface": "03: visible exterior only; opaque reflection proxy, not glass transmission"
+    },
+    {
+      "id": 131,
+      "part_name": "Velgmateriaal",
+      "status": "PREVIEW_ONLY",
+      "feature_ids": [
+        "WHEEL-F-L",
+        "WHEEL-R-L",
+        "WHEEL-F-R",
+        "WHEEL-R-R"
+      ],
+      "context_feature_ids": [
+        "WB-L",
+        "WB-R",
+        "ARCH-F-L",
+        "ARCH-R-L",
+        "ARCH-F-R",
+        "ARCH-R-R"
+      ],
+      "annotation_ids": [
+        "SIDE-19",
+        "SIDE-20",
+        "QUARTER-19"
+      ],
+      "p0_frames": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "observation": "Four dark wheel-face crops show broad dark spoke/face regions and brighter rim highlights. The trace encloses the wheel assembly, not a separate rim material boundary.",
+      "limitations": "No neutral close-up, alloy specification, coating type, gloss or brushed/polished finish proof.",
+      "name": "P6_P1A_M131_R01_dark_rim_face",
+      "parameters": {
+        "base_color_linear": [
+          0.075,
+          0.079,
+          0.085
+        ],
+        "metallic": 0.68,
+        "roughness": 0.32,
+        "coat_weight": 0.1,
+        "emission_strength": 0,
+        "emission_color_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      "interface": "05: rim face only, independent of tyre; no alloy claim"
+    },
+    {
+      "id": 132,
+      "part_name": "Bandrubber",
+      "status": "PREVIEW_ONLY",
+      "feature_ids": [
+        "WHEEL-F-L",
+        "WHEEL-R-L",
+        "WHEEL-F-R",
+        "WHEEL-R-R"
+      ],
+      "context_feature_ids": [
+        "WB-L",
+        "WB-R",
+        "ARCH-F-L",
+        "ARCH-R-L",
+        "ARCH-F-R",
+        "ARCH-R-R"
+      ],
+      "annotation_ids": [
+        "SIDE-17",
+        "SIDE-18",
+        "QUARTER-17",
+        "QUARTER-18"
+      ],
+      "p0_frames": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "observation": "Near-black tyre perimeter is visible around each wheel. V3 wheel traces do not split sidewall from rim face; no separate tyre feature ID exists.",
+      "limitations": "No tyre brand/size marking, tread close-up, sidewall lettering, compound data or bead boundary.",
+      "name": "P6_P1A_M132_R01_dark_tyre_perimeter",
+      "parameters": {
+        "base_color_linear": [
+          0.018,
+          0.019,
+          0.02
+        ],
+        "metallic": 0,
+        "roughness": 0.68,
+        "coat_weight": 0,
+        "emission_strength": 0,
+        "emission_color_linear": [
+          0,
+          0,
+          0
+        ]
+      },
+      "interface": "05: visible tyre perimeter; no tread, lettering, compound or bump"
+    },
+    {
+      "id": 133,
+      "part_name": "Koolstofvezel",
+      "status": "BLOCKED",
+      "feature_ids": [
+        "INTAKE",
+        "SPLITTER",
+        "SILL-L",
+        "SILL-R",
+        "DIFFUSER"
+      ],
+      "context_feature_ids": [
+        "OUTLET-1",
+        "OUTLET-2",
+        "OUTLET-3",
+        "OUTLET-4"
+      ],
+      "annotation_ids": [
+        "FRONT-15",
+        "FRONT-16",
+        "SIDE-14",
+        "QUARTER-12",
+        "QUARTER-13",
+        "QUARTER-15",
+        "QUARTER-16",
+        "DOORS-06",
+        "REAR-10",
+        "REAR-12"
+      ],
+      "p0_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "observation": "Candidate aero/lower zones are dark, but no woven carbon pattern, exposed laminate edge or fiber texture is resolved.",
+      "limitations": "No macro photograph, weave orientation, resin/edge detail, material specification or cross-section. Do not classify as carbon fibre from black appearance.",
+      "name": null,
+      "parameters": null,
+      "interface": "No shader or assignment until new evidence."
+    },
+    {
+      "id": 134,
+      "part_name": "Aluminiummateriaal",
+      "status": "BLOCKED",
+      "feature_ids": [
+        "WHEEL-F-L",
+        "WHEEL-R-L",
+        "WHEEL-F-R",
+        "WHEEL-R-R",
+        "OUTLET-1",
+        "OUTLET-2",
+        "OUTLET-3",
+        "OUTLET-4"
+      ],
+      "context_feature_ids": [
+        "DIFFUSER"
+      ],
+      "annotation_ids": [
+        "SIDE-19",
+        "SIDE-20",
+        "QUARTER-14",
+        "REAR-11"
+      ],
+      "p0_frames": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "observation": "Bright metallic-looking highlights appear on wheel edges and four circular rear openings. Opening function is unknown; highlights do not prove aluminium.",
+      "limitations": "No alloy marking, neutral close-up, material declaration or engineering drawing.",
+      "name": null,
+      "parameters": null,
+      "interface": "No shader or assignment until new evidence."
+    },
+    {
+      "id": 135,
+      "part_name": "Wit leder",
+      "status": "BLOCKED",
+      "feature_ids": [],
+      "context_feature_ids": [],
+      "annotation_ids": [
+        "DOORS-16"
+      ],
+      "p0_frames": [],
+      "observation": "The doors-open photograph contains a heavily shadowed cabin. No confidently identifiable white leather surface or stitching is resolved.",
+      "limitations": "No lit interior photos, seat/door trim close-ups, upholstery colour reference or material specification.",
+      "name": null,
+      "parameters": null,
+      "interface": "No shader or assignment until new evidence."
+    },
+    {
+      "id": 136,
+      "part_name": "Zwart leder",
+      "status": "BLOCKED",
+      "feature_ids": [],
+      "context_feature_ids": [],
+      "annotation_ids": [
+        "DOORS-16"
+      ],
+      "p0_frames": [],
+      "observation": "Dark cabin shapes cannot be separated reliably into black leather, shadow, glazing, carpet or trim.",
+      "limitations": "No lit interior photos, upholstery close-ups, texture/stitching evidence or material specification.",
+      "name": null,
+      "parameters": null,
+      "interface": "No shader or assignment until new evidence."
+    },
+    {
+      "id": 137,
+      "part_name": "Witte ledverlichting",
+      "status": "PREVIEW_ONLY",
+      "feature_ids": [
+        "LIGHT-F"
+      ],
+      "context_feature_ids": [
+        "FASCIA-L",
+        "FASCIA-R",
+        "INTAKE"
+      ],
+      "annotation_ids": [
+        "FRONT-12",
+        "FRONT-13",
+        "FRONT-14",
+        "DOORS-05"
+      ],
+      "p0_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "observation": "A bright white horizontal front strip is visible in front/doors-open references and front-facing V3 views. The triangular bright patches have unproven function.",
+      "limitations": "No photometric exposure, powered/unpowered comparison, LED module detail, colour temperature or intensity.",
+      "name": "P6_P1A_M137_R01_bright_white_strip",
+      "parameters": {
+        "base_color_linear": [
+          0.75,
+          0.78,
+          0.8
+        ],
+        "metallic": 0,
+        "roughness": 0.25,
+        "coat_weight": 0,
+        "emission_strength": 2,
+        "emission_color_linear": [
+          1,
+          0.96,
+          0.9
+        ]
+      },
+      "interface": "01/08: front strip only; no triangular patch or LED module claim"
+    },
+    {
+      "id": 138,
+      "part_name": "Rode ledverlichting",
+      "status": "PREVIEW_ONLY",
+      "feature_ids": [
+        "LIGHT-R"
+      ],
+      "context_feature_ids": [
+        "REAR-PANEL",
+        "DIFFUSER"
+      ],
+      "annotation_ids": [
+        "QUARTER-10",
+        "REAR-07"
+      ],
+      "p0_frames": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "observation": "A continuous red rear light strip is visible in quarter/rear photographs and V3 rear views.",
+      "limitations": "No powered/unpowered comparison, emission measurement, colour coordinates, lens depth or module specification.",
+      "name": "P6_P1A_M138_R01_red_strip",
+      "parameters": {
+        "base_color_linear": [
+          0.4,
+          0.012,
+          0.018
+        ],
+        "metallic": 0,
+        "roughness": 0.28,
+        "coat_weight": 0,
+        "emission_strength": 1.5,
+        "emission_color_linear": [
+          1,
+          0.018,
+          0.025
+        ]
+      },
+      "interface": "04/08: rear strip only; no lens or photometry claim"
+    }
+  ]
+}
