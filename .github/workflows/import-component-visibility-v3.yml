@@ -76,7 +76,45 @@ jobs:
                   z.extract(info, destination)
           PY
           cd "$DEST"
-          sha256sum -c SHA256SUMS.txt
+          grep -v '  README.md
+          test "$(find overview -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
+          test "$(find component_sheets -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
+          test "$(find feature_crops -type f | wc -l)" -eq 247
+          test "$(find source -type f | wc -l)" -eq 16
+          test "$(find clean_source -type f | wc -l)" -eq 16
+
+      - name: Write import manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          DEST="shared/references/component-visibility-v3"
+          cat > "$DEST/IMPORT_MANIFEST.md" <<'EOF'
+          # Component Visibility Atlas V3 — GitHub import
+
+          - Source: the published V3 archive documented in this directory's README.
+          - Archive SHA-256: `d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935`
+          - Archive entries verified: 320 files.
+          - Included: 16 enlarged overview images, 16 component sheets, 247 feature crops, 16 source frames, 16 neutral-background cut-outs, measurement/index data and per-file checksums.
+          - The archive README was not used to overwrite the coordinator's canonical README.
+          - This import adds reference assets only. It does not change any part geometry, approval, active revision, lock state or production status.
+          EOF
+          echo "Imported file count: $(find "$DEST" -type f | wc -l)"
+          du -sh "$DEST"
+
+      - name: Commit and push atlas assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shared/references/component-visibility-v3
+          if git diff --cached --quiet; then
+            echo "No atlas asset changes to commit."
+            exit 0
+          fi
+          git commit -m "Add verified Component Visibility Atlas V3 assets"
+          git push origin HEAD:main
+ SHA256SUMS.txt | sha256sum -c -
           test "$(find overview -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
           test "$(find component_sheets -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 16
           test "$(find feature_crops -type f | wc -l)" -eq 247
