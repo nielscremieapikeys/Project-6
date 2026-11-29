@@ -13,12 +13,24 @@ const raw=read('shared/references/component-visibility-v3/SHA256SUMS.txt').toStr
 const manifestLines=raw.replace(/\\n/g,"\n").split(/\r?\n/).filter(Boolean);
 let v3Verified=0,readmeSkipped=false;
 for(const line of manifestLines){const m=line.match(/^([a-f0-9]{64})\s+(.+)$/);if(!m)throw Error('invalid V3 checksum line');if(m[2]==='README.md'){readmeSkipped=true;continue;}const b=read('shared/references/component-visibility-v3/'+m[2]);if(sha(b)!==m[1])throw Error('V3 SHA256 mismatch '+m[2]);v3Verified++;}
-const v2=JSON.parse(read('shared/references/angle-atlas-v2/measurements.json'));
+const v2Bytes=read('shared/references/angle-atlas-v2/measurements.json');
+const v3MeasurementBytes=read('shared/references/component-visibility-v3/measurements.json');
+if(sha(v2Bytes)!==sha(v3MeasurementBytes))throw Error('V2/V3 measurement source bytes differ');
+const v2=JSON.parse(v2Bytes);
 const v3=JSON.parse(read('shared/references/component-visibility-v3/component_visibility_index.json'));
 const cropRows=lines('shared/references/component-visibility-v3/component_visibility_index.csv').length-1;
 const features=v2.frames.reduce((n,f)=>n+f.features.length,0);
 const segments=v2.frames.reduce((n,f)=>n+f.features.reduce((s,x)=>s+(x.segments?.length||0),0),0);
 const corners=v2.frames.reduce((n,f)=>n+f.features.reduce((s,x)=>s+(x.corners?.length||0),0),0);
 const annotations=original.images.reduce((n,x)=>n+x.annotations.length,0);
-if(originalVerified!==6||annotations!==113||features!==263||segments!==1220||corners!==1001||v3.frames.length!==16||Object.keys(v3.feature_index).length!==45||cropRows!==247||manifestLines.length!==319||v3Verified!==318||!readmeSkipped)throw Error('reference count mismatch');
-console.log(JSON.stringify({originalPhotosVerified:originalVerified,originalAnnotations:annotations,v2Frames:v2.frames.length,v2Features:features,v2Segments:segments,v2Corners:corners,v3Frames:v3.frames.length,v3FeatureIds:Object.keys(v3.feature_index).length,v3CropRows:cropRows,v3ManifestEntries:manifestLines.length,v3AssetsVerified:v3Verified,canonicalReadmeSkipped:readmeSkipped},null,2));
+const originalEvidence=JSON.parse(read('shared/p0/ORIGINAL_PHOTO_EVIDENCE.json'));
+const featureEvidence=JSON.parse(read('shared/p0/FEATURE_EVIDENCE_MATRIX.json'));
+const partCrosswalk=JSON.parse(read('shared/p0/PART_FEATURE_CROSSWALK.json'));
+const summaryRows=lines('shared/p0/FEATURE_CROSS_VIEW_SUMMARY.csv').length-1;
+const partCsvRows=lines('shared/p0/PART_FEATURE_CROSSWALK.csv').length-1;
+const originalCsvRows=lines('shared/p0/ORIGINAL_PHOTO_EVIDENCE.csv').length-1;
+const frameRows=lines('shared/p0/FRAME_INDEX.csv').length-1;
+if(originalVerified!==6||annotations!==113||features!==263||segments!==1220||corners!==1001||v3.frames.length!==16||Object.keys(v3.feature_index).length!==45||cropRows!==247||manifestLines.length!==319||v3Verified!==318||!readmeSkipped||partCrosswalk.rows.length!==150||partCrosswalk.feature_id_is_part_id!==false||featureEvidence.observations.length!==263||summaryRows!==46||partCsvRows!==150||originalCsvRows!==113||frameRows!==16)throw Error('reference/deliverable count mismatch');
+if(!partCrosswalk.rows.every(p=>p.physical_dimensions.length_mm===null&&p.physical_dimensions.width_mm===null&&p.physical_dimensions.height_mm===null&&p.physical_dimensions.angle_deg===null&&p.physical_dimensions.radius_mm===null))throw Error('a physical dimension was inferred without calibration');
+if(originalEvidence.annotation_count!==113||originalEvidence.parsed_anchor_point_count!==619)throw Error('original evidence matrix mismatch');
+console.log(JSON.stringify({originalPhotosVerified:originalVerified,originalAnnotations:annotations,originalAnchorPoints:originalEvidence.parsed_anchor_point_count,v2Frames:v2.frames.length,v2Features:features,v2Segments:segments,v2Corners:corners,v3Frames:v3.frames.length,v3FeatureIds:Object.keys(v3.feature_index).length,v3CropRows:cropRows,v2V3MeasurementsIdentical:true,v3ManifestEntries:manifestLines.length,v3AssetsVerified:v3Verified,canonicalReadmeSkipped:readmeSkipped,partRows:partCsvRows,featureEvidenceRows:featureEvidence.observations.length,crossViewSummaryRows:summaryRows,originalEvidenceRows:originalCsvRows,frameRows,physicalDimensionsAllNull:true},null,2));

@@ -5,6 +5,8 @@
 - Originale foto SHA256: 6/6 PASS; hashes komen overeen met SHA256SUMS en Git blob-ID's met ATLAS.json.
 - V3 source frames: 16/16 PASS tegen SHA256SUMS.txt.
 - V3 clean cut-outs: 16/16 PASS tegen SHA256SUMS.txt.
+- V2 en V3 measurements.json zijn byte-identiek (Git blob 7775eaa05a80c1a098b7d81b965e602e8fdfa713; SHA256 7b4147f34b8a610015ebcfa7ecd93c1463b485657499b74521f821ced852fd16); V3 voegt visibility/crops toe, geen nieuwe meetgeometrie.
+- V3 clean cut-outs: 16/16 PASS tegen SHA256SUMS.txt.
 - Metadata: ATLAS, V2 README/measurements, V3 index JSON/CSV, V3 measurements, features/segments/corners CSV, V3 README/import/checksum manifest opnieuw gehasht.
 - Originale annotaties: 113; 619 geparste path anchor/control points; alle coördinaten binnen originele beeldgrenzen.
 - V2: 16 frames / 263 feature observations / 1.220 segments / 1.001 corners / 46 feature keys.
