@@ -17,3 +17,11 @@
 - Package contains the original 360 frames, neutral-background cut-outs, central JSON/CSV feature index, and V2 measurement JSON/CSV registers.
 - The canonical V3 assets are committed directly to `shared/references/component-visibility-v3/` on `main`: 16 enlarged views, 16 component sheets, 247 feature crops, 16 source frames, 16 neutral cut-outs, contact sheet, JSON/CSV indexes and checksums. The ZIP download remains optional; departments do not need it.
 - Visibility/framing enhancement only. Source cut-outs are 354×257 px; upscaling does not add detail. No new geometry, approvals, or active locks created. Hidden/occluded interior and underbody parts remain unsupported by this exterior-only atlas.
+
+## Roadster Lab — V3 review interface update
+- The existing Higgsfield page `/roadster-front-test` has been updated with a separate V3 browser: 16 enlarged vehicle views, 16 component sheets, 247 feature crops, 45 searchable feature IDs, cross-angle comparison and an enlarged detail viewer.
+- The six original annotated photographs and the right-hand 150-part inventory are preserved.
+- Website display assets: 312 WebP images (13.37 MB), with JSON/CSV measurement and index files. Canonical source assets remain in the Project-6 GitHub reference atlas.
+- Local browser regression checks passed for the original six-photo atlas, 113 annotations, 150-part inventory, V3 frame/feature/crop counts, filters, detail viewer, and desktop/mobile overflow; no browser JavaScript errors observed.
+- Higgsfield deployment was accepted but was still queued at the time of this record. Do not describe the page as live until `website_status` reports `deployed`.
+- No production geometry, part approvals, active locks or department work were changed.
