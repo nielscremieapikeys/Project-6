@@ -1,0 +1,119 @@
+{
+  "runtime": "JavaScript V8 execution environment (exact version not exposed)",
+  "command": "runTests(datum, P0 measurements, P0 evidence) using exact functions serialized in wheel-preview.mjs and verify.mjs",
+  "test_count": 25,
+  "passed": 25,
+  "tests": [
+    {
+      "name": "P0 exactly 139–149, no activation",
+      "status": "PASS"
+    },
+    {
+      "name": "P0 61 feature records / projected data only",
+      "status": "PASS"
+    },
+    {
+      "name": "P0 projected anchors, path, chord and slopes",
+      "status": "PASS"
+    },
+    {
+      "name": "exact 4 datum centres / radii / width",
+      "status": "PASS"
+    },
+    {
+      "name": "all guides within envelope and ground tangent",
+      "status": "PASS"
+    },
+    {
+      "name": "wheelbase 2.889 and both tracks 1.63",
+      "status": "PASS"
+    },
+    {
+      "name": "zero/neutral, no signed negative zero",
+      "status": "PASS"
+    },
+    {
+      "name": "forward negative, reverse positive",
+      "status": "PASS"
+    },
+    {
+      "name": "one circumference gives one full turn",
+      "status": "PASS"
+    },
+    {
+      "name": "distinct front/rear rates",
+      "status": "PASS"
+    },
+    {
+      "name": "independent four signed wheel distances",
+      "status": "PASS"
+    },
+    {
+      "name": "frame rates 30/60/144",
+      "status": "PASS"
+    },
+    {
+      "name": "irregular dt",
+      "status": "PASS"
+    },
+    {
+      "name": "reverse restores neutral",
+      "status": "PASS"
+    },
+    {
+      "name": "zero time, immutable state",
+      "status": "PASS"
+    },
+    {
+      "name": "reject missing, NaN, infinity, strings, negative dt",
+      "status": "PASS"
+    },
+    {
+      "name": "reject invalid datum",
+      "status": "PASS"
+    },
+    {
+      "name": "centres invariant under all spin poses",
+      "status": "PASS"
+    },
+    {
+      "name": "rigid transform preserves radial distance",
+      "status": "PASS"
+    },
+    {
+      "name": "rotation invertible and unit vector preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "rolling contact velocity cancels forward translation",
+      "status": "PASS"
+    },
+    {
+      "name": "Blender conversion preserves handedness and length",
+      "status": "PASS"
+    },
+    {
+      "name": "128-segment guide circles closed, finite, no duplicate consecutive vertices",
+      "status": "PASS"
+    },
+    {
+      "name": "guide names unique and production flag false",
+      "status": "PASS"
+    },
+    {
+      "name": "state has no steering, suspension, door, lighting or real mesh binding",
+      "status": "PASS"
+    }
+  ],
+  "source_hash_checks": {
+    "count": 12,
+    "passed": 12,
+    "method": "SHA-256 recomputed over decoded GitHub source bytes; SHA-256 implementation checked against empty input and abc known vectors; Git blob IDs compared with P0 manifest."
+  },
+  "not_run": [
+    "Node binary independent replay",
+    "Blender render/export or visual mesh inspection",
+    "calibrated photo alignment or physical collision tests"
+  ],
+  "scope": "guide-only; no production mesh"
+}
