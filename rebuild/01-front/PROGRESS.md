@@ -12,3 +12,7 @@
 - Live V3 website UI was not independently confirmed; canonical GitHub main assets were used.
 
 See `README.md`, `EVIDENCE_MATRIX.csv`, `evidence/`, `overlays/` and `TEST_RESULTS.md`.
+
+- Pull request: https://github.com/nielscremieapikeys/Project-6/pull/24 (open; not merged).
+- Coordinator handoff: issue https://github.com/nielscremieapikeys/Project-6/issues/3 updated with P0 V3 results.
+- Branch is based on current main and is 5 evidence commits ahead, 0 behind; all changes remain inside `rebuild/01-front/`.
