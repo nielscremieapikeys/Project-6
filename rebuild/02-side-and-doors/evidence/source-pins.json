@@ -17,6 +17,86 @@
     {
       "path": "00-coordinator/PARTS_CATALOG.json",
       "git_blob_sha1": "4a366b4f5881e223f7626c42321349c1d3a38ee9"
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob_sha1": "1600feb3ff9459753865e25034312a498526bea4"
+    },
+    {
+      "path": "00-coordinator/RESET_REBUILD.md",
+      "git_blob_sha1": "5541331f9d8c26ebfad7d562ee1b6a1849cb2d69"
+    },
+    {
+      "path": "00-coordinator/WORK_RELEASE_P0.md",
+      "git_blob_sha1": "39f50e602774121a034456cdf323c4cfeb9e93d6"
+    },
+    {
+      "path": "00-coordinator/DEPARTMENT_PROMPT_VISIBILITY_V3.md",
+      "git_blob_sha1": "2c27275150907d7b0fdc81d1db1fc4bcb8151e46"
+    },
+    {
+      "path": "00-coordinator/CONCURRENCY.md",
+      "git_blob_sha1": "4be0efbb95193872247914834e0f67e81c4cb933"
+    },
+    {
+      "path": "00-coordinator/PROGRESS.md",
+      "git_blob_sha1": "a1ee4f258d49f498dc84ed2b9c7c4b8988c56de8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/README.md",
+      "git_blob_sha1": "c4414c3439c39bd20a480d84a07f0fd9ef872419"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/IMPORT_MANIFEST.md",
+      "git_blob_sha1": "de2b647b971c244189704f95be3902a1ba0b8956"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/SHA256SUMS.txt",
+      "git_blob_sha1": "18305cf1a7187881a5516d7ddbb793d06d4ac571"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_visibility_index.csv",
+      "git_blob_sha1": "f7c78403f460350b212c2264df7f84b60c5b51cb"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/features.csv",
+      "git_blob_sha1": "fcc25c08393585bdda2587ee3452370e22249a49"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/segments.csv",
+      "git_blob_sha1": "e7cb48d932dd5f7740115266a5c0bff490ea4bda"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/corners.csv",
+      "git_blob_sha1": "116319c06bb31a1d78b88b072fbe4efc637fc42a"
+    },
+    {
+      "path": "shared/references/original/SHA256SUMS",
+      "git_blob_sha1": "ff4748404d8ad96e521b05e2dd363370d61acccc"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/README.md",
+      "git_blob_sha1": "901bacd6ac3f2a776abcadc7b2f4577e25eedfa6"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/measurements.json",
+      "git_blob_sha1": "7775eaa05a80c1a098b7d81b965e602e8fdfa713"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/features.csv",
+      "git_blob_sha1": "fcc25c08393585bdda2587ee3452370e22249a49"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/segments.csv",
+      "git_blob_sha1": "e7cb48d932dd5f7740115266a5c0bff490ea4bda"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/corners.csv",
+      "git_blob_sha1": "116319c06bb31a1d78b88b072fbe4efc637fc42a"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/SHA256SUMS.txt",
+      "git_blob_sha1": "e9b7e02b46b3fc69b5f308fbfb2bd28b5d41b379"
     }
   ],
   "original_photos": [
@@ -543,5 +623,263 @@
       "segments": 365,
       "corners": 264
     }
-  }
+  },
+  "v2_reference_images": [
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_01.png",
+      "git_blob_sha1": "c03cd9c112dcbc7f8bdceca51a70436e77fb8f0f"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_01.png",
+      "git_blob_sha1": "c535b0fbe94d131c0da914e3047848878be351b4"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_01_measurements.png",
+      "git_blob_sha1": "099d392db9cb6d023904a408d44917739b680fd8"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_01_angle_details.png",
+      "git_blob_sha1": "5d0069a62f09bfe04eccb300914e2b3b5c762219"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_02.png",
+      "git_blob_sha1": "733aef40e302a5c17cc2106956a2328c47361133"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_02.png",
+      "git_blob_sha1": "78c67cac0c92404edc8f114f82e0feea901953b6"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_02_measurements.png",
+      "git_blob_sha1": "fb8672a3a2f869d3d9a7a330e0010362265891bf"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_02_angle_details.png",
+      "git_blob_sha1": "65bcd1f2cdbd44d739c406e4c18e292edc112671"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_03.png",
+      "git_blob_sha1": "0795d339788fa39a2b3a25f8ab781de2ca603a78"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_03.png",
+      "git_blob_sha1": "43fb80b9d2fe7ded6f11e49f4609ce7d525ef925"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_03_measurements.png",
+      "git_blob_sha1": "9ae899119dc7ffc55e2a4305238f258640023dde"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_03_angle_details.png",
+      "git_blob_sha1": "6fe086f7a662471d178ace8b56a56ceef3580c19"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_04.png",
+      "git_blob_sha1": "d89ad4425eb316706fec02c43808591e1c2e5cc1"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_04.png",
+      "git_blob_sha1": "cf2b79ce03ab55a08b67e259fd7a73ad039551c2"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_04_measurements.png",
+      "git_blob_sha1": "43b64f1728bd3ea7b77bc46f806e64b5e5f52f92"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_04_angle_details.png",
+      "git_blob_sha1": "d2ec8f033588c147f670be6568657208a23c926e"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_05.png",
+      "git_blob_sha1": "6cae56f08077c5b676e9aaa3a474b734b1af8286"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_05.png",
+      "git_blob_sha1": "a440b67d71808493bc8bd96e80b5a2b83c0660bb"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_05_measurements.png",
+      "git_blob_sha1": "3b85bf95f7851d3bf277a8ea5d1890ce8c8be2d5"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_05_angle_details.png",
+      "git_blob_sha1": "7a995994f833123fbfdb7de3e8cc81bd1a73d476"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_06.png",
+      "git_blob_sha1": "bd439ee2d10f2ec78ecdb23ab538f5846a3d138d"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_06.png",
+      "git_blob_sha1": "9fb1c871d4a4712f806e3d04e5fb4e754756a732"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_06_measurements.png",
+      "git_blob_sha1": "8e79c6df726c8098acaf38619b2a16f225a4db95"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_06_angle_details.png",
+      "git_blob_sha1": "9782ef4dd54b4d8f6bf57c04809a89634b142248"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_07.png",
+      "git_blob_sha1": "59948a82c31ec0ecfeb6106dd8b5e1f58ade9941"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_07.png",
+      "git_blob_sha1": "e9b81d0755d9d9e4fad69f50a6b81b2ca860ce01"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_07_measurements.png",
+      "git_blob_sha1": "58f89d51a896553b5c7a7c58a31be64063158279"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_07_angle_details.png",
+      "git_blob_sha1": "7eeabb3594e16bedbeb9a3a50bcf53c8a30571c3"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_08.png",
+      "git_blob_sha1": "29b924d0296261ca84383651852170f55310ac03"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_08.png",
+      "git_blob_sha1": "8d219631014ac52b3d0386db02484f1f5990c2c0"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_08_measurements.png",
+      "git_blob_sha1": "cafb255caea27e62a287909db49fff8cd9cb504b"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_08_angle_details.png",
+      "git_blob_sha1": "66c978d7f61a4617f6a8ea66a3ac38268c7abff5"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_09.png",
+      "git_blob_sha1": "a18cb8184d510870379f07f2d31e7b2ae9d13d2d"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_09.png",
+      "git_blob_sha1": "fa7cde8ea4b862b849bd4ac1719a475b00e16b71"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_09_measurements.png",
+      "git_blob_sha1": "5909ed25e13e852ccccb8b03a356df2c1361e1b4"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_09_angle_details.png",
+      "git_blob_sha1": "8ac93b7ea91f376e4903d9cc9cdc0ebdcfb2d467"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_10.png",
+      "git_blob_sha1": "ac6d7ef4cba8a510d8a07b17c3c4cc0bde963f76"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_10.png",
+      "git_blob_sha1": "01c874377dc5af22766b3536f5cef0a6cf703ee6"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_10_measurements.png",
+      "git_blob_sha1": "d898ca61eb5d62951bebd7a2e66240e107cd7540"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_10_angle_details.png",
+      "git_blob_sha1": "d59605369a1e66f7878f9ba931ea0d3667644d3a"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_11.png",
+      "git_blob_sha1": "46a66bcec6e7e4e3b668427fe3a2128791965562"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_11.png",
+      "git_blob_sha1": "cbe0a05c98dfd83be92fb7de75ee8d02c3d6fe1d"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_11_measurements.png",
+      "git_blob_sha1": "5d3548ea6bf130ada9a9168236f3c691f95d7b7a"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_11_angle_details.png",
+      "git_blob_sha1": "068b0bbccd69a29d08e341569acf7930aa7b8f20"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_12.png",
+      "git_blob_sha1": "26a1b6f14ab3ac219f15d722242c41a2ae32409f"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_12.png",
+      "git_blob_sha1": "fe7bcb397459fbbfe869d1f0605e62b765b0329a"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_12_measurements.png",
+      "git_blob_sha1": "80db9dd84d4d05c7af0323648fac7f7bb00bad33"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_12_angle_details.png",
+      "git_blob_sha1": "0465e1eec01ff62fa6a2a5c9cb47ec4466cf7af8"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_13.png",
+      "git_blob_sha1": "daf00f789beb69068b31f150202649763da4c1cb"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_13.png",
+      "git_blob_sha1": "ea598febddfbcdffdb439d010066bdf205cc9b7b"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_13_measurements.png",
+      "git_blob_sha1": "dcb1d0aaec0060e10240191450e8701269465915"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_13_angle_details.png",
+      "git_blob_sha1": "26b6fad863ae920a00bb2fc2f5dbe16cc8e93116"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_14.png",
+      "git_blob_sha1": "59e56f360bb0ecb3f55546e8ddd460696f751475"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_14.png",
+      "git_blob_sha1": "a892bcd4fdb53c58306855d407c95fe47af98fe4"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_14_measurements.png",
+      "git_blob_sha1": "3889f6119cf30743ef2bd9eef015703a55afc9f4"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_14_angle_details.png",
+      "git_blob_sha1": "4d3fd5af5944eddf0df5354044534e644dfca26e"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_15.png",
+      "git_blob_sha1": "50ea077ff7c8a33279453e80867e874b81551cae"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_15.png",
+      "git_blob_sha1": "60883f13291874be166134c6e79749bd871cabc6"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_15_measurements.png",
+      "git_blob_sha1": "7ac86ef11dab3e411172de3a8c3b088085abc6b4"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_15_angle_details.png",
+      "git_blob_sha1": "69e3a1a45339e6a86eab7b0b04a7f4f2e76e0ac0"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_16.png",
+      "git_blob_sha1": "1f7360fc5c9173061c0d626f9cc3b875e115d5b7"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/clean_16.png",
+      "git_blob_sha1": "3bf6f5e7b042549f58123882ae0d33b4c55afee1"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_16_measurements.png",
+      "git_blob_sha1": "f2a4c28fd024942394928bc06852ec6d57e96a79"
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_16_angle_details.png",
+      "git_blob_sha1": "b581952226a891a0aec4a583f66229c399a27b86"
+    }
+  ]
 }

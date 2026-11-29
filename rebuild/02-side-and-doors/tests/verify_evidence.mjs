@@ -11,16 +11,19 @@ const sha256=b=>createHash('sha256').update(b).digest('hex');
 const gitBlob=b=>createHash('sha1').update(Buffer.from('blob '+b.length+'\0')).update(b).digest('hex');
 const parseSums=s=>Object.fromEntries(s.replace(/\\n/g,'\n').split(/\r?\n/).filter(Boolean).map(l=>{const m=l.match(/^([a-f0-9]{64})\s+(.+)$/);return m?[m[2],m[1]]:[]}));
 const v3s=parseSums(readFileSync(resolve(root,'shared/references/component-visibility-v3/SHA256SUMS.txt'),'utf8'));
+const v2s=parseSums(readFileSync(resolve(root,'shared/references/angle-atlas-v2/SHA256SUMS.txt'),'utf8'));
 const os=parseSums(readFileSync(resolve(root,'shared/references/original/SHA256SUMS'),'utf8'));
-const all=[...pins.canonical_files,...pins.original_photos,...pins.v3_selected_assets];
+const all=[...pins.canonical_files,...pins.original_photos,...pins.v3_selected_assets,...pins.v2_reference_images];
 let files=0,sha256Checked=0;
 for(const p of all){
   const b=readFileSync(resolve(root,p.path));
+  assert.ok(p.git_blob_sha1,p.path+' source blob pin missing');
   assert.equal(gitBlob(b),p.git_blob_sha1,p.path+' Git blob SHA-1');
   files++;
   let expected=null;
   if(p.path.startsWith('shared/references/original/')) expected=os[p.path.slice('shared/references/original/'.length)];
   if(p.path.startsWith('shared/references/component-visibility-v3/')) expected=v3s[p.path.slice('shared/references/component-visibility-v3/'.length)];
+  if(p.path.startsWith('shared/references/angle-atlas-v2/')) expected=v2s[p.path.slice('shared/references/angle-atlas-v2/'.length)];
   if(expected){assert.equal(sha256(b),expected,p.path+' SHA-256');sha256Checked++}
 }
 let assertions=0;
