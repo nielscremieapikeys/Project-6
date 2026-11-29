@@ -1,0 +1,4685 @@
+{
+  "schema": "project6-06-interior-p0-context-v3",
+  "sourceMainCommit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "interpretation": "All V3 features are exterior/context-only. Feature IDs are not production part IDs; no direct interior feature IDs exist.",
+  "frames": [
+    {
+      "frame": 1,
+      "azimuthDeg": 0
+    },
+    {
+      "frame": 2,
+      "azimuthDeg": 22.5
+    },
+    {
+      "frame": 3,
+      "azimuthDeg": 45
+    },
+    {
+      "frame": 4,
+      "azimuthDeg": 67.5
+    },
+    {
+      "frame": 5,
+      "azimuthDeg": 90
+    },
+    {
+      "frame": 6,
+      "azimuthDeg": 112.5
+    },
+    {
+      "frame": 7,
+      "azimuthDeg": 135
+    },
+    {
+      "frame": 8,
+      "azimuthDeg": 157.5
+    },
+    {
+      "frame": 9,
+      "azimuthDeg": 180
+    },
+    {
+      "frame": 10,
+      "azimuthDeg": 202.5
+    },
+    {
+      "frame": 11,
+      "azimuthDeg": 225
+    },
+    {
+      "frame": 12,
+      "azimuthDeg": 247.5
+    },
+    {
+      "frame": 13,
+      "azimuthDeg": 270
+    },
+    {
+      "frame": 14,
+      "azimuthDeg": 292.5
+    },
+    {
+      "frame": 15,
+      "azimuthDeg": 315
+    },
+    {
+      "frame": 16,
+      "azimuthDeg": 337.5
+    }
+  ],
+  "featureIds": [
+    "ROOF",
+    "GLASS-L",
+    "GLASS-R",
+    "COWL",
+    "HOOD-L",
+    "HOOD-R",
+    "LIGHT-F",
+    "FASCIA-L",
+    "FASCIA-R",
+    "INTAKE",
+    "SPLITTER",
+    "SHOULDER-L",
+    "SILL-L",
+    "WINDSHIELD",
+    "PILLAR-L",
+    "GLASS-SIDE-L",
+    "GLASS-TAIL-L",
+    "ARCH-F-L",
+    "ARCH-R-L",
+    "DOOR-F-L",
+    "DOOR-R-L",
+    "WHEEL-F-L",
+    "WHEEL-R-L",
+    "WB-L",
+    "LIGHT-R",
+    "DIFFUSER",
+    "REAR-PANEL",
+    "PLATE",
+    "GLASS-TAIL-R",
+    "GLASS-REAR",
+    "SHOULDER-R",
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "PILLAR-R",
+    "GLASS-SIDE-R",
+    "SILL-R",
+    "ARCH-R-R",
+    "ARCH-F-R",
+    "WB-R",
+    "DOOR-R-R",
+    "DOOR-F-R",
+    "WHEEL-R-R",
+    "WHEEL-F-R"
+  ],
+  "featureIndex": {
+    "ROOF": [
+      {
+        "frame": 1,
+        "azimuthDeg": 0,
+        "crop": "feature_crops/frame_01/02_ROOF.jpg",
+        "pixelBbox": [
+          116,
+          7
+        ],
+        "pathLengthPx": 117.8,
+        "chordPx": 116,
+        "segmentCount": 5,
+        "slopeRangeDeg": [
+          -19.7,
+          19.7
+        ],
+        "cornerCount": 4,
+        "maxAbsTurnDeg": 17.3,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 2,
+        "azimuthDeg": 22.5,
+        "crop": "feature_crops/frame_02/02_ROOF.jpg",
+        "pixelBbox": [
+          125,
+          9
+        ],
+        "pathLengthPx": 128,
+        "chordPx": 125,
+        "segmentCount": 5,
+        "slopeRangeDeg": [
+          -28.6,
+          22.4
+        ],
+        "cornerCount": 4,
+        "maxAbsTurnDeg": 26.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 3,
+        "azimuthDeg": 45,
+        "crop": "feature_crops/frame_03/02_ROOF.jpg",
+        "pixelBbox": [
+          164,
+          21
+        ],
+        "pathLengthPx": 170.6,
+        "chordPx": 164.1,
+        "segmentCount": 6,
+        "slopeRangeDeg": [
+          -26.6,
+          23.2
+        ],
+        "cornerCount": 5,
+        "maxAbsTurnDeg": 19.3,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 4,
+        "azimuthDeg": 67.5,
+        "crop": "feature_crops/frame_04/02_ROOF.jpg",
+        "pixelBbox": [
+          198,
+          34
+        ],
+        "pathLengthPx": 207.3,
+        "chordPx": 198.6,
+        "segmentCount": 6,
+        "slopeRangeDeg": [
+          -19.4,
+          26.6
+        ],
+        "cornerCount": 5,
+        "maxAbsTurnDeg": 12.3,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 5,
+        "azimuthDeg": 90,
+        "crop": "feature_crops/frame_05/02_ROOF.jpg",
+        "pixelBbox": [
+          228,
+          34
+        ],
+        "pathLengthPx": 237.3,
+        "chordPx": 228.2,
+        "segmentCount": 7,
+        "slopeRangeDeg": [
+          -19.5,
+          22.3
+        ],
+        "cornerCount": 6,
+        "maxAbsTurnDeg": 11.3,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 6,
+        "azimuthDeg": 112.5,
+        "crop": "feature_crops/frame_06/02_ROOF.jpg",
+        "pixelBbox": [
+          247,
+          37
+        ],
+        "pathLengthPx": 256.7,
+        "chordPx": 247.3,
+        "segmentCount": 7,
+        "slopeRangeDeg": [
+          -12.7,
+          25.5
+        ],
+        "cornerCount": 6,
+        "maxAbsTurnDeg": 12.8,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 7,
+        "azimuthDeg": 135,
+        "crop": "feature_crops/frame_07/02_ROOF.jpg",
+        "pixelBbox": [
+          225,
+          30
+        ],
+        "pathLengthPx": 234.7,
+        "chordPx": 225,
+        "segmentCount": 7,
+        "slopeRangeDeg": [
+          -19.4,
+          27.3
+        ],
+        "cornerCount": 6,
+        "maxAbsTurnDeg": 12,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 8,
+        "azimuthDeg": 157.5,
+        "crop": "feature_crops/frame_08/02_ROOF.jpg",
+        "pixelBbox": [
+          150,
+          30
+        ],
+        "pathLengthPx": 162.6,
+        "chordPx": 150.7,
+        "segmentCount": 6,
+        "slopeRangeDeg": [
+          -38.4,
+          36.9
+        ],
+        "cornerCount": 5,
+        "maxAbsTurnDeg": 31,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 9,
+        "azimuthDeg": 180,
+        "crop": "feature_crops/frame_09/02_ROOF.jpg",
+        "pixelBbox": [
+          96,
+          5
+        ],
+        "pathLengthPx": 97.1,
+        "chordPx": 96,
+        "segmentCount": 5,
+        "slopeRangeDeg": [
+          -17.1,
+          14
+        ],
+        "cornerCount": 4,
+        "maxAbsTurnDeg": 13.9,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 10,
+        "azimuthDeg": 202.5,
+        "crop": "feature_crops/frame_10/02_ROOF.jpg",
+        "pixelBbox": [
+          178,
+          28
+        ],
+        "pathLengthPx": 187.8,
+        "chordPx": 178.2,
+        "segmentCount": 6,
+        "slopeRangeDeg": [
+          -32.3,
+          22.8
+        ],
+        "cornerCount": 5,
+        "maxAbsTurnDeg": 14.6,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 11,
+        "azimuthDeg": 225,
+        "crop": "feature_crops/frame_11/02_ROOF.jpg",
+        "pixelBbox": [
+          239,
+          29
+        ],
+        "pathLengthPx": 247.5,
+        "chordPx": 239,
+        "segmentCount": 7,
+        "slopeRangeDeg": [
+          -22.1,
+          19.9
+        ],
+        "cornerCount": 6,
+        "maxAbsTurnDeg": 11.4,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 12,
+        "azimuthDeg": 247.5,
+        "crop": "feature_crops/frame_12/02_ROOF.jpg",
+        "pixelBbox": [
+          224,
+          29
+        ],
+        "pathLengthPx": 231.4,
+        "chordPx": 224.1,
+        "segmentCount": 6,
+        "slopeRangeDeg": [
+          -19.9,
+          16.5
+        ],
+        "cornerCount": 5,
+        "maxAbsTurnDeg": 13.8,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 13,
+        "azimuthDeg": 270,
+        "crop": "feature_crops/frame_13/02_ROOF.jpg",
+        "pixelBbox": [
+          208,
+          30
+        ],
+        "pathLengthPx": 216.6,
+        "chordPx": 208.1,
+        "segmentCount": 6,
+        "slopeRangeDeg": [
+          -22.6,
+          19.2
+        ],
+        "cornerCount": 5,
+        "maxAbsTurnDeg": 13.5,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 14,
+        "azimuthDeg": 292.5,
+        "crop": "feature_crops/frame_14/02_ROOF.jpg",
+        "pixelBbox": [
+          225,
+          38
+        ],
+        "pathLengthPx": 235.2,
+        "chordPx": 225.4,
+        "segmentCount": 7,
+        "slopeRangeDeg": [
+          -25.1,
+          20
+        ],
+        "cornerCount": 6,
+        "maxAbsTurnDeg": 13.2,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 15,
+        "azimuthDeg": 315,
+        "crop": "feature_crops/frame_15/02_ROOF.jpg",
+        "pixelBbox": [
+          209,
+          40
+        ],
+        "pathLengthPx": 223.6,
+        "chordPx": 209.6,
+        "segmentCount": 6,
+        "slopeRangeDeg": [
+          -32.2,
+          28.3
+        ],
+        "cornerCount": 5,
+        "maxAbsTurnDeg": 18.3,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 16,
+        "azimuthDeg": 337.5,
+        "crop": "feature_crops/frame_16/02_ROOF.jpg",
+        "pixelBbox": [
+          115,
+          7
+        ],
+        "pathLengthPx": 117,
+        "chordPx": 115,
+        "segmentCount": 5,
+        "slopeRangeDeg": [
+          -17.5,
+          19.4
+        ],
+        "cornerCount": 4,
+        "maxAbsTurnDeg": 17.5,
+        "confidence": "approximate manually traced projected feature"
+      }
+    ],
+    "WINDSHIELD": [
+      {
+        "frame": 3,
+        "azimuthDeg": 45,
+        "crop": "feature_crops/frame_03/03_WINDSHIELD.jpg",
+        "pixelBbox": [
+          67,
+          37
+        ],
+        "pathLengthPx": 76.8,
+        "chordPx": 76.5,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          23.2,
+          34.3
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 11.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 4,
+        "azimuthDeg": 67.5,
+        "crop": "feature_crops/frame_04/03_WINDSHIELD.jpg",
+        "pixelBbox": [
+          67,
+          29
+        ],
+        "pathLengthPx": 73.2,
+        "chordPx": 73,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          19,
+          27.2
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 8.2,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 5,
+        "azimuthDeg": 90,
+        "crop": "feature_crops/frame_05/03_WINDSHIELD.jpg",
+        "pixelBbox": [
+          87,
+          30
+        ],
+        "pathLengthPx": 92.4,
+        "chordPx": 92,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          7.6,
+          22.3
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 12.4,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 6,
+        "azimuthDeg": 112.5,
+        "crop": "feature_crops/frame_06/03_WINDSHIELD.jpg",
+        "pixelBbox": [
+          75,
+          33
+        ],
+        "pathLengthPx": 82,
+        "chordPx": 81.9,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          20.9,
+          26
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 5.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 7,
+        "azimuthDeg": 135,
+        "crop": "feature_crops/frame_07/03_WINDSHIELD.jpg",
+        "pixelBbox": [
+          57,
+          25
+        ],
+        "pathLengthPx": 62.4,
+        "chordPx": 62.2,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          19.7,
+          27.3
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 7.7,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 12,
+        "azimuthDeg": 247.5,
+        "crop": "feature_crops/frame_12/06_WINDSHIELD.jpg",
+        "pixelBbox": [
+          70,
+          25
+        ],
+        "pathLengthPx": 74.3,
+        "chordPx": 74.3,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -19.9,
+          -19.4
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 0.4,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 13,
+        "azimuthDeg": 270,
+        "crop": "feature_crops/frame_13/03_WINDSHIELD.jpg",
+        "pixelBbox": [
+          67,
+          26
+        ],
+        "pathLengthPx": 71.9,
+        "chordPx": 71.9,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -22.6,
+          -19.5
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 3.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 14,
+        "azimuthDeg": 292.5,
+        "crop": "feature_crops/frame_14/06_WINDSHIELD.jpg",
+        "pixelBbox": [
+          102,
+          36
+        ],
+        "pathLengthPx": 108.4,
+        "chordPx": 108.2,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          -25.1,
+          -16.3
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 8.8,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 15,
+        "azimuthDeg": 315,
+        "crop": "feature_crops/frame_15/06_WINDSHIELD.jpg",
+        "pixelBbox": [
+          66,
+          36
+        ],
+        "pathLengthPx": 75.4,
+        "chordPx": 75.2,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -32.2,
+          -24.3
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 7.8,
+        "confidence": "approximate manually traced projected feature"
+      }
+    ],
+    "COWL": [
+      {
+        "frame": 1,
+        "azimuthDeg": 0,
+        "crop": "feature_crops/frame_01/05_COWL.jpg",
+        "pixelBbox": [
+          156,
+          2
+        ],
+        "pathLengthPx": 156.2,
+        "chordPx": 156,
+        "segmentCount": 4,
+        "slopeRangeDeg": [
+          -4.6,
+          4.4
+        ],
+        "cornerCount": 3,
+        "maxAbsTurnDeg": 4.6,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 2,
+        "azimuthDeg": 22.5,
+        "crop": "feature_crops/frame_02/05_COWL.jpg",
+        "pixelBbox": [
+          164,
+          6
+        ],
+        "pathLengthPx": 164.4,
+        "chordPx": 164,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          -7.4,
+          3.9
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 8.3,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 3,
+        "azimuthDeg": 45,
+        "crop": "feature_crops/frame_03/04_COWL.jpg",
+        "pixelBbox": [
+          102,
+          4
+        ],
+        "pathLengthPx": 102.4,
+        "chordPx": 102,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          -3.4,
+          9.5
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 9.5,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 4,
+        "azimuthDeg": 67.5,
+        "crop": "feature_crops/frame_04/04_COWL.jpg",
+        "pixelBbox": [
+          80,
+          8
+        ],
+        "pathLengthPx": 80.4,
+        "chordPx": 80.4,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          4.2,
+          7.3
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 3.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 14,
+        "azimuthDeg": 292.5,
+        "crop": "feature_crops/frame_14/07_COWL.jpg",
+        "pixelBbox": [
+          41,
+          1
+        ],
+        "pathLengthPx": 41,
+        "chordPx": 41,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          0,
+          2.6
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 2.6,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 15,
+        "azimuthDeg": 315,
+        "crop": "feature_crops/frame_15/07_COWL.jpg",
+        "pixelBbox": [
+          99,
+          3
+        ],
+        "pathLengthPx": 99.1,
+        "chordPx": 99,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          -1.4,
+          2.9
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 4.4,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 16,
+        "azimuthDeg": 337.5,
+        "crop": "feature_crops/frame_16/05_COWL.jpg",
+        "pixelBbox": [
+          157,
+          3
+        ],
+        "pathLengthPx": 157.2,
+        "chordPx": 157,
+        "segmentCount": 4,
+        "slopeRangeDeg": [
+          -6.3,
+          3.7
+        ],
+        "cornerCount": 3,
+        "maxAbsTurnDeg": 6.3,
+        "confidence": "approximate manually traced projected feature"
+      }
+    ],
+    "PILLAR-L": [
+      {
+        "frame": 3,
+        "azimuthDeg": 45,
+        "crop": "feature_crops/frame_03/05_PILLAR-L.jpg",
+        "pixelBbox": [
+          49,
+          33
+        ],
+        "pathLengthPx": 59.5,
+        "chordPx": 59.1,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          20.6,
+          40.6
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 10.4,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 4,
+        "azimuthDeg": 67.5,
+        "crop": "feature_crops/frame_04/05_PILLAR-L.jpg",
+        "pixelBbox": [
+          69,
+          34
+        ],
+        "pathLengthPx": 77.2,
+        "chordPx": 76.9,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          17.4,
+          28.9
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 11.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 5,
+        "azimuthDeg": 90,
+        "crop": "feature_crops/frame_05/06_PILLAR-L.jpg",
+        "pixelBbox": [
+          35,
+          27
+        ],
+        "pathLengthPx": 44.2,
+        "chordPx": 44.2,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          37.3,
+          38.2
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 0.9,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 6,
+        "azimuthDeg": 112.5,
+        "crop": "feature_crops/frame_06/04_PILLAR-L.jpg",
+        "pixelBbox": [
+          52,
+          32
+        ],
+        "pathLengthPx": 61.1,
+        "chordPx": 61.1,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          28.9,
+          34.8
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 5.9,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 7,
+        "azimuthDeg": 135,
+        "crop": "feature_crops/frame_07/06_PILLAR-L.jpg",
+        "pixelBbox": [
+          34,
+          21
+        ],
+        "pathLengthPx": 40.1,
+        "chordPx": 40,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          26.6,
+          35
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 8.4,
+        "confidence": "approximate manually traced projected feature"
+      }
+    ],
+    "PILLAR-R": [
+      {
+        "frame": 10,
+        "azimuthDeg": 202.5,
+        "crop": "feature_crops/frame_10/05_PILLAR-R.jpg",
+        "pixelBbox": [
+          51,
+          21
+        ],
+        "pathLengthPx": 55.5,
+        "chordPx": 55.2,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -30.5,
+          -17.9
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 12.5,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 11,
+        "azimuthDeg": 225,
+        "crop": "feature_crops/frame_11/06_PILLAR-R.jpg",
+        "pixelBbox": [
+          43,
+          14
+        ],
+        "pathLengthPx": 47.8,
+        "chordPx": 43.9,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -12.8,
+          33.7
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 46.5,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 12,
+        "azimuthDeg": 247.5,
+        "crop": "feature_crops/frame_12/05_PILLAR-R.jpg",
+        "pixelBbox": [
+          49,
+          17
+        ],
+        "pathLengthPx": 56,
+        "chordPx": 49.8,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -16.5,
+          37.7
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 54.2,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 13,
+        "azimuthDeg": 270,
+        "crop": "feature_crops/frame_13/06_PILLAR-R.jpg",
+        "pixelBbox": [
+          33,
+          16
+        ],
+        "pathLengthPx": 39.2,
+        "chordPx": 35.5,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -12.1,
+          40.1
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 52.2,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 14,
+        "azimuthDeg": 292.5,
+        "crop": "feature_crops/frame_14/05_PILLAR-R.jpg",
+        "pixelBbox": [
+          61,
+          34
+        ],
+        "pathLengthPx": 69.9,
+        "chordPx": 69.8,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          149.3,
+          152.7
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 3.3,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 15,
+        "azimuthDeg": 315,
+        "crop": "feature_crops/frame_15/05_PILLAR-R.jpg",
+        "pixelBbox": [
+          52,
+          37
+        ],
+        "pathLengthPx": 63.9,
+        "chordPx": 63.8,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          142.5,
+          147.5
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 5,
+        "confidence": "approximate manually traced projected feature"
+      }
+    ],
+    "GLASS-SIDE-L": [
+      {
+        "frame": 3,
+        "azimuthDeg": 45,
+        "crop": "feature_crops/frame_03/06_GLASS-SIDE-L.jpg",
+        "pixelBbox": [
+          102,
+          15
+        ],
+        "pathLengthPx": 103.2,
+        "chordPx": 103.1,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          4.4,
+          9.9
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 5.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 4,
+        "azimuthDeg": 67.5,
+        "crop": "feature_crops/frame_04/06_GLASS-SIDE-L.jpg",
+        "pixelBbox": [
+          179,
+          15
+        ],
+        "pathLengthPx": 179.8,
+        "chordPx": 179.6,
+        "segmentCount": 4,
+        "slopeRangeDeg": [
+          1.7,
+          8.3
+        ],
+        "cornerCount": 3,
+        "maxAbsTurnDeg": 6.6,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 5,
+        "azimuthDeg": 90,
+        "crop": "feature_crops/frame_05/04_GLASS-SIDE-L.jpg",
+        "pixelBbox": [
+          219,
+          15
+        ],
+        "pathLengthPx": 219.6,
+        "chordPx": 219.5,
+        "segmentCount": 5,
+        "slopeRangeDeg": [
+          0,
+          5.9
+        ],
+        "cornerCount": 4,
+        "maxAbsTurnDeg": 3.5,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 6,
+        "azimuthDeg": 112.5,
+        "crop": "feature_crops/frame_06/05_GLASS-SIDE-L.jpg",
+        "pixelBbox": [
+          223,
+          13
+        ],
+        "pathLengthPx": 223.4,
+        "chordPx": 223.4,
+        "segmentCount": 5,
+        "slopeRangeDeg": [
+          2.5,
+          4.6
+        ],
+        "cornerCount": 4,
+        "maxAbsTurnDeg": 2.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 7,
+        "azimuthDeg": 135,
+        "crop": "feature_crops/frame_07/04_GLASS-SIDE-L.jpg",
+        "pixelBbox": [
+          137,
+          10
+        ],
+        "pathLengthPx": 137.9,
+        "chordPx": 137.1,
+        "segmentCount": 4,
+        "slopeRangeDeg": [
+          -9.5,
+          6.2
+        ],
+        "cornerCount": 3,
+        "maxAbsTurnDeg": 14.2,
+        "confidence": "approximate manually traced projected feature"
+      }
+    ],
+    "GLASS-SIDE-R": [
+      {
+        "frame": 10,
+        "azimuthDeg": 202.5,
+        "crop": "feature_crops/frame_10/06_GLASS-SIDE-R.jpg",
+        "pixelBbox": [
+          84,
+          5
+        ],
+        "pathLengthPx": 84.4,
+        "chordPx": 84.1,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -1.2,
+          8.1
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 9.3,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 11,
+        "azimuthDeg": 225,
+        "crop": "feature_crops/frame_11/05_GLASS-SIDE-R.jpg",
+        "pixelBbox": [
+          178,
+          7
+        ],
+        "pathLengthPx": 178.4,
+        "chordPx": 178,
+        "segmentCount": 4,
+        "slopeRangeDeg": [
+          -4.7,
+          4.7
+        ],
+        "cornerCount": 3,
+        "maxAbsTurnDeg": 8.2,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 12,
+        "azimuthDeg": 247.5,
+        "crop": "feature_crops/frame_12/04_GLASS-SIDE-R.jpg",
+        "pixelBbox": [
+          224,
+          9
+        ],
+        "pathLengthPx": 224.6,
+        "chordPx": 224,
+        "segmentCount": 5,
+        "slopeRangeDeg": [
+          -6.1,
+          6.3
+        ],
+        "cornerCount": 4,
+        "maxAbsTurnDeg": 5.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 13,
+        "azimuthDeg": 270,
+        "crop": "feature_crops/frame_13/05_GLASS-SIDE-R.jpg",
+        "pixelBbox": [
+          208,
+          9
+        ],
+        "pathLengthPx": 208.5,
+        "chordPx": 208.1,
+        "segmentCount": 5,
+        "slopeRangeDeg": [
+          -6.2,
+          3.8
+        ],
+        "cornerCount": 4,
+        "maxAbsTurnDeg": 3.8,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 14,
+        "azimuthDeg": 292.5,
+        "crop": "feature_crops/frame_14/04_GLASS-SIDE-R.jpg",
+        "pixelBbox": [
+          184,
+          10
+        ],
+        "pathLengthPx": 184.4,
+        "chordPx": 184.3,
+        "segmentCount": 4,
+        "slopeRangeDeg": [
+          -5.2,
+          0
+        ],
+        "cornerCount": 3,
+        "maxAbsTurnDeg": 3.6,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 15,
+        "azimuthDeg": 315,
+        "crop": "feature_crops/frame_15/04_GLASS-SIDE-R.jpg",
+        "pixelBbox": [
+          110,
+          15
+        ],
+        "pathLengthPx": 111.1,
+        "chordPx": 111,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          -10.2,
+          -5
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 2.7,
+        "confidence": "approximate manually traced projected feature"
+      }
+    ],
+    "GLASS-L": [
+      {
+        "frame": 1,
+        "azimuthDeg": 0,
+        "crop": "feature_crops/frame_01/03_GLASS-L.jpg",
+        "pixelBbox": [
+          17,
+          32
+        ],
+        "pathLengthPx": 37.1,
+        "chordPx": 36.2,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -127.9,
+          -102.1
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 25.8,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 2,
+        "azimuthDeg": 22.5,
+        "crop": "feature_crops/frame_02/03_GLASS-L.jpg",
+        "pixelBbox": [
+          32,
+          30
+        ],
+        "pathLengthPx": 43.9,
+        "chordPx": 43.9,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -138.8,
+          -135
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 3.8,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 16,
+        "azimuthDeg": 337.5,
+        "crop": "feature_crops/frame_16/03_GLASS-L.jpg",
+        "pixelBbox": [
+          12,
+          31
+        ],
+        "pathLengthPx": 34.2,
+        "chordPx": 33.2,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -123.7,
+          -97.1
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 26.6,
+        "confidence": "approximate manually traced projected feature"
+      }
+    ],
+    "GLASS-R": [
+      {
+        "frame": 1,
+        "azimuthDeg": 0,
+        "crop": "feature_crops/frame_01/04_GLASS-R.jpg",
+        "pixelBbox": [
+          23,
+          33
+        ],
+        "pathLengthPx": 40.9,
+        "chordPx": 40.2,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -68.2,
+          -46.6
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 21.6,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 2,
+        "azimuthDeg": 22.5,
+        "crop": "feature_crops/frame_02/04_GLASS-R.jpg",
+        "pixelBbox": [
+          8,
+          30
+        ],
+        "pathLengthPx": 31.1,
+        "chordPx": 31,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -78.7,
+          -71.6
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 7.1,
+        "confidence": "approximate manually traced projected feature"
+      },
+      {
+        "frame": 16,
+        "azimuthDeg": 337.5,
+        "crop": "feature_crops/frame_16/04_GLASS-R.jpg",
+        "pixelBbox": [
+          30,
+          32
+        ],
+        "pathLengthPx": 44,
+        "chordPx": 43.9,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -50.5,
+          -43.2
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 7.4,
+        "confidence": "approximate manually traced projected feature"
+      }
+    ],
+    "DOOR-F-L": [
+      {
+        "frame": 5,
+        "azimuthDeg": 90,
+        "crop": "feature_crops/frame_05/12_DOOR-F-L.jpg",
+        "pixelBbox": [
+          3,
+          53
+        ],
+        "pathLengthPx": 53.2,
+        "chordPx": 53.1,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -96.3,
+          -90
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 6.3,
+        "confidence": "low: possible seam, not confirmed"
+      },
+      {
+        "frame": 6,
+        "azimuthDeg": 112.5,
+        "crop": "feature_crops/frame_06/09_DOOR-F-L.jpg",
+        "pixelBbox": [
+          4,
+          48
+        ],
+        "pathLengthPx": 48.2,
+        "chordPx": 48.2,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -95,
+          -94.6
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 0.4,
+        "confidence": "low: possible seam, not confirmed"
+      }
+    ],
+    "DOOR-R-L": [
+      {
+        "frame": 5,
+        "azimuthDeg": 90,
+        "crop": "feature_crops/frame_05/13_DOOR-R-L.jpg",
+        "pixelBbox": [
+          13,
+          55
+        ],
+        "pathLengthPx": 56.9,
+        "chordPx": 56.5,
+        "segmentCount": 3,
+        "slopeRangeDeg": [
+          -84.8,
+          -69
+        ],
+        "cornerCount": 2,
+        "maxAbsTurnDeg": 11.5,
+        "confidence": "low: possible seam, not confirmed"
+      },
+      {
+        "frame": 6,
+        "azimuthDeg": 112.5,
+        "crop": "feature_crops/frame_06/10_DOOR-R-L.jpg",
+        "pixelBbox": [
+          12,
+          52
+        ],
+        "pathLengthPx": 53.5,
+        "chordPx": 53.4,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -105.9,
+          -99.5
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 6.5,
+        "confidence": "low: possible seam, not confirmed"
+      }
+    ],
+    "DOOR-F-R": [
+      {
+        "frame": 12,
+        "azimuthDeg": 247.5,
+        "crop": "feature_crops/frame_12/10_DOOR-F-R.jpg",
+        "pixelBbox": [
+          2,
+          51
+        ],
+        "pathLengthPx": 51.1,
+        "chordPx": 51,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -94.4,
+          -87.7
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 6.7,
+        "confidence": "low: possible seam, not confirmed"
+      },
+      {
+        "frame": 13,
+        "azimuthDeg": 270,
+        "crop": "feature_crops/frame_13/11_DOOR-F-R.jpg",
+        "pixelBbox": [
+          9,
+          51
+        ],
+        "pathLengthPx": 51.8,
+        "chordPx": 51.8,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -81.6,
+          -78.2
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 3.3,
+        "confidence": "low: possible seam, not confirmed"
+      }
+    ],
+    "DOOR-R-R": [
+      {
+        "frame": 12,
+        "azimuthDeg": 247.5,
+        "crop": "feature_crops/frame_12/09_DOOR-R-R.jpg",
+        "pixelBbox": [
+          25,
+          55
+        ],
+        "pathLengthPx": 61.6,
+        "chordPx": 60.4,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -76.9,
+          -54.2
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 22.6,
+        "confidence": "low: possible seam, not confirmed"
+      },
+      {
+        "frame": 13,
+        "azimuthDeg": 270,
+        "crop": "feature_crops/frame_13/10_DOOR-R-R.jpg",
+        "pixelBbox": [
+          20,
+          53
+        ],
+        "pathLengthPx": 56.7,
+        "chordPx": 56.6,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -71,
+          -66.8
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 4.2,
+        "confidence": "low: possible seam, not confirmed"
+      },
+      {
+        "frame": 14,
+        "azimuthDeg": 292.5,
+        "crop": "feature_crops/frame_14/10_DOOR-R-R.jpg",
+        "pixelBbox": [
+          8,
+          48
+        ],
+        "pathLengthPx": 48.7,
+        "chordPx": 48.7,
+        "segmentCount": 2,
+        "slopeRangeDeg": [
+          -81.6,
+          -79.2
+        ],
+        "cornerCount": 1,
+        "maxAbsTurnDeg": 2.4,
+        "confidence": "low: possible seam, not confirmed"
+      }
+    ]
+  },
+  "selectedMeasurements": [
+    {
+      "frame": 5,
+      "azimuthDeg": 90,
+      "featureId": "ROOF",
+      "pointsPx": [
+        [
+          92,
+          110
+        ],
+        [
+          131,
+          94
+        ],
+        [
+          164,
+          82
+        ],
+        [
+          194,
+          76
+        ],
+        [
+          224,
+          76
+        ],
+        [
+          254,
+          81
+        ],
+        [
+          289,
+          90
+        ],
+        [
+          320,
+          101
+        ]
+      ],
+      "lengthPx": 237.3,
+      "chordPx": 228.2,
+      "bboxWidthPx": 228,
+      "bboxHeightPx": 34,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            92,
+            110
+          ],
+          "end_px": [
+            131,
+            94
+          ],
+          "length_px": 42.2,
+          "slope_deg": 22.3,
+          "unoriented_slope_deg": 22.3
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            131,
+            94
+          ],
+          "end_px": [
+            164,
+            82
+          ],
+          "length_px": 35.1,
+          "slope_deg": 20,
+          "unoriented_slope_deg": 20
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            164,
+            82
+          ],
+          "end_px": [
+            194,
+            76
+          ],
+          "length_px": 30.6,
+          "slope_deg": 11.3,
+          "unoriented_slope_deg": 11.3
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            194,
+            76
+          ],
+          "end_px": [
+            224,
+            76
+          ],
+          "length_px": 30,
+          "slope_deg": 0,
+          "unoriented_slope_deg": 0
+        },
+        {
+          "segment": 5,
+          "start_px": [
+            224,
+            76
+          ],
+          "end_px": [
+            254,
+            81
+          ],
+          "length_px": 30.4,
+          "slope_deg": -9.5,
+          "unoriented_slope_deg": -9.5
+        },
+        {
+          "segment": 6,
+          "start_px": [
+            254,
+            81
+          ],
+          "end_px": [
+            289,
+            90
+          ],
+          "length_px": 36.1,
+          "slope_deg": -14.4,
+          "unoriented_slope_deg": -14.4
+        },
+        {
+          "segment": 7,
+          "start_px": [
+            289,
+            90
+          ],
+          "end_px": [
+            320,
+            101
+          ],
+          "length_px": 32.9,
+          "slope_deg": -19.5,
+          "unoriented_slope_deg": -19.5
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            131,
+            94
+          ],
+          "turn_deg": -2.3,
+          "interior_angle_deg": 177.7,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            164,
+            82
+          ],
+          "turn_deg": -8.7,
+          "interior_angle_deg": 171.3,
+          "local_radius_px": 217.2
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            194,
+            76
+          ],
+          "turn_deg": -11.3,
+          "interior_angle_deg": 168.7,
+          "local_radius_px": 153.7
+        },
+        {
+          "point_index": 4,
+          "point_px": [
+            224,
+            76
+          ],
+          "turn_deg": -9.5,
+          "interior_angle_deg": 170.5,
+          "local_radius_px": 183.1
+        },
+        {
+          "point_index": 5,
+          "point_px": [
+            254,
+            81
+          ],
+          "turn_deg": -5,
+          "interior_angle_deg": 175,
+          "local_radius_px": 384.6
+        },
+        {
+          "point_index": 6,
+          "point_px": [
+            289,
+            90
+          ],
+          "turn_deg": -5.1,
+          "interior_angle_deg": 174.9,
+          "local_radius_px": 386.7
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 5,
+      "azimuthDeg": 90,
+      "featureId": "WINDSHIELD",
+      "pointsPx": [
+        [
+          92,
+          110
+        ],
+        [
+          131,
+          94
+        ],
+        [
+          164,
+          82
+        ],
+        [
+          179,
+          80
+        ]
+      ],
+      "lengthPx": 92.4,
+      "chordPx": 92,
+      "bboxWidthPx": 87,
+      "bboxHeightPx": 30,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            92,
+            110
+          ],
+          "end_px": [
+            131,
+            94
+          ],
+          "length_px": 42.2,
+          "slope_deg": 22.3,
+          "unoriented_slope_deg": 22.3
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            131,
+            94
+          ],
+          "end_px": [
+            164,
+            82
+          ],
+          "length_px": 35.1,
+          "slope_deg": 20,
+          "unoriented_slope_deg": 20
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            164,
+            82
+          ],
+          "end_px": [
+            179,
+            80
+          ],
+          "length_px": 15.1,
+          "slope_deg": 7.6,
+          "unoriented_slope_deg": 7.6
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            131,
+            94
+          ],
+          "turn_deg": -2.3,
+          "interior_angle_deg": 177.7,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            164,
+            82
+          ],
+          "turn_deg": -12.4,
+          "interior_angle_deg": 167.6,
+          "local_radius_px": 116.5
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 5,
+      "azimuthDeg": 90,
+      "featureId": "GLASS-SIDE-L",
+      "pointsPx": [
+        [
+          101,
+          116
+        ],
+        [
+          145,
+          112
+        ],
+        [
+          193,
+          109
+        ],
+        [
+          241,
+          104
+        ],
+        [
+          290,
+          101
+        ],
+        [
+          320,
+          101
+        ]
+      ],
+      "lengthPx": 219.6,
+      "chordPx": 219.5,
+      "bboxWidthPx": 219,
+      "bboxHeightPx": 15,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            101,
+            116
+          ],
+          "end_px": [
+            145,
+            112
+          ],
+          "length_px": 44.2,
+          "slope_deg": 5.2,
+          "unoriented_slope_deg": 5.2
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            145,
+            112
+          ],
+          "end_px": [
+            193,
+            109
+          ],
+          "length_px": 48.1,
+          "slope_deg": 3.6,
+          "unoriented_slope_deg": 3.6
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            193,
+            109
+          ],
+          "end_px": [
+            241,
+            104
+          ],
+          "length_px": 48.3,
+          "slope_deg": 5.9,
+          "unoriented_slope_deg": 5.9
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            241,
+            104
+          ],
+          "end_px": [
+            290,
+            101
+          ],
+          "length_px": 49.1,
+          "slope_deg": 3.5,
+          "unoriented_slope_deg": 3.5
+        },
+        {
+          "segment": 5,
+          "start_px": [
+            290,
+            101
+          ],
+          "end_px": [
+            320,
+            101
+          ],
+          "length_px": 30,
+          "slope_deg": 0,
+          "unoriented_slope_deg": 0
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            145,
+            112
+          ],
+          "turn_deg": -1.6,
+          "interior_angle_deg": 178.4,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            193,
+            109
+          ],
+          "turn_deg": 2.4,
+          "interior_angle_deg": 177.6,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            241,
+            104
+          ],
+          "turn_deg": -2.4,
+          "interior_angle_deg": 177.6,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 4,
+          "point_px": [
+            290,
+            101
+          ],
+          "turn_deg": -3.5,
+          "interior_angle_deg": 176.5,
+          "local_radius_px": 646.8
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 5,
+      "azimuthDeg": 90,
+      "featureId": "PILLAR-L",
+      "pointsPx": [
+        [
+          145,
+          112
+        ],
+        [
+          166,
+          96
+        ],
+        [
+          180,
+          85
+        ]
+      ],
+      "lengthPx": 44.2,
+      "chordPx": 44.2,
+      "bboxWidthPx": 35,
+      "bboxHeightPx": 27,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            145,
+            112
+          ],
+          "end_px": [
+            166,
+            96
+          ],
+          "length_px": 26.4,
+          "slope_deg": 37.3,
+          "unoriented_slope_deg": 37.3
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            166,
+            96
+          ],
+          "end_px": [
+            180,
+            85
+          ],
+          "length_px": 17.8,
+          "slope_deg": 38.2,
+          "unoriented_slope_deg": 38.2
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            166,
+            96
+          ],
+          "turn_deg": 0.9,
+          "interior_angle_deg": 179.1,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 5,
+      "azimuthDeg": 90,
+      "featureId": "DOOR-F-L",
+      "pointsPx": [
+        [
+          126,
+          123
+        ],
+        [
+          126,
+          149
+        ],
+        [
+          123,
+          176
+        ]
+      ],
+      "lengthPx": 53.2,
+      "chordPx": 53.1,
+      "bboxWidthPx": 3,
+      "bboxHeightPx": 53,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            126,
+            123
+          ],
+          "end_px": [
+            126,
+            149
+          ],
+          "length_px": 26,
+          "slope_deg": -90,
+          "unoriented_slope_deg": -90
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            126,
+            149
+          ],
+          "end_px": [
+            123,
+            176
+          ],
+          "length_px": 27.2,
+          "slope_deg": -96.3,
+          "unoriented_slope_deg": 83.7
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            126,
+            149
+          ],
+          "turn_deg": -6.3,
+          "interior_angle_deg": 173.7,
+          "local_radius_px": 240.4
+        }
+      ],
+      "confidence": "low: possible seam, not confirmed"
+    },
+    {
+      "frame": 5,
+      "azimuthDeg": 90,
+      "featureId": "DOOR-R-L",
+      "pointsPx": [
+        [
+          250,
+          109
+        ],
+        [
+          252,
+          131
+        ],
+        [
+          258,
+          151
+        ],
+        [
+          263,
+          164
+        ]
+      ],
+      "lengthPx": 56.9,
+      "chordPx": 56.5,
+      "bboxWidthPx": 13,
+      "bboxHeightPx": 55,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            250,
+            109
+          ],
+          "end_px": [
+            252,
+            131
+          ],
+          "length_px": 22.1,
+          "slope_deg": -84.8,
+          "unoriented_slope_deg": -84.8
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            252,
+            131
+          ],
+          "end_px": [
+            258,
+            151
+          ],
+          "length_px": 20.9,
+          "slope_deg": -73.3,
+          "unoriented_slope_deg": -73.3
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            258,
+            151
+          ],
+          "end_px": [
+            263,
+            164
+          ],
+          "length_px": 13.9,
+          "slope_deg": -69,
+          "unoriented_slope_deg": -69
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            252,
+            131
+          ],
+          "turn_deg": 11.5,
+          "interior_angle_deg": 168.5,
+          "local_radius_px": 107.2
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            258,
+            151
+          ],
+          "turn_deg": 4.3,
+          "interior_angle_deg": 175.7,
+          "local_radius_px": 229.9
+        }
+      ],
+      "confidence": "low: possible seam, not confirmed"
+    },
+    {
+      "frame": 6,
+      "azimuthDeg": 112.5,
+      "featureId": "ROOF",
+      "pointsPx": [
+        [
+          79,
+          112
+        ],
+        [
+          121,
+          92
+        ],
+        [
+          154,
+          79
+        ],
+        [
+          180,
+          75
+        ],
+        [
+          214,
+          77
+        ],
+        [
+          254,
+          86
+        ],
+        [
+          282,
+          92
+        ],
+        [
+          326,
+          100
+        ]
+      ],
+      "lengthPx": 256.7,
+      "chordPx": 247.3,
+      "bboxWidthPx": 247,
+      "bboxHeightPx": 37,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            79,
+            112
+          ],
+          "end_px": [
+            121,
+            92
+          ],
+          "length_px": 46.5,
+          "slope_deg": 25.5,
+          "unoriented_slope_deg": 25.5
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            121,
+            92
+          ],
+          "end_px": [
+            154,
+            79
+          ],
+          "length_px": 35.5,
+          "slope_deg": 21.5,
+          "unoriented_slope_deg": 21.5
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            154,
+            79
+          ],
+          "end_px": [
+            180,
+            75
+          ],
+          "length_px": 26.3,
+          "slope_deg": 8.7,
+          "unoriented_slope_deg": 8.7
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            180,
+            75
+          ],
+          "end_px": [
+            214,
+            77
+          ],
+          "length_px": 34.1,
+          "slope_deg": -3.4,
+          "unoriented_slope_deg": -3.4
+        },
+        {
+          "segment": 5,
+          "start_px": [
+            214,
+            77
+          ],
+          "end_px": [
+            254,
+            86
+          ],
+          "length_px": 41,
+          "slope_deg": -12.7,
+          "unoriented_slope_deg": -12.7
+        },
+        {
+          "segment": 6,
+          "start_px": [
+            254,
+            86
+          ],
+          "end_px": [
+            282,
+            92
+          ],
+          "length_px": 28.6,
+          "slope_deg": -12.1,
+          "unoriented_slope_deg": -12.1
+        },
+        {
+          "segment": 7,
+          "start_px": [
+            282,
+            92
+          ],
+          "end_px": [
+            326,
+            100
+          ],
+          "length_px": 44.7,
+          "slope_deg": -10.3,
+          "unoriented_slope_deg": -10.3
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            121,
+            92
+          ],
+          "turn_deg": -4,
+          "interior_angle_deg": 176,
+          "local_radius_px": 593
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            154,
+            79
+          ],
+          "turn_deg": -12.8,
+          "interior_angle_deg": 167.2,
+          "local_radius_px": 139
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            180,
+            75
+          ],
+          "turn_deg": -12.1,
+          "interior_angle_deg": 167.9,
+          "local_radius_px": 143
+        },
+        {
+          "point_index": 4,
+          "point_px": [
+            214,
+            77
+          ],
+          "turn_deg": -9.3,
+          "interior_angle_deg": 170.7,
+          "local_radius_px": 231.1
+        },
+        {
+          "point_index": 5,
+          "point_px": [
+            254,
+            86
+          ],
+          "turn_deg": 0.6,
+          "interior_angle_deg": 179.4,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 6,
+          "point_px": [
+            282,
+            92
+          ],
+          "turn_deg": 1.8,
+          "interior_angle_deg": 178.2,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 6,
+      "azimuthDeg": 112.5,
+      "featureId": "WINDSHIELD",
+      "pointsPx": [
+        [
+          79,
+          112
+        ],
+        [
+          120,
+          92
+        ],
+        [
+          154,
+          79
+        ]
+      ],
+      "lengthPx": 82,
+      "chordPx": 81.9,
+      "bboxWidthPx": 75,
+      "bboxHeightPx": 33,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            79,
+            112
+          ],
+          "end_px": [
+            120,
+            92
+          ],
+          "length_px": 45.6,
+          "slope_deg": 26,
+          "unoriented_slope_deg": 26
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            120,
+            92
+          ],
+          "end_px": [
+            154,
+            79
+          ],
+          "length_px": 36.4,
+          "slope_deg": 20.9,
+          "unoriented_slope_deg": 20.9
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            120,
+            92
+          ],
+          "turn_deg": -5.1,
+          "interior_angle_deg": 174.9,
+          "local_radius_px": 462.8
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 6,
+      "azimuthDeg": 112.5,
+      "featureId": "PILLAR-L",
+      "pointsPx": [
+        [
+          124,
+          110
+        ],
+        [
+          153,
+          94
+        ],
+        [
+          176,
+          78
+        ]
+      ],
+      "lengthPx": 61.1,
+      "chordPx": 61.1,
+      "bboxWidthPx": 52,
+      "bboxHeightPx": 32,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            124,
+            110
+          ],
+          "end_px": [
+            153,
+            94
+          ],
+          "length_px": 33.1,
+          "slope_deg": 28.9,
+          "unoriented_slope_deg": 28.9
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            153,
+            94
+          ],
+          "end_px": [
+            176,
+            78
+          ],
+          "length_px": 28,
+          "slope_deg": 34.8,
+          "unoriented_slope_deg": 34.8
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            153,
+            94
+          ],
+          "turn_deg": 5.9,
+          "interior_angle_deg": 174.1,
+          "local_radius_px": 295.1
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 6,
+      "azimuthDeg": 112.5,
+      "featureId": "GLASS-SIDE-L",
+      "pointsPx": [
+        [
+          79,
+          112
+        ],
+        [
+          126,
+          109
+        ],
+        [
+          176,
+          105
+        ],
+        [
+          222,
+          103
+        ],
+        [
+          267,
+          101
+        ],
+        [
+          302,
+          99
+        ]
+      ],
+      "lengthPx": 223.4,
+      "chordPx": 223.4,
+      "bboxWidthPx": 223,
+      "bboxHeightPx": 13,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            79,
+            112
+          ],
+          "end_px": [
+            126,
+            109
+          ],
+          "length_px": 47.1,
+          "slope_deg": 3.7,
+          "unoriented_slope_deg": 3.7
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            126,
+            109
+          ],
+          "end_px": [
+            176,
+            105
+          ],
+          "length_px": 50.2,
+          "slope_deg": 4.6,
+          "unoriented_slope_deg": 4.6
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            176,
+            105
+          ],
+          "end_px": [
+            222,
+            103
+          ],
+          "length_px": 46,
+          "slope_deg": 2.5,
+          "unoriented_slope_deg": 2.5
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            222,
+            103
+          ],
+          "end_px": [
+            267,
+            101
+          ],
+          "length_px": 45,
+          "slope_deg": 2.5,
+          "unoriented_slope_deg": 2.5
+        },
+        {
+          "segment": 5,
+          "start_px": [
+            267,
+            101
+          ],
+          "end_px": [
+            302,
+            99
+          ],
+          "length_px": 35.1,
+          "slope_deg": 3.3,
+          "unoriented_slope_deg": 3.3
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            126,
+            109
+          ],
+          "turn_deg": 0.9,
+          "interior_angle_deg": 179.1,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            176,
+            105
+          ],
+          "turn_deg": -2.1,
+          "interior_angle_deg": 177.9,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            222,
+            103
+          ],
+          "turn_deg": 0.1,
+          "interior_angle_deg": 179.9,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 4,
+          "point_px": [
+            267,
+            101
+          ],
+          "turn_deg": 0.7,
+          "interior_angle_deg": 179.3,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 6,
+      "azimuthDeg": 112.5,
+      "featureId": "DOOR-F-L",
+      "pointsPx": [
+        [
+          82,
+          122
+        ],
+        [
+          80,
+          147
+        ],
+        [
+          78,
+          170
+        ]
+      ],
+      "lengthPx": 48.2,
+      "chordPx": 48.2,
+      "bboxWidthPx": 4,
+      "bboxHeightPx": 48,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            82,
+            122
+          ],
+          "end_px": [
+            80,
+            147
+          ],
+          "length_px": 25.1,
+          "slope_deg": -94.6,
+          "unoriented_slope_deg": 85.4
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            80,
+            147
+          ],
+          "end_px": [
+            78,
+            170
+          ],
+          "length_px": 23.1,
+          "slope_deg": -95,
+          "unoriented_slope_deg": 85
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            80,
+            147
+          ],
+          "turn_deg": -0.4,
+          "interior_angle_deg": 179.6,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "low: possible seam, not confirmed"
+    },
+    {
+      "frame": 6,
+      "azimuthDeg": 112.5,
+      "featureId": "DOOR-R-L",
+      "pointsPx": [
+        [
+          193,
+          112
+        ],
+        [
+          189,
+          136
+        ],
+        [
+          181,
+          164
+        ]
+      ],
+      "lengthPx": 53.5,
+      "chordPx": 53.4,
+      "bboxWidthPx": 12,
+      "bboxHeightPx": 52,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            193,
+            112
+          ],
+          "end_px": [
+            189,
+            136
+          ],
+          "length_px": 24.3,
+          "slope_deg": -99.5,
+          "unoriented_slope_deg": 80.5
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            189,
+            136
+          ],
+          "end_px": [
+            181,
+            164
+          ],
+          "length_px": 29.1,
+          "slope_deg": -105.9,
+          "unoriented_slope_deg": 74.1
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            189,
+            136
+          ],
+          "turn_deg": -6.5,
+          "interior_angle_deg": 173.5,
+          "local_radius_px": 236.3
+        }
+      ],
+      "confidence": "low: possible seam, not confirmed"
+    },
+    {
+      "frame": 12,
+      "azimuthDeg": 247.5,
+      "featureId": "ROOF",
+      "pointsPx": [
+        [
+          41,
+          99
+        ],
+        [
+          85,
+          86
+        ],
+        [
+          126,
+          77
+        ],
+        [
+          157,
+          76
+        ],
+        [
+          195,
+          80
+        ],
+        [
+          231,
+          93
+        ],
+        [
+          265,
+          105
+        ]
+      ],
+      "lengthPx": 231.4,
+      "chordPx": 224.1,
+      "bboxWidthPx": 224,
+      "bboxHeightPx": 29,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            41,
+            99
+          ],
+          "end_px": [
+            85,
+            86
+          ],
+          "length_px": 45.9,
+          "slope_deg": 16.5,
+          "unoriented_slope_deg": 16.5
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            85,
+            86
+          ],
+          "end_px": [
+            126,
+            77
+          ],
+          "length_px": 42,
+          "slope_deg": 12.4,
+          "unoriented_slope_deg": 12.4
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            126,
+            77
+          ],
+          "end_px": [
+            157,
+            76
+          ],
+          "length_px": 31,
+          "slope_deg": 1.8,
+          "unoriented_slope_deg": 1.8
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            157,
+            76
+          ],
+          "end_px": [
+            195,
+            80
+          ],
+          "length_px": 38.2,
+          "slope_deg": -6,
+          "unoriented_slope_deg": -6
+        },
+        {
+          "segment": 5,
+          "start_px": [
+            195,
+            80
+          ],
+          "end_px": [
+            231,
+            93
+          ],
+          "length_px": 38.3,
+          "slope_deg": -19.9,
+          "unoriented_slope_deg": -19.9
+        },
+        {
+          "segment": 6,
+          "start_px": [
+            231,
+            93
+          ],
+          "end_px": [
+            265,
+            105
+          ],
+          "length_px": 36.1,
+          "slope_deg": -19.4,
+          "unoriented_slope_deg": -19.4
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            85,
+            86
+          ],
+          "turn_deg": -4.1,
+          "interior_angle_deg": 175.9,
+          "local_radius_px": 617.1
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            126,
+            77
+          ],
+          "turn_deg": -10.5,
+          "interior_angle_deg": 169.5,
+          "local_radius_px": 198.8
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            157,
+            76
+          ],
+          "turn_deg": -7.9,
+          "interior_angle_deg": 172.1,
+          "local_radius_px": 252.6
+        },
+        {
+          "point_index": 4,
+          "point_px": [
+            195,
+            80
+          ],
+          "turn_deg": -13.8,
+          "interior_angle_deg": 166.2,
+          "local_radius_px": 158.6
+        },
+        {
+          "point_index": 5,
+          "point_px": [
+            231,
+            93
+          ],
+          "turn_deg": 0.4,
+          "interior_angle_deg": 179.6,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 12,
+      "azimuthDeg": 247.5,
+      "featureId": "GLASS-SIDE-R",
+      "pointsPx": [
+        [
+          41,
+          106
+        ],
+        [
+          86,
+          101
+        ],
+        [
+          132,
+          100
+        ],
+        [
+          182,
+          102
+        ],
+        [
+          229,
+          107
+        ],
+        [
+          265,
+          109
+        ]
+      ],
+      "lengthPx": 224.6,
+      "chordPx": 224,
+      "bboxWidthPx": 224,
+      "bboxHeightPx": 9,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            41,
+            106
+          ],
+          "end_px": [
+            86,
+            101
+          ],
+          "length_px": 45.3,
+          "slope_deg": 6.3,
+          "unoriented_slope_deg": 6.3
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            86,
+            101
+          ],
+          "end_px": [
+            132,
+            100
+          ],
+          "length_px": 46,
+          "slope_deg": 1.2,
+          "unoriented_slope_deg": 1.2
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            132,
+            100
+          ],
+          "end_px": [
+            182,
+            102
+          ],
+          "length_px": 50,
+          "slope_deg": -2.3,
+          "unoriented_slope_deg": -2.3
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            182,
+            102
+          ],
+          "end_px": [
+            229,
+            107
+          ],
+          "length_px": 47.3,
+          "slope_deg": -6.1,
+          "unoriented_slope_deg": -6.1
+        },
+        {
+          "segment": 5,
+          "start_px": [
+            229,
+            107
+          ],
+          "end_px": [
+            265,
+            109
+          ],
+          "length_px": 36.1,
+          "slope_deg": -3.2,
+          "unoriented_slope_deg": -3.2
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            86,
+            101
+          ],
+          "turn_deg": -5.1,
+          "interior_angle_deg": 174.9,
+          "local_radius_px": 513.5
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            132,
+            100
+          ],
+          "turn_deg": -3.5,
+          "interior_angle_deg": 176.5,
+          "local_radius_px": 778.3
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            182,
+            102
+          ],
+          "turn_deg": -3.8,
+          "interior_angle_deg": 176.2,
+          "local_radius_px": 737.2
+        },
+        {
+          "point_index": 4,
+          "point_px": [
+            229,
+            107
+          ],
+          "turn_deg": 2.9,
+          "interior_angle_deg": 177.1,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 12,
+      "azimuthDeg": 247.5,
+      "featureId": "PILLAR-R",
+      "pointsPx": [
+        [
+          182,
+          102
+        ],
+        [
+          204,
+          85
+        ],
+        [
+          231,
+          93
+        ]
+      ],
+      "lengthPx": 56,
+      "chordPx": 49.8,
+      "bboxWidthPx": 49,
+      "bboxHeightPx": 17,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            182,
+            102
+          ],
+          "end_px": [
+            204,
+            85
+          ],
+          "length_px": 27.8,
+          "slope_deg": 37.7,
+          "unoriented_slope_deg": 37.7
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            204,
+            85
+          ],
+          "end_px": [
+            231,
+            93
+          ],
+          "length_px": 28.2,
+          "slope_deg": -16.5,
+          "unoriented_slope_deg": -16.5
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            204,
+            85
+          ],
+          "turn_deg": -54.2,
+          "interior_angle_deg": 125.8,
+          "local_radius_px": 30.7
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 12,
+      "azimuthDeg": 247.5,
+      "featureId": "WINDSHIELD",
+      "pointsPx": [
+        [
+          195,
+          80
+        ],
+        [
+          231,
+          93
+        ],
+        [
+          265,
+          105
+        ]
+      ],
+      "lengthPx": 74.3,
+      "chordPx": 74.3,
+      "bboxWidthPx": 70,
+      "bboxHeightPx": 25,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            195,
+            80
+          ],
+          "end_px": [
+            231,
+            93
+          ],
+          "length_px": 38.3,
+          "slope_deg": -19.9,
+          "unoriented_slope_deg": -19.9
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            231,
+            93
+          ],
+          "end_px": [
+            265,
+            105
+          ],
+          "length_px": 36.1,
+          "slope_deg": -19.4,
+          "unoriented_slope_deg": -19.4
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            231,
+            93
+          ],
+          "turn_deg": 0.4,
+          "interior_angle_deg": 179.6,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 12,
+      "azimuthDeg": 247.5,
+      "featureId": "DOOR-R-R",
+      "pointsPx": [
+        [
+          140,
+          110
+        ],
+        [
+          158,
+          135
+        ],
+        [
+          165,
+          165
+        ]
+      ],
+      "lengthPx": 61.6,
+      "chordPx": 60.4,
+      "bboxWidthPx": 25,
+      "bboxHeightPx": 55,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            140,
+            110
+          ],
+          "end_px": [
+            158,
+            135
+          ],
+          "length_px": 30.8,
+          "slope_deg": -54.2,
+          "unoriented_slope_deg": -54.2
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            158,
+            135
+          ],
+          "end_px": [
+            165,
+            165
+          ],
+          "length_px": 30.8,
+          "slope_deg": -76.9,
+          "unoriented_slope_deg": -76.9
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            158,
+            135
+          ],
+          "turn_deg": -22.6,
+          "interior_angle_deg": 157.4,
+          "local_radius_px": 78.5
+        }
+      ],
+      "confidence": "low: possible seam, not confirmed"
+    },
+    {
+      "frame": 12,
+      "azimuthDeg": 247.5,
+      "featureId": "DOOR-F-R",
+      "pointsPx": [
+        [
+          276,
+          118
+        ],
+        [
+          274,
+          144
+        ],
+        [
+          275,
+          169
+        ]
+      ],
+      "lengthPx": 51.1,
+      "chordPx": 51,
+      "bboxWidthPx": 2,
+      "bboxHeightPx": 51,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            276,
+            118
+          ],
+          "end_px": [
+            274,
+            144
+          ],
+          "length_px": 26.1,
+          "slope_deg": -94.4,
+          "unoriented_slope_deg": 85.6
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            274,
+            144
+          ],
+          "end_px": [
+            275,
+            169
+          ],
+          "length_px": 25,
+          "slope_deg": -87.7,
+          "unoriented_slope_deg": -87.7
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            274,
+            144
+          ],
+          "turn_deg": 6.7,
+          "interior_angle_deg": 173.3,
+          "local_radius_px": 219
+        }
+      ],
+      "confidence": "low: possible seam, not confirmed"
+    },
+    {
+      "frame": 13,
+      "azimuthDeg": 270,
+      "featureId": "ROOF",
+      "pointsPx": [
+        [
+          45,
+          100
+        ],
+        [
+          88,
+          85
+        ],
+        [
+          122,
+          77
+        ],
+        [
+          148,
+          76
+        ],
+        [
+          186,
+          80
+        ],
+        [
+          217,
+          91
+        ],
+        [
+          253,
+          106
+        ]
+      ],
+      "lengthPx": 216.6,
+      "chordPx": 208.1,
+      "bboxWidthPx": 208,
+      "bboxHeightPx": 30,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            45,
+            100
+          ],
+          "end_px": [
+            88,
+            85
+          ],
+          "length_px": 45.5,
+          "slope_deg": 19.2,
+          "unoriented_slope_deg": 19.2
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            88,
+            85
+          ],
+          "end_px": [
+            122,
+            77
+          ],
+          "length_px": 34.9,
+          "slope_deg": 13.2,
+          "unoriented_slope_deg": 13.2
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            122,
+            77
+          ],
+          "end_px": [
+            148,
+            76
+          ],
+          "length_px": 26,
+          "slope_deg": 2.2,
+          "unoriented_slope_deg": 2.2
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            148,
+            76
+          ],
+          "end_px": [
+            186,
+            80
+          ],
+          "length_px": 38.2,
+          "slope_deg": -6,
+          "unoriented_slope_deg": -6
+        },
+        {
+          "segment": 5,
+          "start_px": [
+            186,
+            80
+          ],
+          "end_px": [
+            217,
+            91
+          ],
+          "length_px": 32.9,
+          "slope_deg": -19.5,
+          "unoriented_slope_deg": -19.5
+        },
+        {
+          "segment": 6,
+          "start_px": [
+            217,
+            91
+          ],
+          "end_px": [
+            253,
+            106
+          ],
+          "length_px": 39,
+          "slope_deg": -22.6,
+          "unoriented_slope_deg": -22.6
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            88,
+            85
+          ],
+          "turn_deg": -6,
+          "interior_angle_deg": 174,
+          "local_radius_px": 385
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            122,
+            77
+          ],
+          "turn_deg": -11,
+          "interior_angle_deg": 169,
+          "local_radius_px": 158.4
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            148,
+            76
+          ],
+          "turn_deg": -8.2,
+          "interior_angle_deg": 171.8,
+          "local_radius_px": 224.3
+        },
+        {
+          "point_index": 4,
+          "point_px": [
+            186,
+            80
+          ],
+          "turn_deg": -13.5,
+          "interior_angle_deg": 166.5,
+          "local_radius_px": 150.9
+        },
+        {
+          "point_index": 5,
+          "point_px": [
+            217,
+            91
+          ],
+          "turn_deg": -3.1,
+          "interior_angle_deg": 176.9,
+          "local_radius_px": 668.1
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 13,
+      "azimuthDeg": 270,
+      "featureId": "WINDSHIELD",
+      "pointsPx": [
+        [
+          186,
+          80
+        ],
+        [
+          217,
+          91
+        ],
+        [
+          253,
+          106
+        ]
+      ],
+      "lengthPx": 71.9,
+      "chordPx": 71.9,
+      "bboxWidthPx": 67,
+      "bboxHeightPx": 26,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            186,
+            80
+          ],
+          "end_px": [
+            217,
+            91
+          ],
+          "length_px": 32.9,
+          "slope_deg": -19.5,
+          "unoriented_slope_deg": -19.5
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            217,
+            91
+          ],
+          "end_px": [
+            253,
+            106
+          ],
+          "length_px": 39,
+          "slope_deg": -22.6,
+          "unoriented_slope_deg": -22.6
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            217,
+            91
+          ],
+          "turn_deg": -3.1,
+          "interior_angle_deg": 176.9,
+          "local_radius_px": 668.1
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 13,
+      "azimuthDeg": 270,
+      "featureId": "GLASS-SIDE-R",
+      "pointsPx": [
+        [
+          45,
+          104
+        ],
+        [
+          90,
+          101
+        ],
+        [
+          135,
+          101
+        ],
+        [
+          184,
+          104
+        ],
+        [
+          221,
+          108
+        ],
+        [
+          253,
+          110
+        ]
+      ],
+      "lengthPx": 208.5,
+      "chordPx": 208.1,
+      "bboxWidthPx": 208,
+      "bboxHeightPx": 9,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            45,
+            104
+          ],
+          "end_px": [
+            90,
+            101
+          ],
+          "length_px": 45.1,
+          "slope_deg": 3.8,
+          "unoriented_slope_deg": 3.8
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            90,
+            101
+          ],
+          "end_px": [
+            135,
+            101
+          ],
+          "length_px": 45,
+          "slope_deg": 0,
+          "unoriented_slope_deg": 0
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            135,
+            101
+          ],
+          "end_px": [
+            184,
+            104
+          ],
+          "length_px": 49.1,
+          "slope_deg": -3.5,
+          "unoriented_slope_deg": -3.5
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            184,
+            104
+          ],
+          "end_px": [
+            221,
+            108
+          ],
+          "length_px": 37.2,
+          "slope_deg": -6.2,
+          "unoriented_slope_deg": -6.2
+        },
+        {
+          "segment": 5,
+          "start_px": [
+            221,
+            108
+          ],
+          "end_px": [
+            253,
+            110
+          ],
+          "length_px": 32.1,
+          "slope_deg": -3.6,
+          "unoriented_slope_deg": -3.6
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            90,
+            101
+          ],
+          "turn_deg": -3.8,
+          "interior_angle_deg": 176.2,
+          "local_radius_px": 676.9
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            135,
+            101
+          ],
+          "turn_deg": -3.5,
+          "interior_angle_deg": 176.5,
+          "local_radius_px": 769.5
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            184,
+            104
+          ],
+          "turn_deg": -2.7,
+          "interior_angle_deg": 177.3,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 4,
+          "point_px": [
+            221,
+            108
+          ],
+          "turn_deg": 2.6,
+          "interior_angle_deg": 177.4,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 13,
+      "azimuthDeg": 270,
+      "featureId": "PILLAR-R",
+      "pointsPx": [
+        [
+          184,
+          104
+        ],
+        [
+          203,
+          88
+        ],
+        [
+          217,
+          91
+        ]
+      ],
+      "lengthPx": 39.2,
+      "chordPx": 35.5,
+      "bboxWidthPx": 33,
+      "bboxHeightPx": 16,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            184,
+            104
+          ],
+          "end_px": [
+            203,
+            88
+          ],
+          "length_px": 24.8,
+          "slope_deg": 40.1,
+          "unoriented_slope_deg": 40.1
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            203,
+            88
+          ],
+          "end_px": [
+            217,
+            91
+          ],
+          "length_px": 14.3,
+          "slope_deg": -12.1,
+          "unoriented_slope_deg": -12.1
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            203,
+            88
+          ],
+          "turn_deg": -52.2,
+          "interior_angle_deg": 127.8,
+          "local_radius_px": 22.4
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 13,
+      "azimuthDeg": 270,
+      "featureId": "DOOR-R-R",
+      "pointsPx": [
+        [
+          125,
+          113
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          145,
+          166
+        ]
+      ],
+      "lengthPx": 56.7,
+      "chordPx": 56.6,
+      "bboxWidthPx": 20,
+      "bboxHeightPx": 53,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            125,
+            113
+          ],
+          "end_px": [
+            134,
+            134
+          ],
+          "length_px": 22.8,
+          "slope_deg": -66.8,
+          "unoriented_slope_deg": -66.8
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            134,
+            134
+          ],
+          "end_px": [
+            145,
+            166
+          ],
+          "length_px": 33.8,
+          "slope_deg": -71,
+          "unoriented_slope_deg": -71
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            134,
+            134
+          ],
+          "turn_deg": -4.2,
+          "interior_angle_deg": 175.8,
+          "local_radius_px": 384.2
+        }
+      ],
+      "confidence": "low: possible seam, not confirmed"
+    },
+    {
+      "frame": 13,
+      "azimuthDeg": 270,
+      "featureId": "DOOR-F-R",
+      "pointsPx": [
+        [
+          250,
+          120
+        ],
+        [
+          255,
+          144
+        ],
+        [
+          259,
+          171
+        ]
+      ],
+      "lengthPx": 51.8,
+      "chordPx": 51.8,
+      "bboxWidthPx": 9,
+      "bboxHeightPx": 51,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            250,
+            120
+          ],
+          "end_px": [
+            255,
+            144
+          ],
+          "length_px": 24.5,
+          "slope_deg": -78.2,
+          "unoriented_slope_deg": -78.2
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            255,
+            144
+          ],
+          "end_px": [
+            259,
+            171
+          ],
+          "length_px": 27.3,
+          "slope_deg": -81.6,
+          "unoriented_slope_deg": -81.6
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            255,
+            144
+          ],
+          "turn_deg": -3.3,
+          "interior_angle_deg": 176.7,
+          "local_radius_px": 444.3
+        }
+      ],
+      "confidence": "low: possible seam, not confirmed"
+    },
+    {
+      "frame": 14,
+      "azimuthDeg": 292.5,
+      "featureId": "ROOF",
+      "pointsPx": [
+        [
+          48,
+          100
+        ],
+        [
+          81,
+          88
+        ],
+        [
+          114,
+          78
+        ],
+        [
+          143,
+          75
+        ],
+        [
+          171,
+          77
+        ],
+        [
+          200,
+          86
+        ],
+        [
+          232,
+          101
+        ],
+        [
+          273,
+          113
+        ]
+      ],
+      "lengthPx": 235.2,
+      "chordPx": 225.4,
+      "bboxWidthPx": 225,
+      "bboxHeightPx": 38,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            48,
+            100
+          ],
+          "end_px": [
+            81,
+            88
+          ],
+          "length_px": 35.1,
+          "slope_deg": 20,
+          "unoriented_slope_deg": 20
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            81,
+            88
+          ],
+          "end_px": [
+            114,
+            78
+          ],
+          "length_px": 34.5,
+          "slope_deg": 16.9,
+          "unoriented_slope_deg": 16.9
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            114,
+            78
+          ],
+          "end_px": [
+            143,
+            75
+          ],
+          "length_px": 29.2,
+          "slope_deg": 5.9,
+          "unoriented_slope_deg": 5.9
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            143,
+            75
+          ],
+          "end_px": [
+            171,
+            77
+          ],
+          "length_px": 28.1,
+          "slope_deg": -4.1,
+          "unoriented_slope_deg": -4.1
+        },
+        {
+          "segment": 5,
+          "start_px": [
+            171,
+            77
+          ],
+          "end_px": [
+            200,
+            86
+          ],
+          "length_px": 30.4,
+          "slope_deg": -17.2,
+          "unoriented_slope_deg": -17.2
+        },
+        {
+          "segment": 6,
+          "start_px": [
+            200,
+            86
+          ],
+          "end_px": [
+            232,
+            101
+          ],
+          "length_px": 35.3,
+          "slope_deg": -25.1,
+          "unoriented_slope_deg": -25.1
+        },
+        {
+          "segment": 7,
+          "start_px": [
+            232,
+            101
+          ],
+          "end_px": [
+            273,
+            113
+          ],
+          "length_px": 42.7,
+          "slope_deg": -16.3,
+          "unoriented_slope_deg": -16.3
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            81,
+            88
+          ],
+          "turn_deg": -3.1,
+          "interior_angle_deg": 176.9,
+          "local_radius_px": 638.1
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            114,
+            78
+          ],
+          "turn_deg": -11,
+          "interior_angle_deg": 169,
+          "local_radius_px": 166.7
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            143,
+            75
+          ],
+          "turn_deg": -10,
+          "interior_angle_deg": 170,
+          "local_radius_px": 164.3
+        },
+        {
+          "point_index": 4,
+          "point_px": [
+            171,
+            77
+          ],
+          "turn_deg": -13.2,
+          "interior_angle_deg": 166.8,
+          "local_radius_px": 127.5
+        },
+        {
+          "point_index": 5,
+          "point_px": [
+            200,
+            86
+          ],
+          "turn_deg": -7.9,
+          "interior_angle_deg": 172.1,
+          "local_radius_px": 239.3
+        },
+        {
+          "point_index": 6,
+          "point_px": [
+            232,
+            101
+          ],
+          "turn_deg": 8.8,
+          "interior_angle_deg": 171.2,
+          "local_radius_px": 254.4
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 14,
+      "azimuthDeg": 292.5,
+      "featureId": "GLASS-SIDE-R",
+      "pointsPx": [
+        [
+          48,
+          104
+        ],
+        [
+          94,
+          104
+        ],
+        [
+          142,
+          107
+        ],
+        [
+          186,
+          111
+        ],
+        [
+          232,
+          114
+        ]
+      ],
+      "lengthPx": 184.4,
+      "chordPx": 184.3,
+      "bboxWidthPx": 184,
+      "bboxHeightPx": 10,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            48,
+            104
+          ],
+          "end_px": [
+            94,
+            104
+          ],
+          "length_px": 46,
+          "slope_deg": 0,
+          "unoriented_slope_deg": 0
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            94,
+            104
+          ],
+          "end_px": [
+            142,
+            107
+          ],
+          "length_px": 48.1,
+          "slope_deg": -3.6,
+          "unoriented_slope_deg": -3.6
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            142,
+            107
+          ],
+          "end_px": [
+            186,
+            111
+          ],
+          "length_px": 44.2,
+          "slope_deg": -5.2,
+          "unoriented_slope_deg": -5.2
+        },
+        {
+          "segment": 4,
+          "start_px": [
+            186,
+            111
+          ],
+          "end_px": [
+            232,
+            114
+          ],
+          "length_px": 46.1,
+          "slope_deg": -3.7,
+          "unoriented_slope_deg": -3.7
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            94,
+            104
+          ],
+          "turn_deg": -3.6,
+          "interior_angle_deg": 176.4,
+          "local_radius_px": 753.9
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            142,
+            107
+          ],
+          "turn_deg": -1.6,
+          "interior_angle_deg": 178.4,
+          "local_radius_px": null
+        },
+        {
+          "point_index": 3,
+          "point_px": [
+            186,
+            111
+          ],
+          "turn_deg": 1.5,
+          "interior_angle_deg": 178.5,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 14,
+      "azimuthDeg": 292.5,
+      "featureId": "PILLAR-R",
+      "pointsPx": [
+        [
+          232,
+          114
+        ],
+        [
+          200,
+          95
+        ],
+        [
+          171,
+          80
+        ]
+      ],
+      "lengthPx": 69.9,
+      "chordPx": 69.8,
+      "bboxWidthPx": 61,
+      "bboxHeightPx": 34,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            232,
+            114
+          ],
+          "end_px": [
+            200,
+            95
+          ],
+          "length_px": 37.2,
+          "slope_deg": 149.3,
+          "unoriented_slope_deg": -30.7
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            200,
+            95
+          ],
+          "end_px": [
+            171,
+            80
+          ],
+          "length_px": 32.6,
+          "slope_deg": 152.7,
+          "unoriented_slope_deg": -27.3
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            200,
+            95
+          ],
+          "turn_deg": 3.3,
+          "interior_angle_deg": 176.7,
+          "local_radius_px": 597.6
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 14,
+      "azimuthDeg": 292.5,
+      "featureId": "WINDSHIELD",
+      "pointsPx": [
+        [
+          171,
+          77
+        ],
+        [
+          200,
+          86
+        ],
+        [
+          232,
+          101
+        ],
+        [
+          273,
+          113
+        ]
+      ],
+      "lengthPx": 108.4,
+      "chordPx": 108.2,
+      "bboxWidthPx": 102,
+      "bboxHeightPx": 36,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            171,
+            77
+          ],
+          "end_px": [
+            200,
+            86
+          ],
+          "length_px": 30.4,
+          "slope_deg": -17.2,
+          "unoriented_slope_deg": -17.2
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            200,
+            86
+          ],
+          "end_px": [
+            232,
+            101
+          ],
+          "length_px": 35.3,
+          "slope_deg": -25.1,
+          "unoriented_slope_deg": -25.1
+        },
+        {
+          "segment": 3,
+          "start_px": [
+            232,
+            101
+          ],
+          "end_px": [
+            273,
+            113
+          ],
+          "length_px": 42.7,
+          "slope_deg": -16.3,
+          "unoriented_slope_deg": -16.3
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            200,
+            86
+          ],
+          "turn_deg": -7.9,
+          "interior_angle_deg": 172.1,
+          "local_radius_px": 239.3
+        },
+        {
+          "point_index": 2,
+          "point_px": [
+            232,
+            101
+          ],
+          "turn_deg": 8.8,
+          "interior_angle_deg": 171.2,
+          "local_radius_px": 254.4
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 14,
+      "azimuthDeg": 292.5,
+      "featureId": "COWL",
+      "pointsPx": [
+        [
+          232,
+          114
+        ],
+        [
+          254,
+          113
+        ],
+        [
+          273,
+          113
+        ]
+      ],
+      "lengthPx": 41,
+      "chordPx": 41,
+      "bboxWidthPx": 41,
+      "bboxHeightPx": 1,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            232,
+            114
+          ],
+          "end_px": [
+            254,
+            113
+          ],
+          "length_px": 22,
+          "slope_deg": 2.6,
+          "unoriented_slope_deg": 2.6
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            254,
+            113
+          ],
+          "end_px": [
+            273,
+            113
+          ],
+          "length_px": 19,
+          "slope_deg": 0,
+          "unoriented_slope_deg": 0
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            254,
+            113
+          ],
+          "turn_deg": -2.6,
+          "interior_angle_deg": 177.4,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "approximate manually traced projected feature"
+    },
+    {
+      "frame": 14,
+      "azimuthDeg": 292.5,
+      "featureId": "DOOR-R-R",
+      "pointsPx": [
+        [
+          94,
+          115
+        ],
+        [
+          98,
+          142
+        ],
+        [
+          102,
+          163
+        ]
+      ],
+      "lengthPx": 48.7,
+      "chordPx": 48.7,
+      "bboxWidthPx": 8,
+      "bboxHeightPx": 48,
+      "segments": [
+        {
+          "segment": 1,
+          "start_px": [
+            94,
+            115
+          ],
+          "end_px": [
+            98,
+            142
+          ],
+          "length_px": 27.3,
+          "slope_deg": -81.6,
+          "unoriented_slope_deg": -81.6
+        },
+        {
+          "segment": 2,
+          "start_px": [
+            98,
+            142
+          ],
+          "end_px": [
+            102,
+            163
+          ],
+          "length_px": 21.4,
+          "slope_deg": -79.2,
+          "unoriented_slope_deg": -79.2
+        }
+      ],
+      "corners": [
+        {
+          "point_index": 1,
+          "point_px": [
+            98,
+            142
+          ],
+          "turn_deg": 2.4,
+          "interior_angle_deg": 177.6,
+          "local_radius_px": null
+        }
+      ],
+      "confidence": "low: possible seam, not confirmed"
+    }
+  ],
+  "summary": {
+    "frameCount": 16,
+    "frames": [
+      {
+        "frame": 1,
+        "azimuthDeg": 0
+      },
+      {
+        "frame": 2,
+        "azimuthDeg": 22.5
+      },
+      {
+        "frame": 3,
+        "azimuthDeg": 45
+      },
+      {
+        "frame": 4,
+        "azimuthDeg": 67.5
+      },
+      {
+        "frame": 5,
+        "azimuthDeg": 90
+      },
+      {
+        "frame": 6,
+        "azimuthDeg": 112.5
+      },
+      {
+        "frame": 7,
+        "azimuthDeg": 135
+      },
+      {
+        "frame": 8,
+        "azimuthDeg": 157.5
+      },
+      {
+        "frame": 9,
+        "azimuthDeg": 180
+      },
+      {
+        "frame": 10,
+        "azimuthDeg": 202.5
+      },
+      {
+        "frame": 11,
+        "azimuthDeg": 225
+      },
+      {
+        "frame": 12,
+        "azimuthDeg": 247.5
+      },
+      {
+        "frame": 13,
+        "azimuthDeg": 270
+      },
+      {
+        "frame": 14,
+        "azimuthDeg": 292.5
+      },
+      {
+        "frame": 15,
+        "azimuthDeg": 315
+      },
+      {
+        "frame": 16,
+        "azimuthDeg": 337.5
+      }
+    ],
+    "featureIdCount": 45,
+    "featureIds": [
+      "ROOF",
+      "GLASS-L",
+      "GLASS-R",
+      "COWL",
+      "HOOD-L",
+      "HOOD-R",
+      "LIGHT-F",
+      "FASCIA-L",
+      "FASCIA-R",
+      "INTAKE",
+      "SPLITTER",
+      "SHOULDER-L",
+      "SILL-L",
+      "WINDSHIELD",
+      "PILLAR-L",
+      "GLASS-SIDE-L",
+      "GLASS-TAIL-L",
+      "ARCH-F-L",
+      "ARCH-R-L",
+      "DOOR-F-L",
+      "DOOR-R-L",
+      "WHEEL-F-L",
+      "WHEEL-R-L",
+      "WB-L",
+      "LIGHT-R",
+      "DIFFUSER",
+      "REAR-PANEL",
+      "PLATE",
+      "GLASS-TAIL-R",
+      "GLASS-REAR",
+      "SHOULDER-R",
+      "OUTLET-1",
+      "OUTLET-2",
+      "OUTLET-3",
+      "OUTLET-4",
+      "PILLAR-R",
+      "GLASS-SIDE-R",
+      "SILL-R",
+      "ARCH-R-R",
+      "ARCH-F-R",
+      "WB-R",
+      "DOOR-R-R",
+      "DOOR-F-R",
+      "WHEEL-R-R",
+      "WHEEL-F-R"
+    ],
+    "individualCropCount": 247,
+    "interiorFeatureIds": [],
+    "measurementRegister": {
+      "frames": 16,
+      "features": 263,
+      "segments": 1220,
+      "corners": 1001,
+      "crossViewKeys": 46
+    }
+  }
+}

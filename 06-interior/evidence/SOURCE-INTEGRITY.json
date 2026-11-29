@@ -1,0 +1,219 @@
+{
+  "sourceMainCommit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "originalImages": [
+    {
+      "file": "roadster-front-photo.webp",
+      "dimensionsPx": [
+        275,
+        169
+      ],
+      "gitBlob": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+      "annotations": 19,
+      "path": "shared/references/original/roadster-front-photo.webp",
+      "sha256Verified": true
+    },
+    {
+      "file": "01-side.webp",
+      "dimensionsPx": [
+        342,
+        130
+      ],
+      "gitBlob": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "sha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+      "annotations": 23,
+      "path": "shared/references/original/01-side.webp",
+      "sha256Verified": true
+    },
+    {
+      "file": "02-rear-quarter.webp",
+      "dimensionsPx": [
+        342,
+        123
+      ],
+      "gitBlob": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "sha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+      "annotations": 21,
+      "path": "shared/references/original/02-rear-quarter.webp",
+      "sha256Verified": true
+    },
+    {
+      "file": "03-doors-open.webp",
+      "dimensionsPx": [
+        658,
+        465
+      ],
+      "gitBlob": "2bb59552362194251c5258706001e6d870f13a9b",
+      "sha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+      "annotations": 18,
+      "path": "shared/references/original/03-doors-open.webp",
+      "sha256Verified": true
+    },
+    {
+      "file": "05-top.webp",
+      "dimensionsPx": [
+        288,
+        127
+      ],
+      "gitBlob": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "sha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+      "annotations": 16,
+      "path": "shared/references/original/05-top.webp",
+      "sha256Verified": true
+    },
+    {
+      "file": "06-rear.webp",
+      "dimensionsPx": [
+        179,
+        159
+      ],
+      "gitBlob": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "sha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+      "annotations": 16,
+      "path": "shared/references/original/06-rear.webp",
+      "sha256Verified": true
+    }
+  ],
+  "annotatedOriginals": [
+    {
+      "path": "shared/references/annotated/front.svg",
+      "gitBlob": "f29cd423a1da0c6526efb49e461ac431461a8268",
+      "embeddedSha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+      "matchesOriginal": true,
+      "sourceFile": "roadster-front-photo.webp"
+    },
+    {
+      "path": "shared/references/annotated/side.svg",
+      "gitBlob": "df44b8377c4e4b9f4bca21e5a94f925ae91c19ac",
+      "embeddedSha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+      "matchesOriginal": true,
+      "sourceFile": "01-side.webp"
+    },
+    {
+      "path": "shared/references/annotated/quarter.svg",
+      "gitBlob": "2748a346301ac7fca38be64aaa3813daa13a61e1",
+      "embeddedSha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+      "matchesOriginal": true,
+      "sourceFile": "02-rear-quarter.webp"
+    },
+    {
+      "path": "shared/references/annotated/doors.svg",
+      "gitBlob": "b2f0dc48de847a0062708da000934ce2c514acbf",
+      "embeddedSha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+      "matchesOriginal": true,
+      "sourceFile": "03-doors-open.webp"
+    },
+    {
+      "path": "shared/references/annotated/top.svg",
+      "gitBlob": "a609091d092e7589240b3b68a8062494d678b645",
+      "embeddedSha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+      "matchesOriginal": true,
+      "sourceFile": "05-top.webp"
+    },
+    {
+      "path": "shared/references/annotated/rear.svg",
+      "gitBlob": "e8f2d0cf4c7278e28214820b4a4aaf1997f3af90",
+      "embeddedSha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+      "matchesOriginal": true,
+      "sourceFile": "06-rear.webp"
+    }
+  ],
+  "v3CoreFiles": [
+    {
+      "path": "shared/references/component-visibility-v3/component_visibility_index.json",
+      "gitBlob": "6dce928cc64acc9cbbb4908dad166246ee087673",
+      "sha256": "413d6050e687ce756d213a5a45557aefa820b2549e9d78f99394032c349e9b4c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/measurements.json",
+      "gitBlob": "7775eaa05a80c1a098b7d81b965e602e8fdfa713",
+      "sha256": "7b4147f34b8a610015ebcfa7ecd93c1463b485657499b74521f821ced852fd16"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/features.csv",
+      "gitBlob": "fcc25c08393585bdda2587ee3452370e22249a49",
+      "sha256": "842945ea9f0843b2edb67062dcd078b8233985724d7734b2a01e8ddabd92bc8a"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/segments.csv",
+      "gitBlob": "e7cb48d932dd5f7740115266a5c0bff490ea4bda",
+      "sha256": "7d8366a1b1c7f544c7a29eb023f60efffd7c4302d8e1ddad760ac02c170c19ba"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/corners.csv",
+      "gitBlob": "116319c06bb31a1d78b88b072fbe4efc637fc42a",
+      "sha256": "1d9ec80a3b183e06d64c7169375d72b178a5f1eeaf39bf2c2bba28328156eb17"
+    }
+  ],
+  "v3DoorCrops": [
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/12_DOOR-F-L.jpg",
+      "gitBlob": "f980cb9e78c8fd9c93d16bb60db2f120d8f01073",
+      "sha256": "45b203d6c0643e83e910f22776780d9573fadcb3a072312dcbd80b1c4b2377c0",
+      "manifestSha256": "45b203d6c0643e83e910f22776780d9573fadcb3a072312dcbd80b1c4b2377c0",
+      "sha256Verified": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/13_DOOR-R-L.jpg",
+      "gitBlob": "74c28c4b7751c7c6709a1a15cf234572aab8bf37",
+      "sha256": "32ad1d884537274e566744b314841c2d8aa2fc63899224633f642ae875a53a01",
+      "manifestSha256": "32ad1d884537274e566744b314841c2d8aa2fc63899224633f642ae875a53a01",
+      "sha256Verified": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/09_DOOR-F-L.jpg",
+      "gitBlob": "e97a2b1dd013657427374aebfbb189c5088b1041",
+      "sha256": "464a7d0715b451e2f3bcab8ab7a8ac264ab16cc68dc68377b34e499320437c24",
+      "manifestSha256": "464a7d0715b451e2f3bcab8ab7a8ac264ab16cc68dc68377b34e499320437c24",
+      "sha256Verified": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/10_DOOR-R-L.jpg",
+      "gitBlob": "e2261cd12f1c814ef1e926d9166460f2b7fc1578",
+      "sha256": "8c7055e9cd9991677e73fa54ef723aea07e5130a6886e4ba019182f76d400c2c",
+      "manifestSha256": "8c7055e9cd9991677e73fa54ef723aea07e5130a6886e4ba019182f76d400c2c",
+      "sha256Verified": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/09_DOOR-R-R.jpg",
+      "gitBlob": "b7626d8e87994ab1266cb8470a306f08adb02bdc",
+      "sha256": "4824c79c1644bf8444a08a0ca12f05f1e065792b13780e21aaa8f20eb66cb280",
+      "manifestSha256": "4824c79c1644bf8444a08a0ca12f05f1e065792b13780e21aaa8f20eb66cb280",
+      "sha256Verified": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/10_DOOR-F-R.jpg",
+      "gitBlob": "e1681844250e0a03484fa02ed19e56db1cb1dbfa",
+      "sha256": "2542a6d4980e4d8ccbee8ce2760e7724727bec224ce6503f0bfb5da193051fea",
+      "manifestSha256": "2542a6d4980e4d8ccbee8ce2760e7724727bec224ce6503f0bfb5da193051fea",
+      "sha256Verified": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/10_DOOR-R-R.jpg",
+      "gitBlob": "3047adf2c25e0d70cf564acff99d730a3cd07248",
+      "sha256": "bcc0e14cfbdbf924fe9752dcb307f3fc9b37b12280b8376ac9b8a6c17499c084",
+      "manifestSha256": "bcc0e14cfbdbf924fe9752dcb307f3fc9b37b12280b8376ac9b8a6c17499c084",
+      "sha256Verified": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/11_DOOR-F-R.jpg",
+      "gitBlob": "38b4c74b6429483277f69cd47339fa81c890d55e",
+      "sha256": "28139a99674c4b72bf82e6fdcbe2729021162c11760503e0e87b77a262d88d17",
+      "manifestSha256": "28139a99674c4b72bf82e6fdcbe2729021162c11760503e0e87b77a262d88d17",
+      "sha256Verified": true
+    }
+  ],
+  "atlas": {
+    "path": "shared/references/ATLAS.json",
+    "gitBlob": "505749d7935ec857604ff4a94ae7f647d0d8265a",
+    "annotationCount": 113,
+    "imageCount": 6
+  },
+  "websiteReview": {
+    "url": "https://bayside-open-world.higgsfield.app/roadster-front-test",
+    "higgsfieldStatus": "deployed",
+    "browserSession": "legacy six-photo view; V3 controls not visible",
+    "anonymousHttp": "401 Unauthorized",
+    "assessment": "Live V3 content not independently confirmed in this session; canonical GitHub main assets used."
+  }
+}
