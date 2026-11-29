@@ -1,0 +1,5306 @@
+{
+  "schema": "project6-p0-roof-glass-evidence-v3",
+  "phase": "P0-reference-analysis-only",
+  "department": "03-roof-and-glass",
+  "branch": "rebuild/03-roof-and-glass",
+  "main_commit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "assigned_parts": [
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052",
+    "053",
+    "054",
+    "055",
+    "056"
+  ],
+  "source_priority": [
+    "six original photographs",
+    "canonical GitHub V3 JSON/PNG/JPG",
+    "website optimized WebP display copies",
+    "V2 measurements as supplemental"
+  ],
+  "originals": {
+    "count": 6,
+    "annotation_count": 113,
+    "source_commit": "7fe56c1bda525d03f32168c9ea7682710415125d",
+    "coordinate_system": "native pixels; origin top-left; x right; y down"
+  },
+  "v3": {
+    "frame_count": 16,
+    "source_size_px": [
+      354,
+      257
+    ],
+    "feature_ids": [
+      "ROOF",
+      "COWL",
+      "GLASS-L",
+      "GLASS-R",
+      "WINDSHIELD",
+      "PILLAR-L",
+      "PILLAR-R",
+      "GLASS-SIDE-L",
+      "GLASS-SIDE-R",
+      "GLASS-TAIL-L",
+      "GLASS-TAIL-R",
+      "GLASS-REAR",
+      "SHOULDER-L",
+      "SHOULDER-R"
+    ],
+    "crop_count": 96,
+    "segment_count": 341,
+    "corner_count": 245,
+    "nominal_azimuths_deg": [
+      0,
+      22.5,
+      45,
+      67.5,
+      90,
+      112.5,
+      135,
+      157.5,
+      180,
+      202.5,
+      225,
+      247.5,
+      270,
+      292.5,
+      315,
+      337.5
+    ]
+  },
+  "v2": {
+    "schema": "project6-angle-atlas-v2",
+    "feature_count": 263,
+    "segment_count": 1220,
+    "corner_count": 1001,
+    "work_dimensions_mm": {
+      "length": 4500,
+      "width": 2000,
+      "height": 1172,
+      "wheelbase": 2889,
+      "front_overhang": 839,
+      "rear_overhang": 772,
+      "track": 1630,
+      "front_wheel_diameter": 718,
+      "rear_wheel_diameter": 772,
+      "front_tire_width": 255,
+      "rear_tire_width": 290,
+      "ground_clearance_approx": 105
+    },
+    "work_ratios": {
+      "wheelbase_over_length": 64.2,
+      "height_over_length": 26,
+      "width_over_length": 44.4,
+      "front_wheel_over_height": 61.3,
+      "rear_wheel_over_height": 65.9,
+      "rear_wheel_over_front_wheel": 107.5,
+      "front_overhang_over_length": 18.6,
+      "rear_overhang_over_length": 17.2,
+      "track_over_width": 81.5
+    },
+    "physical_angles_deg": {
+      "windshield_rake": null,
+      "roof_tangent_profile": null,
+      "rear_glass_rake": null,
+      "shoulder_rise": null,
+      "sill_rise": null,
+      "hood_slope": null,
+      "panel_dihedral": null,
+      "door_seam": null,
+      "wheel_arch_sweep": null
+    },
+    "physical_radii_mm": {
+      "front_wheel_nominal": 359,
+      "rear_wheel_nominal": 386,
+      "roof": null,
+      "wheel_arch": null,
+      "panel_fillet": null
+    },
+    "limits": "Uncalibrated image-plane traces only; work dimensions are provisional shared references, not manufacturer specs."
+  },
+  "coordinates": {
+    "original_and_v3": "x right, y down, origin top-left",
+    "slope": "image-space atan2(-dy,dx), degrees",
+    "turn": "signed 2D projected turn, degrees",
+    "radius": "local 2D radius proxy in pixels",
+    "physical_3d": "null for every assigned part"
+  },
+  "parts": [
+    {
+      "part_id": "043",
+      "name": "Voorruitcontour",
+      "primary_feature_ids": [
+        "WINDSHIELD"
+      ],
+      "supporting_feature_ids": [
+        "GLASS-L",
+        "GLASS-R",
+        "COWL",
+        "ROOF"
+      ],
+      "feature_ids": [
+        "WINDSHIELD",
+        "GLASS-L",
+        "GLASS-R",
+        "COWL",
+        "ROOF"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-04",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-07",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-05",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-07",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-08",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 3
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 4
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 5
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 6
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 7
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 12
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 13
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 14
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-L",
+          "frame": 1
+        },
+        {
+          "feature_id": "GLASS-L",
+          "frame": 2
+        },
+        {
+          "feature_id": "GLASS-L",
+          "frame": 16
+        },
+        {
+          "feature_id": "GLASS-R",
+          "frame": 1
+        },
+        {
+          "feature_id": "GLASS-R",
+          "frame": 2
+        },
+        {
+          "feature_id": "GLASS-R",
+          "frame": 16
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 1
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 2
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 3
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 4
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 14
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 15
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 16
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        }
+      ],
+      "shape": "Doorlopende zichtbare voorruitperimeter; front- en topgrens, met steile profielrake.",
+      "confidence": "medium voor 2D-contour; laag voor 3D-vorm",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Glasdikte, afdichting, verborgen onderste hoeken, binnenzijde."
+      ],
+      "unknowns": [
+        "Gekalibreerde camera/scale",
+        "Fysieke breedte/hoogte/rake",
+        "Exacte bonding/seal en 045/046 overlap"
+      ],
+      "interfaces": [
+        {
+          "part_id": "044",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "045",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "046",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "002",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "Front en top zijn primair; V3 WINDSHIELD frames 3–7 en 12–15. Slope-teken keert met kijkrichting om; geen variantbewijs.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "044",
+      "name": "Voorruitoppervlak",
+      "primary_feature_ids": [
+        "WINDSHIELD"
+      ],
+      "supporting_feature_ids": [
+        "GLASS-L",
+        "GLASS-R",
+        "COWL",
+        "ROOF"
+      ],
+      "feature_ids": [
+        "WINDSHIELD",
+        "GLASS-L",
+        "GLASS-R",
+        "COWL",
+        "ROOF"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-17",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-04",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-05",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-07",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-08",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 3
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 4
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 5
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 6
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 7
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 12
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 13
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 14
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-L",
+          "frame": 1
+        },
+        {
+          "feature_id": "GLASS-L",
+          "frame": 2
+        },
+        {
+          "feature_id": "GLASS-L",
+          "frame": 16
+        },
+        {
+          "feature_id": "GLASS-R",
+          "frame": 1
+        },
+        {
+          "feature_id": "GLASS-R",
+          "frame": 2
+        },
+        {
+          "feature_id": "GLASS-R",
+          "frame": 16
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 1
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 2
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 3
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 4
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 14
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 15
+        },
+        {
+          "feature_id": "COWL",
+          "frame": 16
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        }
+      ],
+      "shape": "Donker getint glasgebied binnen de voorruitcontour; geen aparte surface-patch trace.",
+      "confidence": "medium voor zichtbare glaszone; laag voor surface shape",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Binnenzijde, optische dikte, seals, verborgen cowl-overlap."
+      ],
+      "unknowns": [
+        "Glascurvature/normals",
+        "Dikte/transmissie/reflectie",
+        "Fysieke rake en diepte"
+      ],
+      "interfaces": [
+        {
+          "part_id": "043",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "045",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "046",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "002",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "051",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "Dezelfde WINDSHIELD-feature ondersteunt 043 en 044; de lijn is geen oppervlakmesh.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "045",
+      "name": "Linker A-stijl",
+      "primary_feature_ids": [
+        "PILLAR-L"
+      ],
+      "supporting_feature_ids": [
+        "WINDSHIELD",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "ROOF"
+      ],
+      "feature_ids": [
+        "PILLAR-L",
+        "WINDSHIELD",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "ROOF"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-01",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-04",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-06",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-07",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-03",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-04",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-05",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-11",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-13",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 3
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 4
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 5
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 6
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 7
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 12
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 13
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 14
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        }
+      ],
+      "shape": "Smalle zichtbare stijlrand tussen voorruit, daklijn en linker zijglas; doorsnede onbekend.",
+      "confidence": "medium voor silhouetlijn; laag voor doorsnede",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Stijlbinnenzijde, versteviging, seals, A-stijlvoet."
+      ],
+      "unknowns": [
+        "Fysieke dikte/breedte",
+        "Binnen-/buitenprofiel",
+        "Glasrubber en cowl-overlap"
+      ],
+      "interfaces": [
+        {
+          "part_id": "043",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "044",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "047",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "002",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "SIDE-07 primair; QUARTER/TOP ondersteunen. DOORS-11/13 is open-deurcontext, geen gesloten cockpitgrens.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "046",
+      "name": "Rechter A-stijl",
+      "primary_feature_ids": [
+        "PILLAR-R"
+      ],
+      "supporting_feature_ids": [
+        "WINDSHIELD",
+        "GLASS-SIDE-R",
+        "GLASS-TAIL-R",
+        "ROOF"
+      ],
+      "feature_ids": [
+        "PILLAR-R",
+        "WINDSHIELD",
+        "GLASS-SIDE-R",
+        "GLASS-TAIL-R",
+        "ROOF"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-05",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-12",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-14",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 3
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 4
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 5
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 6
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 7
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 12
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 13
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 14
+        },
+        {
+          "feature_id": "WINDSHIELD",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        }
+      ],
+      "shape": "Tegenoverliggende A-stijl; geen oorspronkelijke rechter zijprofielopname.",
+      "confidence": "medium voor aanwezigheid; laag voor profiel/spiegeling",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Binnenprofiel, seals, stijlvoet en gesloten deurglasrand."
+      ],
+      "unknowns": [
+        "Originele rechter zijfoto",
+        "Fysieke breedte/dikte",
+        "Asymmetrie links/rechts"
+      ],
+      "interfaces": [
+        {
+          "part_id": "043",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "044",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "048",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "002",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "V3 PILLAR-R frames 10–15; slope/padvolgorde verandert sterk met perspectief.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "047",
+      "name": "Linker zijruit",
+      "primary_feature_ids": [
+        "GLASS-SIDE-L"
+      ],
+      "supporting_feature_ids": [
+        "PILLAR-L",
+        "GLASS-TAIL-L",
+        "ROOF",
+        "SHOULDER-L"
+      ],
+      "feature_ids": [
+        "GLASS-SIDE-L",
+        "PILLAR-L",
+        "GLASS-TAIL-L",
+        "ROOF",
+        "SHOULDER-L"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-06",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-07",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-08",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-03",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-04",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-06",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-11",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 2
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 9
+        }
+      ],
+      "shape": "Langgerekte lage zijglaszone tussen A-stijl en achterste zijruit; V3 traceert vooral onderrand.",
+      "confidence": "medium voor onderrand; laag voor volledige omtrek",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Boven-/voor-/achterrand buiten trace, seals, verborgen deurframe."
+      ],
+      "unknowns": [
+        "Volledige glasomtrek",
+        "Glasdikte/curvature",
+        "Gesloten deurpositie"
+      ],
+      "interfaces": [
+        {
+          "part_id": "045",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "049",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "035",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "SIDE/QUARTER/TOP zijn primair. DOORS-11 is open deur. GLASS-SIDE-L is geen gesloten polygon.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "048",
+      "name": "Rechter zijruit",
+      "primary_feature_ids": [
+        "GLASS-SIDE-R"
+      ],
+      "supporting_feature_ids": [
+        "PILLAR-R",
+        "GLASS-TAIL-R",
+        "ROOF",
+        "SHOULDER-R"
+      ],
+      "feature_ids": [
+        "GLASS-SIDE-R",
+        "PILLAR-R",
+        "GLASS-TAIL-R",
+        "ROOF",
+        "SHOULDER-R"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-06",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-12",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 16
+        }
+      ],
+      "shape": "Rechter zijglaszone; V3 geeft vooral onderrand; geen originele rechter zijprofiel.",
+      "confidence": "medium voor V3 onderrand; laag voor volledige contour",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Bovenrand, gesloten deurframe, seals, verborgen glasoppervlak."
+      ],
+      "unknowns": [
+        "Originele rechter zijfoto",
+        "Volledige omtrek",
+        "Glaswelving/dikte"
+      ],
+      "interfaces": [
+        {
+          "part_id": "046",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "050",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "036",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "V3 GLASS-SIDE-R frames 10–15; originele front/rear/top zijn indirecte steunbeelden.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "049",
+      "name": "Linker achterste zijruit",
+      "primary_feature_ids": [
+        "GLASS-TAIL-L"
+      ],
+      "supporting_feature_ids": [
+        "GLASS-SIDE-L",
+        "GLASS-REAR",
+        "ROOF",
+        "SHOULDER-L"
+      ],
+      "feature_ids": [
+        "GLASS-TAIL-L",
+        "GLASS-SIDE-L",
+        "GLASS-REAR",
+        "ROOF",
+        "SHOULDER-L"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-08",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-01",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-03",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-04",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 2
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 9
+        }
+      ],
+      "shape": "Taps toelopende achterste zijglaszone tussen zijruit, achterruit en dak/dekovergang.",
+      "confidence": "medium voor taper; laag voor paneelgrens",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "C-stijl, seals, binnenzijde en glas-/trimoverlap."
+      ],
+      "unknowns": [
+        "Exacte glas-/trimgrens",
+        "Rechterflank primaire referentie",
+        "Fysieke rake/curvature"
+      ],
+      "interfaces": [
+        {
+          "part_id": "047",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "055",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "057",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "V3 GLASS-TAIL-L frames 3–9; QUARTER-03/04/05 en TOP-07 zijn primaire cross-view.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "050",
+      "name": "Rechter achterste zijruit",
+      "primary_feature_ids": [
+        "GLASS-TAIL-R"
+      ],
+      "supporting_feature_ids": [
+        "GLASS-SIDE-R",
+        "GLASS-REAR",
+        "ROOF",
+        "SHOULDER-R"
+      ],
+      "feature_ids": [
+        "GLASS-TAIL-R",
+        "GLASS-SIDE-R",
+        "GLASS-REAR",
+        "ROOF",
+        "SHOULDER-R"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-04",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 16
+        }
+      ],
+      "shape": "Taps toelopende rechter achterste zijglaszone; vooral V3 rechterzijde zichtbaar.",
+      "confidence": "medium voor V3 zichtbaarheid; laag voor originele corroboratie",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "C-stijl, seals, binnenzijde en verborgen paneelranden."
+      ],
+      "unknowns": [
+        "Originele rechter zij-/quarterfoto",
+        "Volledige contour",
+        "Glasdikte/curvature"
+      ],
+      "interfaces": [
+        {
+          "part_id": "048",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "056",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "058",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "V3 GLASS-TAIL-R frames 8–15; geen bewijs voor exacte spiegeling van links.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "051",
+      "name": "Dakglas",
+      "primary_feature_ids": [],
+      "supporting_feature_ids": [
+        "ROOF",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R",
+        "GLASS-REAR"
+      ],
+      "feature_ids": [
+        "ROOF",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R",
+        "GLASS-REAR"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-06",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-08",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-09",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-12",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-13",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-14",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-15",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-16",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 11
+        }
+      ],
+      "shape": "Donkere centrale zone in bovenaanzicht die mogelijk dakglas omvat; grens niet bewezen.",
+      "confidence": "laag; geen unieke feature-ID of bevestigde glasgrens",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Paneelranden, seals, dakconstructie onder glas."
+      ],
+      "unknowns": [
+        "Unieke dakglas-ID ontbreekt",
+        "Volledige omtrek",
+        "Glas versus donkere lak/reflection"
+      ],
+      "interfaces": [
+        {
+          "part_id": "044",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "TOP-06/07 zijn voorlopige plantraces; V3 ROOF betekent dakcontour, niet dakglas.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "052",
+      "name": "Achterruit",
+      "primary_feature_ids": [
+        "GLASS-REAR"
+      ],
+      "supporting_feature_ids": [
+        "GLASS-TAIL-L",
+        "GLASS-TAIL-R",
+        "ROOF",
+        "SHOULDER-L",
+        "SHOULDER-R"
+      ],
+      "feature_ids": [
+        "GLASS-REAR",
+        "GLASS-TAIL-L",
+        "GLASS-TAIL-R",
+        "ROOF",
+        "SHOULDER-L",
+        "SHOULDER-R"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-16",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-10",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 2
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 9
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 16
+        }
+      ],
+      "shape": "Donkere achterste glaszone tussen dak/zijruiten en achterdek.",
+      "confidence": "medium voor zichtbare zone; laag voor exacte perimeter",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Onderste glasrand, seals, binnenzijde en achterdekoverlap."
+      ],
+      "unknowns": [
+        "Exacte glasrand/split",
+        "Glasrake/curvature",
+        "GLASS-REAR frames 10/11 consistentie"
+      ],
+      "interfaces": [
+        {
+          "part_id": "049",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "050",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "051",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "055",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "056",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "067",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "REAR-02 en TOP-07/10/11 primair. GLASS-REAR frames 10–11 hebben afwijkende segmentrichtingen/turns.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "053",
+      "name": "Linker zilveren dakrand",
+      "primary_feature_ids": [],
+      "supporting_feature_ids": [
+        "ROOF",
+        "PILLAR-L",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "SHOULDER-L"
+      ],
+      "feature_ids": [
+        "ROOF",
+        "PILLAR-L",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "SHOULDER-L"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-01",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-06",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-07",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-01",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-03",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-04",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-06",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-08",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-08",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-09",
+          "source_path": "shared/references/original/05-top.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "PILLAR-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-SIDE-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 9
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 2
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 9
+        }
+      ],
+      "shape": "Smalle lichte/zilveren strook langs linker dakrand; kan trim, carrosserie of highlight zijn.",
+      "confidence": "laag; materiaal-/randinterpretatie open",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Trimonderzijde, bevestiging, seam en materiaalgrens."
+      ],
+      "unknowns": [
+        "Trim versus reflectie/lak",
+        "Exacte begin/eindpunten",
+        "Dwarsdoorsnede/dikte"
+      ],
+      "interfaces": [
+        {
+          "part_id": "045",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "047",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "049",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "055",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "057",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "Geen aparte SILVER-ROOF-EDGE feature; SIDE/QUARTER tonen lichtstrook, V3 alleen context.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "054",
+      "name": "Rechter zilveren dakrand",
+      "primary_feature_ids": [],
+      "supporting_feature_ids": [
+        "ROOF",
+        "PILLAR-R",
+        "GLASS-SIDE-R",
+        "GLASS-TAIL-R",
+        "SHOULDER-R"
+      ],
+      "feature_ids": [
+        "ROOF",
+        "PILLAR-R",
+        "GLASS-SIDE-R",
+        "GLASS-TAIL-R",
+        "SHOULDER-R"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-01",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-03",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-04",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-08",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-09",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "PILLAR-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-SIDE-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 16
+        }
+      ],
+      "shape": "Rechter lichte dakrandzone, indirect zichtbaar in front/rear/top en V3 rechterzijde.",
+      "confidence": "laag; geen originele rechter zijprofiel",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Trimonderzijde, bevestiging, seam en verborgen randen."
+      ],
+      "unknowns": [
+        "Originele rechter zijfoto",
+        "Trim versus reflectie/lak",
+        "Exacte contour/dikte"
+      ],
+      "interfaces": [
+        {
+          "part_id": "046",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "048",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "050",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "056",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "058",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "Geen aparte feature-ID; niet spiegelen vanuit linker profiel.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "055",
+      "name": "Linker overgang naar achterdek",
+      "primary_feature_ids": [
+        "SHOULDER-L"
+      ],
+      "supporting_feature_ids": [
+        "ROOF",
+        "GLASS-TAIL-L",
+        "GLASS-REAR",
+        "SHOULDER-R"
+      ],
+      "feature_ids": [
+        "SHOULDER-L",
+        "ROOF",
+        "GLASS-TAIL-L",
+        "GLASS-REAR",
+        "SHOULDER-R"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-06",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-08",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-09",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-02",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-13",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-08",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-10",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-03",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-06",
+          "source_path": "shared/references/original/06-rear.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 2
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-L",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 11
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 16
+        }
+      ],
+      "shape": "Zichtbare linker overgang van dak-/achterglasvorm naar schouder en dek; geen bewezen paneelnaad.",
+      "confidence": "medium voor silhouet; laag voor seampositie",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Dekonderzijde, paneeloverlap, bevestiging, glasafdichting."
+      ],
+      "unknowns": [
+        "Exacte deknaad",
+        "Surface continuity/diepte",
+        "Fysieke tangent/hoek"
+      ],
+      "interfaces": [
+        {
+          "part_id": "049",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "057",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "067",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "068",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "QUARTER/TOP/REAR ondersteunen; V3 SHOULDER-L frames 2–9 en GLASS-TAIL-L 3–9.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    },
+    {
+      "part_id": "056",
+      "name": "Rechter overgang naar achterdek",
+      "primary_feature_ids": [
+        "SHOULDER-R"
+      ],
+      "supporting_feature_ids": [
+        "ROOF",
+        "GLASS-TAIL-R",
+        "GLASS-REAR",
+        "SHOULDER-L"
+      ],
+      "feature_ids": [
+        "SHOULDER-R",
+        "ROOF",
+        "GLASS-TAIL-R",
+        "GLASS-REAR",
+        "SHOULDER-L"
+      ],
+      "original_annotation_refs": [
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-04",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-06",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-09",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-10",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        }
+      ],
+      "v3_feature_refs": [
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "SHOULDER-R",
+          "frame": 16
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 1
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 2
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 3
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 4
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 5
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 6
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 7
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 8
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 9
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 10
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 11
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 12
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 13
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 14
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 15
+        },
+        {
+          "feature_id": "ROOF",
+          "frame": 16
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 11
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 12
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 13
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 14
+        },
+        {
+          "feature_id": "GLASS-TAIL-R",
+          "frame": 15
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 8
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 9
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 10
+        },
+        {
+          "feature_id": "GLASS-REAR",
+          "frame": 11
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 2
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 3
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 4
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 5
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 6
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 7
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 8
+        },
+        {
+          "feature_id": "SHOULDER-L",
+          "frame": 9
+        }
+      ],
+      "shape": "Rechter overgang van dak-/achterglas naar achterste schouder/dek; geen originele rechter flankfoto.",
+      "confidence": "medium voor V3 silhouet; laag voor seam/3D-vorm",
+      "visible": "As described by linked original photo annotations and the listed V3 projected traces.",
+      "hidden_zones": [
+        "Dekonderzijde, afdichting, verborgen paneelranden."
+      ],
+      "unknowns": [
+        "Originele rechter quarter/zijfoto",
+        "Exacte deknaad",
+        "Fysieke tangent/diepte"
+      ],
+      "interfaces": [
+        {
+          "part_id": "050",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "058",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "067",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "069",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "cross_view_analysis": "V3 SHOULDER-R frames 8–16 en GLASS-TAIL-R 8–15; REAR/TOP geven alleen achterprojectie.",
+      "physical_dimensions_mm": null,
+      "physical_angles_deg": null,
+      "physical_radii_mm": null,
+      "projection_assumptions": [
+        "Uncalibrated perspective projections.",
+        "Pixel origin top-left; x right; y down.",
+        "Nominal V3 azimuth is not camera calibration."
+      ],
+      "feature_mapping_warning": "Feature IDs are hand-traced visual features, not production-part IDs."
+    }
+  ],
+  "feature_summary": [
+    {
+      "feature_id": "ROOF",
+      "frames": [
+        {
+          "frame": 1,
+          "azimuth_deg": 0
+        },
+        {
+          "frame": 2,
+          "azimuth_deg": 22.5
+        },
+        {
+          "frame": 3,
+          "azimuth_deg": 45
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135
+        },
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180
+        },
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315
+        },
+        {
+          "frame": 16,
+          "azimuth_deg": 337.5
+        }
+      ],
+      "length_px": [
+        97.1,
+        256.7
+      ],
+      "chord_px": [
+        96,
+        247.3
+      ],
+      "bbox_width_px": [
+        96,
+        247
+      ],
+      "bbox_height_px": [
+        5,
+        40
+      ],
+      "chord_slope_deg": [
+        -5.7,
+        4.6
+      ],
+      "segment_slope_deg": [
+        -38.4,
+        36.9
+      ],
+      "turn_deg": [
+        -31,
+        8.8
+      ],
+      "local_radius_px": [
+        39.4,
+        668.1
+      ]
+    },
+    {
+      "feature_id": "COWL",
+      "frames": [
+        {
+          "frame": 1,
+          "azimuth_deg": 0
+        },
+        {
+          "frame": 2,
+          "azimuth_deg": 22.5
+        },
+        {
+          "frame": 3,
+          "azimuth_deg": 45
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315
+        },
+        {
+          "frame": 16,
+          "azimuth_deg": 337.5
+        }
+      ],
+      "length_px": [
+        41,
+        164.4
+      ],
+      "chord_px": [
+        41,
+        164
+      ],
+      "bbox_width_px": [
+        41,
+        164
+      ],
+      "bbox_height_px": [
+        1,
+        8
+      ],
+      "chord_slope_deg": [
+        0,
+        5.7
+      ],
+      "segment_slope_deg": [
+        -7.4,
+        9.5
+      ],
+      "turn_deg": [
+        -3.1,
+        9.5
+      ],
+      "local_radius_px": [
+        207.2,
+        738.4
+      ]
+    },
+    {
+      "feature_id": "GLASS-L",
+      "frames": [
+        {
+          "frame": 1,
+          "azimuth_deg": 0
+        },
+        {
+          "frame": 2,
+          "azimuth_deg": 22.5
+        },
+        {
+          "frame": 16,
+          "azimuth_deg": 337.5
+        }
+      ],
+      "length_px": [
+        34.2,
+        43.9
+      ],
+      "chord_px": [
+        33.2,
+        43.9
+      ],
+      "bbox_width_px": [
+        12,
+        32
+      ],
+      "bbox_height_px": [
+        30,
+        32
+      ],
+      "chord_slope_deg": [
+        -136.8,
+        -111.2
+      ],
+      "segment_slope_deg": [
+        -138.8,
+        -97.1
+      ],
+      "turn_deg": [
+        3.8,
+        26.6
+      ],
+      "local_radius_px": [
+        37.2,
+        329.7
+      ]
+    },
+    {
+      "feature_id": "GLASS-R",
+      "frames": [
+        {
+          "frame": 1,
+          "azimuth_deg": 0
+        },
+        {
+          "frame": 2,
+          "azimuth_deg": 22.5
+        },
+        {
+          "frame": 16,
+          "azimuth_deg": 337.5
+        }
+      ],
+      "length_px": [
+        31.1,
+        44
+      ],
+      "chord_px": [
+        31,
+        43.9
+      ],
+      "bbox_width_px": [
+        8,
+        30
+      ],
+      "bbox_height_px": [
+        30,
+        33
+      ],
+      "chord_slope_deg": [
+        -75.1,
+        -46.8
+      ],
+      "segment_slope_deg": [
+        -78.7,
+        -43.2
+      ],
+      "turn_deg": [
+        -21.6,
+        -7.1
+      ],
+      "local_radius_px": [
+        54.7,
+        170.9
+      ]
+    },
+    {
+      "feature_id": "WINDSHIELD",
+      "frames": [
+        {
+          "frame": 3,
+          "azimuth_deg": 45
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315
+        }
+      ],
+      "length_px": [
+        62.4,
+        108.4
+      ],
+      "chord_px": [
+        62.2,
+        108.2
+      ],
+      "bbox_width_px": [
+        57,
+        102
+      ],
+      "bbox_height_px": [
+        25,
+        37
+      ],
+      "chord_slope_deg": [
+        -28.6,
+        28.9
+      ],
+      "segment_slope_deg": [
+        -32.2,
+        34.3
+      ],
+      "turn_deg": [
+        -12.4,
+        8.8
+      ],
+      "local_radius_px": [
+        116.5,
+        668.1
+      ]
+    },
+    {
+      "feature_id": "PILLAR-L",
+      "frames": [
+        {
+          "frame": 3,
+          "azimuth_deg": 45
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135
+        }
+      ],
+      "length_px": [
+        40.1,
+        77.2
+      ],
+      "chord_px": [
+        40,
+        76.9
+      ],
+      "bbox_width_px": [
+        34,
+        69
+      ],
+      "bbox_height_px": [
+        21,
+        34
+      ],
+      "chord_slope_deg": [
+        26.2,
+        37.6
+      ],
+      "segment_slope_deg": [
+        17.4,
+        40.6
+      ],
+      "turn_deg": [
+        -11.1,
+        5.9
+      ],
+      "local_radius_px": [
+        87.9,
+        295.1
+      ]
+    },
+    {
+      "feature_id": "PILLAR-R",
+      "frames": [
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315
+        }
+      ],
+      "length_px": [
+        39.2,
+        69.9
+      ],
+      "chord_px": [
+        35.5,
+        69.8
+      ],
+      "bbox_width_px": [
+        33,
+        61
+      ],
+      "bbox_height_px": [
+        14,
+        37
+      ],
+      "chord_slope_deg": [
+        -22.4,
+        150.9
+      ],
+      "segment_slope_deg": [
+        -30.5,
+        152.7
+      ],
+      "turn_deg": [
+        -54.2,
+        12.5
+      ],
+      "local_radius_px": [
+        22.4,
+        597.6
+      ]
+    },
+    {
+      "feature_id": "GLASS-SIDE-L",
+      "frames": [
+        {
+          "frame": 3,
+          "azimuth_deg": 45
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135
+        }
+      ],
+      "length_px": [
+        103.2,
+        223.4
+      ],
+      "chord_px": [
+        103.1,
+        223.4
+      ],
+      "bbox_width_px": [
+        102,
+        223
+      ],
+      "bbox_height_px": [
+        10,
+        15
+      ],
+      "chord_slope_deg": [
+        2.1,
+        8.4
+      ],
+      "segment_slope_deg": [
+        -9.5,
+        9.9
+      ],
+      "turn_deg": [
+        -14.2,
+        3.8
+      ],
+      "local_radius_px": [
+        134.3,
+        690.7
+      ]
+    },
+    {
+      "feature_id": "GLASS-SIDE-R",
+      "frames": [
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315
+        }
+      ],
+      "length_px": [
+        84.4,
+        224.6
+      ],
+      "chord_px": [
+        84.1,
+        224
+      ],
+      "bbox_width_px": [
+        84,
+        224
+      ],
+      "bbox_height_px": [
+        5,
+        15
+      ],
+      "chord_slope_deg": [
+        -7.8,
+        2.7
+      ],
+      "segment_slope_deg": [
+        -10.2,
+        8.1
+      ],
+      "turn_deg": [
+        -9.3,
+        2.9
+      ],
+      "local_radius_px": [
+        260.2,
+        778.3
+      ]
+    },
+    {
+      "feature_id": "GLASS-TAIL-L",
+      "frames": [
+        {
+          "frame": 3,
+          "azimuth_deg": 45
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135
+        },
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180
+        }
+      ],
+      "length_px": [
+        32.7,
+        114.4
+      ],
+      "chord_px": [
+        32.6,
+        114.3
+      ],
+      "bbox_width_px": [
+        17,
+        112
+      ],
+      "bbox_height_px": [
+        15,
+        36
+      ],
+      "chord_slope_deg": [
+        -119.5,
+        -11.6
+      ],
+      "segment_slope_deg": [
+        -130.2,
+        -7.7
+      ],
+      "turn_deg": [
+        -11.7,
+        27.9
+      ],
+      "local_radius_px": [
+        42.5,
+        386.7
+      ]
+    },
+    {
+      "feature_id": "GLASS-TAIL-R",
+      "frames": [
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180
+        },
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315
+        }
+      ],
+      "length_px": [
+        36.2,
+        96.3
+      ],
+      "chord_px": [
+        35.5,
+        96
+      ],
+      "bbox_width_px": [
+        19,
+        96
+      ],
+      "bbox_height_px": [
+        4,
+        32
+      ],
+      "chord_slope_deg": [
+        -57.7,
+        23.9
+      ],
+      "segment_slope_deg": [
+        -69.4,
+        28.3
+      ],
+      "turn_deg": [
+        -22.3,
+        0.8
+      ],
+      "local_radius_px": [
+        46.7,
+        638.1
+      ]
+    },
+    {
+      "feature_id": "GLASS-REAR",
+      "frames": [
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180
+        },
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225
+        }
+      ],
+      "length_px": [
+        114.1,
+        238.3
+      ],
+      "chord_px": [
+        61.2,
+        132
+      ],
+      "bbox_width_px": [
+        114,
+        155
+      ],
+      "bbox_height_px": [
+        2,
+        37
+      ],
+      "chord_slope_deg": [
+        -4.7,
+        2
+      ],
+      "segment_slope_deg": [
+        -160.1,
+        31.3
+      ],
+      "turn_deg": [
+        -159.3,
+        3.6
+      ],
+      "local_radius_px": [
+        19.8,
+        611.8
+      ]
+    },
+    {
+      "feature_id": "SHOULDER-L",
+      "frames": [
+        {
+          "frame": 2,
+          "azimuth_deg": 22.5
+        },
+        {
+          "frame": 3,
+          "azimuth_deg": 45
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135
+        },
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180
+        }
+      ],
+      "length_px": [
+        45.9,
+        229.9
+      ],
+      "chord_px": [
+        29.5,
+        229.7
+      ],
+      "bbox_width_px": [
+        29,
+        229
+      ],
+      "bbox_height_px": [
+        8,
+        27
+      ],
+      "chord_slope_deg": [
+        -114,
+        4.8
+      ],
+      "segment_slope_deg": [
+        -154.5,
+        21.3
+      ],
+      "turn_deg": [
+        -109.7,
+        7.6
+      ],
+      "local_radius_px": [
+        10.2,
+        733.4
+      ]
+    },
+    {
+      "feature_id": "SHOULDER-R",
+      "frames": [
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180
+        },
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315
+        },
+        {
+          "frame": 16,
+          "azimuth_deg": 337.5
+        }
+      ],
+      "length_px": [
+        31.4,
+        271.4
+      ],
+      "chord_px": [
+        28.7,
+        270.7
+      ],
+      "bbox_width_px": [
+        24,
+        270
+      ],
+      "bbox_height_px": [
+        11,
+        29
+      ],
+      "chord_slope_deg": [
+        -64.3,
+        -0.9
+      ],
+      "segment_slope_deg": [
+        -169.4,
+        20
+      ],
+      "turn_deg": [
+        -68.3,
+        109.1
+      ],
+      "local_radius_px": [
+        9.9,
+        897.5
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "frame": 1,
+      "azimuth_deg": 0,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_01.png",
+      "source_sha256": "a5aa83f7ab2e234c5564309a7ae2a90d0e78f9cf279e02d0779916be411ced18",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_01_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_01_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-L",
+        "GLASS-R",
+        "COWL"
+      ]
+    },
+    {
+      "frame": 2,
+      "azimuth_deg": 22.5,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_02.png",
+      "source_sha256": "37ca89601dae78b180a500b42a27234bc8a4728ecddb2fa77917945be65f15ed",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_02_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_02_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-L",
+        "GLASS-R",
+        "COWL",
+        "SHOULDER-L"
+      ]
+    },
+    {
+      "frame": 3,
+      "azimuth_deg": 45,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_03.png",
+      "source_sha256": "3a953991c0f0357e9ca9e35575d541c6bee54fdab1beb4c7bb0f1e9dd6c1b007",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_03_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_03_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "WINDSHIELD",
+        "COWL",
+        "PILLAR-L",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "SHOULDER-L"
+      ]
+    },
+    {
+      "frame": 4,
+      "azimuth_deg": 67.5,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_04.png",
+      "source_sha256": "4f9a680c57d251320662c918c4f19442114d6ad9e207e393bfa8ee825bdb7426",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_04_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_04_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "WINDSHIELD",
+        "COWL",
+        "PILLAR-L",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "SHOULDER-L"
+      ]
+    },
+    {
+      "frame": 5,
+      "azimuth_deg": 90,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_05.png",
+      "source_sha256": "0a6a6a6ae2333418088a4d41cb76300f2a64a359d45922dfe4f736aaf8a6fda3",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_05_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_05_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "WINDSHIELD",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "PILLAR-L",
+        "SHOULDER-L"
+      ]
+    },
+    {
+      "frame": 6,
+      "azimuth_deg": 112.5,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_06.png",
+      "source_sha256": "d670e408c700c07a69691fad7348a00d6b45deb489591d13fef6eecb8e03ef01",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_06_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_06_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "WINDSHIELD",
+        "PILLAR-L",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "SHOULDER-L"
+      ]
+    },
+    {
+      "frame": 7,
+      "azimuth_deg": 135,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_07.png",
+      "source_sha256": "2b7fa5c5d303d06b41a57e4af02070e9d10395db7570c8aa3c98fc5777aac9c6",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_07_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_07_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "WINDSHIELD",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "PILLAR-L",
+        "SHOULDER-L"
+      ]
+    },
+    {
+      "frame": 8,
+      "azimuth_deg": 157.5,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_08.png",
+      "source_sha256": "94f891fd61a4616719ebf9825abc16ea518bddf450a9a617b7e53c2047406890",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_08_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_08_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-TAIL-L",
+        "GLASS-TAIL-R",
+        "GLASS-REAR",
+        "SHOULDER-L",
+        "SHOULDER-R"
+      ]
+    },
+    {
+      "frame": 9,
+      "azimuth_deg": 180,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_09.png",
+      "source_sha256": "c51244a64c65eb4c143ab0b2ebca1dfb74f3c76a06167f4da44c268a5e866253",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_09_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_09_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-TAIL-L",
+        "GLASS-TAIL-R",
+        "GLASS-REAR",
+        "SHOULDER-L",
+        "SHOULDER-R"
+      ]
+    },
+    {
+      "frame": 10,
+      "azimuth_deg": 202.5,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_10.png",
+      "source_sha256": "6dc1de4a53538456a20f6f449734798d9ddd2518629ef664fa0b9514049660a3",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_10_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_10_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-TAIL-R",
+        "GLASS-REAR",
+        "PILLAR-R",
+        "GLASS-SIDE-R",
+        "SHOULDER-R"
+      ]
+    },
+    {
+      "frame": 11,
+      "azimuth_deg": 225,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_11.png",
+      "source_sha256": "750f4979e476a3f2c26b02444fb27082d2ee8e51ffb956d261d827d141efa636",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_11_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_11_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-REAR",
+        "GLASS-TAIL-R",
+        "GLASS-SIDE-R",
+        "PILLAR-R",
+        "SHOULDER-R"
+      ]
+    },
+    {
+      "frame": 12,
+      "azimuth_deg": 247.5,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_12.png",
+      "source_sha256": "8d82229902f4826b80b77e06354894f0a0144abbb9d2a60f27014f70937933b1",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_12_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_12_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-TAIL-R",
+        "GLASS-SIDE-R",
+        "PILLAR-R",
+        "WINDSHIELD",
+        "SHOULDER-R"
+      ]
+    },
+    {
+      "frame": 13,
+      "azimuth_deg": 270,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_13.png",
+      "source_sha256": "e9d0a772769579f02fed8a8ce260bec94955351216309f2a20a810e94833627a",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_13_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_13_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "WINDSHIELD",
+        "GLASS-TAIL-R",
+        "GLASS-SIDE-R",
+        "PILLAR-R",
+        "SHOULDER-R"
+      ]
+    },
+    {
+      "frame": 14,
+      "azimuth_deg": 292.5,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_14.png",
+      "source_sha256": "ca0cc6891d7277d26941523de535bc2d1a1f311c0092eb2ca6acf7cdf1b920ac",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_14_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_14_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-TAIL-R",
+        "GLASS-SIDE-R",
+        "PILLAR-R",
+        "WINDSHIELD",
+        "COWL",
+        "SHOULDER-R"
+      ]
+    },
+    {
+      "frame": 15,
+      "azimuth_deg": 315,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_15.png",
+      "source_sha256": "2f58b0898665d877146611e3af8f56910e5123d4ec0d74ddd85e5834699729dc",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_15_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_15_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-TAIL-R",
+        "GLASS-SIDE-R",
+        "PILLAR-R",
+        "WINDSHIELD",
+        "COWL",
+        "SHOULDER-R"
+      ]
+    },
+    {
+      "frame": 16,
+      "azimuth_deg": 337.5,
+      "source_size_px": [
+        354,
+        257
+      ],
+      "source_path": "shared/references/component-visibility-v3/source/frame_16.png",
+      "source_sha256": "4fcf639afad570ea363e6cc3e062529bb389f9af442ff50b63626bc247615c35",
+      "overview_path": "shared/references/component-visibility-v3/overview/frame_16_large.png",
+      "component_sheet_path": "shared/references/component-visibility-v3/component_sheets/frame_16_component_visibility.png",
+      "relevant_feature_ids": [
+        "ROOF",
+        "GLASS-L",
+        "GLASS-R",
+        "COWL",
+        "SHOULDER-R"
+      ]
+    }
+  ],
+  "geometry_files": []
+}
