@@ -1,49 +1,45 @@
 # Project-6 — Component Visibility Atlas V3
 
-## Download the complete visual package
+## Canonical GitHub location
 
-The full V3 archive is hosted at this verified download URL:
+The complete V3 visual reference package is now committed directly to this directory on the `main` branch. Departments with access to the private repository can open the images and data files directly. A separate ZIP download is not required.
 
-[Download Project6_component_visibility_atlas_v3.zip](https://d2ol7oe51mr4n9.cloudfront.net/user_3MPy66MzkVDVyQUyUdGkcAuSg1J/75dea31e-b09c-469a-835e-b9124b8c2e38.zip)
+**GitHub folder:** `shared/references/component-visibility-v3/`
 
-- SHA-256: `d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935`
-- Archive entries: 320
-- Enlarged neutral-background full-car views: 16
-- Per-angle component visibility sheets: 16
-- Individual feature crops: 247
-- Distinct feature IDs: 45
-- Source frames: 16
-- Neutral-background source cut-outs: 16
+## Images
 
-## Extract
+- `overview/` — 16 enlarged full-car views on a uniform neutral background.
+- `component_sheets/` — 16 per-angle sheets with enlarged crops of the traced visible features.
+- `feature_crops/frame_XX/` — 247 individual feature crops across the 16 views.
+- `source/` — 16 original generated 360-degree source frames.
+- `clean_source/` — 16 neutral-background source cut-outs.
+- `OVERVIEW_360_contact_sheet.jpg` — 360-degree contact sheet.
 
-Windows PowerShell:
+## Measurement and lookup data
 
-```powershell
-Invoke-WebRequest -Uri "https://d2ol7oe51mr4n9.cloudfront.net/user_3MPy66MzkVDVyQUyUdGkcAuSg1J/75dea31e-b09c-469a-835e-b9124b8c2e38.zip" -OutFile "Project6_component_visibility_atlas_v3.zip"
-Expand-Archive -Path "Project6_component_visibility_atlas_v3.zip" -DestinationPath "Project6_component_visibility_atlas_v3" -Force
-```
+- `component_visibility_index.json` and `component_visibility_index.csv` — cross-view feature-to-image index.
+- `measurements.json`, `features.csv`, `segments.csv` and `corners.csv` — source-pixel measurements and traced feature geometry.
+- `SHA256SUMS.txt` — per-file integrity manifest.
+- `IMPORT_MANIFEST.md` — record of the verified GitHub import.
 
-Linux/macOS:
+The imported archive contained 320 entries. Its original README was not used to overwrite this canonical README; all image and measurement assets were extracted. The import verified 318 individual file checksums.
 
-```bash
-curl -fL "https://d2ol7oe51mr4n9.cloudfront.net/user_3MPy66MzkVDVyQUyUdGkcAuSg1J/75dea31e-b09c-469a-835e-b9124b8c2e38.zip" -o Project6_component_visibility_atlas_v3.zip
-unzip Project6_component_visibility_atlas_v3.zip -d Project6_component_visibility_atlas_v3
-```
+## Department workflow
 
-## Contents
+1. Fetch the latest `main` branch using the repository concurrency protocol.
+2. Read `component_visibility_index.json` to find all images for each relevant feature ID.
+3. Open every relevant per-frame crop and compare the same feature across views.
+4. Use the measurement register for image-space coordinates, projected segment slopes, lengths, turns and ratios.
+5. Record the exact source paths in each department's evidence matrix.
 
-- overview/: 16 enlarged full-car views on a uniform neutral background.
-- component_sheets/: 16 per-angle sheets, each showing the full vehicle and enlarged detail crops for every traced visible feature in that view.
-- feature_crops/frame_XX/: individual crops for every traced feature instance.
-- source/: the 16 original 360-degree frames.
-- clean_source/: 16 neutral-background cut-outs.
-- component_visibility_index.json and component_visibility_index.csv: cross-view feature-to-image index.
-- measurements.json, features.csv, segments.csv and corners.csv: V2 source-pixel measurements.
-- SHA256SUMS.txt: per-file integrity manifest.
+## Measurement limits
 
-## Limits
+- The source cut-outs are 354×257 px. Cropping and upscaling improve framing only and do not add source detail.
+- Segment slopes, turns and local radii are image-space estimates, not calibrated physical 3D/CAD values.
+- The 247 crops represent visible feature traces, not 247 separate production-part meshes or confirmed panel regions.
+- Hidden/occluded interior and underbody parts cannot be reconstructed from these exterior views.
+- The six original user photographs remain primary evidence and override generated 360-degree frames if they conflict.
 
-The source cut-outs are 354×257 px. Cropping and upscaling improve visibility but do not add source detail. The 247 crops represent visible feature traces, not 247 separate production-part meshes or confirmed panel regions. The 263 source traces include 16 overall silhouettes. Hidden/occluded interior and underbody parts cannot be reconstructed from these exterior views.
+## Approval boundary
 
-Segment slopes, turns and local radii are image-space estimates, not calibrated physical 3D/CAD values. The six original user photographs remain primary evidence and override generated 360-degree frames if they conflict. This atlas does not approve, activate, lock, or modify any of the 150 parts.
+This atlas is a visual reference aid only. It does not approve, activate, lock, or modify any of the 150 parts. Existing model geometry, revision history and user approval records remain unchanged.
