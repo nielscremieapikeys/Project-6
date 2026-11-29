@@ -1,0 +1,30 @@
+{
+  "status": "PASS_ANALYSIS_RUNTIME; NODE_REPLAY_PENDING",
+  "source_main_commit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "source_measurements_git_blob_sha1": "9fc7c55d448dbad58ff18dfd356fef9e6b52c7cd",
+  "counts": {
+    "features": 96,
+    "feature_ids": 14,
+    "segments": 341,
+    "corners": 245,
+    "finite_local_radii": 172,
+    "null_local_radii": 73
+  },
+  "max_rounded_residuals": {
+    "segment_length_px": 0,
+    "segment_slope_deg": 0,
+    "path_length_px": 0,
+    "chord_px": 0,
+    "chord_slope_deg": 0,
+    "bbox_width_px": 0,
+    "bbox_height_px": 0,
+    "turn_deg": 0,
+    "interior_angle_deg": 0,
+    "local_radius_px": 0
+  },
+  "rounding": "Published metrics rounded to 0.1; all recomputed values match after identical rounding; bbox integer pixels exact.",
+  "turn_convention": "Image y increases downward; signed turn = atan2(-cross(previous_vector,next_vector),dot).",
+  "radius": "Three-point circumcircle proxy in pixels only; 172 numeric and 73 null values retained.",
+  "physical": "All 96 physical_angle_deg and physical_radius_mm remain null.",
+  "execution": "Independent JavaScript analysis-runtime calculation in this session. Reproducible Node script committed; native Node replay not run because sandbox execution service was unavailable."
+}
