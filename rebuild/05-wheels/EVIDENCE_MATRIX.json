@@ -39,6 +39,100 @@
   },
   "assigned_parts": [
     {
+      "id": "095",
+      "title": "Voorste velgrand",
+      "evidence": [
+        "WHEEL-F-L",
+        "WHEEL-F-R",
+        "SIDE-17",
+        "QUARTER-17"
+      ],
+      "visibility": "partially visible; no independent rim-lip trace",
+      "confidence": "low-to-medium",
+      "visible": "dark rim face and outer edge impression behind tire contour",
+      "missing": "rim lip section, barrel, inner/outer flange, bead-seat diameter, width, offset, edge thickness",
+      "interfaces": "103/105 tire bead; 096/100 hub; 107/108 rotor; 019-022 and 061-064 arch envelope",
+      "physical_dimensions_mm": null,
+      "approval": "not approved",
+      "activation": "not active",
+      "feature_ids_are_not_part_ids": true
+    },
+    {
+      "id": "096",
+      "title": "Voorste velgnaaf",
+      "evidence": [
+        "WHEEL-F-L",
+        "WHEEL-F-R",
+        "WB-L",
+        "WB-R",
+        "SIDE-21",
+        "QUARTER-20"
+      ],
+      "visibility": "center region partly visible",
+      "confidence": "low",
+      "visible": "approximate visual wheel centre only",
+      "missing": "hub OD/depth, cap, bolt pattern, bore, bearing, flange, mounting face",
+      "interfaces": "095/098 rim; 107/109 brake; 111 assembly; 139/141/142 motion",
+      "physical_dimensions_mm": null,
+      "approval": "not approved",
+      "activation": "not active",
+      "feature_ids_are_not_part_ids": true
+    },
+    {
+      "id": "097",
+      "title": "Voorste velgspaak",
+      "evidence": [
+        "WHEEL-F-L",
+        "WHEEL-F-R"
+      ],
+      "visibility": "spoke face visible but not individually traced",
+      "confidence": "low",
+      "visible": "dark broad fan-like radial regions in near-side wheel crops",
+      "missing": "confirmed count, exact spoke edges, section, thickness, sweep, root/end transitions",
+      "interfaces": "096 hub and 095/098 rim; visual blade count is not approved",
+      "physical_dimensions_mm": null,
+      "approval": "not approved",
+      "activation": "not active",
+      "feature_ids_are_not_part_ids": true
+    },
+    {
+      "id": "098",
+      "title": "Complete voorvelg",
+      "evidence": [
+        "WHEEL-F-L",
+        "WHEEL-F-R",
+        "SIDE-17"
+      ],
+      "visibility": "partial face/outer silhouette",
+      "confidence": "low",
+      "visible": "front wheel face contained inside outer tyre contour",
+      "missing": "full rim boundary, barrel, spokes, hub, axial profile and assembly offsets",
+      "interfaces": "095/096/097/103/107/109/111",
+      "physical_dimensions_mm": null,
+      "approval": "not approved",
+      "activation": "not active",
+      "feature_ids_are_not_part_ids": true
+    },
+    {
+      "id": "099",
+      "title": "Achterste velgrand",
+      "evidence": [
+        "WHEEL-R-L",
+        "WHEEL-R-R",
+        "QUARTER-18",
+        "QUARTER-19"
+      ],
+      "visibility": "partially visible",
+      "confidence": "medium for visible spoke directions; low for rim profile",
+      "visible": "rear wheel face and five traced radial direction rays in original quarter image",
+      "missing": "complete rim lip/barrel profile, bead-seat, width, offset, bolt pattern",
+      "interfaces": "100/101/102/105/108/110/112",
+      "physical_dimensions_mm": null,
+      "approval": "not approved",
+      "activation": "not active",
+      "feature_ids_are_not_part_ids": true
+    },
+    {
       "id": "100",
       "title": "Achterste velgnaaf",
       "evidence": [
@@ -273,100 +367,6 @@
       "visible": "rear tyre outline, approximate centreline, nearby rear arch traces",
       "missing": "assembled CAD, hub/rotor/caliper stack, bearing, offsets, suspension and dynamic clearances",
       "interfaces": "099-102,105-106,108,110; 061-064; 140/142",
-      "physical_dimensions_mm": null,
-      "approval": "not approved",
-      "activation": "not active",
-      "feature_ids_are_not_part_ids": true
-    },
-    {
-      "id": "095",
-      "title": "Voorste velgrand",
-      "evidence": [
-        "WHEEL-F-L",
-        "WHEEL-F-R",
-        "SIDE-17",
-        "QUARTER-17"
-      ],
-      "visibility": "partially visible; no independent rim-lip trace",
-      "confidence": "low-to-medium",
-      "visible": "dark rim face and outer edge impression behind tire contour",
-      "missing": "rim lip section, barrel, inner/outer flange, bead-seat diameter, width, offset, edge thickness",
-      "interfaces": "103/105 tire bead; 096/100 hub; 107/108 rotor; 019-022 and 061-064 arch envelope",
-      "physical_dimensions_mm": null,
-      "approval": "not approved",
-      "activation": "not active",
-      "feature_ids_are_not_part_ids": true
-    },
-    {
-      "id": "096",
-      "title": "Voorste velgnaaf",
-      "evidence": [
-        "WHEEL-F-L",
-        "WHEEL-F-R",
-        "WB-L",
-        "WB-R",
-        "SIDE-21",
-        "QUARTER-20"
-      ],
-      "visibility": "center region partly visible",
-      "confidence": "low",
-      "visible": "approximate visual wheel centre only",
-      "missing": "hub OD/depth, cap, bolt pattern, bore, bearing, flange, mounting face",
-      "interfaces": "095/098 rim; 107/109 brake; 111 assembly; 139/141/142 motion",
-      "physical_dimensions_mm": null,
-      "approval": "not approved",
-      "activation": "not active",
-      "feature_ids_are_not_part_ids": true
-    },
-    {
-      "id": "097",
-      "title": "Voorste velgspaak",
-      "evidence": [
-        "WHEEL-F-L",
-        "WHEEL-F-R"
-      ],
-      "visibility": "spoke face visible but not individually traced",
-      "confidence": "low",
-      "visible": "dark broad fan-like radial regions in near-side wheel crops",
-      "missing": "confirmed count, exact spoke edges, section, thickness, sweep, root/end transitions",
-      "interfaces": "096 hub and 095/098 rim; visual blade count is not approved",
-      "physical_dimensions_mm": null,
-      "approval": "not approved",
-      "activation": "not active",
-      "feature_ids_are_not_part_ids": true
-    },
-    {
-      "id": "098",
-      "title": "Complete voorvelg",
-      "evidence": [
-        "WHEEL-F-L",
-        "WHEEL-F-R",
-        "SIDE-17"
-      ],
-      "visibility": "partial face/outer silhouette",
-      "confidence": "low",
-      "visible": "front wheel face contained inside outer tyre contour",
-      "missing": "full rim boundary, barrel, spokes, hub, axial profile and assembly offsets",
-      "interfaces": "095/096/097/103/107/109/111",
-      "physical_dimensions_mm": null,
-      "approval": "not approved",
-      "activation": "not active",
-      "feature_ids_are_not_part_ids": true
-    },
-    {
-      "id": "099",
-      "title": "Achterste velgrand",
-      "evidence": [
-        "WHEEL-R-L",
-        "WHEEL-R-R",
-        "QUARTER-18",
-        "QUARTER-19"
-      ],
-      "visibility": "partially visible",
-      "confidence": "medium for visible spoke directions; low for rim profile",
-      "visible": "rear wheel face and five traced radial direction rays in original quarter image",
-      "missing": "complete rim lip/barrel profile, bead-seat, width, offset, bolt pattern",
-      "interfaces": "100/101/102/105/108/110/112",
       "physical_dimensions_mm": null,
       "approval": "not approved",
       "activation": "not active",
