@@ -1,14 +1,14 @@
 # Project-6 — P0 Reference Visibility Update — required by all ten departments
 
-The coordinator has added the Component Visibility Atlas V3 to the central repository:
+The coordinator has published the Component Visibility Atlas V3 download guide in the central repository:
 
-shared/references/component-visibility-v3/
+shared/references/component-visibility-v3/README.md
 
-Before doing any further reference analysis, fetch the latest main branch and read:
+Before doing any further reference analysis, fetch the latest main branch, read the guide, download the ZIP from its verified CloudFront URL, and extract it locally or in your working environment. Then read:
 - AGENTS.md
 - 00-coordinator/WORK_RELEASE_P0.md
-- shared/references/component-visibility-v3/README.md
-- shared/references/component-visibility-v3/component_visibility_index.json
+- the extracted README.md
+- component_visibility_index.json
 - the relevant frame_XX_component_visibility.png sheets
 - every individual feature crop listed for your assigned feature IDs
 
