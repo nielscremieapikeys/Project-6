@@ -1,0 +1,18 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+const here=path.dirname(fileURLToPath(import.meta.url));
+const matrix=JSON.parse(fs.readFileSync(path.join(here,"..","EVIDENCE_MATRIX.json"),"utf8"));
+const ids=["095","096","097","098","099","100","101","102","103","104","105","106","107","108","109","110","111","112"];
+const wrap=d=>{while(d>180)d-=360;while(d<=-180)d+=360;return d};
+test("all 18 assigned production parts have explicit evidence rows",()=>{assert.deepEqual(matrix.assigned_parts.map(x=>x.id),ids);assert.ok(matrix.assigned_parts.every(x=>x.missing&&x.interfaces&&x.feature_ids_are_not_part_ids));});
+test("all 16 V3 views are indexed and 13 are wheel relevant",()=>{assert.equal(matrix.v3_frames.length,16);assert.equal(matrix.v3_frames.filter(x=>x.wheel_related).length,13);});
+test("36 feature instances cover the 10 wheel department feature IDs",()=>{assert.equal(matrix.feature_instances.length,36);assert.equal(new Set(matrix.feature_instances.map(x=>x.feature.feature_id)).size,10);assert.equal(matrix.feature_instances.filter(x=>x.feature.feature_id.startsWith("WHEEL")).length,4);});
+test("all feature anchors are inside the 354x257 source coordinate space",()=>{for(const x of matrix.feature_instances)for(const [px,py] of x.feature.points_px){assert.ok(px>=0&&px<354,x.feature.feature_id+" x="+px);assert.ok(py>=0&&py<257,x.feature.feature_id+" y="+py);}});
+test("every projected segment length and slope recomputes from exact endpoints",()=>{for(const x of matrix.feature_instances)for(const s of x.feature.segments){const dx=s.end_px[0]-s.start_px[0],dy=s.end_px[1]-s.start_px[1],len=Math.hypot(dx,dy),slope=Math.atan2(-dy,dx)*180/Math.PI;assert.ok(Math.abs(len-s.length_px)<=0.11,x.feature.feature_id+" length");assert.ok(Math.abs(slope-s.slope_deg)<=0.11,x.feature.feature_id+" slope");}});
+test("corner turns recompute from adjacent segment slopes",()=>{for(const x of matrix.feature_instances){const seg=x.feature.segments,n=seg.length;for(const c of x.feature.corners){let prev,next;if(x.feature.closed&&c.point_index===0){prev=seg[n-1].slope_deg;next=seg[0].slope_deg;}else{prev=seg[c.point_index-1]?.slope_deg;next=seg[c.point_index]?.slope_deg;}assert.ok(Number.isFinite(prev)&&Number.isFinite(next));assert.ok(Math.abs(wrap(next-prev)-c.turn_deg)<=0.21,x.feature.feature_id+" corner "+c.point_index);assert.ok(c.local_radius_px>0&&Number.isFinite(c.local_radius_px));}}});
+test("feature-level physical angles and CAD radii remain null",()=>{for(const x of matrix.feature_instances){assert.equal(x.feature.physical_angle_deg,null);assert.equal(x.feature.physical_radius_mm,null);}assert.ok(matrix.shared_work_dimensions_mm.status.includes("not confirmed"));});
+test("all relevant crop hashes and original photo hashes are recorded",()=>{assert.equal(matrix.source_hashes.v3_feature_crops.length,36);assert.ok(matrix.source_hashes.v3_feature_crops.every(x=>x.sha256&&x.verified_in_this_run));assert.equal(matrix.source_hashes.original_photos.length,6);assert.ok(matrix.source_hashes.original_photos.every(x=>x.sha256&&x.sha256_verified_in_this_run));});
+test("P0 output creates no production geometry or approvals",()=>{assert.equal(matrix.status.geometry_created,false);assert.equal(matrix.status.approvals_changed,false);assert.equal(matrix.status.locks_changed,false);assert.equal(matrix.status.production_activation,false);});

@@ -1,0 +1,796 @@
+{
+  "repository": "nielscremieapikeys/Project-6",
+  "branch": "main",
+  "commit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "source_documents": {
+    "AGENTS.md": {
+      "git_blob_sha1": "1600feb3ff9459753865e25034312a498526bea4"
+    },
+    "00-coordinator/RESET_REBUILD.md": {
+      "git_blob_sha1": "5541331f9d8c26ebfad7d562ee1b6a1849cb2d69"
+    },
+    "00-coordinator/WORK_RELEASE_P0.md": {
+      "git_blob_sha1": "39f50e602774121a034456cdf323c4cfeb9e93d6"
+    },
+    "00-coordinator/DEPARTMENT_PROMPT_VISIBILITY_V3.md": {
+      "git_blob_sha1": "2c27275150907d7b0fdc81d1db1fc4bcb8151e46"
+    },
+    "00-coordinator/CONCURRENCY.md": {
+      "git_blob_sha1": "4be0efbb95193872247914834e0f67e81c4cb933"
+    },
+    "00-coordinator/PROGRESS.md": {
+      "git_blob_sha1": "a1ee4f258d49f498dc84ed2b9c7c4b8988c56de8"
+    },
+    "00-coordinator/PARTS_CATALOG.json": {
+      "git_blob_sha1": "4a366b4f5881e223f7626c42321349c1d3a38ee9"
+    },
+    "shared/references/ATLAS.json": {
+      "git_blob_sha1": "505749d7935ec857604ff4a94ae7f647d0d8265a",
+      "source_commit": "7fe56c1bda525d03f32168c9ea7682710415125d"
+    },
+    "shared/references/component-visibility-v3/README.md": {
+      "git_blob_sha1": "c4414c3439c39bd20a480d84a07f0fd9ef872419"
+    },
+    "shared/references/component-visibility-v3/component_visibility_index.json": {
+      "git_blob_sha1": "6dce928cc64acc9cbbb4908dad166246ee087673",
+      "sha256": "413d6050e687ce756d213a5a45557aefa820b2549e9d78f99394032c349e9b4c"
+    },
+    "shared/references/component-visibility-v3/measurements.json": {
+      "git_blob_sha1": "7775eaa05a80c1a098b7d81b965e602e8fdfa713",
+      "sha256": "7b4147f34b8a610015ebcfa7ecd93c1463b485657499b74521f821ced852fd16"
+    },
+    "shared/references/component-visibility-v3/features.csv": {
+      "sha256": "842945ea9f0843b2edb67062dcd078b8233985724d7734b2a01e8ddabd92bc8a"
+    },
+    "shared/references/component-visibility-v3/segments.csv": {
+      "sha256": "7d8366a1b1c7f544c7a29eb023f60efffd7c4302d8e1ddad760ac02c170c19ba"
+    },
+    "shared/references/component-visibility-v3/corners.csv": {
+      "sha256": "1d9ec80a3b183e06d64c7169375d72b178a5f1eeaf39bf2c2bba28328156eb17"
+    },
+    "shared/references/component-visibility-v3/IMPORT_MANIFEST.md": {
+      "archive_sha256": "d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935",
+      "entries": 320,
+      "verified_file_checksums": 318
+    }
+  },
+  "original_photos": [
+    {
+      "key": "front",
+      "path": "shared/references/original/roadster-front-photo.webp",
+      "width_px": 275,
+      "height_px": 169,
+      "git_blob_sha1": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+      "sha256_verified_in_this_run": true,
+      "wheel_annotations": [
+        "FRONT-19"
+      ]
+    },
+    {
+      "key": "side",
+      "path": "shared/references/original/01-side.webp",
+      "width_px": 342,
+      "height_px": 130,
+      "git_blob_sha1": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "sha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+      "sha256_verified_in_this_run": true,
+      "wheel_annotations": [
+        "SIDE-15",
+        "SIDE-16",
+        "SIDE-17",
+        "SIDE-18",
+        "SIDE-21"
+      ]
+    },
+    {
+      "key": "quarter",
+      "path": "shared/references/original/02-rear-quarter.webp",
+      "width_px": 342,
+      "height_px": 123,
+      "git_blob_sha1": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "sha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+      "sha256_verified_in_this_run": true,
+      "wheel_annotations": [
+        "QUARTER-17",
+        "QUARTER-18",
+        "QUARTER-19",
+        "QUARTER-20"
+      ]
+    },
+    {
+      "key": "doors",
+      "path": "shared/references/original/03-doors-open.webp",
+      "width_px": 658,
+      "height_px": 465,
+      "git_blob_sha1": "2bb59552362194251c5258706001e6d870f13a9b",
+      "sha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+      "sha256_verified_in_this_run": true,
+      "wheel_annotations": []
+    },
+    {
+      "key": "top",
+      "path": "shared/references/original/05-top.webp",
+      "width_px": 288,
+      "height_px": 127,
+      "git_blob_sha1": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "sha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+      "sha256_verified_in_this_run": true,
+      "wheel_annotations": []
+    },
+    {
+      "key": "rear",
+      "path": "shared/references/original/06-rear.webp",
+      "width_px": 179,
+      "height_px": 159,
+      "git_blob_sha1": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "sha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+      "sha256_verified_in_this_run": true,
+      "wheel_annotations": []
+    }
+  ],
+  "v3_feature_crops": [
+    {
+      "feature_id": "ARCH-F-L",
+      "frame": 3,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/16_ARCH-F-L.jpg",
+      "sha256": "1fa5b7520ffbd5756b9d24347d37d532311cec728807e2e1b2f7d8c332a4bc55",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-L",
+      "frame": 3,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/17_ARCH-R-L.jpg",
+      "sha256": "8fe3077d294f36d23e496edeec0992ef7a8a82d4a21fd9ef4b7f8b0dc601bfb2",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-L",
+      "frame": 4,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/16_ARCH-F-L.jpg",
+      "sha256": "b37473bb90974ce3f3df114392259b083ce6064de5e878ed895e1ca2a50c7fc0",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-L",
+      "frame": 4,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/17_ARCH-R-L.jpg",
+      "sha256": "3e65d6b1f044f3e13c739e732e8135d9f324de224e67f5bb71d3bccaf8c7791c",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-L",
+      "frame": 5,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/14_ARCH-F-L.jpg",
+      "sha256": "153c790e3b2555a5512d007e913825c97bb2f04b19de51ab30f90bd3f0a5efea",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-L",
+      "frame": 5,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/15_ARCH-R-L.jpg",
+      "sha256": "6d0909a433c18252fdbb14d07e1c59702b4600a0c34c26f5dd7a76dd9efe1b6d",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WHEEL-F-L",
+      "frame": 5,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/17_WHEEL-F-L.jpg",
+      "sha256": "31e6cc682ec936cc69dbff7034e60019110c4ae9ca9ed6eaf54c365c68f230c8",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WHEEL-R-L",
+      "frame": 5,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/18_WHEEL-R-L.jpg",
+      "sha256": "65622a5cad692c0a94b80e347cfeccceac0e57371f54e518bed446791c2360a5",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WB-L",
+      "frame": 5,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/19_WB-L.jpg",
+      "sha256": "bff89c6e7e242351f99178398349c09cb996ff40580a9dba6b0fd82e34a35347",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-L",
+      "frame": 6,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/12_ARCH-F-L.jpg",
+      "sha256": "66d7d300da1708d0e627c6e76e139f195c44cf805531d93ff39659f8b0e263dd",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-L",
+      "frame": 6,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/13_ARCH-R-L.jpg",
+      "sha256": "10f99a20383445d2470a2ee6671a4675070a07cd6d98e48e567fffbd9b0b6d61",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WB-L",
+      "frame": 6,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/17_WB-L.jpg",
+      "sha256": "54a24b1dfd975c4a97b102c0a7acb0194a749fb2043e87e8864f488c0465b64d",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-L",
+      "frame": 7,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/09_ARCH-F-L.jpg",
+      "sha256": "7cb2c38822200a468c399dd49d08243fe361dad39e3a40f0363a8b9803dcb3cc",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-L",
+      "frame": 7,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/10_ARCH-R-L.jpg",
+      "sha256": "fa2fe9605fb0c90c88f40400df32c82adb1d89fbd4740e326bbba3e326169ead",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WB-L",
+      "frame": 7,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/17_WB-L.jpg",
+      "sha256": "69b1f399361a6c0b07a9235a5adcd06a3f517d1b5923fed81ff0080fa5847b3e",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-L",
+      "frame": 8,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/14_ARCH-R-L.jpg",
+      "sha256": "b633186294f7843a8be0cc6f884155fac4327065d94e4117dc091fc5fcac8914",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-R",
+      "frame": 10,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/15_ARCH-R-R.jpg",
+      "sha256": "314dac2750e4d877544d4261427cf1606d32c9c736f592251f1cfb81102dd273",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-R",
+      "frame": 10,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/16_ARCH-F-R.jpg",
+      "sha256": "ab9f43fb34f612fd75fc38b375d7c93153b6ef400e2bd644d27bbd76d8d09dc4",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-R",
+      "frame": 11,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/13_ARCH-R-R.jpg",
+      "sha256": "1d67b11d4ed477da3c883f02092b8aad6316bfc95f036a9c100c48d152d91805",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-R",
+      "frame": 11,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/14_ARCH-F-R.jpg",
+      "sha256": "792e5cdd5854f5d7cea6028c95e0f7110207ce00ddce603804c9a3bf1b0476d1",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WB-R",
+      "frame": 11,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/15_WB-R.jpg",
+      "sha256": "2a4e76ad2edea61010c7fad598aab17ef34410cbdb0cc9639bc870fa3146e1fd",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-R",
+      "frame": 12,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/12_ARCH-R-R.jpg",
+      "sha256": "5c0c262aef009fed59958f030cfa2b7a2fab6d71c4c1b932409242b1cff75e64",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-R",
+      "frame": 12,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/13_ARCH-F-R.jpg",
+      "sha256": "54e969c71a1af7f478e0fab419da0115e74e1aa579ee1ed6a02a66765c3b6abf",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WB-R",
+      "frame": 12,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/17_WB-R.jpg",
+      "sha256": "08b6a5fa316d491d32600319a69580b26a59e1b778f03347ea2285726fefe5c9",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-R",
+      "frame": 13,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/13_ARCH-R-R.jpg",
+      "sha256": "89e460ae421c293704365b3267bf4fe4cd98c4ef3180d069d34c4d864f25f40c",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-R",
+      "frame": 13,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/14_ARCH-F-R.jpg",
+      "sha256": "451aa5c8788ba36ddf5fe6b65e56d97455557719c45f8504361c7e3364528dc2",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WHEEL-R-R",
+      "frame": 13,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/15_WHEEL-R-R.jpg",
+      "sha256": "edb518003cfb25d56ec76148c2f5565c003ea2a0074378e7df4e316946dad3b6",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WHEEL-F-R",
+      "frame": 13,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/16_WHEEL-F-R.jpg",
+      "sha256": "991a2e7f1101782d8513e09fad6c181084d988d5baa3973cc59a196a359d273f",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WB-R",
+      "frame": 13,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/17_WB-R.jpg",
+      "sha256": "2c03afb12dfb3f8a8d9ae331760310d35400b9bd3bf40e1ac4778a30742bdfe0",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-R",
+      "frame": 14,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/12_ARCH-R-R.jpg",
+      "sha256": "7ca8280f5f88138f8c894262928cbd9c3a5e6fea8b5e98010ecfde21e01671d6",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-R",
+      "frame": 14,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/13_ARCH-F-R.jpg",
+      "sha256": "b9e00a9bdb08db492779c196f3d4efe83b689e395c41d04bc43daf86264fecb6",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WB-R",
+      "frame": 14,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/18_WB-R.jpg",
+      "sha256": "03239e35809fc6d45c9ee5823b1df0e2abc23555a4dace3b9d59e0f1f22d5f4e",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-R-R",
+      "frame": 15,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/12_ARCH-R-R.jpg",
+      "sha256": "7b379d3a6917c91c561d2d1e2aeb403aa9ea2e6460f28cc7f409dff1249d7988",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-R",
+      "frame": 15,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/13_ARCH-F-R.jpg",
+      "sha256": "3e652f6cee172bfdbc781ea676bea6d8ffa769e64a987c7ca84b9f806d7a1ff2",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "WB-R",
+      "frame": 15,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/19_WB-R.jpg",
+      "sha256": "c11451a553cdefc53c655d5f0b4dd95fb5a27402bf39c69d25bb4b164f51f8a7",
+      "verified_in_this_run": true
+    },
+    {
+      "feature_id": "ARCH-F-R",
+      "frame": 16,
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_16/14_ARCH-F-R.jpg",
+      "sha256": "a1e74f2429b22e64646e86f07abccb6562b0ef86094578a54ddad8bc58cf6683",
+      "verified_in_this_run": true
+    }
+  ],
+  "v3_frame_assets": [
+    {
+      "frame": 1,
+      "azimuth_deg": 0,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_01_large.png",
+        "sha256": "b01e8b2f428a9d4e6814e6d121ea64e170ee979999787f8e7aad12c25716e2a4"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_01_component_visibility.png",
+        "sha256": "301daaa779d9669e47cbc7e8d8d94bfb840e0ca1804510ccd3f2e71f9e683f96"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_01.png",
+        "sha256": "a5aa83f7ab2e234c5564309a7ae2a90d0e78f9cf279e02d0779916be411ced18"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_01.png",
+        "sha256": "32f1c9220b15028549dd5f95fcfe922946d11e15a02955af9c04cc31f028a9e6"
+      }
+    },
+    {
+      "frame": 2,
+      "azimuth_deg": 22.5,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_02_large.png",
+        "sha256": "3ad0b51b906900316544aafecde8e909ea9cf74c074fb4dcbcf7aec11b76c2c2"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_02_component_visibility.png",
+        "sha256": "ba6fe2f9c576a2a00302aa9f34430473619fa708a27bc2f932b3b09ce1bbe1db"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_02.png",
+        "sha256": "37ca89601dae78b180a500b42a27234bc8a4728ecddb2fa77917945be65f15ed"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_02.png",
+        "sha256": "df511d7e00645e7f50372e86aa32b10191894f63b4d9e4846387cd3c66262c44"
+      }
+    },
+    {
+      "frame": 3,
+      "azimuth_deg": 45,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_03_large.png",
+        "sha256": "a53a545ae68506a75313729082dbffa32b85433e1212689a8940c69e615f9adc"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_03_component_visibility.png",
+        "sha256": "bfee2835c594ae7bab0dfff8a6136f24b03084b92c68b1493616b8cdbdc10a7e"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_03.png",
+        "sha256": "3a953991c0f0357e9ca9e35575d541c6bee54fdab1beb4c7bb0f1e9dd6c1b007"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_03.png",
+        "sha256": "1ad0c3e7eea8acc31fcc97937427b6357fbed3be28b0fbf64b72cd6c746a124f"
+      }
+    },
+    {
+      "frame": 4,
+      "azimuth_deg": 67.5,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_04_large.png",
+        "sha256": "dcd09e12ea2be2a4647999107768f780e09bba31261ed549a0ae5caefe879084"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_04_component_visibility.png",
+        "sha256": "52378964c1930d0e8b38741d723fc4a10060c306c474958c7c9ca59153b3c486"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_04.png",
+        "sha256": "4f9a680c57d251320662c918c4f19442114d6ad9e207e393bfa8ee825bdb7426"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_04.png",
+        "sha256": "da706f0a0bc148890bd6f8ca19f5dcfd9574f1201521d18d4b59295d3ba01d1a"
+      }
+    },
+    {
+      "frame": 5,
+      "azimuth_deg": 90,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_05_large.png",
+        "sha256": "e593cb338432906753aa2ce2b6b3498d416c67f5fb07c032e43c3f3c0b79e5ea"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_05_component_visibility.png",
+        "sha256": "1f2dfe50fdf8e640a58b60947d4f0cee68d7dd2bfeb6bd0bcc07587d14f349eb"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_05.png",
+        "sha256": "0a6a6a6ae2333418088a4d41cb76300f2a64a359d45922dfe4f736aaf8a6fda3"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_05.png",
+        "sha256": "8c1549b8dfa574e91ed550af1993e17a8a254801abd9044a3586db2ed1dfc9aa"
+      }
+    },
+    {
+      "frame": 6,
+      "azimuth_deg": 112.5,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_06_large.png",
+        "sha256": "20d15b3a957443d34e0219ec521fe3c6c9da0438a8e84dd85d0666ad583c2c22"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_06_component_visibility.png",
+        "sha256": "e2f45237183a9f1af70de9d31bbbf7bd9b5a9e223d6ac06bb02c35b9de76ba72"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_06.png",
+        "sha256": "d670e408c700c07a69691fad7348a00d6b45deb489591d13fef6eecb8e03ef01"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_06.png",
+        "sha256": "956713bc31315824b4b6a662f05bc806630ad25acccecaf0896aa494310161fd"
+      }
+    },
+    {
+      "frame": 7,
+      "azimuth_deg": 135,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_07_large.png",
+        "sha256": "a083739feb4f448c7b6dc46954601ac95c03918899cb9826976738d1e15de2dd"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_07_component_visibility.png",
+        "sha256": "35914685482d95310898e2f8bfbcedb7c5ae829e2297f559509c66d03d083cbe"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_07.png",
+        "sha256": "2b7fa5c5d303d06b41a57e4af02070e9d10395db7570c8aa3c98fc5777aac9c6"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_07.png",
+        "sha256": "b788a8bbe84f09ed2469c51f1bb129923ffcfff859bdf253d81634d323f353fe"
+      }
+    },
+    {
+      "frame": 8,
+      "azimuth_deg": 157.5,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_08_large.png",
+        "sha256": "25add329b9f5df8147425fb6111ce6f4a911e7f6a08ad8b6035be8148b192e44"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_08_component_visibility.png",
+        "sha256": "a7cd05e2ed73d4c78e662b31e84f98eadb9321de350151e1ae32dd1eb13a951d"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_08.png",
+        "sha256": "94f891fd61a4616719ebf9825abc16ea518bddf450a9a617b7e53c2047406890"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_08.png",
+        "sha256": "809f5362fc4e5d57a912d776bd5422f8bde957753984a82660f5722b3ac18a8a"
+      }
+    },
+    {
+      "frame": 9,
+      "azimuth_deg": 180,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_09_large.png",
+        "sha256": "36ff7ca0a434bccd0c227c450eed9c07af7eefdd6d2d6a5f27592f0a333a6621"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_09_component_visibility.png",
+        "sha256": "51f27c28ad2c30ccdf34e7d2285ad19906401ae38758efdcdb0ddf444ab3da9c"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_09.png",
+        "sha256": "c51244a64c65eb4c143ab0b2ebca1dfb74f3c76a06167f4da44c268a5e866253"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_09.png",
+        "sha256": "f359b42f40ad4a8b066f788a3757b2fe0cd72847fedb696f47a168a36dfef81a"
+      }
+    },
+    {
+      "frame": 10,
+      "azimuth_deg": 202.5,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_10_large.png",
+        "sha256": "def53ffeb3116d115170fd27e500366dba45c0d9ffc8fc5fa11d3afb4f4956ac"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_10_component_visibility.png",
+        "sha256": "d6deef60305bae021c5d2e6fbebb321d8ef1a0e2d57f9ce3295d9c6f5eee4f72"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_10.png",
+        "sha256": "6dc1de4a53538456a20f6f449734798d9ddd2518629ef664fa0b9514049660a3"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_10.png",
+        "sha256": "a3cfd0bb70fe0ae929651ee5a025b917b9272bafa6c3b7ab920482207fb6548c"
+      }
+    },
+    {
+      "frame": 11,
+      "azimuth_deg": 225,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_11_large.png",
+        "sha256": "13c7531a35924ea66a89ce98db7ff8d704a5ce81f6b6fea77213e65ff1dfab10"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_11_component_visibility.png",
+        "sha256": "7e2133503bc4e7ffb2087898fc545fdd3a915807b479a819ae2f73383587ef88"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_11.png",
+        "sha256": "750f4979e476a3f2c26b02444fb27082d2ee8e51ffb956d261d827d141efa636"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_11.png",
+        "sha256": "08ad3033d6456e5714afd795945c47740986e5ebd1b4e3686aed5e6de86eb943"
+      }
+    },
+    {
+      "frame": 12,
+      "azimuth_deg": 247.5,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_12_large.png",
+        "sha256": "4dbc80522288fd7c6efdbde64834b5b4db76f6b30a1c18411bdbe3d1e0dc8130"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_12_component_visibility.png",
+        "sha256": "6b4b5faa40416f5805ef8289da4623808c73b80b97cac15e0f43149c13c1fd58"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_12.png",
+        "sha256": "8d82229902f4826b80b77e06354894f0a0144abbb9d2a60f27014f70937933b1"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_12.png",
+        "sha256": "ffa1e25bcb31ef387affb7f30f91386a6ff59f3cad0ba7a5bafda9a5bc0e1d94"
+      }
+    },
+    {
+      "frame": 13,
+      "azimuth_deg": 270,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_13_large.png",
+        "sha256": "929a88ec97463cbb4a796303050190eed696c0645affea1864f06409130379df"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_13_component_visibility.png",
+        "sha256": "243bb8d18335175a6d3b710559f93409d666d5773733a98974599e9cbf0e8476"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_13.png",
+        "sha256": "e9d0a772769579f02fed8a8ce260bec94955351216309f2a20a810e94833627a"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_13.png",
+        "sha256": "43094385cd0bb6009b19d4a3338f77e981beaa67e0ba639bb933b580599dd919"
+      }
+    },
+    {
+      "frame": 14,
+      "azimuth_deg": 292.5,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_14_large.png",
+        "sha256": "8eb92ec2ab3fc0216514a94132a5307b5136c4008e613e8053fca37c1b536e1d"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_14_component_visibility.png",
+        "sha256": "958f2a92f0db765b126d27982faa70e065fadbc1e2dced9813ac3f446532b7be"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_14.png",
+        "sha256": "ca0cc6891d7277d26941523de535bc2d1a1f311c0092eb2ca6acf7cdf1b920ac"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_14.png",
+        "sha256": "316b448a0d6bb5f921c7ccb8f68563b647196441f6796185b589d398fd2b7dee"
+      }
+    },
+    {
+      "frame": 15,
+      "azimuth_deg": 315,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_15_large.png",
+        "sha256": "b8efb57babee44c49f437de0ce1444dd3453e6dedb3a13930ca7469d75dce7aa"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_15_component_visibility.png",
+        "sha256": "52ebe2280ad5a8bc82b57b5405531bfac61fc98534a92b90f77d771fa26829ec"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_15.png",
+        "sha256": "2f58b0898665d877146611e3af8f56910e5123d4ec0d74ddd85e5834699729dc"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_15.png",
+        "sha256": "e70a3adb67388852c2d3788361a4bc6f7e19cb06606ed0ce637047b66191e6b7"
+      }
+    },
+    {
+      "frame": 16,
+      "azimuth_deg": 337.5,
+      "overview": {
+        "path": "shared/references/component-visibility-v3/overview/frame_16_large.png",
+        "sha256": "e56ee177befead0c6098a0c6380c2fd3e419f4213a81c656562b6190b2eca825"
+      },
+      "component_sheet": {
+        "path": "shared/references/component-visibility-v3/component_sheets/frame_16_component_visibility.png",
+        "sha256": "acbfaef1a70d6c226a6af9373142b886bdf7c54573330fa270330d47fb200b90"
+      },
+      "source": {
+        "path": "shared/references/component-visibility-v3/source/frame_16.png",
+        "sha256": "4fcf639afad570ea363e6cc3e062529bb389f9af442ff50b63626bc247615c35"
+      },
+      "clean_source": {
+        "path": "shared/references/component-visibility-v3/clean_source/clean_16.png",
+        "sha256": "4ad236f2b1076891b65a007a756e65327b93185b76088af1b92b466e9a407914"
+      }
+    }
+  ],
+  "v2_source_frames": [
+    {
+      "frame": 1,
+      "path": "shared/references/angle-atlas-v2/source/frame_01.png",
+      "sha256": "a5aa83f7ab2e234c5564309a7ae2a90d0e78f9cf279e02d0779916be411ced18"
+    },
+    {
+      "frame": 2,
+      "path": "shared/references/angle-atlas-v2/source/frame_02.png",
+      "sha256": "37ca89601dae78b180a500b42a27234bc8a4728ecddb2fa77917945be65f15ed"
+    },
+    {
+      "frame": 3,
+      "path": "shared/references/angle-atlas-v2/source/frame_03.png",
+      "sha256": "3a953991c0f0357e9ca9e35575d541c6bee54fdab1beb4c7bb0f1e9dd6c1b007"
+    },
+    {
+      "frame": 4,
+      "path": "shared/references/angle-atlas-v2/source/frame_04.png",
+      "sha256": "4f9a680c57d251320662c918c4f19442114d6ad9e207e393bfa8ee825bdb7426"
+    },
+    {
+      "frame": 5,
+      "path": "shared/references/angle-atlas-v2/source/frame_05.png",
+      "sha256": "0a6a6a6ae2333418088a4d41cb76300f2a64a359d45922dfe4f736aaf8a6fda3"
+    },
+    {
+      "frame": 6,
+      "path": "shared/references/angle-atlas-v2/source/frame_06.png",
+      "sha256": "d670e408c700c07a69691fad7348a00d6b45deb489591d13fef6eecb8e03ef01"
+    },
+    {
+      "frame": 7,
+      "path": "shared/references/angle-atlas-v2/source/frame_07.png",
+      "sha256": "2b7fa5c5d303d06b41a57e4af02070e9d10395db7570c8aa3c98fc5777aac9c6"
+    },
+    {
+      "frame": 8,
+      "path": "shared/references/angle-atlas-v2/source/frame_08.png",
+      "sha256": "94f891fd61a4616719ebf9825abc16ea518bddf450a9a617b7e53c2047406890"
+    },
+    {
+      "frame": 9,
+      "path": "shared/references/angle-atlas-v2/source/frame_09.png",
+      "sha256": "c51244a64c65eb4c143ab0b2ebca1dfb74f3c76a06167f4da44c268a5e866253"
+    },
+    {
+      "frame": 10,
+      "path": "shared/references/angle-atlas-v2/source/frame_10.png",
+      "sha256": "6dc1de4a53538456a20f6f449734798d9ddd2518629ef664fa0b9514049660a3"
+    },
+    {
+      "frame": 11,
+      "path": "shared/references/angle-atlas-v2/source/frame_11.png",
+      "sha256": "750f4979e476a3f2c26b02444fb27082d2ee8e51ffb956d261d827d141efa636"
+    },
+    {
+      "frame": 12,
+      "path": "shared/references/angle-atlas-v2/source/frame_12.png",
+      "sha256": "8d82229902f4826b80b77e06354894f0a0144abbb9d2a60f27014f70937933b1"
+    },
+    {
+      "frame": 13,
+      "path": "shared/references/angle-atlas-v2/source/frame_13.png",
+      "sha256": "e9d0a772769579f02fed8a8ce260bec94955351216309f2a20a810e94833627a"
+    },
+    {
+      "frame": 14,
+      "path": "shared/references/angle-atlas-v2/source/frame_14.png",
+      "sha256": "ca0cc6891d7277d26941523de535bc2d1a1f311c0092eb2ca6acf7cdf1b920ac"
+    },
+    {
+      "frame": 15,
+      "path": "shared/references/angle-atlas-v2/source/frame_15.png",
+      "sha256": "2f58b0898665d877146611e3af8f56910e5123d4ec0d74ddd85e5834699729dc"
+    },
+    {
+      "frame": 16,
+      "path": "shared/references/angle-atlas-v2/source/frame_16.png",
+      "sha256": "4fcf639afad570ea363e6cc3e062529bb389f9af442ff50b63626bc247615c35"
+    }
+  ],
+  "v3_manifest_note": "SHA256SUMS.txt is encoded as one physical line containing literal backslash-n separators. This report normalizes those separators before parsing; no shared source file was changed.",
+  "byte_verification": {
+    "original_photos": "6/6 verified against shared/references/original/SHA256SUMS",
+    "v3_feature_crops": "36/36 verified against component-visibility-v3/SHA256SUMS.txt",
+    "other_v3_frame_assets": "manifest entries recorded; import manifest reports 318 verified package checksums"
+  }
+}
