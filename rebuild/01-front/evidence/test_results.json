@@ -38,5 +38,6 @@
     "no3dGeometryCreated": true,
     "websiteNotIndependentlyVerified": true
   },
-  "correction": "Feature IDs in part measurement summaries are now explicitly bound to their own observations; frame lists exclude rear-context FASCIA/SHOULDER and rear-side door/pillar traces."
+  "correction": "Feature IDs in part measurement summaries are now explicitly bound to their own observations; frame lists exclude rear-context FASCIA/SHOULDER and rear-side door/pillar traces.",
+  "refinement": "Added explicit closed/open trace state, feature numbers, exact pixel anchor lists, all per-segment lengths/slopes and per-corner turns/interior angles/local 2D radii to the evidence matrix. Front context frame lists now exclude rear-side feature reuse."
 }

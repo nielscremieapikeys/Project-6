@@ -846,7 +846,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 2,
@@ -959,7 +960,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 3,
@@ -1072,7 +1074,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 4,
@@ -1157,7 +1160,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 14,
@@ -1242,7 +1246,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 15,
@@ -1355,7 +1360,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 16,
@@ -1496,7 +1502,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       }
     ],
     "HOOD-L": [
@@ -1583,7 +1590,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 2,
@@ -1668,7 +1676,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 3,
@@ -1753,7 +1762,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 4,
@@ -1838,7 +1848,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 5,
@@ -1951,7 +1962,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 6,
@@ -2064,7 +2076,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "side/rear context; compare cautiously",
+        "closed": false
       },
       {
         "frame": 15,
@@ -2149,7 +2162,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 16,
@@ -2234,7 +2248,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       }
     ],
     "HOOD-R": [
@@ -2321,7 +2336,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 2,
@@ -2406,7 +2422,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 3,
@@ -2491,7 +2508,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 4,
@@ -2576,7 +2594,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 12,
@@ -2689,7 +2708,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 13,
@@ -2830,7 +2850,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 14,
@@ -2943,7 +2964,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 15,
@@ -3028,7 +3050,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 16,
@@ -3113,7 +3136,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       }
     ],
     "LIGHT-F": [
@@ -3284,7 +3308,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 2,
@@ -3453,7 +3478,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 3,
@@ -3622,7 +3648,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 4,
@@ -3735,7 +3762,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 5,
@@ -3820,7 +3848,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 13,
@@ -3905,7 +3934,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 14,
@@ -4018,7 +4048,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 15,
@@ -4131,7 +4162,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 16,
@@ -4300,7 +4332,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       }
     ],
     "FASCIA-L": [
@@ -4387,7 +4420,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 2,
@@ -4472,7 +4506,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 5,
@@ -4557,7 +4592,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 7,
@@ -4642,7 +4678,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 8,
@@ -4727,7 +4764,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 9,
@@ -4812,7 +4850,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 10,
@@ -4897,7 +4936,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 15,
@@ -4982,7 +5022,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 16,
@@ -5067,7 +5108,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       }
     ],
     "FASCIA-R": [
@@ -5154,7 +5196,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 2,
@@ -5239,7 +5282,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 3,
@@ -5324,7 +5368,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 4,
@@ -5409,7 +5454,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 6,
@@ -5494,7 +5540,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 7,
@@ -5579,7 +5626,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 8,
@@ -5664,7 +5712,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 9,
@@ -5749,7 +5798,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 10,
@@ -5834,7 +5884,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 11,
@@ -5919,7 +5970,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear fascia in this view; excluded from front-panel mapping"
+        "viewContext": "rear fascia in this view; excluded from front-panel mapping",
+        "closed": false
       },
       {
         "frame": 12,
@@ -6004,7 +6056,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 14,
@@ -6089,7 +6142,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 15,
@@ -6174,7 +6228,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 16,
@@ -6259,7 +6314,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       }
     ],
     "INTAKE": [
@@ -6412,7 +6468,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": true
       },
       {
         "frame": 2,
@@ -6563,7 +6620,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": true
       },
       {
         "frame": 3,
@@ -6714,7 +6772,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": true
       },
       {
         "frame": 4,
@@ -6865,7 +6924,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": true
       },
       {
         "frame": 14,
@@ -7016,7 +7076,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": true
       },
       {
         "frame": 15,
@@ -7167,7 +7228,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": true
       },
       {
         "frame": 16,
@@ -7318,7 +7380,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": true
       }
     ],
     "SPLITTER": [
@@ -7461,7 +7524,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 2,
@@ -7574,7 +7638,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 3,
@@ -7687,7 +7752,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 4,
@@ -7800,7 +7866,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 5,
@@ -7885,7 +7952,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 13,
@@ -7970,7 +8038,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 14,
@@ -8083,7 +8152,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 15,
@@ -8224,7 +8294,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 16,
@@ -8365,7 +8436,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       }
     ],
     "SHOULDER-L": [
@@ -8480,7 +8552,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 3,
@@ -8593,7 +8666,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 4,
@@ -8734,7 +8808,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 5,
@@ -8903,7 +8978,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 6,
@@ -9072,7 +9148,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "left front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 7,
@@ -9241,7 +9318,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "left front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 8,
@@ -9354,7 +9432,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear/continuous shoulder in this view; front fender boundary not isolated"
+        "viewContext": "left rear shoulder context; excluded",
+        "closed": false
       },
       {
         "frame": 9,
@@ -9467,7 +9546,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear/continuous shoulder in this view; front fender boundary not isolated"
+        "viewContext": "left rear shoulder context; excluded",
+        "closed": false
       }
     ],
     "SHOULDER-R": [
@@ -9554,7 +9634,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear/continuous shoulder in this view; front fender boundary not isolated"
+        "viewContext": "right rear shoulder context; excluded",
+        "closed": false
       },
       {
         "frame": 9,
@@ -9667,7 +9748,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear/continuous shoulder in this view; front fender boundary not isolated"
+        "viewContext": "right rear shoulder context; excluded",
+        "closed": false
       },
       {
         "frame": 10,
@@ -9808,7 +9890,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear/continuous shoulder in this view; front fender boundary not isolated"
+        "viewContext": "right rear shoulder context; excluded",
+        "closed": false
       },
       {
         "frame": 11,
@@ -9949,7 +10032,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear/continuous shoulder in this view; front fender boundary not isolated"
+        "viewContext": "right rear shoulder context; excluded",
+        "closed": false
       },
       {
         "frame": 12,
@@ -10146,7 +10230,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 13,
@@ -10343,7 +10428,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 14,
@@ -10512,7 +10598,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 15,
@@ -10653,7 +10740,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       },
       {
         "frame": 16,
@@ -10766,7 +10854,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right front-side shoulder trace; front endpoint visible, full surface not isolated",
+        "closed": false
       }
     ],
     "ARCH-F-L": [
@@ -10937,7 +11026,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 4,
@@ -11134,7 +11224,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 5,
@@ -11359,7 +11450,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 6,
@@ -11556,7 +11648,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 7,
@@ -11725,7 +11818,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       }
     ],
     "ARCH-F-R": [
@@ -11868,7 +11962,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 11,
@@ -12037,7 +12132,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 12,
@@ -12206,7 +12302,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 13,
@@ -12403,7 +12500,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 14,
@@ -12600,7 +12698,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 15,
@@ -12797,7 +12896,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       },
       {
         "frame": 16,
@@ -12966,7 +13066,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front wheel arch trace"
+        "viewContext": "front wheel arch trace; opening/lip not separated",
+        "closed": false
       }
     ],
     "SILL-L": [
@@ -13053,7 +13154,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct left door/sill view"
+        "viewContext": "not a direct left door/sill view",
+        "closed": false
       },
       {
         "frame": 3,
@@ -13166,7 +13268,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct left door/sill view"
+        "viewContext": "not a direct left door/sill view",
+        "closed": false
       },
       {
         "frame": 4,
@@ -13279,7 +13382,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct left door/sill view"
+        "viewContext": "not a direct left door/sill view",
+        "closed": false
       },
       {
         "frame": 5,
@@ -13420,7 +13524,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left side sill interface trace"
+        "viewContext": "left side sill interface trace",
+        "closed": false
       },
       {
         "frame": 6,
@@ -13561,7 +13666,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left side sill interface trace"
+        "viewContext": "left side sill interface trace",
+        "closed": false
       },
       {
         "frame": 7,
@@ -13674,7 +13780,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct left door/sill view"
+        "viewContext": "not a direct left door/sill view",
+        "closed": false
       },
       {
         "frame": 8,
@@ -13759,7 +13866,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct left door/sill view"
+        "viewContext": "not a direct left door/sill view",
+        "closed": false
       }
     ],
     "SILL-R": [
@@ -13874,7 +13982,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct right door/sill view"
+        "viewContext": "not a direct right door/sill view",
+        "closed": false
       },
       {
         "frame": 11,
@@ -13987,7 +14096,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct right door/sill view"
+        "viewContext": "not a direct right door/sill view",
+        "closed": false
       },
       {
         "frame": 12,
@@ -14128,7 +14238,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right side sill interface trace"
+        "viewContext": "right side sill interface trace",
+        "closed": false
       },
       {
         "frame": 13,
@@ -14269,7 +14380,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right side sill interface trace"
+        "viewContext": "right side sill interface trace",
+        "closed": false
       },
       {
         "frame": 14,
@@ -14382,7 +14494,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct right door/sill view"
+        "viewContext": "not a direct right door/sill view",
+        "closed": false
       },
       {
         "frame": 15,
@@ -14495,7 +14608,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct right door/sill view"
+        "viewContext": "not a direct right door/sill view",
+        "closed": false
       },
       {
         "frame": 16,
@@ -14580,7 +14694,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "not a direct right door/sill view"
+        "viewContext": "not a direct right door/sill view",
+        "closed": false
       }
     ],
     "DOOR-F-L": [
@@ -14667,7 +14782,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left front-door seam candidate in side view"
+        "viewContext": "left front-door boundary candidate in side view",
+        "closed": false
       },
       {
         "frame": 6,
@@ -14752,7 +14868,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left front-door seam candidate in side view"
+        "viewContext": "left front-door boundary candidate in side view",
+        "closed": false
       }
     ],
     "DOOR-F-R": [
@@ -14839,7 +14956,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right front-door seam candidate in side view"
+        "viewContext": "right front-door boundary candidate in side view",
+        "closed": false
       },
       {
         "frame": 13,
@@ -14924,7 +15042,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right front-door seam candidate in side view"
+        "viewContext": "right front-door boundary candidate in side view",
+        "closed": false
       }
     ],
     "WINDSHIELD": [
@@ -15039,7 +15158,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 4,
@@ -15124,7 +15244,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 5,
@@ -15237,7 +15358,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 6,
@@ -15322,7 +15444,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "side/rear context; compare cautiously",
+        "closed": false
       },
       {
         "frame": 7,
@@ -15407,7 +15530,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "side/rear context; compare cautiously",
+        "closed": false
       },
       {
         "frame": 12,
@@ -15492,7 +15616,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 13,
@@ -15577,7 +15702,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 14,
@@ -15690,7 +15816,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       },
       {
         "frame": 15,
@@ -15775,7 +15902,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "front-facing candidate trace",
+        "closed": false
       }
     ],
     "GLASS-SIDE-L": [
@@ -15890,7 +16018,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left side-glass/door-top adjacent trace"
+        "viewContext": "left side-glass/door-top adjacent trace",
+        "closed": false
       },
       {
         "frame": 4,
@@ -16031,7 +16160,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left side-glass/door-top adjacent trace"
+        "viewContext": "left side-glass/door-top adjacent trace",
+        "closed": false
       },
       {
         "frame": 5,
@@ -16200,7 +16330,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left side-glass/door-top adjacent trace"
+        "viewContext": "left side-glass/door-top adjacent trace",
+        "closed": false
       },
       {
         "frame": 6,
@@ -16369,7 +16500,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left side-glass/door-top adjacent trace"
+        "viewContext": "left side-glass/door-top adjacent trace",
+        "closed": false
       },
       {
         "frame": 7,
@@ -16510,7 +16642,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left side-glass/door-top adjacent trace"
+        "viewContext": "left side-glass/door-top adjacent trace",
+        "closed": false
       }
     ],
     "GLASS-SIDE-R": [
@@ -16597,7 +16730,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear side-glass context"
+        "viewContext": "rear side-glass context; excluded",
+        "closed": false
       },
       {
         "frame": 11,
@@ -16738,7 +16872,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear side-glass context"
+        "viewContext": "rear side-glass context; excluded",
+        "closed": false
       },
       {
         "frame": 12,
@@ -16907,7 +17042,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right side-glass/door-top adjacent trace"
+        "viewContext": "right side-glass/door-top adjacent trace",
+        "closed": false
       },
       {
         "frame": 13,
@@ -17076,7 +17212,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right side-glass/door-top adjacent trace"
+        "viewContext": "right side-glass/door-top adjacent trace",
+        "closed": false
       },
       {
         "frame": 14,
@@ -17217,7 +17354,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right side-glass/door-top adjacent trace"
+        "viewContext": "right side-glass/door-top adjacent trace",
+        "closed": false
       },
       {
         "frame": 15,
@@ -17330,7 +17468,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right side-glass/door-top adjacent trace"
+        "viewContext": "right side-glass/door-top adjacent trace",
+        "closed": false
       }
     ],
     "PILLAR-L": [
@@ -17445,7 +17584,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed",
+        "closed": false
       },
       {
         "frame": 4,
@@ -17558,7 +17698,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed",
+        "closed": false
       },
       {
         "frame": 5,
@@ -17643,7 +17784,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed",
+        "closed": false
       },
       {
         "frame": 6,
@@ -17728,7 +17870,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed",
+        "closed": false
       },
       {
         "frame": 7,
@@ -17813,7 +17956,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed",
+        "closed": false
       }
     ],
     "PILLAR-R": [
@@ -17900,7 +18044,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear pillar context; excluded"
+        "viewContext": "rear pillar context; excluded",
+        "closed": false
       },
       {
         "frame": 11,
@@ -17985,7 +18130,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "rear pillar context; excluded"
+        "viewContext": "rear pillar context; excluded",
+        "closed": false
       },
       {
         "frame": 12,
@@ -18070,7 +18216,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed"
+        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed",
+        "closed": false
       },
       {
         "frame": 13,
@@ -18155,7 +18302,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed"
+        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed",
+        "closed": false
       },
       {
         "frame": 14,
@@ -18240,7 +18388,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed"
+        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed",
+        "closed": false
       },
       {
         "frame": 15,
@@ -18325,7 +18474,8 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed"
+        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed",
+        "closed": false
       }
     ]
   },
