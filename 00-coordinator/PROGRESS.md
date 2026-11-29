@@ -15,5 +15,5 @@
 - Prepared 16 per-view component visibility sheets with enlarged detail crops.
 - Prepared 247 individual feature crops covering 45 distinct feature IDs; the 263 original traces include 16 overall silhouettes.
 - Package contains the original 360 frames, neutral-background cut-outs, central JSON/CSV feature index, and V2 measurement JSON/CSV registers.
-- The complete binary package is hosted at the verified archive URL in shared/references/component-visibility-v3/README.md; the GitHub folder contains the download guide and integrity details.
+- The canonical V3 assets are committed directly to `shared/references/component-visibility-v3/` on `main`: 16 enlarged views, 16 component sheets, 247 feature crops, 16 source frames, 16 neutral cut-outs, contact sheet, JSON/CSV indexes and checksums. The ZIP download remains optional; departments do not need it.
 - Visibility/framing enhancement only. Source cut-outs are 354×257 px; upscaling does not add detail. No new geometry, approvals, or active locks created. Hidden/occluded interior and underbody parts remain unsupported by this exterior-only atlas.
