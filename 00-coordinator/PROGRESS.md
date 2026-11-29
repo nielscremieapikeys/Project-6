@@ -23,5 +23,5 @@
 - The six original annotated photographs and the right-hand 150-part inventory are preserved.
 - Website display assets: 312 WebP images (13.37 MB), with JSON/CSV measurement and index files. Canonical source assets remain in the Project-6 GitHub reference atlas.
 - Local browser regression checks passed for the original six-photo atlas, 113 annotations, 150-part inventory, V3 frame/feature/crop counts, filters, detail viewer, and desktop/mobile overflow; no browser JavaScript errors observed.
-- Higgsfield deployment was accepted but was still queued at the time of this record. Do not describe the page as live until `website_status` reports `deployed`.
+- Higgsfield `website_status` now reports `deployed` for `https://bayside-open-world.higgsfield.app`. The review route is `/roadster-front-test`. An unauthenticated browser check redirects to Higgsfield sign-in, so live content was not independently inspected without the user's session; the same page passed local browser regression checks.
 - No production geometry, part approvals, active locks or department work were changed.
