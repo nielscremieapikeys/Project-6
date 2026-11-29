@@ -12,3 +12,6 @@
 - Exact canonical consistency: 96/96 V3 measurement records and 44/44 original annotation paths.
 - Original photo SHA-256: 6/6 exact; CSVs: 14 part rows, 96 feature rows, 230 anchor rows.
 - 22 annotated SVG overlays indexed; no geometry created.
+
+- Website tab inspected; six original photos and all 16 V3 overview frames visually reviewed; all 96 relevant feature crops across 14 feature IDs visually inspected. Six original photos and 16 frame views compared with the website's V3 feature list and canonical GitHub paths.
+- Independent JS numeric audit: 96 records, 341 segments, 245 corners; all published rounded metrics reproduce exactly; physical values remain null. Reproducible Node audit script added; native replay pending.
