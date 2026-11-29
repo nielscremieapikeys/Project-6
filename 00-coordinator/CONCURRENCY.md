@@ -1,3 +1,3 @@
-# Rebuild P0
+# Active rebuild — P1-A
 
-Alleen rebuild/* is actief. Oude parts/* en archive/* zijn historisch, geen merges daarvan. Alleen eigen map en eigen nieuwe branch. Lees main en laatste P0-instructies; coördinator beheert main, approvals, releases en website. Geen force push. Geen modelontwikkeling voor P1 vrijgave. Bewaar bronfoto's byte-identiek.
+P0 V3 evidence is merged and retained unchanged. Current authority: `WORK_RELEASE_P1.md`. Create new `p1/<department>` from latest main, only change `rebuild/<department>/p1/` (shared: `shared/p1/contributions/`). Old parts/* and archive/* are historical; rebuild/* branches are previous P0 contributions, no new work there. No force push, no direct main edits by departments, preserve all original photos and P0 evidence. Coordinate shared interfaces through coordinator; only coordinator manages main, approvals, releases and website. P1-A authorizes provisional candidates, never final approval or activation.
