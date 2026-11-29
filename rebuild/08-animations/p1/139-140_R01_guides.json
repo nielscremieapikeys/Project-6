@@ -1,0 +1,887 @@
+{
+  "schema": "project6-p1a-animation-guide-r01",
+  "release": "P1-A",
+  "source_main": "020b778daa29d3f2c558ef4de007220ae9c34a2e",
+  "datum_blob": "6549a3ab012275c00b6ecc5306e2348233f0b9c1",
+  "guide_only": true,
+  "production_active": false,
+  "coordinate_system": "m,+X right,+Y up,-Z forward; Blender (x,-z,y)",
+  "axis_note": "Generic +X guide axis for both sides, not a measured hub/kingpin axis; no slip rolling model for preview only.",
+  "equation": "theta = -signedTravel / provisionalRadius",
+  "guides": {
+    "front_left": {
+      "part": 139,
+      "name": "P1A_GUIDE_139_LEFT_R01",
+      "center": [
+        -0.815,
+        0.359,
+        -1.411
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "radius": 0.359,
+      "width": 0.255,
+      "production": false
+    },
+    "front_right": {
+      "part": 139,
+      "name": "P1A_GUIDE_139_RIGHT_R01",
+      "center": [
+        0.815,
+        0.359,
+        -1.411
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "radius": 0.359,
+      "width": 0.255,
+      "production": false
+    },
+    "rear_left": {
+      "part": 140,
+      "name": "P1A_GUIDE_140_LEFT_R01",
+      "center": [
+        -0.815,
+        0.386,
+        1.478
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "radius": 0.386,
+      "width": 0.29,
+      "production": false
+    },
+    "rear_right": {
+      "part": 140,
+      "name": "P1A_GUIDE_140_RIGHT_R01",
+      "center": [
+        0.815,
+        0.386,
+        1.478
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "radius": 0.386,
+      "width": 0.29,
+      "production": false
+    }
+  },
+  "parts": [
+    {
+      "part_id": 139,
+      "name": "Rotatie voorwielen",
+      "feature_ids": [
+        "WHEEL-F-L",
+        "WHEEL-F-R"
+      ],
+      "frames": [
+        5,
+        13
+      ],
+      "original_refs": [
+        "side:SIDE-17",
+        "side:SIDE-19",
+        "side:SIDE-21",
+        "quarter:QUARTER-17",
+        "quarter:QUARTER-20"
+      ],
+      "visible_evidence": "Static front-wheel outlines/spokes only; no temporal rotation state.",
+      "possible_axis_hypothesis": "Generic hub-axis through wheel centre, normal to wheel face; no 3D vector.",
+      "confidence": "Medium static outline; none motion.",
+      "missing_data": [
+        "Hub centre/offset",
+        "3D wheel normal",
+        "direction/speed",
+        "loaded radius/contact patch"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "05-wheels 95–98,103–104,107,109,111",
+        "09-assembly 150"
+      ],
+      "p1_status": "draft_axle_guide_preview_only",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": null
+    },
+    {
+      "part_id": 140,
+      "name": "Rotatie achterwielen",
+      "feature_ids": [
+        "WHEEL-R-L",
+        "WHEEL-R-R"
+      ],
+      "frames": [
+        5,
+        13
+      ],
+      "original_refs": [
+        "side:SIDE-18",
+        "side:SIDE-20",
+        "side:SIDE-21",
+        "quarter:QUARTER-18",
+        "quarter:QUARTER-19",
+        "quarter:QUARTER-20"
+      ],
+      "visible_evidence": "Static rear-wheel outlines/spokes only; no temporal rotation state.",
+      "possible_axis_hypothesis": "Generic hub-axis hypothesis only; position/vector/direction unknown.",
+      "confidence": "Medium static outline; none motion.",
+      "missing_data": [
+        "Hub centre/offset",
+        "3D wheel normal",
+        "direction/speed",
+        "loaded radius/contact patch",
+        "brake parent transforms"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "05-wheels 99–102,105–106,108,110,112",
+        "09-assembly 150"
+      ],
+      "p1_status": "draft_axle_guide_preview_only",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": null
+    },
+    {
+      "part_id": 141,
+      "name": "Stuurbeweging voorwielen",
+      "feature_ids": [
+        "WHEEL-F-L",
+        "WHEEL-F-R",
+        "WB-L",
+        "WB-R"
+      ],
+      "frames": [
+        5,
+        6,
+        7,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "original_refs": [
+        "side:SIDE-17",
+        "side:SIDE-21",
+        "quarter:QUARTER-17",
+        "quarter:QUARTER-20"
+      ],
+      "visible_evidence": "Static front wheel faces and projected wheel-centre lines; no steering states.",
+      "possible_axis_hypothesis": "Wheel-plane normal is not steering/kingpin axis; no pivot or rack axis observable.",
+      "confidence": "Medium static projection; none kinematics.",
+      "missing_data": [
+        "Kingpin axis/inclination",
+        "steering pivot/range",
+        "rack/track-rod geometry",
+        "toe/camber/caster",
+        "left/right steering states"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "05-wheels 111",
+        "08-animations 139,142",
+        "09-assembly 150"
+      ],
+      "p1_status": "blocked_missing_evidence",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": null
+    },
+    {
+      "part_id": 142,
+      "name": "Wielophanging",
+      "feature_ids": [
+        "ARCH-F-L",
+        "ARCH-R-L",
+        "ARCH-F-R",
+        "ARCH-R-R",
+        "WHEEL-F-L",
+        "WHEEL-R-L",
+        "WHEEL-F-R",
+        "WHEEL-R-R"
+      ],
+      "frames": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "original_refs": [
+        "side:SIDE-15",
+        "side:SIDE-16",
+        "side:SIDE-17",
+        "side:SIDE-18",
+        "quarter:QUARTER-17",
+        "quarter:QUARTER-18"
+      ],
+      "visible_evidence": "Tyre contours and body wheel-arch traces only; no arms, spring, damper, knuckle or mounts visible.",
+      "possible_axis_hypothesis": "No suspension travel axis supported; body arch is context, not suspension geometry.",
+      "confidence": "Medium tyre/arch adjacency; none suspension.",
+      "missing_data": [
+        "Arms/links",
+        "spring/damper",
+        "knuckle/mounts",
+        "wheel-centre path",
+        "jounce/rebound/clearance"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "05-wheels 111–112",
+        "01-front 19–22",
+        "04-rear 61–64",
+        "09-assembly 150"
+      ],
+      "p1_status": "blocked_missing_evidence",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": null
+    },
+    {
+      "part_id": 143,
+      "name": "Beweging carrosserie",
+      "feature_ids": [
+        "ROOF",
+        "SHOULDER-L",
+        "SHOULDER-R",
+        "SILL-L",
+        "SILL-R"
+      ],
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "original_refs": [
+        "side:SIDE-01",
+        "side:SIDE-03",
+        "side:SIDE-09",
+        "quarter:QUARTER-01",
+        "quarter:QUARTER-06",
+        "quarter:QUARTER-08",
+        "top:TOP-01"
+      ],
+      "visible_evidence": "Static body contours from different azimuths; 16 views are not a time series.",
+      "possible_axis_hypothesis": "No roll/pitch/yaw or body-motion axis inferable.",
+      "confidence": "High static silhouette; none motion.",
+      "missing_data": [
+        "time-series under load",
+        "body/chassis mounts",
+        "dynamic targets"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "Exterior departments",
+        "08-animations 142",
+        "09-assembly 150"
+      ],
+      "p1_status": "blocked_missing_evidence",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": null
+    },
+    {
+      "part_id": 144,
+      "name": "Opening linkerdeur",
+      "feature_ids": [
+        "DOOR-F-L",
+        "DOOR-R-L"
+      ],
+      "frames": [
+        5,
+        6
+      ],
+      "original_refs": [
+        "doors:DOORS-09",
+        "doors:DOORS-11",
+        "doors:DOORS-13",
+        "doors:DOORS-15",
+        "doors:DOORS-16",
+        "side:SIDE-11",
+        "side:SIDE-12"
+      ],
+      "visible_evidence": "Original still shows both leaves raised. V3 left-side traces are possible seams, explicitly low confidence; original image-left/right not mapped to vehicle-side.",
+      "possible_axis_hypothesis": "Upward opening is a pose observation only; hinge line, axis, pivot and angle not visible.",
+      "confidence": "High open pose; low seam mapping; none hinge.",
+      "missing_data": [
+        "vehicle-side mapping",
+        "closed door boundary",
+        "hinge/pivot",
+        "intermediate keyframes",
+        "swept clearance"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "02-side-and-doors 29,35,37,41,125",
+        "03-roof-and-glass 45–54",
+        "09-assembly 150"
+      ],
+      "p1_status": "hypothesis_only_no_implementation",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": "Both leaves are visibly raised in one original still. A later rig may interpolate a verified closed and open pose after hinge/clearance review. No path, pivot or opening angle chosen."
+    },
+    {
+      "part_id": 145,
+      "name": "Opening rechterdeur",
+      "feature_ids": [
+        "DOOR-F-R",
+        "DOOR-R-R"
+      ],
+      "frames": [
+        12,
+        13,
+        14
+      ],
+      "original_refs": [
+        "doors:DOORS-10",
+        "doors:DOORS-12",
+        "doors:DOORS-14",
+        "doors:DOORS-15",
+        "doors:DOORS-16",
+        "side:SIDE-11",
+        "side:SIDE-12"
+      ],
+      "visible_evidence": "Original still shows both leaves raised. V3 right-side traces are possible seams, not confirmed panel boundaries.",
+      "possible_axis_hypothesis": "Upward pose does not identify a mechanical hinge axis or angle.",
+      "confidence": "High open pose; low seam mapping; none hinge.",
+      "missing_data": [
+        "vehicle-side mapping",
+        "closed door boundary",
+        "hinge/pivot",
+        "intermediate keyframes",
+        "swept clearance"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "02-side-and-doors 30,36,38,42,126",
+        "03-roof-and-glass 46–56",
+        "09-assembly 150"
+      ],
+      "p1_status": "hypothesis_only_no_implementation",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": "Both leaves are visibly raised in one original still. A later rig may interpolate a verified closed and open pose after hinge/clearance review. No path, pivot or opening angle chosen."
+    },
+    {
+      "part_id": 146,
+      "name": "Stuurrotatie",
+      "feature_ids": [],
+      "frames": [],
+      "original_refs": [
+        "doors:DOORS-16"
+      ],
+      "visible_evidence": "Cabin/seat region strongly shadowed; steering wheel and column cannot be reliably outlined.",
+      "possible_axis_hypothesis": "No steering wheel axis or rotation angle visible.",
+      "confidence": "None.",
+      "missing_data": [
+        "clear cockpit photo",
+        "wheel/column centreline",
+        "rotation range/keyframes"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "06-interior 120–121",
+        "09-assembly 150"
+      ],
+      "p1_status": "blocked_missing_evidence",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": null
+    },
+    {
+      "part_id": 147,
+      "name": "Gaspedaalbeweging",
+      "feature_ids": [],
+      "frames": [],
+      "original_refs": [
+        "doors:DOORS-16"
+      ],
+      "visible_evidence": "Accelerator pedal not visible; no anchors or feature ID.",
+      "possible_axis_hypothesis": "None.",
+      "confidence": "None.",
+      "missing_data": [
+        "clear footwell photo",
+        "pedal pivot/rest/full-travel",
+        "floor mount",
+        "time series"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "06-interior 113,123",
+        "09-assembly 150"
+      ],
+      "p1_status": "blocked_missing_evidence",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": null
+    },
+    {
+      "part_id": 148,
+      "name": "Rempedaalbeweging",
+      "feature_ids": [],
+      "frames": [],
+      "original_refs": [
+        "doors:DOORS-16"
+      ],
+      "visible_evidence": "Brake pedal not visible; no anchors or feature ID.",
+      "possible_axis_hypothesis": "None.",
+      "confidence": "None.",
+      "missing_data": [
+        "clear footwell photo",
+        "pedal pivot/rest/full-travel",
+        "floor mount",
+        "time series"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "06-interior 113,124",
+        "09-assembly 150"
+      ],
+      "p1_status": "blocked_missing_evidence",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": null
+    },
+    {
+      "part_id": 149,
+      "name": "Dynamische verlichting",
+      "feature_ids": [
+        "LIGHT-F",
+        "LIGHT-R"
+      ],
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "original_refs": [
+        "front:FRONT-12",
+        "front:FRONT-13",
+        "front:FRONT-14",
+        "doors:DOORS-05",
+        "quarter:QUARTER-10",
+        "rear:REAR-07"
+      ],
+      "visible_evidence": "Front/rear light strips visible in stills; azimuth views are not temporal states.",
+      "possible_axis_hypothesis": "No mechanical axis; timing, dimming and sequence unknown.",
+      "confidence": "High static visibility; none dynamic.",
+      "missing_data": [
+        "off/on/brake/indicator states",
+        "intensity/colour calibration",
+        "timing/control interface",
+        "temporal video"
+      ],
+      "adjacent_interfaces_unconfirmed": [
+        "01-front 11",
+        "04-rear 70–72",
+        "07-materials 137–138",
+        "09-assembly 150"
+      ],
+      "p1_status": "hypothesis_only_no_implementation",
+      "production_active": false,
+      "approved": false,
+      "physical_pivot": null,
+      "physical_limits": null,
+      "actual_motion_calibration": null,
+      "hypothesis": "Future visual state separation for front/rear light regions; off/on/brake/indicator semantics, intensity and timing need evidence and materials/assembly interfaces. No state mapping or sequence implemented."
+    }
+  ],
+  "samples": [
+    {
+      "distance_m": -1,
+      "poses": {
+        "front_left": {
+          "name": "P1A_GUIDE_139_LEFT_R01",
+          "center": [
+            -0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": 2.785515320334262,
+          "production": false
+        },
+        "front_right": {
+          "name": "P1A_GUIDE_139_RIGHT_R01",
+          "center": [
+            0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": 2.785515320334262,
+          "production": false
+        },
+        "rear_left": {
+          "name": "P1A_GUIDE_140_LEFT_R01",
+          "center": [
+            -0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": 2.5906735751295336,
+          "production": false
+        },
+        "rear_right": {
+          "name": "P1A_GUIDE_140_RIGHT_R01",
+          "center": [
+            0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": 2.5906735751295336,
+          "production": false
+        }
+      }
+    },
+    {
+      "distance_m": 0,
+      "poses": {
+        "front_left": {
+          "name": "P1A_GUIDE_139_LEFT_R01",
+          "center": [
+            -0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": 0,
+          "production": false
+        },
+        "front_right": {
+          "name": "P1A_GUIDE_139_RIGHT_R01",
+          "center": [
+            0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": 0,
+          "production": false
+        },
+        "rear_left": {
+          "name": "P1A_GUIDE_140_LEFT_R01",
+          "center": [
+            -0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": 0,
+          "production": false
+        },
+        "rear_right": {
+          "name": "P1A_GUIDE_140_RIGHT_R01",
+          "center": [
+            0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": 0,
+          "production": false
+        }
+      }
+    },
+    {
+      "distance_m": 0.5,
+      "poses": {
+        "front_left": {
+          "name": "P1A_GUIDE_139_LEFT_R01",
+          "center": [
+            -0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -1.392757660167131,
+          "production": false
+        },
+        "front_right": {
+          "name": "P1A_GUIDE_139_RIGHT_R01",
+          "center": [
+            0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -1.392757660167131,
+          "production": false
+        },
+        "rear_left": {
+          "name": "P1A_GUIDE_140_LEFT_R01",
+          "center": [
+            -0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -1.2953367875647668,
+          "production": false
+        },
+        "rear_right": {
+          "name": "P1A_GUIDE_140_RIGHT_R01",
+          "center": [
+            0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -1.2953367875647668,
+          "production": false
+        }
+      }
+    },
+    {
+      "distance_m": 1,
+      "poses": {
+        "front_left": {
+          "name": "P1A_GUIDE_139_LEFT_R01",
+          "center": [
+            -0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -2.785515320334262,
+          "production": false
+        },
+        "front_right": {
+          "name": "P1A_GUIDE_139_RIGHT_R01",
+          "center": [
+            0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -2.785515320334262,
+          "production": false
+        },
+        "rear_left": {
+          "name": "P1A_GUIDE_140_LEFT_R01",
+          "center": [
+            -0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -2.5906735751295336,
+          "production": false
+        },
+        "rear_right": {
+          "name": "P1A_GUIDE_140_RIGHT_R01",
+          "center": [
+            0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -2.5906735751295336,
+          "production": false
+        }
+      }
+    },
+    {
+      "distance_m": 2.2556635252774715,
+      "poses": {
+        "front_left": {
+          "name": "P1A_GUIDE_139_LEFT_R01",
+          "center": [
+            -0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -6.283185307179586,
+          "production": false
+        },
+        "front_right": {
+          "name": "P1A_GUIDE_139_RIGHT_R01",
+          "center": [
+            0.815,
+            0.359,
+            -1.411
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -6.283185307179586,
+          "production": false
+        },
+        "rear_left": {
+          "name": "P1A_GUIDE_140_LEFT_R01",
+          "center": [
+            -0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -5.843687889319874,
+          "production": false
+        },
+        "rear_right": {
+          "name": "P1A_GUIDE_140_RIGHT_R01",
+          "center": [
+            0.815,
+            0.386,
+            1.478
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "angle": -5.843687889319874,
+          "production": false
+        }
+      }
+    }
+  ],
+  "mesh_binding": null,
+  "door_light_hypotheses_only": true
+}

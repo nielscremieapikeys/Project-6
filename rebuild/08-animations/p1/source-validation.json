@@ -1,0 +1,113 @@
+{
+  "main": "020b778daa29d3f2c558ef4de007220ae9c34a2e",
+  "datum_blob": "6549a3ab012275c00b6ecc5306e2348233f0b9c1",
+  "reference_documents": [
+    {
+      "path": "AGENTS.md",
+      "git_blob": "b597c9e90a94c990835274607d5c54e620ec9a56"
+    },
+    {
+      "path": "00-coordinator/WORK_RELEASE_P1.md",
+      "git_blob": "82823a4a4eaeff5148bb3882b9ec2c6893e770be"
+    },
+    {
+      "path": "shared/p1/DATUM_CONTRACT.json",
+      "git_blob": "6549a3ab012275c00b6ecc5306e2348233f0b9c1"
+    },
+    {
+      "path": "shared/p0/PART_FEATURE_CROSSWALK.csv",
+      "git_blob": "b968e6bc5edbb85e9ca5028dd993468e2b863b64"
+    },
+    {
+      "path": "rebuild/08-animations/evidence.json",
+      "git_blob": "3605b116ad412069c5352e3eba8d4145d2995c48"
+    },
+    {
+      "path": "rebuild/08-animations/measurements.json",
+      "git_blob": "f70464f2ff0349ead737c9a0a74401a1952eece4"
+    },
+    {
+      "path": "rebuild/08-animations/source-manifest.json",
+      "git_blob": "b624a93e14a54a109a75d4418963377078041522"
+    },
+    {
+      "path": "shared/references/ATLAS.json",
+      "git_blob": "505749d7935ec857604ff4a94ae7f647d0d8265a"
+    }
+  ],
+  "assets": [
+    {
+      "path": "shared/references/original/roadster-front-photo.webp",
+      "git_blob": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/original/01-side.webp",
+      "git_blob": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "sha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/original/02-rear-quarter.webp",
+      "git_blob": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "sha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/original/03-doors-open.webp",
+      "git_blob": "2bb59552362194251c5258706001e6d870f13a9b",
+      "sha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/original/05-top.webp",
+      "git_blob": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "sha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/original/06-rear.webp",
+      "git_blob": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "sha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_05.png",
+      "git_blob": "6cae56f08077c5b676e9aaa3a474b734b1af8286",
+      "sha256": "0a6a6a6ae2333418088a4d41cb76300f2a64a359d45922dfe4f736aaf8a6fda3",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_13.png",
+      "git_blob": "daf00f789beb69068b31f150202649763da4c1cb",
+      "sha256": "e9d0a772769579f02fed8a8ce260bec94955351216309f2a20a810e94833627a",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/17_WHEEL-F-L.jpg",
+      "git_blob": "e2164bc64e601ef29063deae81d58b7076700d75",
+      "sha256": "31e6cc682ec936cc69dbff7034e60019110c4ae9ca9ed6eaf54c365c68f230c8",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/18_WHEEL-R-L.jpg",
+      "git_blob": "d57a4f7480335c1690cccf6b774168e2e34a01f8",
+      "sha256": "65622a5cad692c0a94b80e347cfeccceac0e57371f54e518bed446791c2360a5",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/16_WHEEL-F-R.jpg",
+      "git_blob": "4a341fd31ebdde307028c1006b1269c2605b196d",
+      "sha256": "991a2e7f1101782d8513e09fad6c181084d988d5baa3973cc59a196a359d273f",
+      "verified_in_session": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/15_WHEEL-R-R.jpg",
+      "git_blob": "26e434e58886f6b4c466ef7f80536a3eca617ebc",
+      "sha256": "edb518003cfb25d56ec76148c2f5565c003ea2a0074378e7df4e316946dad3b6",
+      "verified_in_session": true
+    }
+  ],
+  "method": "SHA-256 recomputed over decoded GitHub source bytes; SHA-256 implementation checked against empty input and abc known vectors; Git blob IDs compared with P0 manifest."
+}
