@@ -3,9 +3,7 @@ name: Import Project-6 angle atlas v2
 on:
   push:
     branches:
-      - coordinator/import-angle-atlas-v2
-    paths:
-      - .github/workflows/import-angle-atlas-v2.yml
+      - main
 
 permissions:
   contents: write
@@ -21,7 +19,7 @@ jobs:
       - name: Check out coordinator import branch
         uses: actions/checkout@v4
         with:
-          ref: coordinator/import-angle-atlas-v2
+          ref: main
           fetch-depth: 0
 
       - name: Download, verify and extract complete atlas package
@@ -100,4 +98,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add shared/references/angle-atlas-v2
           git commit -m "Add complete angle and curvature reference atlas v2"
-          git push origin HEAD:coordinator/import-angle-atlas-v2
+          git push origin HEAD:main
