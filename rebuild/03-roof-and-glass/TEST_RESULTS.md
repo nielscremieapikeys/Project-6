@@ -1,9 +1,16 @@
-# P0 validation
+# P0 validation results
 
-Validator: tests/validate_p0.mjs (Node built-ins only).
+<badge>PASS</badge> Preview validation executed with Node.js v22.22.1, V8 12.4.254.21-node.35, Linux x64.
 
-- Matrix-only mode checks 14 parts, 96 V3 feature observations, 341 projected segments, 245 projected corners, 16 azimuth frames, null physical dimensions and anchor bounds.
-- Preview mode verifies exact Git blob IDs for ATLAS.json and measurements.json, all six original-photo SHA-256 hashes, all 96 WebP crop records, and the 16 source/clean/overview/component-sheet display assets. Preview WebP hashes are not substituted for canonical PNG/JPG hashes.
-- Full-clone mode recomputes Git blob SHA-1 for all pinned text sources, and SHA-256 plus Git blob SHA-1 for original photos, 96 canonical feature crops, 16 source frames, 16 clean sources, 16 overviews and 16 component sheets. It also compares all stored points, segments and corners with canonical measurements.json.
+Command:
+```bash
+node rebuild/03-roof-and-glass/tests/validate_p0.mjs --preview-root /path/to/app/public/project6-atlas
+```
 
-The original V2 binary measurement/angle PNGs could not be decoded by the GitHub connector. Their canonical JSON/CSV were read; department overlays were generated from the coordinate register and V3 clean-source views.
+Result: **827 checks passed**. The run covered 14 parts, 96 relevant feature observations, 341 projected segments, 245 projected corners, 16 V3 frames, 6 original photos, all 96 preview crops and all 16 source/clean/overview/component-sheet preview assets. The six original photo byte hashes match the canonical original/SHA256SUMS manifest exactly. ATLAS.json and V3 measurements.json website copies match their canonical Git blob IDs exactly.
+
+Additional source-consistency run in the analysis runtime: **96/96** V3 feature measurement records match canonical main measurements.json exactly for points, segments, corners and path length; **44/44** selected original annotation paths match canonical ATLAS.json. CSV row counts: 14 part mappings, 96 V3 feature rows, 230 original anchor rows.
+
+Canonical V3 PNG/JPG SHA-256 values and Git blob IDs are recorded from main's SHA256SUMS/tree. They were not independently recomputed from binary source files in this environment because the GitHub connector's binary file reader does not decode those files. The website WebP previews are not substituted for canonical files. The full-clone test mode in validate_p0.mjs recomputes all canonical binary hashes when run from a complete repository clone.
+
+The original V2 binary measurement/angle PNGs could not be decoded through the connector. Their canonical JSON/CSV were read and detailed overlays generated from the coordinate register. No production geometry, approvals, locks, variant selections, main or website files were changed.

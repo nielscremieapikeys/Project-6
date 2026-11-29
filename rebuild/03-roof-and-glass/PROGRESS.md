@@ -6,3 +6,9 @@
 - 14 feature IDs, 341 segments and 245 corners indexed.
 - Original and V3 overlays, CSV/JSON matrices, source manifest and validation script added.
 - No geometry, approvals, locks, variant choice, main, other department or website changes.
+
+## Validation completed
+- Node.js v22.22.1 / V8 12.4.254.21-node.35 / Linux x64: 827 preview checks passed.
+- Exact canonical consistency: 96/96 V3 measurement records and 44/44 original annotation paths.
+- Original photo SHA-256: 6/6 exact; CSVs: 14 part rows, 96 feature rows, 230 anchor rows.
+- 22 annotated SVG overlays indexed; no geometry created.
