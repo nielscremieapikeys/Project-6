@@ -1,0 +1,75 @@
+name: Import Project-6 component visibility atlas V3
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/import-component-visibility-v3.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project6-component-visibility-v3-import
+  cancel-in-progress: false
+
+jobs:
+  import-atlas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Download, verify and extract V3 package
+        env:
+          SOURCE_URL: https://d2ol7oe51mr4n9.cloudfront.net/user_3MPy66MzkVDVyQUyUdGkcAuSg1J/75dea31e-b09c-469a-835e-b9124b8c2e38.zip
+          EXPECTED_SHA256: d4c9447e96f1bc296461659f49780a7ced4619bf0960ef4394b93af5b50d9935
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/Project6_component_visibility_atlas_v3.zip"
+          unpack="$RUNNER_TEMP/Project6_component_visibility_atlas_v3"
+          target="shared/references/component-visibility-v3"
+          curl --fail --location --retry 3 --retry-delay 2 "$SOURCE_URL" --output "$archive"
+          echo "$EXPECTED_SHA256  $archive" | sha256sum --check
+          unzip -t "$archive"
+          entries="$(unzip -Z1 "$archive" | wc -l | tr -d ' ')"
+          test "$entries" = "320"
+          rm -rf "$unpack"
+          mkdir -p "$unpack" "$target"
+          unzip -q "$archive" -d "$unpack"
+          cp -a "$unpack/." "$target/"
+          cp "$archive" "$target/Project6_component_visibility_atlas_v3.zip"
+          test "$(find "$target/overview" -maxdepth 1 -type f -name 'frame_*_large.png' | wc -l | tr -d ' ')" = "16"
+          test "$(find "$target/component_sheets" -maxdepth 1 -type f -name 'frame_*_component_visibility.png' | wc -l | tr -d ' ')" = "16"
+          test "$(find "$target/feature_crops" -mindepth 2 -type f -name '*.jpg' | wc -l | tr -d ' ')" = "247"
+          test "$(find "$target/source" -maxdepth 1 -type f -name 'frame_*.png' | wc -l | tr -d ' ')" = "16"
+          test "$(find "$target/clean_source" -maxdepth 1 -type f -name 'clean_*.png' | wc -l | tr -d ' ')" = "16"
+          python - <<'PY'
+          import json
+          p = "shared/references/component-visibility-v3/component_visibility_index.json"
+          d = json.load(open(p, encoding="utf-8"))
+          assert d["schema"] == "project6-visibility-atlas-v3"
+          assert len(d["frames"]) == 16
+          assert len(d["feature_index"]) == 45
+          assert sum(len(v) for v in d["feature_index"].values()) == 247
+          print("validated V3 schema, 16 frames, 45 feature IDs and 247 feature crops")
+          PY
+          (
+            cd "$target"
+            sha256sum -c SHA256SUMS.txt
+          )
+
+      - name: Commit complete V3 visual atlas
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shared/references/component-visibility-v3
+          git commit -m "Add component visibility atlas V3"
+          git push origin HEAD:main
