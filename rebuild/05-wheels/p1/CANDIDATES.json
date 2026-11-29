@@ -1,0 +1,72 @@
+{
+  "status": "P1-A provisional only",
+  "datum_ref": "020b778daa29d3f2c558ef4de007220ae9c34a2e",
+  "source_priority": "original photos first; supplemental V3",
+  "source_ids": {
+    "front": [
+      "SIDE-15",
+      "SIDE-17",
+      "SIDE-19",
+      "QUARTER-17",
+      "WHEEL-F-L",
+      "WHEEL-F-R"
+    ],
+    "rear": [
+      "SIDE-16",
+      "SIDE-18",
+      "SIDE-20",
+      "QUARTER-18",
+      "QUARTER-19",
+      "WHEEL-R-L",
+      "WHEEL-R-R"
+    ]
+  },
+  "part_status": {
+    "100": "blocked: hidden detail",
+    "101": "open visible/envelope candidate",
+    "102": "partial grouping only, complete part blocked",
+    "103": "open visible/envelope candidate",
+    "104": "blocked: hidden detail",
+    "105": "open visible/envelope candidate",
+    "106": "blocked: hidden detail",
+    "107": "blocked: hidden detail",
+    "108": "blocked: hidden detail",
+    "109": "blocked: hidden detail",
+    "110": "blocked: hidden detail",
+    "111": "partial grouping only, complete part blocked",
+    "112": "partial grouping only, complete part blocked",
+    "095": "open visible/envelope candidate",
+    "096": "blocked: hidden detail",
+    "097": "open visible/envelope candidate",
+    "098": "partial grouping only, complete part blocked",
+    "099": "open visible/envelope candidate"
+  },
+  "assumptions": [
+    "radial envelope symmetric about nominal wheel centre; cubic profile controls not calibrated",
+    "rim visible edge 0.82–0.84 nominal tyre radius, axial position 0.87–0.90 half width; illustrative, not bead seat or offset",
+    "five visible face regions per side inspired by original SIDE-19/20 rays; no confirmed spoke count, connection or thickness",
+    "right-side face mirrored working hypothesis; no inferred exact symmetry",
+    "inner tyre side is envelope only, not actual hidden sidewall/carcass"
+  ],
+  "blocked": [
+    "tread",
+    "hub",
+    "brakes",
+    "barrel",
+    "bead seat",
+    "offset",
+    "fasteners",
+    "steering/suspension sweep",
+    "actual arch intersection",
+    "physical calibration",
+    "final variant"
+  ],
+  "interfaces": [
+    "019–022 front arches",
+    "061–064 rear arches",
+    "139–142 animation/suspension",
+    "150 assembly"
+  ],
+  "approved": false,
+  "active": false
+}
