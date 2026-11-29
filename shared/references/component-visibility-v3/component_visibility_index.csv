@@ -1,0 +1,248 @@
+﻿feature_id,label,frame,file,path_length_px,bbox_w_px,bbox_h_px,segments,slope_min_deg,slope_max_deg,corners,max_abs_turn_deg,width_pct_silhouette,height_pct_silhouette,confidence
+ROOF,Daklijn,1,feature_crops/frame_01/02_ROOF.jpg,117.8,116.0,7.0,5,-19.7,19.7,4,17.3,53.5,5.5,approximate manually traced projected feature
+ROOF,Daklijn,2,feature_crops/frame_02/02_ROOF.jpg,128.0,125.0,9.0,5,-28.6,22.4,4,26.1,48.8,7.1,approximate manually traced projected feature
+ROOF,Daklijn,3,feature_crops/frame_03/02_ROOF.jpg,170.6,164.0,21.0,6,-26.6,23.2,5,19.3,55.2,16.7,approximate manually traced projected feature
+ROOF,Daklijn,4,feature_crops/frame_04/02_ROOF.jpg,207.3,198.0,34.0,6,-19.4,26.6,5,12.3,59.3,27.0,approximate manually traced projected feature
+ROOF,Daklijn,5,feature_crops/frame_05/02_ROOF.jpg,237.3,228.0,34.0,7,-19.5,22.3,6,11.3,66.5,29.6,approximate manually traced projected feature
+ROOF,Daklijn,6,feature_crops/frame_06/02_ROOF.jpg,256.7,247.0,37.0,7,-12.7,25.5,6,12.8,74.8,32.7,approximate manually traced projected feature
+ROOF,Daklijn,7,feature_crops/frame_07/02_ROOF.jpg,234.7,225.0,30.0,7,-19.4,27.3,6,12.0,74.3,24.2,approximate manually traced projected feature
+ROOF,Daklijn,8,feature_crops/frame_08/02_ROOF.jpg,162.6,150.0,30.0,6,-38.4,36.9,5,31.0,65.5,24.6,approximate manually traced projected feature
+ROOF,Daklijn,9,feature_crops/frame_09/02_ROOF.jpg,97.1,96.0,5.0,5,-17.1,14.0,4,13.9,50.0,3.9,approximate manually traced projected feature
+ROOF,Daklijn,10,feature_crops/frame_10/02_ROOF.jpg,187.8,178.0,28.0,6,-32.3,22.8,5,14.6,69.8,22.8,approximate manually traced projected feature
+ROOF,Daklijn,11,feature_crops/frame_11/02_ROOF.jpg,247.5,239.0,29.0,7,-22.1,19.9,6,11.4,79.9,23.6,approximate manually traced projected feature
+ROOF,Daklijn,12,feature_crops/frame_12/02_ROOF.jpg,231.4,224.0,29.0,6,-19.9,16.5,5,13.8,67.9,24.0,approximate manually traced projected feature
+ROOF,Daklijn,13,feature_crops/frame_13/02_ROOF.jpg,216.6,208.0,30.0,6,-22.6,19.2,5,13.5,61.9,25.6,approximate manually traced projected feature
+ROOF,Daklijn,14,feature_crops/frame_14/02_ROOF.jpg,235.2,225.0,38.0,7,-25.1,20.0,6,13.2,68.6,32.2,approximate manually traced projected feature
+ROOF,Daklijn,15,feature_crops/frame_15/02_ROOF.jpg,223.6,209.0,40.0,6,-32.2,28.3,5,18.3,68.1,31.7,approximate manually traced projected feature
+ROOF,Daklijn,16,feature_crops/frame_16/02_ROOF.jpg,117.0,115.0,7.0,5,-17.5,19.4,4,17.5,49.1,5.5,approximate manually traced projected feature
+GLASS-L,Linker glaszone,1,feature_crops/frame_01/03_GLASS-L.jpg,37.1,17.0,32.0,2,-127.9,-102.1,1,25.8,7.8,25.0,approximate manually traced projected feature
+GLASS-L,Linker glaszone,2,feature_crops/frame_02/03_GLASS-L.jpg,43.9,32.0,30.0,2,-138.8,-135.0,1,3.8,12.5,23.6,approximate manually traced projected feature
+GLASS-L,Linker glaszone,16,feature_crops/frame_16/03_GLASS-L.jpg,34.2,12.0,31.0,2,-123.7,-97.1,1,26.6,5.1,24.4,approximate manually traced projected feature
+GLASS-R,Rechter glaszone,1,feature_crops/frame_01/04_GLASS-R.jpg,40.9,23.0,33.0,2,-68.2,-46.6,1,21.6,10.6,25.8,approximate manually traced projected feature
+GLASS-R,Rechter glaszone,2,feature_crops/frame_02/04_GLASS-R.jpg,31.1,8.0,30.0,2,-78.7,-71.6,1,7.1,3.1,23.6,approximate manually traced projected feature
+GLASS-R,Rechter glaszone,16,feature_crops/frame_16/04_GLASS-R.jpg,44.0,30.0,32.0,2,-50.5,-43.2,1,7.4,12.8,25.2,approximate manually traced projected feature
+COWL,Cowl / voorruitvoet,1,feature_crops/frame_01/05_COWL.jpg,156.2,156.0,2.0,4,-4.6,4.4,3,4.6,71.9,1.6,approximate manually traced projected feature
+COWL,Cowl / voorruitvoet,2,feature_crops/frame_02/05_COWL.jpg,164.4,164.0,6.0,3,-7.4,3.9,2,8.3,64.1,4.7,approximate manually traced projected feature
+COWL,Cowl / voorruitvoet,3,feature_crops/frame_03/04_COWL.jpg,102.4,102.0,4.0,3,-3.4,9.5,2,9.5,34.3,3.2,approximate manually traced projected feature
+COWL,Cowl / voorruitvoet,4,feature_crops/frame_04/04_COWL.jpg,80.4,80.0,8.0,2,4.2,7.3,1,3.1,24.0,6.3,approximate manually traced projected feature
+COWL,Cowl / voorruitvoet,14,feature_crops/frame_14/07_COWL.jpg,41.0,41.0,1.0,2,-0.0,2.6,1,2.6,12.5,0.8,approximate manually traced projected feature
+COWL,Cowl / voorruitvoet,15,feature_crops/frame_15/07_COWL.jpg,99.1,99.0,3.0,3,-1.4,2.9,2,4.4,32.2,2.4,approximate manually traced projected feature
+COWL,Cowl / voorruitvoet,16,feature_crops/frame_16/05_COWL.jpg,157.2,157.0,3.0,4,-6.3,3.7,3,6.3,67.1,2.4,approximate manually traced projected feature
+HOOD-L,Motorkap links,1,feature_crops/frame_01/06_HOOD-L.jpg,43.9,20.0,39.0,2,-65.4,-59.0,1,6.3,9.2,30.5,approximate manually traced projected feature
+HOOD-L,Motorkap links,2,feature_crops/frame_02/06_HOOD-L.jpg,43.0,18.0,39.0,2,-115.6,-113.6,1,1.9,7.0,30.7,approximate manually traced projected feature
+HOOD-L,Motorkap links,3,feature_crops/frame_03/08_HOOD-L.jpg,59.1,46.0,37.0,2,-145.6,-138.4,1,7.3,15.5,29.4,approximate manually traced projected feature
+HOOD-L,Motorkap links,4,feature_crops/frame_04/08_HOOD-L.jpg,57.5,49.0,30.0,2,-151.7,-145.2,1,6.5,14.7,23.8,approximate manually traced projected feature
+HOOD-L,Motorkap links,5,feature_crops/frame_05/07_HOOD-L.jpg,96.9,89.0,37.0,3,15.8,27.9,2,11.5,25.9,32.2,approximate manually traced projected feature
+HOOD-L,Motorkap links,6,feature_crops/frame_06/07_HOOD-L.jpg,74.3,65.0,32.0,3,13.4,45.0,2,23.6,19.7,28.3,approximate manually traced projected feature
+HOOD-L,Motorkap links,15,feature_crops/frame_15/09_HOOD-L.jpg,63.7,53.0,35.0,2,-37.6,-29.1,1,8.5,17.3,27.8,approximate manually traced projected feature
+HOOD-L,Motorkap links,16,feature_crops/frame_16/06_HOOD-L.jpg,54.4,33.0,43.0,2,-57.4,-46.6,1,10.7,14.1,33.9,approximate manually traced projected feature
+HOOD-R,Motorkap rechts,1,feature_crops/frame_01/07_HOOD-R.jpg,47.0,23.0,41.0,2,-121.4,-117.6,1,3.9,10.6,32.0,approximate manually traced projected feature
+HOOD-R,Motorkap rechts,2,feature_crops/frame_02/07_HOOD-R.jpg,52.0,32.0,41.0,2,-128.0,-127.9,1,0.2,12.5,32.3,approximate manually traced projected feature
+HOOD-R,Motorkap rechts,3,feature_crops/frame_03/09_HOOD-R.jpg,64.7,50.0,41.0,2,-142.0,-139.6,1,2.4,16.8,32.5,approximate manually traced projected feature
+HOOD-R,Motorkap rechts,4,feature_crops/frame_04/09_HOOD-R.jpg,61.1,43.0,43.0,2,-141.0,-130.2,1,10.8,12.9,34.1,approximate manually traced projected feature
+HOOD-R,Motorkap rechts,12,feature_crops/frame_12/07_HOOD-R.jpg,85.4,74.0,40.0,3,-40.1,-16.2,2,15.8,22.4,33.1,approximate manually traced projected feature
+HOOD-R,Motorkap rechts,13,feature_crops/frame_13/07_HOOD-R.jpg,103.4,95.0,40.0,4,-26.6,-16.9,3,8.9,28.3,34.2,approximate manually traced projected feature
+HOOD-R,Motorkap rechts,14,feature_crops/frame_14/08_HOOD-R.jpg,71.7,62.0,35.0,3,-38.3,-20.9,2,9.7,18.9,29.7,approximate manually traced projected feature
+HOOD-R,Motorkap rechts,15,feature_crops/frame_15/08_HOOD-R.jpg,67.3,56.0,37.0,2,-37.2,-29.1,1,8.1,18.2,29.4,approximate manually traced projected feature
+HOOD-R,Motorkap rechts,16,feature_crops/frame_16/07_HOOD-R.jpg,47.0,21.0,42.0,2,-63.4,-63.4,1,0.0,9.0,33.1,approximate manually traced projected feature
+LIGHT-F,Voorste lichtstrip,1,feature_crops/frame_01/08_LIGHT-F.jpg,198.0,196.0,7.0,5,-17.5,19.4,4,18.0,90.3,5.5,approximate manually traced projected feature
+LIGHT-F,Voorste lichtstrip,2,feature_crops/frame_02/08_LIGHT-F.jpg,192.7,190.0,12.0,5,-10.8,29.7,4,24.7,74.2,9.4,approximate manually traced projected feature
+LIGHT-F,Voorste lichtstrip,3,feature_crops/frame_03/10_LIGHT-F.jpg,153.0,151.0,11.0,5,-5.2,28.6,4,18.7,50.8,8.7,approximate manually traced projected feature
+LIGHT-F,Voorste lichtstrip,4,feature_crops/frame_04/10_LIGHT-F.jpg,91.3,91.0,5.0,3,-6.7,5.0,2,6.7,27.2,4.0,approximate manually traced projected feature
+LIGHT-F,Voorste lichtstrip,5,feature_crops/frame_05/08_LIGHT-F.jpg,27.9,27.0,4.0,2,-17.1,12.1,1,29.2,7.9,3.5,approximate manually traced projected feature
+LIGHT-F,Voorste lichtstrip,13,feature_crops/frame_13/08_LIGHT-F.jpg,18.3,17.0,6.0,2,-26.6,-8.1,1,18.4,5.1,5.1,approximate manually traced projected feature
+LIGHT-F,Voorste lichtstrip,14,feature_crops/frame_14/14_LIGHT-F.jpg,67.6,67.0,5.0,3,-10.0,9.9,2,12.1,20.4,4.2,approximate manually traced projected feature
+LIGHT-F,Voorste lichtstrip,15,feature_crops/frame_15/14_LIGHT-F.jpg,131.3,131.0,6.0,3,-5.0,4.2,2,7.8,42.7,4.8,approximate manually traced projected feature
+LIGHT-F,Voorste lichtstrip,16,feature_crops/frame_16/08_LIGHT-F.jpg,188.1,187.0,7.0,5,-14.7,10.8,4,12.0,79.9,5.5,approximate manually traced projected feature
+FASCIA-L,Voorpaneel links,1,feature_crops/frame_01/09_FASCIA-L.jpg,44.7,13.0,42.0,2,-80.2,-58.4,1,21.8,6.0,32.8,approximate manually traced projected feature
+FASCIA-L,Voorpaneel links,2,feature_crops/frame_02/09_FASCIA-L.jpg,39.3,3.0,39.0,2,-96.3,-81.9,1,14.5,1.2,30.7,approximate manually traced projected feature
+FASCIA-L,Voorpaneel links,5,feature_crops/frame_05/09_FASCIA-L.jpg,31.3,9.0,30.0,2,-75.1,-71.6,1,3.5,2.6,26.1,approximate manually traced projected feature
+FASCIA-L,Voorpaneel links,7,feature_crops/frame_07/12_FASCIA-L.jpg,43.6,7.0,42.0,2,-100.3,-70.7,1,29.6,2.3,33.9,approximate manually traced projected feature
+FASCIA-L,Voorpaneel links,8,feature_crops/frame_08/09_FASCIA-L.jpg,43.0,5.0,42.0,2,-101.8,-77.5,1,24.3,2.2,34.4,approximate manually traced projected feature
+FASCIA-L,Voorpaneel links,9,feature_crops/frame_09/09_FASCIA-L.jpg,38.5,6.0,38.0,2,-81.5,-80.5,1,0.9,3.1,29.5,approximate manually traced projected feature
+FASCIA-L,Voorpaneel links,10,feature_crops/frame_10/09_FASCIA-L.jpg,42.4,4.0,42.0,2,-100.3,-90.0,1,10.3,1.6,34.1,approximate manually traced projected feature
+FASCIA-L,Voorpaneel links,15,feature_crops/frame_15/16_FASCIA-L.jpg,36.4,5.0,36.0,2,-83.7,-80.5,1,3.1,1.6,28.6,approximate manually traced projected feature
+FASCIA-L,Voorpaneel links,16,feature_crops/frame_16/09_FASCIA-L.jpg,41.3,6.0,40.0,2,-101.9,-74.1,1,27.8,2.6,31.5,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,1,feature_crops/frame_01/10_FASCIA-R.jpg,45.0,12.0,43.0,2,-115.0,-100.1,1,14.9,5.5,33.6,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,2,feature_crops/frame_02/10_FASCIA-R.jpg,47.9,6.0,46.0,2,-114.8,-79.7,1,35.1,2.3,36.2,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,3,feature_crops/frame_03/11_FASCIA-R.jpg,47.3,10.0,44.0,2,-116.6,-71.6,1,45.0,3.4,34.9,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,4,feature_crops/frame_04/11_FASCIA-R.jpg,39.5,15.0,36.0,2,-77.5,-58.6,1,18.9,4.5,28.6,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,6,feature_crops/frame_06/15_FASCIA-R.jpg,50.0,8.0,48.0,2,-107.1,-74.7,1,32.4,2.4,42.5,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,7,feature_crops/frame_07/13_FASCIA-R.jpg,41.5,4.0,41.0,2,-102.5,-85.0,1,17.5,1.3,33.1,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,8,feature_crops/frame_08/10_FASCIA-R.jpg,41.3,3.0,41.0,2,-96.7,-82.9,1,13.8,1.3,33.6,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,9,feature_crops/frame_09/10_FASCIA-R.jpg,39.5,6.0,39.0,2,-99.5,-98.1,1,1.3,3.1,30.2,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,10,feature_crops/frame_10/10_FASCIA-R.jpg,43.7,15.0,41.0,2,-71.6,-67.6,1,3.9,5.9,33.3,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,11,feature_crops/frame_11/09_FASCIA-R.jpg,41.4,7.0,40.0,2,-98.5,-70.7,1,27.8,2.3,32.5,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,12,feature_crops/frame_12/15_FASCIA-R.jpg,40.6,6.0,40.0,2,-87.1,-76.0,1,11.2,1.8,33.1,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,14,feature_crops/frame_14/15_FASCIA-R.jpg,34.1,6.0,33.0,2,-109.4,-86.4,1,23.0,1.8,28.0,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,15,feature_crops/frame_15/15_FASCIA-R.jpg,38.6,4.0,38.0,2,-104.0,-84.8,1,19.2,1.3,30.2,approximate manually traced projected feature
+FASCIA-R,Paneel rechts,16,feature_crops/frame_16/10_FASCIA-R.jpg,39.3,3.0,39.0,2,-96.0,-81.5,1,14.5,1.3,30.7,approximate manually traced projected feature
+INTAKE,Luchtinlaat,1,feature_crops/frame_01/11_INTAKE.jpg,376.1,171.0,28.0,4,-180.0,118.2,4,118.2,78.8,21.9,approximate manually traced projected feature
+INTAKE,Luchtinlaat,2,feature_crops/frame_02/11_INTAKE.jpg,383.6,168.0,29.0,4,-179.6,96.3,4,100.8,65.6,22.8,approximate manually traced projected feature
+INTAKE,Luchtinlaat,3,feature_crops/frame_03/12_INTAKE.jpg,307.1,131.0,28.0,4,-180.0,92.1,4,111.9,44.1,22.2,approximate manually traced projected feature
+INTAKE,Luchtinlaat,4,feature_crops/frame_04/12_INTAKE.jpg,197.2,77.0,27.0,4,-112.9,179.1,4,112.2,23.1,21.4,approximate manually traced projected feature
+INTAKE,Luchtinlaat,14,feature_crops/frame_14/16_INTAKE.jpg,162.4,61.0,25.0,4,-176.1,87.5,4,100.0,18.6,21.2,approximate manually traced projected feature
+INTAKE,Luchtinlaat,15,feature_crops/frame_15/17_INTAKE.jpg,291.5,122.0,31.0,4,-179.0,85.9,4,108.7,39.7,24.6,approximate manually traced projected feature
+INTAKE,Luchtinlaat,16,feature_crops/frame_16/11_INTAKE.jpg,380.6,171.0,28.0,4,-179.6,115.7,4,115.4,73.1,22.0,approximate manually traced projected feature
+SPLITTER,Frontsplitter,1,feature_crops/frame_01/12_SPLITTER.jpg,207.4,207.0,5.0,4,-5.5,7.6,3,6.8,95.4,3.9,approximate manually traced projected feature
+SPLITTER,Frontsplitter,2,feature_crops/frame_02/12_SPLITTER.jpg,201.0,200.0,7.0,3,-15.9,3.8,2,15.4,78.1,5.5,approximate manually traced projected feature
+SPLITTER,Frontsplitter,3,feature_crops/frame_03/13_SPLITTER.jpg,158.8,158.0,7.0,3,-6.5,10.3,2,9.6,53.2,5.6,approximate manually traced projected feature
+SPLITTER,Frontsplitter,4,feature_crops/frame_04/13_SPLITTER.jpg,126.9,126.0,8.0,3,-6.6,12.3,2,9.5,37.7,6.3,approximate manually traced projected feature
+SPLITTER,Frontsplitter,5,feature_crops/frame_05/16_SPLITTER.jpg,43.9,43.0,6.0,2,-17.5,2.4,1,19.9,12.5,5.2,approximate manually traced projected feature
+SPLITTER,Frontsplitter,13,feature_crops/frame_13/18_SPLITTER.jpg,22.0,21.0,5.0,2,7.1,31.0,1,23.8,6.2,4.3,approximate manually traced projected feature
+SPLITTER,Frontsplitter,14,feature_crops/frame_14/17_SPLITTER.jpg,76.6,75.0,9.0,3,-0.0,29.1,2,21.5,22.9,7.6,approximate manually traced projected feature
+SPLITTER,Frontsplitter,15,feature_crops/frame_15/18_SPLITTER.jpg,144.8,143.0,11.0,4,-6.3,29.1,3,22.7,46.6,8.7,approximate manually traced projected feature
+SPLITTER,Frontsplitter,16,feature_crops/frame_16/12_SPLITTER.jpg,193.6,193.0,6.0,4,-5.3,9.5,3,8.5,82.5,4.7,approximate manually traced projected feature
+SHOULDER-L,Linker schouderlijn,2,feature_crops/frame_02/13_SHOULDER-L.jpg,45.9,39.0,12.0,3,-50.2,21.3,2,50.2,15.2,9.4,approximate manually traced projected feature
+SHOULDER-L,Linker schouderlijn,3,feature_crops/frame_03/14_SHOULDER-L.jpg,118.8,118.0,11.0,3,-1.4,8.5,2,10.0,39.7,8.7,approximate manually traced projected feature
+SHOULDER-L,Linker schouderlijn,4,feature_crops/frame_04/14_SHOULDER-L.jpg,185.8,185.0,13.0,4,-0.0,9.0,3,7.6,55.4,10.3,approximate manually traced projected feature
+SHOULDER-L,Linker schouderlijn,5,feature_crops/frame_05/10_SHOULDER-L.jpg,219.6,219.0,14.0,5,-1.4,5.8,4,4.4,63.8,12.2,approximate manually traced projected feature
+SHOULDER-L,Linker schouderlijn,6,feature_crops/frame_06/08_SHOULDER-L.jpg,229.9,229.0,18.0,5,-0.0,7.4,4,7.4,69.4,15.9,approximate manually traced projected feature
+SHOULDER-L,Linker schouderlijn,7,feature_crops/frame_07/07_SHOULDER-L.jpg,186.0,184.0,12.0,5,-17.1,7.9,4,12.5,60.7,9.7,approximate manually traced projected feature
+SHOULDER-L,Linker schouderlijn,8,feature_crops/frame_08/06_SHOULDER-L.jpg,74.7,73.0,8.0,3,-13.2,15.9,2,20.0,31.9,6.6,approximate manually traced projected feature
+SHOULDER-L,Linker schouderlijn,9,feature_crops/frame_09/06_SHOULDER-L.jpg,56.6,29.0,27.0,3,-154.5,-10.0,2,109.7,15.1,20.9,approximate manually traced projected feature
+SILL-L,Linker dorpellijn,2,feature_crops/frame_02/14_SILL-L.jpg,29.3,25.0,15.0,2,26.6,36.0,1,9.5,9.8,11.8,approximate manually traced projected feature
+SILL-L,Linker dorpellijn,3,feature_crops/frame_03/15_SILL-L.jpg,72.3,69.0,19.0,3,-8.7,19.5,2,26.5,23.2,15.1,approximate manually traced projected feature
+SILL-L,Linker dorpellijn,4,feature_crops/frame_04/15_SILL-L.jpg,115.0,113.0,18.0,3,-3.7,13.7,2,14.7,33.8,14.3,approximate manually traced projected feature
+SILL-L,Linker dorpellijn,5,feature_crops/frame_05/11_SILL-L.jpg,157.8,157.0,14.0,4,1.5,8.1,3,4.0,45.8,12.2,approximate manually traced projected feature
+SILL-L,Linker dorpellijn,6,feature_crops/frame_06/11_SILL-L.jpg,147.0,143.0,9.0,4,-54.5,6.5,3,51.8,43.3,8.0,approximate manually traced projected feature
+SILL-L,Linker dorpellijn,7,feature_crops/frame_07/08_SILL-L.jpg,98.0,97.0,10.0,3,-11.7,1.5,2,13.2,32.0,8.1,approximate manually traced projected feature
+SILL-L,Linker dorpellijn,8,feature_crops/frame_08/15_SILL-L.jpg,32.6,30.0,12.0,2,-27.9,-13.0,1,14.9,13.1,9.8,approximate manually traced projected feature
+WINDSHIELD,Voorruit,3,feature_crops/frame_03/03_WINDSHIELD.jpg,76.8,67.0,37.0,3,23.2,34.3,2,11.1,22.6,29.4,approximate manually traced projected feature
+WINDSHIELD,Voorruit,4,feature_crops/frame_04/03_WINDSHIELD.jpg,73.2,67.0,29.0,2,19.0,27.2,1,8.2,20.1,23.0,approximate manually traced projected feature
+WINDSHIELD,Voorruit,5,feature_crops/frame_05/03_WINDSHIELD.jpg,92.4,87.0,30.0,3,7.6,22.3,2,12.4,25.4,26.1,approximate manually traced projected feature
+WINDSHIELD,Voorruit,6,feature_crops/frame_06/03_WINDSHIELD.jpg,82.0,75.0,33.0,2,20.9,26.0,1,5.1,22.7,29.2,approximate manually traced projected feature
+WINDSHIELD,Voorruit,7,feature_crops/frame_07/03_WINDSHIELD.jpg,62.4,57.0,25.0,2,19.7,27.3,1,7.7,18.8,20.2,approximate manually traced projected feature
+WINDSHIELD,Voorruit,12,feature_crops/frame_12/06_WINDSHIELD.jpg,74.3,70.0,25.0,2,-19.9,-19.4,1,0.4,21.2,20.7,approximate manually traced projected feature
+WINDSHIELD,Voorruit,13,feature_crops/frame_13/03_WINDSHIELD.jpg,71.9,67.0,26.0,2,-22.6,-19.5,1,3.1,19.9,22.2,approximate manually traced projected feature
+WINDSHIELD,Voorruit,14,feature_crops/frame_14/06_WINDSHIELD.jpg,108.4,102.0,36.0,3,-25.1,-16.3,2,8.8,31.1,30.5,approximate manually traced projected feature
+WINDSHIELD,Voorruit,15,feature_crops/frame_15/06_WINDSHIELD.jpg,75.4,66.0,36.0,2,-32.2,-24.3,1,7.8,21.5,28.6,approximate manually traced projected feature
+PILLAR-L,Linker dakstijl,3,feature_crops/frame_03/05_PILLAR-L.jpg,59.5,49.0,33.0,3,20.6,40.6,2,10.4,16.5,26.2,approximate manually traced projected feature
+PILLAR-L,Linker dakstijl,4,feature_crops/frame_04/05_PILLAR-L.jpg,77.2,69.0,34.0,3,17.4,28.9,2,11.1,20.7,27.0,approximate manually traced projected feature
+PILLAR-L,Linker dakstijl,5,feature_crops/frame_05/06_PILLAR-L.jpg,44.2,35.0,27.0,2,37.3,38.2,1,0.9,10.2,23.5,approximate manually traced projected feature
+PILLAR-L,Linker dakstijl,6,feature_crops/frame_06/04_PILLAR-L.jpg,61.1,52.0,32.0,2,28.9,34.8,1,5.9,15.8,28.3,approximate manually traced projected feature
+PILLAR-L,Linker dakstijl,7,feature_crops/frame_07/06_PILLAR-L.jpg,40.1,34.0,21.0,2,26.6,35.0,1,8.4,11.2,16.9,approximate manually traced projected feature
+GLASS-SIDE-L,Linker zijruit,3,feature_crops/frame_03/06_GLASS-SIDE-L.jpg,103.2,102.0,15.0,3,4.4,9.9,2,5.1,34.3,11.9,approximate manually traced projected feature
+GLASS-SIDE-L,Linker zijruit,4,feature_crops/frame_04/06_GLASS-SIDE-L.jpg,179.8,179.0,15.0,4,1.7,8.3,3,6.6,53.6,11.9,approximate manually traced projected feature
+GLASS-SIDE-L,Linker zijruit,5,feature_crops/frame_05/04_GLASS-SIDE-L.jpg,219.6,219.0,15.0,5,-0.0,5.9,4,3.5,63.8,13.0,approximate manually traced projected feature
+GLASS-SIDE-L,Linker zijruit,6,feature_crops/frame_06/05_GLASS-SIDE-L.jpg,223.4,223.0,13.0,5,2.5,4.6,4,2.1,67.6,11.5,approximate manually traced projected feature
+GLASS-SIDE-L,Linker zijruit,7,feature_crops/frame_07/04_GLASS-SIDE-L.jpg,137.9,137.0,10.0,4,-9.5,6.2,3,14.2,45.2,8.1,approximate manually traced projected feature
+GLASS-TAIL-L,Linker achterglas,3,feature_crops/frame_03/07_GLASS-TAIL-L.jpg,32.7,29.0,15.0,2,-28.1,-26.6,1,1.5,9.8,11.9,approximate manually traced projected feature
+GLASS-TAIL-L,Linker achterglas,4,feature_crops/frame_04/07_GLASS-TAIL-L.jpg,58.8,56.0,18.0,2,-18.4,-17.1,1,1.3,16.8,14.3,approximate manually traced projected feature
+GLASS-TAIL-L,Linker achterglas,5,feature_crops/frame_05/05_GLASS-TAIL-L.jpg,99.4,96.0,25.0,3,-19.5,-9.5,2,5.1,28.0,21.7,approximate manually traced projected feature
+GLASS-TAIL-L,Linker achterglas,6,feature_crops/frame_06/06_GLASS-TAIL-L.jpg,114.4,112.0,23.0,3,-12.7,-10.3,2,1.8,33.9,20.4,approximate manually traced projected feature
+GLASS-TAIL-L,Linker achterglas,7,feature_crops/frame_07/05_GLASS-TAIL-L.jpg,107.9,104.0,27.0,3,-19.4,-7.7,2,11.7,34.3,21.8,approximate manually traced projected feature
+GLASS-TAIL-L,Linker achterglas,8,feature_crops/frame_08/03_GLASS-TAIL-L.jpg,40.9,17.0,36.0,2,-82.4,-54.5,1,27.9,7.4,29.5,approximate manually traced projected feature
+GLASS-TAIL-L,Linker achterglas,9,feature_crops/frame_09/03_GLASS-TAIL-L.jpg,35.1,17.0,30.0,2,-130.2,-109.4,1,20.8,8.9,23.3,approximate manually traced projected feature
+ARCH-F-L,Linker voorwielkast,3,feature_crops/frame_03/16_ARCH-F-L.jpg,78.9,40.0,35.0,5,-68.2,84.6,4,58.0,13.5,27.8,approximate manually traced projected feature
+ARCH-F-L,Linker voorwielkast,4,feature_crops/frame_04/16_ARCH-F-L.jpg,106.3,61.0,40.0,6,-83.7,74.1,5,38.1,18.3,31.7,approximate manually traced projected feature
+ARCH-F-L,Linker voorwielkast,5,feature_crops/frame_05/14_ARCH-F-L.jpg,110.8,69.0,36.0,7,-79.7,78.1,6,38.8,20.1,31.3,approximate manually traced projected feature
+ARCH-F-L,Linker voorwielkast,6,feature_crops/frame_06/12_ARCH-F-L.jpg,87.2,52.0,33.0,6,-81.3,73.6,5,41.1,15.8,29.2,approximate manually traced projected feature
+ARCH-F-L,Linker voorwielkast,7,feature_crops/frame_07/09_ARCH-F-L.jpg,66.2,29.0,27.0,5,-79.4,77.5,4,53.1,9.6,21.8,approximate manually traced projected feature
+ARCH-R-L,Linker achterwielkast,3,feature_crops/frame_03/17_ARCH-R-L.jpg,58.4,24.0,29.0,4,-75.1,84.3,3,70.2,8.1,23.0,approximate manually traced projected feature
+ARCH-R-L,Linker achterwielkast,4,feature_crops/frame_04/17_ARCH-R-L.jpg,57.6,31.0,28.0,4,-55.3,80.5,3,53.7,9.3,22.2,approximate manually traced projected feature
+ARCH-R-L,Linker achterwielkast,5,feature_crops/frame_05/15_ARCH-R-L.jpg,98.7,58.0,38.0,6,-75.1,84.0,5,34.9,16.9,33.0,approximate manually traced projected feature
+ARCH-R-L,Linker achterwielkast,6,feature_crops/frame_06/13_ARCH-R-L.jpg,97.5,60.0,32.0,6,-76.0,80.0,5,35.0,18.2,28.3,approximate manually traced projected feature
+ARCH-R-L,Linker achterwielkast,7,feature_crops/frame_07/10_ARCH-R-L.jpg,101.3,55.0,38.0,6,-76.8,81.0,5,37.3,18.2,30.6,approximate manually traced projected feature
+ARCH-R-L,Linker achterwielkast,8,feature_crops/frame_08/14_ARCH-R-L.jpg,85.8,25.0,43.0,5,-87.0,87.4,4,87.3,10.9,35.2,approximate manually traced projected feature
+DOOR-F-L,Linkerdeur voor,5,feature_crops/frame_05/12_DOOR-F-L.jpg,53.2,3.0,53.0,2,-96.3,-90.0,1,6.3,0.9,46.1,"low: possible seam, not confirmed"
+DOOR-F-L,Linkerdeur voor,6,feature_crops/frame_06/09_DOOR-F-L.jpg,48.2,4.0,48.0,2,-95.0,-94.6,1,0.4,1.2,42.5,"low: possible seam, not confirmed"
+DOOR-R-L,Linkerdeur achter,5,feature_crops/frame_05/13_DOOR-R-L.jpg,56.9,13.0,55.0,3,-84.8,-69.0,2,11.5,3.8,47.8,"low: possible seam, not confirmed"
+DOOR-R-L,Linkerdeur achter,6,feature_crops/frame_06/10_DOOR-R-L.jpg,53.5,12.0,52.0,2,-105.9,-99.5,1,6.5,3.6,46.0,"low: possible seam, not confirmed"
+WHEEL-F-L,Linkervoorwiel,5,feature_crops/frame_05/17_WHEEL-F-L.jpg,191.1,59.0,63.0,10,-167.5,157.6,10,39.3,17.2,54.8,approximate manually traced projected feature
+WHEEL-R-L,Linker achterwiel,5,feature_crops/frame_05/18_WHEEL-R-L.jpg,178.5,53.0,60.0,10,-166.0,159.4,10,39.7,15.5,52.2,approximate manually traced projected feature
+WB-L,Linker wielbasisprojectie,5,feature_crops/frame_05/19_WB-L.jpg,224.2,224.0,9.0,1,2.3,2.3,0,,65.3,7.8,approximate manually traced projected feature
+WB-L,Linker wielbasisprojectie,6,feature_crops/frame_06/17_WB-L.jpg,200.0,200.0,2.0,1,0.6,0.6,0,,60.6,1.8,approximate manually traced projected feature
+WB-L,Linker wielbasisprojectie,7,feature_crops/frame_07/17_WB-L.jpg,138.2,138.0,7.0,1,-2.9,-2.9,0,,45.5,5.6,approximate manually traced projected feature
+LIGHT-R,Achterlichtstrip,6,feature_crops/frame_06/14_LIGHT-R.jpg,30.8,30.0,7.0,2,10.6,15.9,1,5.3,9.1,6.2,approximate manually traced projected feature
+LIGHT-R,Achterlichtstrip,7,feature_crops/frame_07/11_LIGHT-R.jpg,89.1,89.0,4.0,3,-0.0,3.7,2,3.7,29.4,3.2,approximate manually traced projected feature
+LIGHT-R,Achterlichtstrip,8,feature_crops/frame_08/08_LIGHT-R.jpg,120.0,120.0,1.0,3,-0.0,1.3,2,1.3,52.4,0.8,approximate manually traced projected feature
+LIGHT-R,Achterlichtstrip,9,feature_crops/frame_09/08_LIGHT-R.jpg,147.0,147.0,1.0,4,-2.0,2.0,3,2.0,76.6,0.8,approximate manually traced projected feature
+LIGHT-R,Achterlichtstrip,10,feature_crops/frame_10/08_LIGHT-R.jpg,116.0,116.0,1.0,3,-1.8,-0.0,2,1.8,45.5,0.8,approximate manually traced projected feature
+LIGHT-R,Achterlichtstrip,11,feature_crops/frame_11/08_LIGHT-R.jpg,80.1,80.0,2.0,3,-2.0,2.7,2,4.7,26.8,1.6,approximate manually traced projected feature
+LIGHT-R,Achterlichtstrip,12,feature_crops/frame_12/14_LIGHT-R.jpg,28.5,28.0,5.0,2,-13.0,-7.6,1,5.4,8.5,4.1,approximate manually traced projected feature
+DIFFUSER,Diffuser,6,feature_crops/frame_06/16_DIFFUSER.jpg,33.4,29.0,13.0,2,9.0,45.0,1,36.0,8.8,11.5,approximate manually traced projected feature
+DIFFUSER,Diffuser,7,feature_crops/frame_07/15_DIFFUSER.jpg,188.2,85.0,34.0,5,-177.8,4.2,4,111.8,28.1,27.4,approximate manually traced projected feature
+DIFFUSER,Diffuser,8,feature_crops/frame_08/12_DIFFUSER.jpg,351.1,160.0,37.0,6,-179.1,147.7,6,109.3,69.9,30.3,approximate manually traced projected feature
+DIFFUSER,Diffuser,9,feature_crops/frame_09/13_DIFFUSER.jpg,373.6,164.0,39.0,6,-180.0,115.0,6,65.0,85.4,30.2,approximate manually traced projected feature
+DIFFUSER,Diffuser,10,feature_crops/frame_10/13_DIFFUSER.jpg,343.1,151.0,34.0,6,-180.0,137.3,6,90.8,59.2,27.6,approximate manually traced projected feature
+DIFFUSER,Diffuser,11,feature_crops/frame_11/11_DIFFUSER.jpg,261.4,115.0,35.0,6,-166.0,179.1,6,132.7,38.5,28.5,approximate manually traced projected feature
+DIFFUSER,Diffuser,12,feature_crops/frame_12/16_DIFFUSER.jpg,62.4,54.0,31.0,3,-34.5,-24.2,2,10.3,16.4,25.6,approximate manually traced projected feature
+REAR-PANEL,Achterpaneel,7,feature_crops/frame_07/14_REAR-PANEL.jpg,236.7,89.0,37.0,4,-175.8,95.0,4,99.3,29.4,29.8,approximate manually traced projected feature
+REAR-PANEL,Achterpaneel,8,feature_crops/frame_08/11_REAR-PANEL.jpg,313.0,122.0,37.0,4,-179.1,88.4,4,92.5,53.3,30.3,approximate manually traced projected feature
+REAR-PANEL,Achterpaneel,9,feature_crops/frame_09/11_REAR-PANEL.jpg,349.1,147.0,33.0,4,-180.0,100.3,4,100.3,76.6,25.6,approximate manually traced projected feature
+REAR-PANEL,Achterpaneel,10,feature_crops/frame_10/11_REAR-PANEL.jpg,324.3,135.0,35.0,4,-180.0,83.5,4,113.2,52.9,28.5,approximate manually traced projected feature
+REAR-PANEL,Achterpaneel,11,feature_crops/frame_11/10_REAR-PANEL.jpg,224.6,84.0,34.0,4,-83.3,177.1,4,99.6,28.1,27.6,approximate manually traced projected feature
+PLATE,Kentekenplaatzone,7,feature_crops/frame_07/16_PLATE.jpg,100.2,32.0,21.0,4,-176.2,93.0,4,96.6,10.6,16.9,approximate manually traced projected feature
+PLATE,Kentekenplaatzone,8,feature_crops/frame_08/13_PLATE.jpg,118.0,40.0,19.0,4,-180.0,90.0,4,90.0,17.5,15.6,approximate manually traced projected feature
+PLATE,Kentekenplaatzone,9,feature_crops/frame_09/12_PLATE.jpg,142.0,53.0,18.0,4,-180.0,90.0,4,90.0,27.6,14.0,approximate manually traced projected feature
+PLATE,Kentekenplaatzone,10,feature_crops/frame_10/12_PLATE.jpg,130.0,46.0,19.0,4,-180.0,90.0,4,90.0,18.0,15.4,approximate manually traced projected feature
+GLASS-TAIL-R,Rechter achterglas,8,feature_crops/frame_08/04_GLASS-TAIL-R.jpg,51.3,40.0,32.0,2,-41.8,-35.5,1,6.3,17.5,26.2,approximate manually traced projected feature
+GLASS-TAIL-R,Rechter achterglas,9,feature_crops/frame_09/04_GLASS-TAIL-R.jpg,36.2,19.0,30.0,2,-69.4,-47.1,1,22.3,9.9,23.3,approximate manually traced projected feature
+GLASS-TAIL-R,Rechter achterglas,10,feature_crops/frame_10/03_GLASS-TAIL-R.jpg,96.3,96.0,4.0,3,-6.8,5.4,2,6.8,37.6,3.3,approximate manually traced projected feature
+GLASS-TAIL-R,Rechter achterglas,11,feature_crops/frame_11/04_GLASS-TAIL-R.jpg,89.5,84.0,31.0,2,19.9,20.7,1,0.8,28.1,25.2,approximate manually traced projected feature
+GLASS-TAIL-R,Rechter achterglas,12,feature_crops/frame_12/03_GLASS-TAIL-R.jpg,87.9,85.0,22.0,2,12.4,16.5,1,4.1,25.8,18.2,approximate manually traced projected feature
+GLASS-TAIL-R,Rechter achterglas,13,feature_crops/frame_13/04_GLASS-TAIL-R.jpg,80.5,77.0,23.0,2,13.2,19.2,1,6.0,22.9,19.7,approximate manually traced projected feature
+GLASS-TAIL-R,Rechter achterglas,14,feature_crops/frame_14/03_GLASS-TAIL-R.jpg,69.6,66.0,22.0,2,16.9,20.0,1,3.1,20.1,18.6,approximate manually traced projected feature
+GLASS-TAIL-R,Rechter achterglas,15,feature_crops/frame_15/03_GLASS-TAIL-R.jpg,57.0,52.0,23.0,2,19.1,28.3,1,9.2,16.9,18.3,approximate manually traced projected feature
+GLASS-REAR,Achterruit,8,feature_crops/frame_08/05_GLASS-REAR.jpg,114.1,114.0,4.0,3,-0.0,3.5,2,3.5,49.8,3.3,approximate manually traced projected feature
+GLASS-REAR,Achterruit,9,feature_crops/frame_09/05_GLASS-REAR.jpg,132.1,132.0,2.0,4,-3.6,3.6,3,3.6,68.8,1.6,approximate manually traced projected feature
+GLASS-REAR,Achterruit,10,feature_crops/frame_10/04_GLASS-REAR.jpg,216.9,155.0,37.0,7,-142.9,31.3,6,136.0,60.8,30.1,approximate manually traced projected feature
+GLASS-REAR,Achterruit,11,feature_crops/frame_11/03_GLASS-REAR.jpg,238.3,145.0,31.0,6,-160.1,19.9,5,159.3,48.5,25.2,approximate manually traced projected feature
+SHOULDER-R,Rechter schouderlijn,8,feature_crops/frame_08/07_SHOULDER-R.jpg,31.4,25.0,14.0,2,-52.4,-3.8,1,48.6,10.9,11.5,approximate manually traced projected feature
+SHOULDER-R,Rechter schouderlijn,9,feature_crops/frame_09/07_SHOULDER-R.jpg,55.7,29.0,27.0,3,-169.4,-25.5,2,109.1,15.1,20.9,approximate manually traced projected feature
+SHOULDER-R,Rechter schouderlijn,10,feature_crops/frame_10/07_SHOULDER-R.jpg,124.4,122.0,11.0,4,-22.6,12.4,3,13.9,47.8,8.9,approximate manually traced projected feature
+SHOULDER-R,Rechter schouderlijn,11,feature_crops/frame_11/07_SHOULDER-R.jpg,201.6,201.0,12.0,4,-5.2,4.6,3,8.4,67.2,9.8,approximate manually traced projected feature
+SHOULDER-R,Rechter schouderlijn,12,feature_crops/frame_12/08_SHOULDER-R.jpg,265.7,265.0,15.0,6,-8.1,2.4,5,4.3,80.3,12.4,approximate manually traced projected feature
+SHOULDER-R,Rechter schouderlijn,13,feature_crops/frame_13/09_SHOULDER-R.jpg,271.4,270.0,20.0,6,-14.9,-1.2,5,11.1,80.4,17.1,approximate manually traced projected feature
+SHOULDER-R,Rechter schouderlijn,14,feature_crops/frame_14/09_SHOULDER-R.jpg,223.0,222.0,18.0,5,-10.7,-2.3,4,7.9,67.7,15.3,approximate manually traced projected feature
+SHOULDER-R,Rechter schouderlijn,15,feature_crops/frame_15/10_SHOULDER-R.jpg,130.2,126.0,29.0,4,-27.8,-7.9,3,19.9,41.0,23.0,approximate manually traced projected feature
+SHOULDER-R,Rechter schouderlijn,16,feature_crops/frame_16/13_SHOULDER-R.jpg,40.5,24.0,25.0,3,-72.6,20.0,2,68.3,10.3,19.7,approximate manually traced projected feature
+OUTLET-1,Achteropening 1,9,feature_crops/frame_09/14_OUTLET-1.jpg,27.7,8.0,9.0,6,-180.0,111.8,6,68.2,4.2,7.0,approximate manually traced projected feature
+OUTLET-2,Achteropening 2,9,feature_crops/frame_09/15_OUTLET-2.jpg,27.7,8.0,9.0,6,-180.0,111.8,6,68.2,4.2,7.0,approximate manually traced projected feature
+OUTLET-3,Achteropening 3,9,feature_crops/frame_09/16_OUTLET-3.jpg,27.7,8.0,9.0,6,-180.0,111.8,6,68.2,4.2,7.0,approximate manually traced projected feature
+OUTLET-4,Achteropening 4,9,feature_crops/frame_09/17_OUTLET-4.jpg,27.7,8.0,9.0,6,-180.0,111.8,6,68.2,4.2,7.0,approximate manually traced projected feature
+PILLAR-R,Rechter dakstijl,10,feature_crops/frame_10/05_PILLAR-R.jpg,55.5,51.0,21.0,2,-30.5,-17.9,1,12.5,20.0,17.1,approximate manually traced projected feature
+PILLAR-R,Rechter dakstijl,11,feature_crops/frame_11/06_PILLAR-R.jpg,47.8,43.0,14.0,2,-12.8,33.7,1,46.5,14.4,11.4,approximate manually traced projected feature
+PILLAR-R,Rechter dakstijl,12,feature_crops/frame_12/05_PILLAR-R.jpg,56.0,49.0,17.0,2,-16.5,37.7,1,54.2,14.8,14.0,approximate manually traced projected feature
+PILLAR-R,Rechter dakstijl,13,feature_crops/frame_13/06_PILLAR-R.jpg,39.2,33.0,16.0,2,-12.1,40.1,1,52.2,9.8,13.7,approximate manually traced projected feature
+PILLAR-R,Rechter dakstijl,14,feature_crops/frame_14/05_PILLAR-R.jpg,69.9,61.0,34.0,2,149.3,152.7,1,3.3,18.6,28.8,approximate manually traced projected feature
+PILLAR-R,Rechter dakstijl,15,feature_crops/frame_15/05_PILLAR-R.jpg,63.9,52.0,37.0,2,142.5,147.5,1,5.0,16.9,29.4,approximate manually traced projected feature
+GLASS-SIDE-R,Rechter zijruit,10,feature_crops/frame_10/06_GLASS-SIDE-R.jpg,84.4,84.0,5.0,2,-1.2,8.1,1,9.3,32.9,4.1,approximate manually traced projected feature
+GLASS-SIDE-R,Rechter zijruit,11,feature_crops/frame_11/05_GLASS-SIDE-R.jpg,178.4,178.0,7.0,4,-4.7,4.7,3,8.2,59.5,5.7,approximate manually traced projected feature
+GLASS-SIDE-R,Rechter zijruit,12,feature_crops/frame_12/04_GLASS-SIDE-R.jpg,224.6,224.0,9.0,5,-6.1,6.3,4,5.1,67.9,7.4,approximate manually traced projected feature
+GLASS-SIDE-R,Rechter zijruit,13,feature_crops/frame_13/05_GLASS-SIDE-R.jpg,208.5,208.0,9.0,5,-6.2,3.8,4,3.8,61.9,7.7,approximate manually traced projected feature
+GLASS-SIDE-R,Rechter zijruit,14,feature_crops/frame_14/04_GLASS-SIDE-R.jpg,184.4,184.0,10.0,4,-5.2,-0.0,3,3.6,56.1,8.5,approximate manually traced projected feature
+GLASS-SIDE-R,Rechter zijruit,15,feature_crops/frame_15/04_GLASS-SIDE-R.jpg,111.1,110.0,15.0,3,-10.2,-5.0,2,2.7,35.8,11.9,approximate manually traced projected feature
+SILL-R,Rechter dorpellijn,10,feature_crops/frame_10/14_SILL-R.jpg,56.1,55.0,11.0,3,8.7,14.0,2,5.3,21.6,8.9,approximate manually traced projected feature
+SILL-R,Rechter dorpellijn,11,feature_crops/frame_11/12_SILL-R.jpg,100.6,100.0,9.0,3,-2.0,9.5,2,6.9,33.4,7.3,approximate manually traced projected feature
+SILL-R,Rechter dorpellijn,12,feature_crops/frame_12/11_SILL-R.jpg,141.3,140.0,10.0,4,-11.9,11.3,3,9.0,42.4,8.3,approximate manually traced projected feature
+SILL-R,Rechter dorpellijn,13,feature_crops/frame_13/12_SILL-R.jpg,158.5,157.0,9.0,4,-12.3,10.8,3,13.3,46.7,7.7,approximate manually traced projected feature
+SILL-R,Rechter dorpellijn,14,feature_crops/frame_14/11_SILL-R.jpg,135.6,134.0,11.0,3,-12.2,9.3,2,12.8,40.9,9.3,approximate manually traced projected feature
+SILL-R,Rechter dorpellijn,15,feature_crops/frame_15/11_SILL-R.jpg,75.3,72.0,21.0,3,-23.2,-11.8,2,8.7,23.5,16.7,approximate manually traced projected feature
+SILL-R,Rechter dorpellijn,16,feature_crops/frame_16/15_SILL-R.jpg,32.3,26.0,19.0,2,-39.8,-32.7,1,7.1,11.1,15.0,approximate manually traced projected feature
+ARCH-R-R,Rechter achterwielkast,10,feature_crops/frame_10/15_ARCH-R-R.jpg,89.8,31.0,41.0,6,-90.0,86.8,5,71.6,12.2,33.3,approximate manually traced projected feature
+ARCH-R-R,Rechter achterwielkast,11,feature_crops/frame_11/13_ARCH-R-R.jpg,107.7,57.0,41.0,6,-80.5,79.2,5,41.8,19.1,33.3,approximate manually traced projected feature
+ARCH-R-R,Rechter achterwielkast,12,feature_crops/frame_12/12_ARCH-R-R.jpg,114.2,71.0,38.0,6,-69.1,79.2,5,34.1,21.5,31.4,approximate manually traced projected feature
+ARCH-R-R,Rechter achterwielkast,13,feature_crops/frame_13/13_ARCH-R-R.jpg,125.0,74.0,45.0,7,-90.0,78.7,6,36.0,22.0,38.5,approximate manually traced projected feature
+ARCH-R-R,Rechter achterwielkast,14,feature_crops/frame_14/12_ARCH-R-R.jpg,82.8,43.0,34.0,6,-81.9,82.9,5,38.9,13.1,28.8,approximate manually traced projected feature
+ARCH-R-R,Rechter achterwielkast,15,feature_crops/frame_15/12_ARCH-R-R.jpg,68.0,27.0,32.0,5,-82.9,82.4,4,65.4,8.8,25.4,approximate manually traced projected feature
+ARCH-F-R,Rechter voorwielkast,10,feature_crops/frame_10/16_ARCH-F-R.jpg,48.0,15.0,25.0,4,-75.1,86.8,3,85.4,5.9,20.3,approximate manually traced projected feature
+ARCH-F-R,Rechter voorwielkast,11,feature_crops/frame_11/14_ARCH-F-R.jpg,71.6,31.0,29.0,5,-78.7,83.7,4,65.3,10.4,23.6,approximate manually traced projected feature
+ARCH-F-R,Rechter voorwielkast,12,feature_crops/frame_12/13_ARCH-F-R.jpg,80.3,50.0,28.0,5,-60.9,76.8,4,40.4,15.2,23.1,approximate manually traced projected feature
+ARCH-F-R,Rechter voorwielkast,13,feature_crops/frame_13/14_ARCH-F-R.jpg,103.0,63.0,35.0,6,-78.7,75.3,5,34.7,18.8,29.9,approximate manually traced projected feature
+ARCH-F-R,Rechter voorwielkast,14,feature_crops/frame_14/13_ARCH-F-R.jpg,101.8,60.0,38.0,6,-80.0,74.5,5,37.9,18.3,32.2,approximate manually traced projected feature
+ARCH-F-R,Rechter voorwielkast,15,feature_crops/frame_15/13_ARCH-F-R.jpg,99.2,45.0,40.0,6,-86.4,80.5,5,44.3,14.7,31.7,approximate manually traced projected feature
+ARCH-F-R,Rechter voorwielkast,16,feature_crops/frame_16/14_ARCH-F-R.jpg,81.9,23.0,48.0,5,-90.0,83.3,4,96.3,9.8,37.8,approximate manually traced projected feature
+WB-R,Rechter wielbasisprojectie,11,feature_crops/frame_11/15_WB-R.jpg,138.6,138.0,13.0,1,5.4,5.4,0,,46.2,10.6,approximate manually traced projected feature
+WB-R,Rechter wielbasisprojectie,12,feature_crops/frame_12/17_WB-R.jpg,208.2,208.0,10.0,1,2.8,2.8,0,,63.0,8.3,approximate manually traced projected feature
+WB-R,Rechter wielbasisprojectie,13,feature_crops/frame_13/17_WB-R.jpg,226.0,226.0,0.0,1,-0.0,-0.0,0,,67.3,0.0,approximate manually traced projected feature
+WB-R,Rechter wielbasisprojectie,14,feature_crops/frame_14/18_WB-R.jpg,192.0,192.0,4.0,1,-1.2,-1.2,0,,58.5,3.4,approximate manually traced projected feature
+WB-R,Rechter wielbasisprojectie,15,feature_crops/frame_15/19_WB-R.jpg,116.6,115.0,19.0,1,-9.4,-9.4,0,,37.5,15.1,approximate manually traced projected feature
+DOOR-R-R,Rechterdeur achter,12,feature_crops/frame_12/09_DOOR-R-R.jpg,61.6,25.0,55.0,2,-76.9,-54.2,1,22.6,7.6,45.5,"low: possible seam, not confirmed"
+DOOR-R-R,Rechterdeur achter,13,feature_crops/frame_13/10_DOOR-R-R.jpg,56.7,20.0,53.0,2,-71.0,-66.8,1,4.2,6.0,45.3,"low: possible seam, not confirmed"
+DOOR-R-R,Rechterdeur achter,14,feature_crops/frame_14/10_DOOR-R-R.jpg,48.7,8.0,48.0,2,-81.6,-79.2,1,2.4,2.4,40.7,"low: possible seam, not confirmed"
+DOOR-F-R,Rechterdeur voor,12,feature_crops/frame_12/10_DOOR-F-R.jpg,51.1,2.0,51.0,2,-94.4,-87.7,1,6.7,0.6,42.1,"low: possible seam, not confirmed"
+DOOR-F-R,Rechterdeur voor,13,feature_crops/frame_13/11_DOOR-F-R.jpg,51.8,9.0,51.0,2,-81.6,-78.2,1,3.3,2.7,43.6,"low: possible seam, not confirmed"
+WHEEL-R-R,Rechter achterwiel,13,feature_crops/frame_13/15_WHEEL-R-R.jpg,209.5,65.0,70.0,11,-146.3,174.0,11,39.7,19.3,59.8,approximate manually traced projected feature
+WHEEL-F-R,Rechter voorwiel,13,feature_crops/frame_13/16_WHEEL-F-R.jpg,190.1,58.0,65.0,11,-147.3,170.0,11,42.7,17.3,55.6,approximate manually traced projected feature
