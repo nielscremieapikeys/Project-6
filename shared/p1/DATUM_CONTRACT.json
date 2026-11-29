@@ -1,0 +1,83 @@
+{
+  "schema": "project6-p1-datum-v1",
+  "release": "P1-A",
+  "status": "PROVISIONAL_WORKING_HYPOTHESIS_NOT_FACTORY_MEASUREMENT_OR_LOCK",
+  "source_p0_main": "43f0f5aaf59a037c7afd0e02cb70d55aa9bcb799",
+  "source_paths": [
+    "shared/COORDINATES.json",
+    "shared/DIMENSIONS.json",
+    "shared/p0/CAMERA_AND_COORDINATE_HARMONIZATION.md"
+  ],
+  "units": "m",
+  "axes": {
+    "origin": "vehicle envelope longitudinal midpoint at ground",
+    "right": "+X",
+    "up": "+Y",
+    "forward": "-Z",
+    "blender_transform": "(x,y,z) -> (x,-z,y)"
+  },
+  "envelope": {
+    "x": [
+      -1,
+      1
+    ],
+    "y": [
+      0,
+      1.172
+    ],
+    "z": [
+      -2.25,
+      2.25
+    ],
+    "ground_clearance_hypothesis": 0.105
+  },
+  "axles": {
+    "front": {
+      "z": -1.411,
+      "radius": 0.359,
+      "track": 1.63,
+      "tire_width": 0.255
+    },
+    "rear": {
+      "z": 1.478,
+      "radius": 0.386,
+      "track": 1.63,
+      "tire_width": 0.29
+    }
+  },
+  "wheel_centers": {
+    "front_left": [
+      -0.815,
+      0.359,
+      -1.411
+    ],
+    "front_right": [
+      0.815,
+      0.359,
+      -1.411
+    ],
+    "rear_left": [
+      -0.815,
+      0.386,
+      1.478
+    ],
+    "rear_right": [
+      0.815,
+      0.386,
+      1.478
+    ]
+  },
+  "wheelbase": 2.889,
+  "overhangs": {
+    "front": 0.839,
+    "rear": 0.772
+  },
+  "interface_status": "unlocked; shared datum only; panel boundaries and interfaces require joint review",
+  "physical_calibration": null,
+  "hidden_geometry": null,
+  "validation": {
+    "runtime": "JavaScript arithmetic",
+    "checks": 10,
+    "passed": 10
+  }
+}
