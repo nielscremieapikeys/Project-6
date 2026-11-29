@@ -1,0 +1,610 @@
+{
+  "source_main_commit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "rule": "Original photos primary; each image has its own pixel coordinate system.",
+  "images": [
+    {
+      "key": "front",
+      "file": "roadster-front-photo.webp",
+      "width_px": 275,
+      "height_px": 169,
+      "git_blob_sha1": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "expected_atlas_blob_sha1": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "measures": [
+        [
+          "Zichtbare frontbreedte",
+          213,
+          "px"
+        ],
+        [
+          "Centrale motorkaprand",
+          144,
+          "px"
+        ],
+        [
+          "Kaprand / frontbreedte",
+          67.6,
+          "%"
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "FRONT-01",
+          "category": "silhouette",
+          "label": "Buitencontour neus",
+          "path": "M29 139 Q26 107 29 91 L40 76 L49 76 M228 76 Q240 98 241 139 M29 139 L31 155 Q37 163 64 164 L211 164 Q238 161 240 142",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "FRONT-02",
+          "category": "glass",
+          "label": "Dak en bovenrand voorruit",
+          "path": "M48 76 Q61 55 80 40 Q127 34 181 39 Q207 53 220 77",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "FRONT-03",
+          "category": "glass",
+          "label": "Ondergrens donkere voorruit",
+          "path": "M49 76 L83 83 L188 83 L220 77",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "FRONT-08",
+          "category": "panel",
+          "label": "Linker verhoogde buitenplaat",
+          "path": "M40 76 L82 83 L63 119 L58 139 L29 139",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "FRONT-09",
+          "category": "panel",
+          "label": "Rechter verhoogde buitenplaat",
+          "path": "M228 76 L188 83 L207 119 L213 139 L241 139",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "FRONT-19",
+          "category": "uncertain",
+          "label": "Donkere zijranden: band/bumperdetails niet betrouwbaar scheidbaar",
+          "path": "M28 139 L30 161 M241 139 L239 161",
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "key": "side",
+      "file": "01-side.webp",
+      "width_px": 342,
+      "height_px": 130,
+      "git_blob_sha1": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "expected_atlas_blob_sha1": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "measures": [
+        [
+          "Wielbasis in beeld",
+          220,
+          "px"
+        ],
+        [
+          "Zichtbare lengtespan",
+          339,
+          "px"
+        ],
+        [
+          "Wielbasis / zichtbare lengte",
+          64.9,
+          "%"
+        ],
+        [
+          "Voorste wiel diameter (schatting)",
+          54,
+          "px"
+        ],
+        [
+          "Achterste wiel diameter (schatting)",
+          56,
+          "px"
+        ],
+        [
+          "Zichtbare dakhoogte boven grond",
+          90,
+          "px"
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "SIDE-01",
+          "category": "silhouette",
+          "label": "Bovenste carrosserie- en dakcontour",
+          "path": "M0 80 Q19 67 43 59 L91 40 Q127 24 154 25 Q213 23 264 34 L306 40 L337 44",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "SIDE-03",
+          "category": "silhouette",
+          "label": "Onderste zichtbare contour",
+          "path": "M0 99 L36 107 M89 113 L254 112 M307 108 L337 97",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "SIDE-09",
+          "category": "panel",
+          "label": "Doorlopende schouderlijn",
+          "path": "M87 64 Q145 54 211 51 Q274 43 337 45",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "SIDE-11",
+          "category": "panel",
+          "label": "Grote centrale deurhuid",
+          "path": "M92 65 Q153 56 211 52 L243 51 Q250 67 241 93 L101 98 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "SIDE-12",
+          "category": "uncertain",
+          "label": "Voorste en achterste deurnaad: slechts voorlopige zichtbare begrenzingen",
+          "path": "M99 64 L100 97 M243 52 Q250 71 241 93",
+          "confidence": "low"
+        },
+        {
+          "id": "SIDE-13",
+          "category": "panel",
+          "label": "Achterste schouder boven wiel",
+          "path": "M211 51 Q255 38 278 43 Q306 44 337 45",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "SIDE-14",
+          "category": "aero",
+          "label": "Zwarte verzonken dorpel",
+          "path": "M91 99 Q162 101 239 94 L255 107 L251 112 L91 113 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "SIDE-15",
+          "category": "wheel",
+          "label": "Voorste wielkastboog",
+          "path": "M34 90 Q35 61 62 59 Q87 59 93 89",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "SIDE-16",
+          "category": "wheel",
+          "label": "Achterste wielkastboog",
+          "path": "M252 85 Q253 56 282 55 Q311 57 314 84",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "SIDE-21",
+          "category": "datum",
+          "label": "Wielcentra en geprojecteerde wielbasis",
+          "path": "M62 88 L282 86",
+          "confidence": "approximate pixel estimate"
+        },
+        {
+          "id": "SIDE-22",
+          "category": "datum",
+          "label": "Zichtbare dakhoogte en grondlijn",
+          "path": "M151 25 L151 115 M0 115 L341 115",
+          "confidence": "approximate pixel estimate"
+        },
+        {
+          "id": "SIDE-23",
+          "category": "light",
+          "label": "Kleine zijmarkering/heldere neuszone",
+          "path": "M0 79 L18 75 M98 65 L109 64",
+          "confidence": "visible visual estimate"
+        }
+      ]
+    },
+    {
+      "key": "quarter",
+      "file": "02-rear-quarter.webp",
+      "width_px": 342,
+      "height_px": 123,
+      "git_blob_sha1": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "expected_atlas_blob_sha1": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "measures": [
+        [
+          "Zichtbare achterlichtlijn",
+          96,
+          "px"
+        ],
+        [
+          "Geprojecteerde afstand wielcentra",
+          162,
+          "px"
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "QUARTER-01",
+          "category": "silhouette",
+          "label": "Bovencontour van neus naar dak",
+          "path": "M1 66 Q17 43 46 32 L103 9 Q137 4 162 7 L210 13 L258 23 L339 30",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "QUARTER-06",
+          "category": "panel",
+          "label": "Schouderlijn van deur tot achterzijde",
+          "path": "M32 48 Q106 39 166 37 Q202 32 241 30 L338 30",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "QUARTER-07",
+          "category": "panel",
+          "label": "Groot linker deurvlak",
+          "path": "M43 48 Q98 43 151 37 L170 39 L164 80 L48 85",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "QUARTER-08",
+          "category": "panel",
+          "label": "Achterste schoudervolume",
+          "path": "M156 37 Q184 25 210 20 L258 24 L338 30 L242 35",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "QUARTER-12",
+          "category": "aero",
+          "label": "Diagonale overgang naar zwarte bumper",
+          "path": "M243 44 L233 61 L249 78 L332 72 L340 49",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "QUARTER-16",
+          "category": "aero",
+          "label": "Zwarte dorpel onder deur",
+          "path": "M41 86 Q99 90 157 83 L163 103 L45 99",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "QUARTER-17",
+          "category": "wheel",
+          "label": "Voorwiel en wielkast",
+          "path": "M20 44 Q40 43 43 68 Q42 94 23 99 Q2 96 2 71 Q2 53 20 44",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "QUARTER-18",
+          "category": "wheel",
+          "label": "Achterwiel en wielkast",
+          "path": "M180 57 Q204 54 207 82 Q207 113 185 116 Q159 112 159 86 Q159 64 180 57",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "QUARTER-20",
+          "category": "datum",
+          "label": "Geprojecteerde wielcentra, niet echte wielbasis",
+          "path": "M22 72 L183 86",
+          "confidence": "approximate pixel estimate"
+        },
+        {
+          "id": "QUARTER-21",
+          "category": "uncertain",
+          "label": "Zwarte achteronderzijde: afzonderlijke vinnen niet volledig zichtbaar",
+          "path": "M252 80 L327 74 L315 90",
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "key": "doors",
+      "file": "03-doors-open.webp",
+      "width_px": 658,
+      "height_px": 465,
+      "git_blob_sha1": "2bb59552362194251c5258706001e6d870f13a9b",
+      "expected_atlas_blob_sha1": "2bb59552362194251c5258706001e6d870f13a9b",
+      "measures": [
+        [
+          "Zichtbare neusbreedte",
+          426,
+          "px"
+        ],
+        [
+          "Zichtbare lichtstripspan",
+          328,
+          "px"
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "DOORS-01",
+          "category": "silhouette",
+          "label": "Zichtbare voorkant carrosserie",
+          "path": "M160 212 Q119 252 117 315 Q118 389 164 420 L495 419 Q543 392 543 320 Q542 260 504 217",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "DOORS-07",
+          "category": "glass",
+          "label": "Donkere voorruit / cabineopening",
+          "path": "M179 252 Q150 243 171 215 L219 157 Q331 124 440 157 L488 215 Q510 244 476 252 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "DOORS-09",
+          "category": "panel",
+          "label": "Geopende linker deur: buitencontour",
+          "path": "M126 99 L158 61 L234 28 L296 56 L293 137 L250 174 L160 244 L128 241 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "DOORS-10",
+          "category": "panel",
+          "label": "Geopende rechter deur: buitencontour",
+          "path": "M362 56 L424 27 L494 55 L531 98 L532 240 L504 242 L406 174 L366 138 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "DOORS-11",
+          "category": "glass",
+          "label": "Linker deurglas/donkere binnenzone",
+          "path": "M160 62 L234 31 L271 47 L274 130 L248 158 L164 205 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "DOORS-12",
+          "category": "glass",
+          "label": "Rechter deurglas/donkere binnenzone",
+          "path": "M424 30 L487 56 L491 203 L408 158 L382 130 L385 47 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "DOORS-13",
+          "category": "panel",
+          "label": "Linker zilveren buitenrand geopende deur",
+          "path": "M126 99 L158 61 L164 205 L160 244 L128 241 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "DOORS-14",
+          "category": "panel",
+          "label": "Rechter zilveren buitenrand geopende deur",
+          "path": "M494 55 L531 98 L532 240 L504 242 L491 203 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "DOORS-15",
+          "category": "uncertain",
+          "label": "Mogelijke draaizones deur; scharnier zelf niet zichtbaar",
+          "path": "M250 151 L293 137 M366 138 L408 151",
+          "confidence": "low"
+        },
+        {
+          "id": "DOORS-16",
+          "category": "uncertain",
+          "label": "Cabine en stoelen sterk in schaduw; geen betrouwbare contouren",
+          "path": "M223 180 L435 180 L476 247 L180 247 Z",
+          "confidence": "low"
+        },
+        {
+          "id": "DOORS-17",
+          "category": "datum",
+          "label": "Beeldmiddenas",
+          "path": "M329 20 L329 434",
+          "confidence": "approximate pixel estimate"
+        },
+        {
+          "id": "DOORS-18",
+          "category": "datum",
+          "label": "Zichtbare voorste carrosseriebreedte (ongeveer 426 px)",
+          "path": "M117 326 L543 326",
+          "confidence": "approximate pixel estimate"
+        }
+      ]
+    },
+    {
+      "key": "top",
+      "file": "05-top.webp",
+      "width_px": 288,
+      "height_px": 127,
+      "git_blob_sha1": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "expected_atlas_blob_sha1": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "measures": [
+        [
+          "Zichtbare lengte",
+          235,
+          "px"
+        ],
+        [
+          "Zichtbare breedte",
+          105,
+          "px"
+        ],
+        [
+          "Lengte / breedte in beeld",
+          2.24,
+          "ratio"
+        ],
+        [
+          "Voorste glasbreedte",
+          81,
+          "px"
+        ],
+        [
+          "Achterste glasbreedte",
+          26,
+          "px"
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "TOP-01",
+          "category": "silhouette",
+          "label": "Volledige zichtbare bovencontour",
+          "path": "M26 42 Q28 23 45 19 L79 13 L202 10 L250 14 Q260 22 260 38 L260 90 Q259 106 247 112 L77 115 Q44 114 32 101 Q24 88 25 63 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "TOP-04",
+          "category": "glass",
+          "label": "Glazen cockpit volledige omtrek",
+          "path": "M74 23 Q118 20 166 28 L238 49 L241 75 L169 95 Q119 106 74 104 Q59 90 60 64 Q60 38 74 23 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "TOP-08",
+          "category": "panel",
+          "label": "Linker smalle carrosserieschouder boven glas",
+          "path": "M79 13 L202 10 L250 14 L238 49 L166 28 Q118 20 74 23",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "TOP-09",
+          "category": "panel",
+          "label": "Rechter carrosserieschouder onder glas",
+          "path": "M74 104 Q119 106 169 95 L241 75 L247 112 L77 115",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "TOP-11",
+          "category": "panel",
+          "label": "Achterste diagonale ontwerpgrenzen",
+          "path": "M202 10 L238 49 M202 113 L241 75",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "TOP-12",
+          "category": "uncertain",
+          "label": "Middenlijn over glas, donker: exacte paneelnaad niet bevestigd",
+          "path": "M60 64 L241 64",
+          "confidence": "low"
+        },
+        {
+          "id": "TOP-13",
+          "category": "datum",
+          "label": "Longitudinale beeldmiddenas",
+          "path": "M25 64 L260 64",
+          "confidence": "approximate pixel estimate"
+        },
+        {
+          "id": "TOP-14",
+          "category": "datum",
+          "label": "Zichtbare lengte 235 px en breedte 105 px",
+          "path": "M25 64 L260 64 M150 10 L150 115",
+          "confidence": "approximate pixel estimate"
+        },
+        {
+          "id": "TOP-15",
+          "category": "datum",
+          "label": "Cockpitbreedte bij voorste glaszone",
+          "path": "M74 23 L74 104",
+          "confidence": "approximate pixel estimate"
+        },
+        {
+          "id": "TOP-16",
+          "category": "datum",
+          "label": "Achterste glasbreedte",
+          "path": "M240 49 L240 75",
+          "confidence": "approximate pixel estimate"
+        }
+      ]
+    },
+    {
+      "key": "rear",
+      "file": "06-rear.webp",
+      "width_px": 179,
+      "height_px": 159,
+      "git_blob_sha1": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "expected_atlas_blob_sha1": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "measures": [
+        [
+          "Zichtbare achterlichtspan",
+          145,
+          "px"
+        ],
+        [
+          "Glasbreedte aan onderrand",
+          41,
+          "px"
+        ],
+        [
+          "Achterruit onderrand / lichtstripspan",
+          28.3,
+          "%"
+        ]
+      ],
+      "annotations": [
+        {
+          "id": "REAR-01",
+          "category": "silhouette",
+          "label": "Zichtbare achter- en dakcontour",
+          "path": "M18 113 Q16 95 26 76 L46 38 Q56 24 89 25 Q120 23 131 38 L155 75 Q167 96 165 114 L155 133 L25 133 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "REAR-02",
+          "category": "glass",
+          "label": "Achterruit en donkere cockpit",
+          "path": "M58 29 Q89 22 119 29 L128 68 L111 90 L70 90 L51 68 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "REAR-03",
+          "category": "panel",
+          "label": "Linker brede achterste schouder",
+          "path": "M46 38 L58 29 L51 68 L70 90 L55 103 L19 106 Q20 90 26 76 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "REAR-04",
+          "category": "panel",
+          "label": "Rechter brede achterste schouder",
+          "path": "M119 29 L131 38 L155 75 Q165 90 164 106 L125 103 L111 90 L128 68 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "REAR-05",
+          "category": "panel",
+          "label": "Diagonale karakterlijnen naast achterruit",
+          "path": "M51 68 L70 90 L55 103 M128 68 L111 90 L125 103",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "REAR-10",
+          "category": "aero",
+          "label": "Zwarte buitenhoeken achterbumper",
+          "path": "M20 115 L32 126 L51 132 L43 141 L25 133 Z M163 115 L149 126 L130 132 L139 141 L155 133 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "REAR-12",
+          "category": "aero",
+          "label": "Onderste zwarte diffuser",
+          "path": "M43 132 L139 132 L132 148 L48 148 Z",
+          "confidence": "visible visual estimate"
+        },
+        {
+          "id": "REAR-13",
+          "category": "uncertain",
+          "label": "Onderste vinnen/compartimenten: beperkte zichtbaarheid",
+          "path": "M55 145 L55 150 M73 145 L73 150 M107 145 L107 150 M125 145 L125 150",
+          "confidence": "low"
+        },
+        {
+          "id": "REAR-14",
+          "category": "datum",
+          "label": "Verticale middenas",
+          "path": "M90 20 L90 151",
+          "confidence": "approximate pixel estimate"
+        },
+        {
+          "id": "REAR-15",
+          "category": "datum",
+          "label": "Zichtbare achterlichtbreedte",
+          "path": "M19 110 L164 110",
+          "confidence": "approximate pixel estimate"
+        },
+        {
+          "id": "REAR-16",
+          "category": "datum",
+          "label": "Achterruitbreedte bij onderste glasrand",
+          "path": "M70 90 L111 90",
+          "confidence": "approximate pixel estimate"
+        }
+      ]
+    }
+  ]
+}

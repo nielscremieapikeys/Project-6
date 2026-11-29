@@ -1,0 +1,547 @@
+{
+  "source_main_commit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "main_tree_sha": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "canonical_files": [
+    {
+      "path": "shared/references/ATLAS.json",
+      "git_blob_sha1": "505749d7935ec857604ff4a94ae7f647d0d8265a"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_visibility_index.json",
+      "git_blob_sha1": "6dce928cc64acc9cbbb4908dad166246ee087673"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/measurements.json",
+      "git_blob_sha1": "7775eaa05a80c1a098b7d81b965e602e8fdfa713"
+    },
+    {
+      "path": "00-coordinator/PARTS_CATALOG.json",
+      "git_blob_sha1": "4a366b4f5881e223f7626c42321349c1d3a38ee9"
+    }
+  ],
+  "original_photos": [
+    {
+      "path": "shared/references/original/roadster-front-photo.webp",
+      "git_blob_sha1": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "expected_atlas_blob_sha1": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04"
+    },
+    {
+      "path": "shared/references/original/01-side.webp",
+      "git_blob_sha1": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "expected_atlas_blob_sha1": "47d52e29a16a982a98ca6f1d8db69130808a2994"
+    },
+    {
+      "path": "shared/references/original/02-rear-quarter.webp",
+      "git_blob_sha1": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "expected_atlas_blob_sha1": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df"
+    },
+    {
+      "path": "shared/references/original/03-doors-open.webp",
+      "git_blob_sha1": "2bb59552362194251c5258706001e6d870f13a9b",
+      "expected_atlas_blob_sha1": "2bb59552362194251c5258706001e6d870f13a9b"
+    },
+    {
+      "path": "shared/references/original/05-top.webp",
+      "git_blob_sha1": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "expected_atlas_blob_sha1": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7"
+    },
+    {
+      "path": "shared/references/original/06-rear.webp",
+      "git_blob_sha1": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "expected_atlas_blob_sha1": "d3b7e76ecb5d43886705db719d1090a3e8a64920"
+    }
+  ],
+  "v3_selected_assets": [
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_02/13_SHOULDER-L.jpg",
+      "git_blob_sha1": "5656a022924e25737d6dc28cb5b74e6d4e167371"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_02.png",
+      "git_blob_sha1": "733aef40e302a5c17cc2106956a2328c47361133"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_02/14_SILL-L.jpg",
+      "git_blob_sha1": "122ccb64ecab33e388ab73d6464d9dc3e4a20b85"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/05_PILLAR-L.jpg",
+      "git_blob_sha1": "7ff645a4143e436a842c762cb0a2edf4326c6e4b"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_03.png",
+      "git_blob_sha1": "0795d339788fa39a2b3a25f8ab781de2ca603a78"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/06_GLASS-SIDE-L.jpg",
+      "git_blob_sha1": "fa9fab3b7bc70018fba60ba04fff2159578342e8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/07_GLASS-TAIL-L.jpg",
+      "git_blob_sha1": "44d34fea445080900856c167e78dd7a53d82ae08"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/14_SHOULDER-L.jpg",
+      "git_blob_sha1": "f190e042ff30965c40ba7d4e8aa3f4761ac9bceb"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/15_SILL-L.jpg",
+      "git_blob_sha1": "18466e15f13c45673cc448c57f27b414526b5008"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/16_ARCH-F-L.jpg",
+      "git_blob_sha1": "3c6df73dde212f13b14340dd19e43ac2303140ad"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/17_ARCH-R-L.jpg",
+      "git_blob_sha1": "bab07dde6ae6936071fe758e2344e58cb9304a84"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/05_PILLAR-L.jpg",
+      "git_blob_sha1": "add05c2e46152c068724bc9d08f0a92df58bc39b"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_04.png",
+      "git_blob_sha1": "d89ad4425eb316706fec02c43808591e1c2e5cc1"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/06_GLASS-SIDE-L.jpg",
+      "git_blob_sha1": "d1542642ef2eabb24098a463e93e10f9e1ad31a1"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/07_GLASS-TAIL-L.jpg",
+      "git_blob_sha1": "05f3cad4ecf05fc94e976e78243c12f18817d1a8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/14_SHOULDER-L.jpg",
+      "git_blob_sha1": "ee7b77bf51ca908c47f402ddc58fed0ecf9a5d3a"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/15_SILL-L.jpg",
+      "git_blob_sha1": "65b2cb278249f56a5b91feb9120169c485c30e4e"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/16_ARCH-F-L.jpg",
+      "git_blob_sha1": "845ccae1832be0b6782befd6280fcfc1a1484b81"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/17_ARCH-R-L.jpg",
+      "git_blob_sha1": "8adf1192d297fef5ae006aca911734980f206abf"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/04_GLASS-SIDE-L.jpg",
+      "git_blob_sha1": "bd6574556555ed7e6ca52ebe4ea3067854ab9011"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_05.png",
+      "git_blob_sha1": "6cae56f08077c5b676e9aaa3a474b734b1af8286"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/05_GLASS-TAIL-L.jpg",
+      "git_blob_sha1": "9d88abd7fa45415b338e24f931cb6c4cadd518a8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/06_PILLAR-L.jpg",
+      "git_blob_sha1": "7eccc4ca710c45e36f0429b0b2c68ba0f36e9f26"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/10_SHOULDER-L.jpg",
+      "git_blob_sha1": "e05b8ab72474c7b3db2c0456bfe610a0ee10b569"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/11_SILL-L.jpg",
+      "git_blob_sha1": "1921022fc8840ab7c5b97517b219b9f791f4439c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/12_DOOR-F-L.jpg",
+      "git_blob_sha1": "f980cb9e78c8fd9c93d16bb60db2f120d8f01073"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/13_DOOR-R-L.jpg",
+      "git_blob_sha1": "74c28c4b7751c7c6709a1a15cf234572aab8bf37"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/14_ARCH-F-L.jpg",
+      "git_blob_sha1": "c6180b0fab7214628fdde0c5215c514751ddd166"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/15_ARCH-R-L.jpg",
+      "git_blob_sha1": "628b5151665ad0651d7aedff80001b0b82f02d44"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/04_PILLAR-L.jpg",
+      "git_blob_sha1": "b99281da3e3bb3c5a8e07d4305b9db2a06d63b1c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_06.png",
+      "git_blob_sha1": "bd439ee2d10f2ec78ecdb23ab538f5846a3d138d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/05_GLASS-SIDE-L.jpg",
+      "git_blob_sha1": "0eacf31cc821ce0339e66a519b752ab7702505b0"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/06_GLASS-TAIL-L.jpg",
+      "git_blob_sha1": "57a87fda2abf374fb111389d7cb1ac37f1f0c96c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/08_SHOULDER-L.jpg",
+      "git_blob_sha1": "f38051ef0c7be8007f4703664cd205880ee3897c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/09_DOOR-F-L.jpg",
+      "git_blob_sha1": "e97a2b1dd013657427374aebfbb189c5088b1041"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/10_DOOR-R-L.jpg",
+      "git_blob_sha1": "e2261cd12f1c814ef1e926d9166460f2b7fc1578"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/11_SILL-L.jpg",
+      "git_blob_sha1": "6d05a4210192e3f52225aabe897d5713130d0f9c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/12_ARCH-F-L.jpg",
+      "git_blob_sha1": "723a0fa7ea83ace716224692b006620a1c1de53f"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/13_ARCH-R-L.jpg",
+      "git_blob_sha1": "98db319bf97fbf9af2443c2ed4a6c2904c1cd8d8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/04_GLASS-SIDE-L.jpg",
+      "git_blob_sha1": "0760aee4eb9cd52edf9c4dbc5379d23a7dbfaac8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_07.png",
+      "git_blob_sha1": "59948a82c31ec0ecfeb6106dd8b5e1f58ade9941"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/05_GLASS-TAIL-L.jpg",
+      "git_blob_sha1": "b755510a43c5fc564da0a5ecb8cda5ce5b0f08ae"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/06_PILLAR-L.jpg",
+      "git_blob_sha1": "e7bfa2177172f8585ecdd1d90f4aeaa8849b50cb"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/07_SHOULDER-L.jpg",
+      "git_blob_sha1": "85548df6f7e00cdf5ad6c546437bf36a099430fd"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/08_SILL-L.jpg",
+      "git_blob_sha1": "9b0a3c71f1bde64de65524eab945e8eacff53a3e"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/09_ARCH-F-L.jpg",
+      "git_blob_sha1": "61e9f9c7a1e7644231cafeff50266fcfcf726a92"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/10_ARCH-R-L.jpg",
+      "git_blob_sha1": "59475562ba1120a1cc1c6750e5e86b751bf5cd4b"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/03_GLASS-TAIL-L.jpg",
+      "git_blob_sha1": "0520995bf46f60cdd31a9aab29beedec0f31fd78"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_08.png",
+      "git_blob_sha1": "29b924d0296261ca84383651852170f55310ac03"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/04_GLASS-TAIL-R.jpg",
+      "git_blob_sha1": "6dc5263e3c6b476049c14207d4f480560058052d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/06_SHOULDER-L.jpg",
+      "git_blob_sha1": "0cdba467df971eccb8b0a1de7226d9d02b1d2330"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/07_SHOULDER-R.jpg",
+      "git_blob_sha1": "168a34540d19642bb6015ffeeddb4f78ad6b59b5"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/14_ARCH-R-L.jpg",
+      "git_blob_sha1": "b76b8ffd1af131f017210015f479d5d90f4a9c0c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/15_SILL-L.jpg",
+      "git_blob_sha1": "287ed991e5a90a32f8b3f93949bb644a14fa6d59"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/03_GLASS-TAIL-L.jpg",
+      "git_blob_sha1": "5d05b64c1b3bea3345a54665bcc1a439620edc89"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_09.png",
+      "git_blob_sha1": "a18cb8184d510870379f07f2d31e7b2ae9d13d2d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/04_GLASS-TAIL-R.jpg",
+      "git_blob_sha1": "7f2d94257f1e2b7782281ef6f499b6e34050425a"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/06_SHOULDER-L.jpg",
+      "git_blob_sha1": "f9d82d8de1c7b96b9fe3a87b8d079440e6a6d48c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/07_SHOULDER-R.jpg",
+      "git_blob_sha1": "b6addec83d73d63de7be4377286dc6277a6585c8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/03_GLASS-TAIL-R.jpg",
+      "git_blob_sha1": "dddb115044871bcddb4bbb4458422ddd4f7f661a"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_10.png",
+      "git_blob_sha1": "ac6d7ef4cba8a510d8a07b17c3c4cc0bde963f76"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/05_PILLAR-R.jpg",
+      "git_blob_sha1": "08423a3412c0a4822b8cc725de1ef46b4b6061e5"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/06_GLASS-SIDE-R.jpg",
+      "git_blob_sha1": "bbb910b6048d07172224054ed44e1d350ed1e0be"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/07_SHOULDER-R.jpg",
+      "git_blob_sha1": "b2f99f7a8d18076766ee4d83f40535447fb86962"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/14_SILL-R.jpg",
+      "git_blob_sha1": "7a6f44ca59ad76062f3f8524d4a071e942e7ecc2"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/15_ARCH-R-R.jpg",
+      "git_blob_sha1": "9faf868ea317d00a0db98c2993a195ba84e46fee"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/16_ARCH-F-R.jpg",
+      "git_blob_sha1": "3960ebe1b686d9dd80e4dab0e8613875bab71d9e"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/04_GLASS-TAIL-R.jpg",
+      "git_blob_sha1": "912f96af7835b1a6cd611032b63c6f527575352d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_11.png",
+      "git_blob_sha1": "46a66bcec6e7e4e3b668427fe3a2128791965562"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/05_GLASS-SIDE-R.jpg",
+      "git_blob_sha1": "5cd3682ddead324f59720321f928733f8641b957"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/06_PILLAR-R.jpg",
+      "git_blob_sha1": "e1baa77f48679a6264d9c5e23c26b1c4921a9192"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/07_SHOULDER-R.jpg",
+      "git_blob_sha1": "6d9dddacc6fb0d6c4e9b3400c9be7c08453975ba"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/12_SILL-R.jpg",
+      "git_blob_sha1": "581f91608169af11eef4a82288cd319cd5cdad88"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/13_ARCH-R-R.jpg",
+      "git_blob_sha1": "4309776dcaa429b158a33d32e04eae408dc491e8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/14_ARCH-F-R.jpg",
+      "git_blob_sha1": "26c93c1334005a26cca51c400b384457602c3a91"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/03_GLASS-TAIL-R.jpg",
+      "git_blob_sha1": "ff35f4e1c06f8354cdd22c2d06c88c57a737dcb7"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_12.png",
+      "git_blob_sha1": "26a1b6f14ab3ac219f15d722242c41a2ae32409f"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/04_GLASS-SIDE-R.jpg",
+      "git_blob_sha1": "c7514a4b51807a61ef5388f5a415de32af2da086"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/05_PILLAR-R.jpg",
+      "git_blob_sha1": "59970c1862510a7b53dd95bb993e34945e96bf47"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/08_SHOULDER-R.jpg",
+      "git_blob_sha1": "b51cd5096223815bb88f0b70fc8871f74a9e564d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/09_DOOR-R-R.jpg",
+      "git_blob_sha1": "b7626d8e87994ab1266cb8470a306f08adb02bdc"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/10_DOOR-F-R.jpg",
+      "git_blob_sha1": "e1681844250e0a03484fa02ed19e56db1cb1dbfa"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/11_SILL-R.jpg",
+      "git_blob_sha1": "7c973203ce6c8e5827862fcbdd06db12c3d3f11d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/12_ARCH-R-R.jpg",
+      "git_blob_sha1": "1882a857d0713d6e72e258ff3131f3451ccb1e95"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/13_ARCH-F-R.jpg",
+      "git_blob_sha1": "1dcf901bb781c60fc63bd94beaac7567f27e0341"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/04_GLASS-TAIL-R.jpg",
+      "git_blob_sha1": "b7ff96754feac14df44255e5c687837cdf5f62af"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_13.png",
+      "git_blob_sha1": "daf00f789beb69068b31f150202649763da4c1cb"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/05_GLASS-SIDE-R.jpg",
+      "git_blob_sha1": "84a7a708f4f267fd79f90e5e3ef3590315c865e0"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/06_PILLAR-R.jpg",
+      "git_blob_sha1": "59f9316f636a716d22f54d6a56553e5c552b7612"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/09_SHOULDER-R.jpg",
+      "git_blob_sha1": "0636245a7da94f005f47cb9a47cbee1e2a04c692"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/10_DOOR-R-R.jpg",
+      "git_blob_sha1": "3047adf2c25e0d70cf564acff99d730a3cd07248"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/11_DOOR-F-R.jpg",
+      "git_blob_sha1": "38b4c74b6429483277f69cd47339fa81c890d55e"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/12_SILL-R.jpg",
+      "git_blob_sha1": "cb9d149ca36ae4089f6c9afab6b311263f8bfb0f"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/13_ARCH-R-R.jpg",
+      "git_blob_sha1": "0051ed5bda7c9fef406a02085d97e61bd1be166d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/14_ARCH-F-R.jpg",
+      "git_blob_sha1": "e97bb776078964f02304cc0d7ec913a15595fbd6"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/03_GLASS-TAIL-R.jpg",
+      "git_blob_sha1": "e3f6e43d76715bce4aad237c69c6d7dd578d5e9b"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_14.png",
+      "git_blob_sha1": "59e56f360bb0ecb3f55546e8ddd460696f751475"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/04_GLASS-SIDE-R.jpg",
+      "git_blob_sha1": "0b46849353292d5ee00651f27943e5c26e1c42ac"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/05_PILLAR-R.jpg",
+      "git_blob_sha1": "a3e7974b574710d525108cea6a94a00cb84e172b"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/09_SHOULDER-R.jpg",
+      "git_blob_sha1": "f9b92f9058587a5d7f12635479f960fdd7b4b950"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/10_DOOR-R-R.jpg",
+      "git_blob_sha1": "b87cd1c01e74531a8de18361423042e8f09dabfb"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/11_SILL-R.jpg",
+      "git_blob_sha1": "e3d97a280f54282179c88993cabd555bb70a72d5"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/12_ARCH-R-R.jpg",
+      "git_blob_sha1": "fb4e80636ad540c28a6f41151ed15a5499739dc8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/13_ARCH-F-R.jpg",
+      "git_blob_sha1": "1f0875f85e6bef9b42f4659c783dd288831932fd"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/03_GLASS-TAIL-R.jpg",
+      "git_blob_sha1": "9e2e7755c3368b7d106b2045be68b0d939de94fd"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_15.png",
+      "git_blob_sha1": "50ea077ff7c8a33279453e80867e874b81551cae"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/04_GLASS-SIDE-R.jpg",
+      "git_blob_sha1": "300dc7912243461bb0f6634414d8397b995d75b0"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/05_PILLAR-R.jpg",
+      "git_blob_sha1": "59795a36078f6600d58737c65f49a688c63c56f6"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/10_SHOULDER-R.jpg",
+      "git_blob_sha1": "5099cb2226dc3b38037bf52633a3b2e89bfa9d1d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/11_SILL-R.jpg",
+      "git_blob_sha1": "265352fc805ba1ff91204887e262e13106fcc345"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/12_ARCH-R-R.jpg",
+      "git_blob_sha1": "04b6eeeecc4973611c32834aff5816efd242cc95"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/13_ARCH-F-R.jpg",
+      "git_blob_sha1": "c78a2642c1683aee695b94a147c902785fa299e8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_16/13_SHOULDER-R.jpg",
+      "git_blob_sha1": "8e39be82f4f2585c558f30569019914010fdaccc"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_16.png",
+      "git_blob_sha1": "1f7360fc5c9173061c0d626f9cc3b875e115d5b7"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_16/14_ARCH-F-R.jpg",
+      "git_blob_sha1": "f81e700d43cb81b35789a2260d0a06de7ad4c96e"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_16/15_SILL-R.jpg",
+      "git_blob_sha1": "1b260202023f667953bdc9457ce8e954149b93c7"
+    }
+  ],
+  "expected_counts": {
+    "original_photos": 6,
+    "original_annotations": 113,
+    "v2": {
+      "frames": 16,
+      "features": 263,
+      "segments": 1220,
+      "corners": 1001
+    },
+    "v3": {
+      "frames": 16,
+      "features": 263,
+      "segments": 1220,
+      "corners": 1001,
+      "feature_ids": 45,
+      "crops": 247
+    },
+    "department": {
+      "parts": 16,
+      "feature_ids": 18,
+      "instances": 101,
+      "evidence_rows": 335,
+      "part_frame_rows": 256,
+      "segments": 365,
+      "corners": 264
+    }
+  }
+}

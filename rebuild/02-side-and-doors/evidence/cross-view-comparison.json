@@ -1,0 +1,803 @@
+{
+  "source_main_commit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "features": {
+    "SHOULDER-L": {
+      "view_count": 8,
+      "views": [
+        {
+          "frame": 2,
+          "azimuth_deg": 22.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_02/13_SHOULDER-L.jpg"
+        },
+        {
+          "frame": 3,
+          "azimuth_deg": 45,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_03/14_SHOULDER-L.jpg"
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_04/14_SHOULDER-L.jpg"
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_05/10_SHOULDER-L.jpg"
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_06/08_SHOULDER-L.jpg"
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_07/07_SHOULDER-L.jpg"
+        },
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_08/06_SHOULDER-L.jpg"
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_09/06_SHOULDER-L.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        45.9,
+        229.9
+      ],
+      "path_chord_ratio_range": [
+        1.0008707009142361,
+        1.9186440677966101
+      ],
+      "max_abs_turn_deg": 109.7,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "SHOULDER-R": {
+      "view_count": 9,
+      "views": [
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_08/07_SHOULDER-R.jpg"
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_09/07_SHOULDER-R.jpg"
+        },
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_10/07_SHOULDER-R.jpg"
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_11/07_SHOULDER-R.jpg"
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_12/08_SHOULDER-R.jpg"
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_13/09_SHOULDER-R.jpg"
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_14/09_SHOULDER-R.jpg"
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_15/10_SHOULDER-R.jpg"
+        },
+        {
+          "frame": 16,
+          "azimuth_deg": 337.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_16/13_SHOULDER-R.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        31.4,
+        271.4
+      ],
+      "path_chord_ratio_range": [
+        1.001347103726987,
+        1.8566666666666667
+      ],
+      "max_abs_turn_deg": 109.1,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "SILL-L": {
+      "view_count": 7,
+      "views": [
+        {
+          "frame": 2,
+          "azimuth_deg": 22.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_02/14_SILL-L.jpg"
+        },
+        {
+          "frame": 3,
+          "azimuth_deg": 45,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_03/15_SILL-L.jpg"
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_04/15_SILL-L.jpg"
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_05/11_SILL-L.jpg"
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_06/11_SILL-L.jpg"
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_07/08_SILL-L.jpg"
+        },
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_08/15_SILL-L.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        29.3,
+        157.8
+      ],
+      "path_chord_ratio_range": [
+        1.001269035532995,
+        1.027972027972028
+      ],
+      "max_abs_turn_deg": 51.8,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "SILL-R": {
+      "view_count": 7,
+      "views": [
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_10/14_SILL-R.jpg"
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_11/12_SILL-R.jpg"
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_12/11_SILL-R.jpg"
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_13/12_SILL-R.jpg"
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_14/11_SILL-R.jpg"
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_15/11_SILL-R.jpg"
+        },
+        {
+          "frame": 16,
+          "azimuth_deg": 337.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_16/15_SILL-R.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        32.3,
+        158.5
+      ],
+      "path_chord_ratio_range": [
+        1,
+        1.0119402985074626
+      ],
+      "max_abs_turn_deg": 13.3,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "DOOR-F-L": {
+      "view_count": 2,
+      "views": [
+        {
+          "frame": 5,
+          "azimuth_deg": 90,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_05/12_DOOR-F-L.jpg"
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_06/09_DOOR-F-L.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        48.2,
+        53.2
+      ],
+      "path_chord_ratio_range": [
+        1,
+        1.0018832391713748
+      ],
+      "max_abs_turn_deg": 6.3,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "DOOR-R-L": {
+      "view_count": 2,
+      "views": [
+        {
+          "frame": 5,
+          "azimuth_deg": 90,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_05/13_DOOR-R-L.jpg"
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_06/10_DOOR-R-L.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        53.5,
+        56.9
+      ],
+      "path_chord_ratio_range": [
+        1.00187265917603,
+        1.0070796460176992
+      ],
+      "max_abs_turn_deg": 11.5,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "DOOR-F-R": {
+      "view_count": 2,
+      "views": [
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_12/10_DOOR-F-R.jpg"
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_13/11_DOOR-F-R.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        51.1,
+        51.8
+      ],
+      "path_chord_ratio_range": [
+        1,
+        1.0019607843137255
+      ],
+      "max_abs_turn_deg": 6.7,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "DOOR-R-R": {
+      "view_count": 3,
+      "views": [
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_12/09_DOOR-R-R.jpg"
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_13/10_DOOR-R-R.jpg"
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_14/10_DOOR-R-R.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        48.7,
+        61.6
+      ],
+      "path_chord_ratio_range": [
+        1,
+        1.0198675496688743
+      ],
+      "max_abs_turn_deg": 22.6,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "PILLAR-L": {
+      "view_count": 5,
+      "views": [
+        {
+          "frame": 3,
+          "azimuth_deg": 45,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_03/05_PILLAR-L.jpg"
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_04/05_PILLAR-L.jpg"
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_05/06_PILLAR-L.jpg"
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_06/04_PILLAR-L.jpg"
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_07/06_PILLAR-L.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        40.1,
+        77.2
+      ],
+      "path_chord_ratio_range": [
+        1,
+        1.0067681895093061
+      ],
+      "max_abs_turn_deg": 11.1,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "PILLAR-R": {
+      "view_count": 6,
+      "views": [
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_10/05_PILLAR-R.jpg"
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_11/06_PILLAR-R.jpg"
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_12/05_PILLAR-R.jpg"
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_13/06_PILLAR-R.jpg"
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_14/05_PILLAR-R.jpg"
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_15/05_PILLAR-R.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        39.2,
+        69.9
+      ],
+      "path_chord_ratio_range": [
+        1.001432664756447,
+        1.1244979919678715
+      ],
+      "max_abs_turn_deg": 54.2,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "GLASS-SIDE-L": {
+      "view_count": 5,
+      "views": [
+        {
+          "frame": 3,
+          "azimuth_deg": 45,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_03/06_GLASS-SIDE-L.jpg"
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_04/06_GLASS-SIDE-L.jpg"
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_05/04_GLASS-SIDE-L.jpg"
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_06/05_GLASS-SIDE-L.jpg"
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_07/04_GLASS-SIDE-L.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        103.2,
+        223.4
+      ],
+      "path_chord_ratio_range": [
+        1,
+        1.0058351568198396
+      ],
+      "max_abs_turn_deg": 14.2,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "GLASS-SIDE-R": {
+      "view_count": 6,
+      "views": [
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_10/06_GLASS-SIDE-R.jpg"
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_11/05_GLASS-SIDE-R.jpg"
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_12/04_GLASS-SIDE-R.jpg"
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_13/05_GLASS-SIDE-R.jpg"
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_14/04_GLASS-SIDE-R.jpg"
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_15/04_GLASS-SIDE-R.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        84.4,
+        224.6
+      ],
+      "path_chord_ratio_range": [
+        1.0005425935973955,
+        1.0035671819262784
+      ],
+      "max_abs_turn_deg": 9.3,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "GLASS-TAIL-L": {
+      "view_count": 7,
+      "views": [
+        {
+          "frame": 3,
+          "azimuth_deg": 45,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_03/07_GLASS-TAIL-L.jpg"
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_04/07_GLASS-TAIL-L.jpg"
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_05/05_GLASS-TAIL-L.jpg"
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_06/06_GLASS-TAIL-L.jpg"
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_07/05_GLASS-TAIL-L.jpg"
+        },
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_08/03_GLASS-TAIL-L.jpg"
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_09/03_GLASS-TAIL-L.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        32.7,
+        114.4
+      ],
+      "path_chord_ratio_range": [
+        1,
+        1.0276381909547738
+      ],
+      "max_abs_turn_deg": 27.9,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "GLASS-TAIL-R": {
+      "view_count": 8,
+      "views": [
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_08/04_GLASS-TAIL-R.jpg"
+        },
+        {
+          "frame": 9,
+          "azimuth_deg": 180,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_09/04_GLASS-TAIL-R.jpg"
+        },
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_10/03_GLASS-TAIL-R.jpg"
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_11/04_GLASS-TAIL-R.jpg"
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_12/03_GLASS-TAIL-R.jpg"
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_13/04_GLASS-TAIL-R.jpg"
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_14/03_GLASS-TAIL-R.jpg"
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_15/03_GLASS-TAIL-R.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        36.2,
+        96.3
+      ],
+      "path_chord_ratio_range": [
+        1,
+        1.019718309859155
+      ],
+      "max_abs_turn_deg": 22.3,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "ARCH-F-L": {
+      "view_count": 5,
+      "views": [
+        {
+          "frame": 3,
+          "azimuth_deg": 45,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_03/16_ARCH-F-L.jpg"
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_04/16_ARCH-F-L.jpg"
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_05/14_ARCH-F-L.jpg"
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_06/12_ARCH-F-L.jpg"
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_07/09_ARCH-F-L.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        66.2,
+        110.8
+      ],
+      "path_chord_ratio_range": [
+        1.6034732272069465,
+        2.282758620689655
+      ],
+      "max_abs_turn_deg": 58,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "ARCH-F-R": {
+      "view_count": 7,
+      "views": [
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_10/16_ARCH-F-R.jpg"
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_11/14_ARCH-F-R.jpg"
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_12/13_ARCH-F-R.jpg"
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_13/14_ARCH-F-R.jpg"
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_14/13_ARCH-F-R.jpg"
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_15/13_ARCH-F-R.jpg"
+        },
+        {
+          "frame": 16,
+          "azimuth_deg": 337.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_16/14_ARCH-F-R.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        48,
+        103
+      ],
+      "path_chord_ratio_range": [
+        1.6059999999999999,
+        2.8915662650602405
+      ],
+      "max_abs_turn_deg": 96.3,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "ARCH-R-L": {
+      "view_count": 6,
+      "views": [
+        {
+          "frame": 3,
+          "azimuth_deg": 45,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_03/17_ARCH-R-L.jpg"
+        },
+        {
+          "frame": 4,
+          "azimuth_deg": 67.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_04/17_ARCH-R-L.jpg"
+        },
+        {
+          "frame": 5,
+          "azimuth_deg": 90,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_05/15_ARCH-R-L.jpg"
+        },
+        {
+          "frame": 6,
+          "azimuth_deg": 112.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_06/13_ARCH-R-L.jpg"
+        },
+        {
+          "frame": 7,
+          "azimuth_deg": 135,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_07/10_ARCH-R-L.jpg"
+        },
+        {
+          "frame": 8,
+          "azimuth_deg": 157.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_08/14_ARCH-R-L.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        57.6,
+        101.3
+      ],
+      "path_chord_ratio_range": [
+        1.625,
+        3.225563909774436
+      ],
+      "max_abs_turn_deg": 87.3,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    "ARCH-R-R": {
+      "view_count": 6,
+      "views": [
+        {
+          "frame": 10,
+          "azimuth_deg": 202.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_10/15_ARCH-R-R.jpg"
+        },
+        {
+          "frame": 11,
+          "azimuth_deg": 225,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_11/13_ARCH-R-R.jpg"
+        },
+        {
+          "frame": 12,
+          "azimuth_deg": 247.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_12/12_ARCH-R-R.jpg"
+        },
+        {
+          "frame": 13,
+          "azimuth_deg": 270,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_13/13_ARCH-R-R.jpg"
+        },
+        {
+          "frame": 14,
+          "azimuth_deg": 292.5,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_14/12_ARCH-R-R.jpg"
+        },
+        {
+          "frame": 15,
+          "azimuth_deg": 315,
+          "crop": "shared/references/component-visibility-v3/feature_crops/frame_15/12_ARCH-R-R.jpg"
+        }
+      ],
+      "projected_length_px_range": [
+        68,
+        125
+      ],
+      "path_chord_ratio_range": [
+        1.6084507042253522,
+        2.8690095846645365
+      ],
+      "max_abs_turn_deg": 71.6,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    }
+  },
+  "side_on_frames": {
+    "left": 5,
+    "right": 13
+  },
+  "warning": "Projected pixel ratios only; no physical calibration."
+}
