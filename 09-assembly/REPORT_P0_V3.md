@@ -1,7 +1,21 @@
 # P0 — 09 Assembly V3 evidence
 
-Main 312aac3bf3e75705f8eeefaa00a7044194f10486. 150 catalog rows indexed; 45 feature IDs, 247 frame-feature instances, 16 camera azimuths. Per-observation matrix records crop path, frame/azimuth, bbox, path/chord, segment count, projected slope range, corner count and maximum signed-turn magnitude. Exact points, individual segment endpoints/slopes/lengths and corner coordinates/turns/local radii remain in the linked canonical V2 measurement register.
+Baseline main `312aac3bf3e75705f8eeefaa00a7044194f10486`. Coordinator repair: original Assembly matrix is preserved in Git history. The part-specific candidate mapping now follows the merged Shared crosswalk (source commit `817b13defb4b2f0a4bfbfa18b13c645d20902e8e`); former broad Assembly feature associations remain in `prior_assembly_feature_ids` for traceability, not part-boundary evidence.
 
-Pixel origin top-left; x right, y down. V3 cut-outs 354×257 px. All values are image-space. The six original photos' dimensions, source blob IDs and annotation IDs are indexed, but raw images are hosted on the review site rather than committed to main, so no fresh byte hash or full pixel re-trace is claimed. V3 feature IDs are not production part boundaries. No physical 3D dimensions, angles, CAD radii, hidden surfaces or mating interfaces inferred. P0 only; no geometry, approvals, locks or website edits.
+150/150 exact catalogue IDs/names. The global V3 observation register contains 45 feature IDs, 247 unique crop observations and 16 azimuths, including the three feature IDs omitted by the previous broad association index. Crop paths, bbox, path/chord, segment/slope/corner summaries are copied from the canonical V3 index; detailed points/segments/corners remain in the linked V2 register. Physical dimensions, angles, CAD radii, hidden surfaces and mating interfaces are not inferred. Candidate adjacent IDs are not proven interfaces.
 
-The authenticated review page was inspected, including original-photo atlas, V3 view gallery, feature browser and 150-part list. Individual visual audit of all 247 crops remains open.
+Six original photos are committed under `shared/references/original/`. The coordinator fetched all six at the pinned baseline and verified their Git blob IDs against ATLAS.json and Assembly's original photo records. Expected SHA-256 values are copied from the original manifest; no new byte-level SHA-256 recomputation or full pixel retrace is claimed. The full individual visual audit of all crops remains open.
+
+## Coordinator validation
+- PASS: 150 unique catalog IDs and exact names
+- PASS: all part features exist in V3
+- PASS: part frame references match candidate observations
+- PASS: 45 global features
+- PASS: 247 unique canonical crop observations
+- PASS: 16 frames
+- PASS: physical values null
+- PASS: six primary source records
+- PASS: CSV shape
+- PASS: CSV exact IDs and null physical fields
+
+All ten validation groups executed on the generated data in the JavaScript analysis runtime. The matching native Node verifier is supplied but was not run in a local clone. CSV fields are quoted consistently and parsed back to verify alignment. No geometry, approvals, locks or website changes. P0 provisional evidence only.
