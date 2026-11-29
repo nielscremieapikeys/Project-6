@@ -1,0 +1,3713 @@
+{
+  "schema": "project6-part-to-feature-map-v1",
+  "sourceMain": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "warning": "A V3 feature ID is a manual image-space trace, not a production part ID, mesh, confirmed panel boundary or CAD datum.",
+  "parts": [
+    {
+      "partId": "001",
+      "title": "Centrale neusrand",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-12",
+            "FRONT-17",
+            "FRONT-18"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05",
+            "DOORS-17",
+            "DOORS-18"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "LIGHT-F"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "De horizontale neus-/lichtzone is zichtbaar, maar de centrale neusnaad is niet als afzonderlijke productiegrens bevestigd.",
+      "hiddenOrUncertain": "De stripdiffuser, paneeldiepte en de exacte grens achter de heldere lijn zijn verborgen.",
+      "interfaces": [
+        "011",
+        "005",
+        "006",
+        "012",
+        "014"
+      ],
+      "missingData": "Geen gekalibreerde frontcamera, doorsnede of middennaadmaat.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "LIGHT-F@F01:open/L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/pathToChord1.010/W90.3%/H5.5%",
+        "LIGHT-F@F02:open/L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/pathToChord1.014/W74.2%/H9.4%",
+        "LIGHT-F@F03:open/L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/pathToChord1.012/W50.8%/H8.7%",
+        "LIGHT-F@F04:open/L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/pathToChord1.003/W27.2%/H4.0%",
+        "LIGHT-F@F05:open/L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/pathToChord1.033/W7.9%/H3.5%",
+        "LIGHT-F@F13:open/L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/pathToChord1.017/W5.1%/H5.1%",
+        "LIGHT-F@F14:open/L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/pathToChord1.009/W20.4%/H4.2%",
+        "LIGHT-F@F15:open/L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/pathToChord1.002/W42.7%/H4.8%",
+        "LIGHT-F@F16:open/L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/pathToChord1.006/W79.9%/H5.5%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "LIGHT-F@F01:A1=(79.0,150.0) A2=(98.0,156.0) A3=(148.0,157.0) A4=(219.0,157.0) A5=(258.0,156.0) A6=(275.0,150.0)",
+        "LIGHT-F@F02:A1=(54.0,151.0) A2=(75.0,155.0) A3=(133.0,156.0) A4=(196.0,155.0) A5=(230.0,152.0) A6=(244.0,144.0)",
+        "LIGHT-F@F03:A1=(29.0,153.0) A2=(62.0,156.0) A3=(105.0,157.0) A4=(146.0,156.0) A5=(169.0,152.0) A6=(180.0,146.0)",
+        "LIGHT-F@F04:A1=(8.0,153.0) A2=(42.0,157.0) A3=(76.0,158.0) A4=(99.0,156.0)",
+        "LIGHT-F@F05:A1=(4.0,148.0) A2=(17.0,152.0) A3=(31.0,149.0)",
+        "LIGHT-F@F13:A1=(331.0,140.0) A2=(341.0,145.0) A3=(348.0,146.0)",
+        "LIGHT-F@F14:A1=(275.0,149.0) A2=(292.0,152.0) A3=(319.0,151.0) A4=(342.0,147.0)",
+        "LIGHT-F@F15:A1=(201.0,154.0) A2=(235.0,157.0) A3=(277.0,155.0) A4=(332.0,151.0)",
+        "LIGHT-F@F16:A1=(109.0,151.0) A2=(128.0,156.0) A3=(169.0,158.0) A4=(222.0,157.0) A5=(275.0,155.0) A6=(296.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "LIGHT-F@F01:S1=19.9px@-17.5° S2=50.0px@-1.1° S3=71.0px@0.0° S4=39.0px@1.5° S5=18.0px@19.4°",
+        "LIGHT-F@F02:S1=21.4px@-10.8° S2=58.0px@-1.0° S3=63.0px@0.9° S4=34.1px@5.0° S5=16.1px@29.7°",
+        "LIGHT-F@F03:S1=33.1px@-5.2° S2=43.0px@-1.3° S3=41.0px@1.4° S4=23.3px@9.9° S5=12.5px@28.6°",
+        "LIGHT-F@F04:S1=34.2px@-6.7° S2=34.0px@-1.7° S3=23.1px@5.0°",
+        "LIGHT-F@F05:S1=13.6px@-17.1° S2=14.3px@12.1°",
+        "LIGHT-F@F13:S1=11.2px@-26.6° S2=7.1px@-8.1°",
+        "LIGHT-F@F14:S1=17.3px@-10.0° S2=27.0px@2.1° S3=23.3px@9.9°",
+        "LIGHT-F@F15:S1=34.1px@-5.0° S2=42.0px@2.7° S3=55.1px@4.2°",
+        "LIGHT-F@F16:S1=19.6px@-14.7° S2=41.0px@-2.8° S3=53.0px@1.1° S4=53.0px@2.2° S5=21.4px@10.8°"
+      ],
+      "cornerCurvatureSummary": [
+        "LIGHT-F@F01:A2=turn16.4°/interior163.6°/R123.0px A3=turn1.1°/interior178.9°/Rn/a A4=turn1.5°/interior178.5°/Rn/a A5=turn18.0°/interior162.0°/R91.5px",
+        "LIGHT-F@F02:A2=turn9.8°/interior170.2°/R232.6px A3=turn1.9°/interior178.1°/Rn/a A4=turn4.1°/interior175.9°/R673.5px A5=turn24.7°/interior155.3°/R58.9px",
+        "LIGHT-F@F03:A2=turn3.9°/interior176.1°/R564.9px A3=turn2.7°/interior177.3°/Rn/a A4=turn8.5°/interior171.5°/R218.0px A5=turn18.7°/interior161.3°/R55.1px",
+        "LIGHT-F@F04:A2=turn5.0°/interior175.0°/R389.2px A3=turn6.7°/interior173.3°/R246.0px",
+        "LIGHT-F@F05:A2=turn29.2°/interior150.8°/R27.7px",
+        "LIGHT-F@F13:A2=turn18.4°/interior161.6°/R28.5px",
+        "LIGHT-F@F14:A2=turn12.1°/interior167.9°/R104.8px A3=turn7.7°/interior172.3°/R186.4px",
+        "LIGHT-F@F15:A2=turn7.8°/interior172.2°/R281.1px A3=turn1.4°/interior178.6°/Rn/a",
+        "LIGHT-F@F16:A2=turn12.0°/interior168.0°/R145.9px A3=turn3.9°/interior176.1°/R695.8px A4=turn1.1°/interior178.9°/Rn/a A5=turn8.6°/interior171.4°/R247.6px"
+      ]
+    },
+    {
+      "partId": "002",
+      "title": "Centrale motorkapplaat",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-04",
+            "FRONT-07",
+            "FRONT-17"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-02"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03",
+            "TOP-13"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "COWL",
+        "HOOD-L",
+        "HOOD-R"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Brede centrale kapzone tussen de diagonale links/rechtslijnen; topbeeld bevestigt een centrale longitudinale zone.",
+      "hiddenOrUncertain": "De volledige kapomtrek, paneelnaad met spatborden en oppervlaktekromming zijn niet volledig getraceerd.",
+      "interfaces": [
+        "001",
+        "003",
+        "004",
+        "023",
+        "024",
+        "043",
+        "044"
+      ],
+      "missingData": "Geen gesloten kapcontour, dieptekaart of fysieke doorsnede.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "COWL@F01:open/L156.2px/C156.0px/B156.0x2.0px/chordSlope0.0°/pathToChord1.001/W71.9%/H1.6%",
+        "COWL@F02:open/L164.4px/C164.0px/B164.0x6.0px/chordSlope0.7°/pathToChord1.002/W64.1%/H4.7%",
+        "COWL@F03:open/L102.4px/C102.0px/B102.0x4.0px/chordSlope1.1°/pathToChord1.004/W34.3%/H3.2%",
+        "COWL@F04:open/L80.4px/C80.4px/B80.0x8.0px/chordSlope5.7°/pathToChord1.000/W24.0%/H6.3%",
+        "COWL@F14:open/L41.0px/C41.0px/B41.0x1.0px/chordSlope1.4°/pathToChord1.000/W12.5%/H0.8%",
+        "COWL@F15:open/L99.1px/C99.0px/B99.0x3.0px/chordSlope1.2°/pathToChord1.001/W32.2%/H2.4%",
+        "COWL@F16:open/L157.2px/C157.0px/B157.0x3.0px/chordSlope0.0°/pathToChord1.001/W67.1%/H2.4%",
+        "HOOD-L@F01:open/L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/pathToChord1.002/W9.2%/H30.5%",
+        "HOOD-L@F02:open/L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/pathToChord1.000/W7.0%/H30.7%",
+        "HOOD-L@F03:open/L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/pathToChord1.002/W15.5%/H29.4%",
+        "HOOD-L@F04:open/L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/pathToChord1.000/W14.7%/H23.8%",
+        "HOOD-L@F05:open/L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/pathToChord1.005/W25.9%/H32.2%",
+        "HOOD-L@F06:open/L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/pathToChord1.026/W19.7%/H28.3%",
+        "HOOD-L@F15:open/L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/pathToChord1.003/W17.3%/H27.8%",
+        "HOOD-L@F16:open/L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/pathToChord1.004/W14.1%/H33.9%",
+        "HOOD-R@F01:open/L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/pathToChord1.000/W10.6%/H32.0%",
+        "HOOD-R@F02:open/L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/pathToChord1.000/W12.5%/H32.3%",
+        "HOOD-R@F03:open/L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/pathToChord1.000/W16.8%/H32.5%",
+        "HOOD-R@F04:open/L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/pathToChord1.005/W12.9%/H34.1%",
+        "HOOD-R@F12:open/L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/pathToChord1.015/W22.4%/H33.1%",
+        "HOOD-R@F13:open/L103.4px/C103.1px/B95.0x40.0px/chordSlope-22.8°/pathToChord1.003/W28.3%/H34.2%",
+        "HOOD-R@F14:open/L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/pathToChord1.007/W18.9%/H29.7%",
+        "HOOD-R@F15:open/L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/pathToChord1.003/W18.2%/H29.4%",
+        "HOOD-R@F16:open/L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/pathToChord1.000/W9.0%/H33.1%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "COWL": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ],
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "COWL@F01:A1=(100.0,112.0) A2=(125.0,114.0) A3=(175.0,114.0) A4=(230.0,114.0) A5=(256.0,112.0)",
+        "COWL@F02:A1=(92.0,112.0) A2=(123.0,116.0) A3=(183.0,115.0) A4=(256.0,110.0)",
+        "COWL@F03:A1=(88.0,114.0) A2=(122.0,116.0) A3=(166.0,116.0) A4=(190.0,112.0)",
+        "COWL@F04:A1=(62.0,121.0) A2=(101.0,116.0) A3=(142.0,113.0)",
+        "COWL@F14:A1=(232.0,114.0) A2=(254.0,113.0) A3=(273.0,113.0)",
+        "COWL@F15:A1=(180.0,117.0) A2=(220.0,118.0) A3=(259.0,116.0) A4=(279.0,115.0)",
+        "COWL@F16:A1=(99.0,112.0) A2=(126.0,115.0) A3=(180.0,115.0) A4=(225.0,114.0) A5=(256.0,112.0)",
+        "HOOD-L@F01:A1=(100.0,113.0) A2=(109.0,128.0) A3=(120.0,152.0)",
+        "HOOD-L@F02:A1=(91.0,112.0) A2=(84.0,128.0) A3=(73.0,151.0)",
+        "HOOD-L@F03:A1=(88.0,114.0) A2=(69.0,127.0) A3=(42.0,151.0)",
+        "HOOD-L@F04:A1=(62.0,121.0) A2=(36.0,135.0) A3=(13.0,151.0)",
+        "HOOD-L@F05:A1=(3.0,147.0) A2=(20.0,138.0) A3=(53.0,121.0) A4=(92.0,110.0)",
+        "HOOD-L@F06:A1=(14.0,144.0) A2=(30.0,128.0) A3=(58.0,117.0) A4=(79.0,112.0)",
+        "HOOD-L@F15:A1=(279.0,115.0) A2=(306.0,130.0) A3=(332.0,150.0)",
+        "HOOD-L@F16:A1=(99.0,112.0) A2=(116.0,130.0) A3=(132.0,155.0)",
+        "HOOD-R@F01:A1=(256.0,112.0) A2=(245.0,130.0) A3=(233.0,153.0)",
+        "HOOD-R@F02:A1=(256.0,110.0) A2=(242.0,128.0) A3=(224.0,151.0)",
+        "HOOD-R@F03:A1=(190.0,112.0) A2=(167.0,130.0) A3=(140.0,153.0)",
+        "HOOD-R@F04:A1=(142.0,113.0) A2=(121.0,130.0) A3=(99.0,156.0)",
+        "HOOD-R@F12:A1=(265.0,105.0) A2=(296.0,114.0) A3=(320.0,129.0) A4=(339.0,145.0)",
+        "HOOD-R@F13:A1=(253.0,106.0) A2=(286.0,116.0) A3=(313.0,129.0) A4=(335.0,140.0) A5=(348.0,146.0)",
+        "HOOD-R@F14:A1=(273.0,113.0) A2=(294.0,121.0) A3=(316.0,133.0) A4=(335.0,148.0)",
+        "HOOD-R@F15:A1=(180.0,117.0) A2=(207.0,132.0) A3=(236.0,154.0)",
+        "HOOD-R@F16:A1=(256.0,112.0) A2=(266.0,132.0) A3=(277.0,154.0)"
+      ],
+      "segmentSlopeSummary": [
+        "COWL@F01:S1=25.1px@-4.6° S2=50.0px@0.0° S3=55.0px@0.0° S4=26.1px@4.4°",
+        "COWL@F02:S1=31.3px@-7.4° S2=60.0px@1.0° S3=73.2px@3.9°",
+        "COWL@F03:S1=34.1px@-3.4° S2=44.0px@0.0° S3=24.3px@9.5°",
+        "COWL@F04:S1=39.3px@7.3° S2=41.1px@4.2°",
+        "COWL@F14:S1=22.0px@2.6° S2=19.0px@0.0°",
+        "COWL@F15:S1=40.0px@-1.4° S2=39.1px@2.9° S3=20.0px@2.9°",
+        "COWL@F16:S1=27.2px@-6.3° S2=54.0px@0.0° S3=45.0px@1.3° S4=31.1px@3.7°",
+        "HOOD-L@F01:S1=17.5px@-59.0° S2=26.4px@-65.4°",
+        "HOOD-L@F02:S1=17.5px@-113.6° S2=25.5px@-115.6°",
+        "HOOD-L@F03:S1=23.0px@-145.6° S2=36.1px@-138.4°",
+        "HOOD-L@F04:S1=29.5px@-151.7° S2=28.0px@-145.2°",
+        "HOOD-L@F05:S1=19.2px@27.9° S2=37.1px@27.3° S3=40.5px@15.8°",
+        "HOOD-L@F06:S1=22.6px@45.0° S2=30.1px@21.4° S3=21.6px@13.4°",
+        "HOOD-L@F15:S1=30.9px@-29.1° S2=32.8px@-37.6°",
+        "HOOD-L@F16:S1=24.8px@-46.6° S2=29.7px@-57.4°",
+        "HOOD-R@F01:S1=21.1px@-121.4° S2=25.9px@-117.6°",
+        "HOOD-R@F02:S1=22.8px@-127.9° S2=29.2px@-128.0°",
+        "HOOD-R@F03:S1=29.2px@-142.0° S2=35.5px@-139.6°",
+        "HOOD-R@F04:S1=27.0px@-141.0° S2=34.1px@-130.2°",
+        "HOOD-R@F12:S1=32.3px@-16.2° S2=28.3px@-32.0° S3=24.8px@-40.1°",
+        "HOOD-R@F13:S1=34.5px@-16.9° S2=30.0px@-25.7° S3=24.6px@-26.6° S4=14.3px@-24.8°",
+        "HOOD-R@F14:S1=22.5px@-20.9° S2=25.1px@-28.6° S3=24.2px@-38.3°",
+        "HOOD-R@F15:S1=30.9px@-29.1° S2=36.4px@-37.2°",
+        "HOOD-R@F16:S1=22.4px@-63.4° S2=24.6px@-63.4°"
+      ],
+      "cornerCurvatureSummary": [
+        "COWL@F01:A2=turn4.6°/interior175.4°/R470.4px A3=turn0.0°/interior180.0°/Rn/a A4=turn4.4°/interior175.6°/R528.2px",
+        "COWL@F02:A2=turn8.3°/interior171.7°/R315.1px A3=turn3.0°/interior177.0°/Rn/a",
+        "COWL@F03:A2=turn3.4°/interior176.6°/R664.4px A3=turn9.5°/interior170.5°/R207.2px",
+        "COWL@F04:A2=turn-3.1°/interior176.9°/R738.4px",
+        "COWL@F14:A2=turn-2.6°/interior177.4°/Rn/a",
+        "COWL@F15:A2=turn4.4°/interior175.6°/R518.7px A3=turn-0.1°/interior179.9°/Rn/a",
+        "COWL@F16:A2=turn6.3°/interior173.7°/R367.0px A3=turn1.3°/interior178.7°/Rn/a A4=turn2.4°/interior177.6°/Rn/a",
+        "HOOD-L@F01:A2=turn-6.3°/interior173.7°/R198.4px",
+        "HOOD-L@F02:A2=turn-1.9°/interior178.1°/Rn/a",
+        "HOOD-L@F03:A2=turn7.3°/interior172.7°/R233.8px",
+        "HOOD-L@F04:A2=turn6.5°/interior173.5°/R252.8px",
+        "HOOD-L@F05:A2=turn-0.6°/interior179.4°/Rn/a A3=turn-11.5°/interior168.5°/R193.7px",
+        "HOOD-L@F06:A2=turn-23.6°/interior156.4°/R64.6px A3=turn-8.1°/interior171.9°/R183.9px",
+        "HOOD-L@F15:A2=turn-8.5°/interior171.5°/R214.5px",
+        "HOOD-L@F16:A2=turn-10.7°/interior169.3°/R145.4px",
+        "HOOD-R@F01:A2=turn3.9°/interior176.1°/R347.7px",
+        "HOOD-R@F02:A2=turn-0.2°/interior179.8°/Rn/a",
+        "HOOD-R@F03:A2=turn2.4°/interior177.6°/Rn/a",
+        "HOOD-R@F04:A2=turn10.8°/interior169.2°/R162.7px",
+        "HOOD-R@F12:A2=turn-15.8°/interior164.2°/R110.1px A3=turn-8.1°/interior171.9°/R188.2px",
+        "HOOD-R@F13:A2=turn-8.9°/interior171.1°/R208.8px A3=turn-0.9°/interior179.1°/Rn/a A4=turn1.8°/interior178.2°/Rn/a",
+        "HOOD-R@F14:A2=turn-7.8°/interior172.2°/R175.7px A3=turn-9.7°/interior170.3°/R146.0px",
+        "HOOD-R@F15:A2=turn-8.1°/interior171.9°/R237.3px",
+        "HOOD-R@F16:A2=turn0.0°/interior180.0°/Rn/a"
+      ]
+    },
+    {
+      "partId": "003",
+      "title": "Linker diagonale motorkapplaat",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-05",
+            "FRONT-10"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-03"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "HOOD-L"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Een duidelijke diagonale beeldlijn loopt van de centrale kapzone richting linker buitenste neuszone.",
+      "hiddenOrUncertain": "De onderliggende plaatrand en exacte aansluiting onder de reflectie zijn onzeker.",
+      "interfaces": [
+        "002",
+        "005",
+        "007",
+        "023"
+      ],
+      "missingData": "Geen fysieke dihedraalhoek, dikte of volledige oppervlaktegrens.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "HOOD-L@F01:open/L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/pathToChord1.002/W9.2%/H30.5%",
+        "HOOD-L@F02:open/L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/pathToChord1.000/W7.0%/H30.7%",
+        "HOOD-L@F03:open/L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/pathToChord1.002/W15.5%/H29.4%",
+        "HOOD-L@F04:open/L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/pathToChord1.000/W14.7%/H23.8%",
+        "HOOD-L@F05:open/L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/pathToChord1.005/W25.9%/H32.2%",
+        "HOOD-L@F06:open/L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/pathToChord1.026/W19.7%/H28.3%",
+        "HOOD-L@F15:open/L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/pathToChord1.003/W17.3%/H27.8%",
+        "HOOD-L@F16:open/L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/pathToChord1.004/W14.1%/H33.9%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "HOOD-L@F01:A1=(100.0,113.0) A2=(109.0,128.0) A3=(120.0,152.0)",
+        "HOOD-L@F02:A1=(91.0,112.0) A2=(84.0,128.0) A3=(73.0,151.0)",
+        "HOOD-L@F03:A1=(88.0,114.0) A2=(69.0,127.0) A3=(42.0,151.0)",
+        "HOOD-L@F04:A1=(62.0,121.0) A2=(36.0,135.0) A3=(13.0,151.0)",
+        "HOOD-L@F05:A1=(3.0,147.0) A2=(20.0,138.0) A3=(53.0,121.0) A4=(92.0,110.0)",
+        "HOOD-L@F06:A1=(14.0,144.0) A2=(30.0,128.0) A3=(58.0,117.0) A4=(79.0,112.0)",
+        "HOOD-L@F15:A1=(279.0,115.0) A2=(306.0,130.0) A3=(332.0,150.0)",
+        "HOOD-L@F16:A1=(99.0,112.0) A2=(116.0,130.0) A3=(132.0,155.0)"
+      ],
+      "segmentSlopeSummary": [
+        "HOOD-L@F01:S1=17.5px@-59.0° S2=26.4px@-65.4°",
+        "HOOD-L@F02:S1=17.5px@-113.6° S2=25.5px@-115.6°",
+        "HOOD-L@F03:S1=23.0px@-145.6° S2=36.1px@-138.4°",
+        "HOOD-L@F04:S1=29.5px@-151.7° S2=28.0px@-145.2°",
+        "HOOD-L@F05:S1=19.2px@27.9° S2=37.1px@27.3° S3=40.5px@15.8°",
+        "HOOD-L@F06:S1=22.6px@45.0° S2=30.1px@21.4° S3=21.6px@13.4°",
+        "HOOD-L@F15:S1=30.9px@-29.1° S2=32.8px@-37.6°",
+        "HOOD-L@F16:S1=24.8px@-46.6° S2=29.7px@-57.4°"
+      ],
+      "cornerCurvatureSummary": [
+        "HOOD-L@F01:A2=turn-6.3°/interior173.7°/R198.4px",
+        "HOOD-L@F02:A2=turn-1.9°/interior178.1°/Rn/a",
+        "HOOD-L@F03:A2=turn7.3°/interior172.7°/R233.8px",
+        "HOOD-L@F04:A2=turn6.5°/interior173.5°/R252.8px",
+        "HOOD-L@F05:A2=turn-0.6°/interior179.4°/Rn/a A3=turn-11.5°/interior168.5°/R193.7px",
+        "HOOD-L@F06:A2=turn-23.6°/interior156.4°/R64.6px A3=turn-8.1°/interior171.9°/R183.9px",
+        "HOOD-L@F15:A2=turn-8.5°/interior171.5°/R214.5px",
+        "HOOD-L@F16:A2=turn-10.7°/interior169.3°/R145.4px"
+      ]
+    },
+    {
+      "partId": "004",
+      "title": "Rechter diagonale motorkapplaat",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-06",
+            "FRONT-11"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-04"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "HOOD-R"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Tegenoverliggende diagonale lijn zichtbaar in front- en rechtervoorbeelden.",
+      "hiddenOrUncertain": "De lijn is perspectiefgevoelig; geen gekalibreerde symmetrie of exacte spiegeling bewezen.",
+      "interfaces": [
+        "002",
+        "006",
+        "008",
+        "024"
+      ],
+      "missingData": "Geen fysieke dihedraalhoek, dikte of volledige oppervlaktegrens.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "HOOD-R@F01:open/L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/pathToChord1.000/W10.6%/H32.0%",
+        "HOOD-R@F02:open/L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/pathToChord1.000/W12.5%/H32.3%",
+        "HOOD-R@F03:open/L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/pathToChord1.000/W16.8%/H32.5%",
+        "HOOD-R@F04:open/L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/pathToChord1.005/W12.9%/H34.1%",
+        "HOOD-R@F12:open/L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/pathToChord1.015/W22.4%/H33.1%",
+        "HOOD-R@F13:open/L103.4px/C103.1px/B95.0x40.0px/chordSlope-22.8°/pathToChord1.003/W28.3%/H34.2%",
+        "HOOD-R@F14:open/L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/pathToChord1.007/W18.9%/H29.7%",
+        "HOOD-R@F15:open/L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/pathToChord1.003/W18.2%/H29.4%",
+        "HOOD-R@F16:open/L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/pathToChord1.000/W9.0%/H33.1%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "HOOD-R@F01:A1=(256.0,112.0) A2=(245.0,130.0) A3=(233.0,153.0)",
+        "HOOD-R@F02:A1=(256.0,110.0) A2=(242.0,128.0) A3=(224.0,151.0)",
+        "HOOD-R@F03:A1=(190.0,112.0) A2=(167.0,130.0) A3=(140.0,153.0)",
+        "HOOD-R@F04:A1=(142.0,113.0) A2=(121.0,130.0) A3=(99.0,156.0)",
+        "HOOD-R@F12:A1=(265.0,105.0) A2=(296.0,114.0) A3=(320.0,129.0) A4=(339.0,145.0)",
+        "HOOD-R@F13:A1=(253.0,106.0) A2=(286.0,116.0) A3=(313.0,129.0) A4=(335.0,140.0) A5=(348.0,146.0)",
+        "HOOD-R@F14:A1=(273.0,113.0) A2=(294.0,121.0) A3=(316.0,133.0) A4=(335.0,148.0)",
+        "HOOD-R@F15:A1=(180.0,117.0) A2=(207.0,132.0) A3=(236.0,154.0)",
+        "HOOD-R@F16:A1=(256.0,112.0) A2=(266.0,132.0) A3=(277.0,154.0)"
+      ],
+      "segmentSlopeSummary": [
+        "HOOD-R@F01:S1=21.1px@-121.4° S2=25.9px@-117.6°",
+        "HOOD-R@F02:S1=22.8px@-127.9° S2=29.2px@-128.0°",
+        "HOOD-R@F03:S1=29.2px@-142.0° S2=35.5px@-139.6°",
+        "HOOD-R@F04:S1=27.0px@-141.0° S2=34.1px@-130.2°",
+        "HOOD-R@F12:S1=32.3px@-16.2° S2=28.3px@-32.0° S3=24.8px@-40.1°",
+        "HOOD-R@F13:S1=34.5px@-16.9° S2=30.0px@-25.7° S3=24.6px@-26.6° S4=14.3px@-24.8°",
+        "HOOD-R@F14:S1=22.5px@-20.9° S2=25.1px@-28.6° S3=24.2px@-38.3°",
+        "HOOD-R@F15:S1=30.9px@-29.1° S2=36.4px@-37.2°",
+        "HOOD-R@F16:S1=22.4px@-63.4° S2=24.6px@-63.4°"
+      ],
+      "cornerCurvatureSummary": [
+        "HOOD-R@F01:A2=turn3.9°/interior176.1°/R347.7px",
+        "HOOD-R@F02:A2=turn-0.2°/interior179.8°/Rn/a",
+        "HOOD-R@F03:A2=turn2.4°/interior177.6°/Rn/a",
+        "HOOD-R@F04:A2=turn10.8°/interior169.2°/R162.7px",
+        "HOOD-R@F12:A2=turn-15.8°/interior164.2°/R110.1px A3=turn-8.1°/interior171.9°/R188.2px",
+        "HOOD-R@F13:A2=turn-8.9°/interior171.1°/R208.8px A3=turn-0.9°/interior179.1°/Rn/a A4=turn1.8°/interior178.2°/Rn/a",
+        "HOOD-R@F14:A2=turn-7.8°/interior172.2°/R175.7px A3=turn-9.7°/interior170.3°/R146.0px",
+        "HOOD-R@F15:A2=turn-8.1°/interior171.9°/R237.3px",
+        "HOOD-R@F16:A2=turn0.0°/interior180.0°/Rn/a"
+      ]
+    },
+    {
+      "partId": "005",
+      "title": "Linker buitenste neusplaat",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-08",
+            "FRONT-10",
+            "FRONT-13"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-03"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "FASCIA-L",
+        "HOOD-L",
+        "LIGHT-F"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Linker buitenste frontvlak heeft een scherpe licht-/donkergrens en een diagonale overgang.",
+      "hiddenOrUncertain": "Vlakgrens kan samenvallen met reflectie; volledige plaatranden en achterzijde niet zichtbaar.",
+      "interfaces": [
+        "003",
+        "007",
+        "015",
+        "011"
+      ],
+      "missingData": "Geen diepte, materiaaldikte of bevestigingsrand.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "HOOD-L@F01:open/L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/pathToChord1.002/W9.2%/H30.5%",
+        "HOOD-L@F02:open/L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/pathToChord1.000/W7.0%/H30.7%",
+        "HOOD-L@F03:open/L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/pathToChord1.002/W15.5%/H29.4%",
+        "HOOD-L@F04:open/L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/pathToChord1.000/W14.7%/H23.8%",
+        "HOOD-L@F05:open/L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/pathToChord1.005/W25.9%/H32.2%",
+        "HOOD-L@F06:open/L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/pathToChord1.026/W19.7%/H28.3%",
+        "HOOD-L@F15:open/L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/pathToChord1.003/W17.3%/H27.8%",
+        "HOOD-L@F16:open/L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/pathToChord1.004/W14.1%/H33.9%",
+        "LIGHT-F@F01:open/L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/pathToChord1.010/W90.3%/H5.5%",
+        "LIGHT-F@F02:open/L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/pathToChord1.014/W74.2%/H9.4%",
+        "LIGHT-F@F03:open/L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/pathToChord1.012/W50.8%/H8.7%",
+        "LIGHT-F@F04:open/L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/pathToChord1.003/W27.2%/H4.0%",
+        "LIGHT-F@F05:open/L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/pathToChord1.033/W7.9%/H3.5%",
+        "LIGHT-F@F13:open/L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/pathToChord1.017/W5.1%/H5.1%",
+        "LIGHT-F@F14:open/L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/pathToChord1.009/W20.4%/H4.2%",
+        "LIGHT-F@F15:open/L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/pathToChord1.002/W42.7%/H4.8%",
+        "LIGHT-F@F16:open/L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/pathToChord1.006/W79.9%/H5.5%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "FASCIA-L": [],
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ],
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "HOOD-L@F01:A1=(100.0,113.0) A2=(109.0,128.0) A3=(120.0,152.0)",
+        "HOOD-L@F02:A1=(91.0,112.0) A2=(84.0,128.0) A3=(73.0,151.0)",
+        "HOOD-L@F03:A1=(88.0,114.0) A2=(69.0,127.0) A3=(42.0,151.0)",
+        "HOOD-L@F04:A1=(62.0,121.0) A2=(36.0,135.0) A3=(13.0,151.0)",
+        "HOOD-L@F05:A1=(3.0,147.0) A2=(20.0,138.0) A3=(53.0,121.0) A4=(92.0,110.0)",
+        "HOOD-L@F06:A1=(14.0,144.0) A2=(30.0,128.0) A3=(58.0,117.0) A4=(79.0,112.0)",
+        "HOOD-L@F15:A1=(279.0,115.0) A2=(306.0,130.0) A3=(332.0,150.0)",
+        "HOOD-L@F16:A1=(99.0,112.0) A2=(116.0,130.0) A3=(132.0,155.0)",
+        "LIGHT-F@F01:A1=(79.0,150.0) A2=(98.0,156.0) A3=(148.0,157.0) A4=(219.0,157.0) A5=(258.0,156.0) A6=(275.0,150.0)",
+        "LIGHT-F@F02:A1=(54.0,151.0) A2=(75.0,155.0) A3=(133.0,156.0) A4=(196.0,155.0) A5=(230.0,152.0) A6=(244.0,144.0)",
+        "LIGHT-F@F03:A1=(29.0,153.0) A2=(62.0,156.0) A3=(105.0,157.0) A4=(146.0,156.0) A5=(169.0,152.0) A6=(180.0,146.0)",
+        "LIGHT-F@F04:A1=(8.0,153.0) A2=(42.0,157.0) A3=(76.0,158.0) A4=(99.0,156.0)",
+        "LIGHT-F@F05:A1=(4.0,148.0) A2=(17.0,152.0) A3=(31.0,149.0)",
+        "LIGHT-F@F13:A1=(331.0,140.0) A2=(341.0,145.0) A3=(348.0,146.0)",
+        "LIGHT-F@F14:A1=(275.0,149.0) A2=(292.0,152.0) A3=(319.0,151.0) A4=(342.0,147.0)",
+        "LIGHT-F@F15:A1=(201.0,154.0) A2=(235.0,157.0) A3=(277.0,155.0) A4=(332.0,151.0)",
+        "LIGHT-F@F16:A1=(109.0,151.0) A2=(128.0,156.0) A3=(169.0,158.0) A4=(222.0,157.0) A5=(275.0,155.0) A6=(296.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "HOOD-L@F01:S1=17.5px@-59.0° S2=26.4px@-65.4°",
+        "HOOD-L@F02:S1=17.5px@-113.6° S2=25.5px@-115.6°",
+        "HOOD-L@F03:S1=23.0px@-145.6° S2=36.1px@-138.4°",
+        "HOOD-L@F04:S1=29.5px@-151.7° S2=28.0px@-145.2°",
+        "HOOD-L@F05:S1=19.2px@27.9° S2=37.1px@27.3° S3=40.5px@15.8°",
+        "HOOD-L@F06:S1=22.6px@45.0° S2=30.1px@21.4° S3=21.6px@13.4°",
+        "HOOD-L@F15:S1=30.9px@-29.1° S2=32.8px@-37.6°",
+        "HOOD-L@F16:S1=24.8px@-46.6° S2=29.7px@-57.4°",
+        "LIGHT-F@F01:S1=19.9px@-17.5° S2=50.0px@-1.1° S3=71.0px@0.0° S4=39.0px@1.5° S5=18.0px@19.4°",
+        "LIGHT-F@F02:S1=21.4px@-10.8° S2=58.0px@-1.0° S3=63.0px@0.9° S4=34.1px@5.0° S5=16.1px@29.7°",
+        "LIGHT-F@F03:S1=33.1px@-5.2° S2=43.0px@-1.3° S3=41.0px@1.4° S4=23.3px@9.9° S5=12.5px@28.6°",
+        "LIGHT-F@F04:S1=34.2px@-6.7° S2=34.0px@-1.7° S3=23.1px@5.0°",
+        "LIGHT-F@F05:S1=13.6px@-17.1° S2=14.3px@12.1°",
+        "LIGHT-F@F13:S1=11.2px@-26.6° S2=7.1px@-8.1°",
+        "LIGHT-F@F14:S1=17.3px@-10.0° S2=27.0px@2.1° S3=23.3px@9.9°",
+        "LIGHT-F@F15:S1=34.1px@-5.0° S2=42.0px@2.7° S3=55.1px@4.2°",
+        "LIGHT-F@F16:S1=19.6px@-14.7° S2=41.0px@-2.8° S3=53.0px@1.1° S4=53.0px@2.2° S5=21.4px@10.8°"
+      ],
+      "cornerCurvatureSummary": [
+        "HOOD-L@F01:A2=turn-6.3°/interior173.7°/R198.4px",
+        "HOOD-L@F02:A2=turn-1.9°/interior178.1°/Rn/a",
+        "HOOD-L@F03:A2=turn7.3°/interior172.7°/R233.8px",
+        "HOOD-L@F04:A2=turn6.5°/interior173.5°/R252.8px",
+        "HOOD-L@F05:A2=turn-0.6°/interior179.4°/Rn/a A3=turn-11.5°/interior168.5°/R193.7px",
+        "HOOD-L@F06:A2=turn-23.6°/interior156.4°/R64.6px A3=turn-8.1°/interior171.9°/R183.9px",
+        "HOOD-L@F15:A2=turn-8.5°/interior171.5°/R214.5px",
+        "HOOD-L@F16:A2=turn-10.7°/interior169.3°/R145.4px",
+        "LIGHT-F@F01:A2=turn16.4°/interior163.6°/R123.0px A3=turn1.1°/interior178.9°/Rn/a A4=turn1.5°/interior178.5°/Rn/a A5=turn18.0°/interior162.0°/R91.5px",
+        "LIGHT-F@F02:A2=turn9.8°/interior170.2°/R232.6px A3=turn1.9°/interior178.1°/Rn/a A4=turn4.1°/interior175.9°/R673.5px A5=turn24.7°/interior155.3°/R58.9px",
+        "LIGHT-F@F03:A2=turn3.9°/interior176.1°/R564.9px A3=turn2.7°/interior177.3°/Rn/a A4=turn8.5°/interior171.5°/R218.0px A5=turn18.7°/interior161.3°/R55.1px",
+        "LIGHT-F@F04:A2=turn5.0°/interior175.0°/R389.2px A3=turn6.7°/interior173.3°/R246.0px",
+        "LIGHT-F@F05:A2=turn29.2°/interior150.8°/R27.7px",
+        "LIGHT-F@F13:A2=turn18.4°/interior161.6°/R28.5px",
+        "LIGHT-F@F14:A2=turn12.1°/interior167.9°/R104.8px A3=turn7.7°/interior172.3°/R186.4px",
+        "LIGHT-F@F15:A2=turn7.8°/interior172.2°/R281.1px A3=turn1.4°/interior178.6°/Rn/a",
+        "LIGHT-F@F16:A2=turn12.0°/interior168.0°/R145.9px A3=turn3.9°/interior176.1°/R695.8px A4=turn1.1°/interior178.9°/Rn/a A5=turn8.6°/interior171.4°/R247.6px"
+      ]
+    },
+    {
+      "partId": "006",
+      "title": "Rechter buitenste neusplaat",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-09",
+            "FRONT-11",
+            "FRONT-14"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-04"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "FASCIA-R",
+        "HOOD-R",
+        "LIGHT-F"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Rechter buitenste frontvlak zichtbaar in spiegelende front- en rechtervoorbeelden.",
+      "hiddenOrUncertain": "Geen originele rechterzijfoto; afhankelijk van V3 voor de rechterzijde.",
+      "interfaces": [
+        "004",
+        "008",
+        "016",
+        "011"
+      ],
+      "missingData": "Geen fysieke diepte, dikte of bevestigingsrand.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "HOOD-R@F01:open/L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/pathToChord1.000/W10.6%/H32.0%",
+        "HOOD-R@F02:open/L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/pathToChord1.000/W12.5%/H32.3%",
+        "HOOD-R@F03:open/L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/pathToChord1.000/W16.8%/H32.5%",
+        "HOOD-R@F04:open/L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/pathToChord1.005/W12.9%/H34.1%",
+        "HOOD-R@F12:open/L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/pathToChord1.015/W22.4%/H33.1%",
+        "HOOD-R@F13:open/L103.4px/C103.1px/B95.0x40.0px/chordSlope-22.8°/pathToChord1.003/W28.3%/H34.2%",
+        "HOOD-R@F14:open/L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/pathToChord1.007/W18.9%/H29.7%",
+        "HOOD-R@F15:open/L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/pathToChord1.003/W18.2%/H29.4%",
+        "HOOD-R@F16:open/L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/pathToChord1.000/W9.0%/H33.1%",
+        "LIGHT-F@F01:open/L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/pathToChord1.010/W90.3%/H5.5%",
+        "LIGHT-F@F02:open/L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/pathToChord1.014/W74.2%/H9.4%",
+        "LIGHT-F@F03:open/L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/pathToChord1.012/W50.8%/H8.7%",
+        "LIGHT-F@F04:open/L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/pathToChord1.003/W27.2%/H4.0%",
+        "LIGHT-F@F05:open/L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/pathToChord1.033/W7.9%/H3.5%",
+        "LIGHT-F@F13:open/L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/pathToChord1.017/W5.1%/H5.1%",
+        "LIGHT-F@F14:open/L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/pathToChord1.009/W20.4%/H4.2%",
+        "LIGHT-F@F15:open/L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/pathToChord1.002/W42.7%/H4.8%",
+        "LIGHT-F@F16:open/L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/pathToChord1.006/W79.9%/H5.5%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "FASCIA-R": [],
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "HOOD-R@F01:A1=(256.0,112.0) A2=(245.0,130.0) A3=(233.0,153.0)",
+        "HOOD-R@F02:A1=(256.0,110.0) A2=(242.0,128.0) A3=(224.0,151.0)",
+        "HOOD-R@F03:A1=(190.0,112.0) A2=(167.0,130.0) A3=(140.0,153.0)",
+        "HOOD-R@F04:A1=(142.0,113.0) A2=(121.0,130.0) A3=(99.0,156.0)",
+        "HOOD-R@F12:A1=(265.0,105.0) A2=(296.0,114.0) A3=(320.0,129.0) A4=(339.0,145.0)",
+        "HOOD-R@F13:A1=(253.0,106.0) A2=(286.0,116.0) A3=(313.0,129.0) A4=(335.0,140.0) A5=(348.0,146.0)",
+        "HOOD-R@F14:A1=(273.0,113.0) A2=(294.0,121.0) A3=(316.0,133.0) A4=(335.0,148.0)",
+        "HOOD-R@F15:A1=(180.0,117.0) A2=(207.0,132.0) A3=(236.0,154.0)",
+        "HOOD-R@F16:A1=(256.0,112.0) A2=(266.0,132.0) A3=(277.0,154.0)",
+        "LIGHT-F@F01:A1=(79.0,150.0) A2=(98.0,156.0) A3=(148.0,157.0) A4=(219.0,157.0) A5=(258.0,156.0) A6=(275.0,150.0)",
+        "LIGHT-F@F02:A1=(54.0,151.0) A2=(75.0,155.0) A3=(133.0,156.0) A4=(196.0,155.0) A5=(230.0,152.0) A6=(244.0,144.0)",
+        "LIGHT-F@F03:A1=(29.0,153.0) A2=(62.0,156.0) A3=(105.0,157.0) A4=(146.0,156.0) A5=(169.0,152.0) A6=(180.0,146.0)",
+        "LIGHT-F@F04:A1=(8.0,153.0) A2=(42.0,157.0) A3=(76.0,158.0) A4=(99.0,156.0)",
+        "LIGHT-F@F05:A1=(4.0,148.0) A2=(17.0,152.0) A3=(31.0,149.0)",
+        "LIGHT-F@F13:A1=(331.0,140.0) A2=(341.0,145.0) A3=(348.0,146.0)",
+        "LIGHT-F@F14:A1=(275.0,149.0) A2=(292.0,152.0) A3=(319.0,151.0) A4=(342.0,147.0)",
+        "LIGHT-F@F15:A1=(201.0,154.0) A2=(235.0,157.0) A3=(277.0,155.0) A4=(332.0,151.0)",
+        "LIGHT-F@F16:A1=(109.0,151.0) A2=(128.0,156.0) A3=(169.0,158.0) A4=(222.0,157.0) A5=(275.0,155.0) A6=(296.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "HOOD-R@F01:S1=21.1px@-121.4° S2=25.9px@-117.6°",
+        "HOOD-R@F02:S1=22.8px@-127.9° S2=29.2px@-128.0°",
+        "HOOD-R@F03:S1=29.2px@-142.0° S2=35.5px@-139.6°",
+        "HOOD-R@F04:S1=27.0px@-141.0° S2=34.1px@-130.2°",
+        "HOOD-R@F12:S1=32.3px@-16.2° S2=28.3px@-32.0° S3=24.8px@-40.1°",
+        "HOOD-R@F13:S1=34.5px@-16.9° S2=30.0px@-25.7° S3=24.6px@-26.6° S4=14.3px@-24.8°",
+        "HOOD-R@F14:S1=22.5px@-20.9° S2=25.1px@-28.6° S3=24.2px@-38.3°",
+        "HOOD-R@F15:S1=30.9px@-29.1° S2=36.4px@-37.2°",
+        "HOOD-R@F16:S1=22.4px@-63.4° S2=24.6px@-63.4°",
+        "LIGHT-F@F01:S1=19.9px@-17.5° S2=50.0px@-1.1° S3=71.0px@0.0° S4=39.0px@1.5° S5=18.0px@19.4°",
+        "LIGHT-F@F02:S1=21.4px@-10.8° S2=58.0px@-1.0° S3=63.0px@0.9° S4=34.1px@5.0° S5=16.1px@29.7°",
+        "LIGHT-F@F03:S1=33.1px@-5.2° S2=43.0px@-1.3° S3=41.0px@1.4° S4=23.3px@9.9° S5=12.5px@28.6°",
+        "LIGHT-F@F04:S1=34.2px@-6.7° S2=34.0px@-1.7° S3=23.1px@5.0°",
+        "LIGHT-F@F05:S1=13.6px@-17.1° S2=14.3px@12.1°",
+        "LIGHT-F@F13:S1=11.2px@-26.6° S2=7.1px@-8.1°",
+        "LIGHT-F@F14:S1=17.3px@-10.0° S2=27.0px@2.1° S3=23.3px@9.9°",
+        "LIGHT-F@F15:S1=34.1px@-5.0° S2=42.0px@2.7° S3=55.1px@4.2°",
+        "LIGHT-F@F16:S1=19.6px@-14.7° S2=41.0px@-2.8° S3=53.0px@1.1° S4=53.0px@2.2° S5=21.4px@10.8°"
+      ],
+      "cornerCurvatureSummary": [
+        "HOOD-R@F01:A2=turn3.9°/interior176.1°/R347.7px",
+        "HOOD-R@F02:A2=turn-0.2°/interior179.8°/Rn/a",
+        "HOOD-R@F03:A2=turn2.4°/interior177.6°/Rn/a",
+        "HOOD-R@F04:A2=turn10.8°/interior169.2°/R162.7px",
+        "HOOD-R@F12:A2=turn-15.8°/interior164.2°/R110.1px A3=turn-8.1°/interior171.9°/R188.2px",
+        "HOOD-R@F13:A2=turn-8.9°/interior171.1°/R208.8px A3=turn-0.9°/interior179.1°/Rn/a A4=turn1.8°/interior178.2°/Rn/a",
+        "HOOD-R@F14:A2=turn-7.8°/interior172.2°/R175.7px A3=turn-9.7°/interior170.3°/R146.0px",
+        "HOOD-R@F15:A2=turn-8.1°/interior171.9°/R237.3px",
+        "HOOD-R@F16:A2=turn0.0°/interior180.0°/Rn/a",
+        "LIGHT-F@F01:A2=turn16.4°/interior163.6°/R123.0px A3=turn1.1°/interior178.9°/Rn/a A4=turn1.5°/interior178.5°/Rn/a A5=turn18.0°/interior162.0°/R91.5px",
+        "LIGHT-F@F02:A2=turn9.8°/interior170.2°/R232.6px A3=turn1.9°/interior178.1°/Rn/a A4=turn4.1°/interior175.9°/R673.5px A5=turn24.7°/interior155.3°/R58.9px",
+        "LIGHT-F@F03:A2=turn3.9°/interior176.1°/R564.9px A3=turn2.7°/interior177.3°/Rn/a A4=turn8.5°/interior171.5°/R218.0px A5=turn18.7°/interior161.3°/R55.1px",
+        "LIGHT-F@F04:A2=turn5.0°/interior175.0°/R389.2px A3=turn6.7°/interior173.3°/R246.0px",
+        "LIGHT-F@F05:A2=turn29.2°/interior150.8°/R27.7px",
+        "LIGHT-F@F13:A2=turn18.4°/interior161.6°/R28.5px",
+        "LIGHT-F@F14:A2=turn12.1°/interior167.9°/R104.8px A3=turn7.7°/interior172.3°/R186.4px",
+        "LIGHT-F@F15:A2=turn7.8°/interior172.2°/R281.1px A3=turn1.4°/interior178.6°/Rn/a",
+        "LIGHT-F@F16:A2=turn12.0°/interior168.0°/R145.9px A3=turn3.9°/interior176.1°/R695.8px A4=turn1.1°/interior178.9°/Rn/a A5=turn8.6°/interior171.4°/R247.6px"
+      ]
+    },
+    {
+      "partId": "007",
+      "title": "Linker koplampuitsparing",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-08",
+            "FRONT-10",
+            "FRONT-13"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "LIGHT-F",
+        "FASCIA-L"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "low",
+      "visibleEvidence": "Helder driehoekig gebied links van de strip is zichtbaar als licht-/recesskandidaat.",
+      "hiddenOrUncertain": "V3 LIGHT-F traceert de strip, niet een aparte recessomtrek; recessdiepte en interne behuizing verborgen.",
+      "interfaces": [
+        "005",
+        "009",
+        "011"
+      ],
+      "missingData": "Geen dedicated feature-ID, diepte, lensgrens of bevestiging.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "LIGHT-F@F01:open/L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/pathToChord1.010/W90.3%/H5.5%",
+        "LIGHT-F@F02:open/L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/pathToChord1.014/W74.2%/H9.4%",
+        "LIGHT-F@F03:open/L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/pathToChord1.012/W50.8%/H8.7%",
+        "LIGHT-F@F04:open/L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/pathToChord1.003/W27.2%/H4.0%",
+        "LIGHT-F@F05:open/L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/pathToChord1.033/W7.9%/H3.5%",
+        "LIGHT-F@F13:open/L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/pathToChord1.017/W5.1%/H5.1%",
+        "LIGHT-F@F14:open/L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/pathToChord1.009/W20.4%/H4.2%",
+        "LIGHT-F@F15:open/L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/pathToChord1.002/W42.7%/H4.8%",
+        "LIGHT-F@F16:open/L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/pathToChord1.006/W79.9%/H5.5%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ],
+        "FASCIA-L": []
+      },
+      "pixelAnchorSummary": [
+        "LIGHT-F@F01:A1=(79.0,150.0) A2=(98.0,156.0) A3=(148.0,157.0) A4=(219.0,157.0) A5=(258.0,156.0) A6=(275.0,150.0)",
+        "LIGHT-F@F02:A1=(54.0,151.0) A2=(75.0,155.0) A3=(133.0,156.0) A4=(196.0,155.0) A5=(230.0,152.0) A6=(244.0,144.0)",
+        "LIGHT-F@F03:A1=(29.0,153.0) A2=(62.0,156.0) A3=(105.0,157.0) A4=(146.0,156.0) A5=(169.0,152.0) A6=(180.0,146.0)",
+        "LIGHT-F@F04:A1=(8.0,153.0) A2=(42.0,157.0) A3=(76.0,158.0) A4=(99.0,156.0)",
+        "LIGHT-F@F05:A1=(4.0,148.0) A2=(17.0,152.0) A3=(31.0,149.0)",
+        "LIGHT-F@F13:A1=(331.0,140.0) A2=(341.0,145.0) A3=(348.0,146.0)",
+        "LIGHT-F@F14:A1=(275.0,149.0) A2=(292.0,152.0) A3=(319.0,151.0) A4=(342.0,147.0)",
+        "LIGHT-F@F15:A1=(201.0,154.0) A2=(235.0,157.0) A3=(277.0,155.0) A4=(332.0,151.0)",
+        "LIGHT-F@F16:A1=(109.0,151.0) A2=(128.0,156.0) A3=(169.0,158.0) A4=(222.0,157.0) A5=(275.0,155.0) A6=(296.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "LIGHT-F@F01:S1=19.9px@-17.5° S2=50.0px@-1.1° S3=71.0px@0.0° S4=39.0px@1.5° S5=18.0px@19.4°",
+        "LIGHT-F@F02:S1=21.4px@-10.8° S2=58.0px@-1.0° S3=63.0px@0.9° S4=34.1px@5.0° S5=16.1px@29.7°",
+        "LIGHT-F@F03:S1=33.1px@-5.2° S2=43.0px@-1.3° S3=41.0px@1.4° S4=23.3px@9.9° S5=12.5px@28.6°",
+        "LIGHT-F@F04:S1=34.2px@-6.7° S2=34.0px@-1.7° S3=23.1px@5.0°",
+        "LIGHT-F@F05:S1=13.6px@-17.1° S2=14.3px@12.1°",
+        "LIGHT-F@F13:S1=11.2px@-26.6° S2=7.1px@-8.1°",
+        "LIGHT-F@F14:S1=17.3px@-10.0° S2=27.0px@2.1° S3=23.3px@9.9°",
+        "LIGHT-F@F15:S1=34.1px@-5.0° S2=42.0px@2.7° S3=55.1px@4.2°",
+        "LIGHT-F@F16:S1=19.6px@-14.7° S2=41.0px@-2.8° S3=53.0px@1.1° S4=53.0px@2.2° S5=21.4px@10.8°"
+      ],
+      "cornerCurvatureSummary": [
+        "LIGHT-F@F01:A2=turn16.4°/interior163.6°/R123.0px A3=turn1.1°/interior178.9°/Rn/a A4=turn1.5°/interior178.5°/Rn/a A5=turn18.0°/interior162.0°/R91.5px",
+        "LIGHT-F@F02:A2=turn9.8°/interior170.2°/R232.6px A3=turn1.9°/interior178.1°/Rn/a A4=turn4.1°/interior175.9°/R673.5px A5=turn24.7°/interior155.3°/R58.9px",
+        "LIGHT-F@F03:A2=turn3.9°/interior176.1°/R564.9px A3=turn2.7°/interior177.3°/Rn/a A4=turn8.5°/interior171.5°/R218.0px A5=turn18.7°/interior161.3°/R55.1px",
+        "LIGHT-F@F04:A2=turn5.0°/interior175.0°/R389.2px A3=turn6.7°/interior173.3°/R246.0px",
+        "LIGHT-F@F05:A2=turn29.2°/interior150.8°/R27.7px",
+        "LIGHT-F@F13:A2=turn18.4°/interior161.6°/R28.5px",
+        "LIGHT-F@F14:A2=turn12.1°/interior167.9°/R104.8px A3=turn7.7°/interior172.3°/R186.4px",
+        "LIGHT-F@F15:A2=turn7.8°/interior172.2°/R281.1px A3=turn1.4°/interior178.6°/Rn/a",
+        "LIGHT-F@F16:A2=turn12.0°/interior168.0°/R145.9px A3=turn3.9°/interior176.1°/R695.8px A4=turn1.1°/interior178.9°/Rn/a A5=turn8.6°/interior171.4°/R247.6px"
+      ]
+    },
+    {
+      "partId": "008",
+      "title": "Rechter koplampuitsparing",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-09",
+            "FRONT-11",
+            "FRONT-14"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "LIGHT-F",
+        "FASCIA-R"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "low",
+      "visibleEvidence": "Tegenoverliggend helder driehoekig gebied is zichtbaar.",
+      "hiddenOrUncertain": "Geen afzonderlijke recess-trace; geen originele rechterzijfoto; spiegeling niet bewezen.",
+      "interfaces": [
+        "006",
+        "010",
+        "011"
+      ],
+      "missingData": "Geen dedicated feature-ID, diepte, lensgrens of bevestiging.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "LIGHT-F@F01:open/L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/pathToChord1.010/W90.3%/H5.5%",
+        "LIGHT-F@F02:open/L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/pathToChord1.014/W74.2%/H9.4%",
+        "LIGHT-F@F03:open/L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/pathToChord1.012/W50.8%/H8.7%",
+        "LIGHT-F@F04:open/L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/pathToChord1.003/W27.2%/H4.0%",
+        "LIGHT-F@F05:open/L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/pathToChord1.033/W7.9%/H3.5%",
+        "LIGHT-F@F13:open/L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/pathToChord1.017/W5.1%/H5.1%",
+        "LIGHT-F@F14:open/L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/pathToChord1.009/W20.4%/H4.2%",
+        "LIGHT-F@F15:open/L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/pathToChord1.002/W42.7%/H4.8%",
+        "LIGHT-F@F16:open/L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/pathToChord1.006/W79.9%/H5.5%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ],
+        "FASCIA-R": []
+      },
+      "pixelAnchorSummary": [
+        "LIGHT-F@F01:A1=(79.0,150.0) A2=(98.0,156.0) A3=(148.0,157.0) A4=(219.0,157.0) A5=(258.0,156.0) A6=(275.0,150.0)",
+        "LIGHT-F@F02:A1=(54.0,151.0) A2=(75.0,155.0) A3=(133.0,156.0) A4=(196.0,155.0) A5=(230.0,152.0) A6=(244.0,144.0)",
+        "LIGHT-F@F03:A1=(29.0,153.0) A2=(62.0,156.0) A3=(105.0,157.0) A4=(146.0,156.0) A5=(169.0,152.0) A6=(180.0,146.0)",
+        "LIGHT-F@F04:A1=(8.0,153.0) A2=(42.0,157.0) A3=(76.0,158.0) A4=(99.0,156.0)",
+        "LIGHT-F@F05:A1=(4.0,148.0) A2=(17.0,152.0) A3=(31.0,149.0)",
+        "LIGHT-F@F13:A1=(331.0,140.0) A2=(341.0,145.0) A3=(348.0,146.0)",
+        "LIGHT-F@F14:A1=(275.0,149.0) A2=(292.0,152.0) A3=(319.0,151.0) A4=(342.0,147.0)",
+        "LIGHT-F@F15:A1=(201.0,154.0) A2=(235.0,157.0) A3=(277.0,155.0) A4=(332.0,151.0)",
+        "LIGHT-F@F16:A1=(109.0,151.0) A2=(128.0,156.0) A3=(169.0,158.0) A4=(222.0,157.0) A5=(275.0,155.0) A6=(296.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "LIGHT-F@F01:S1=19.9px@-17.5° S2=50.0px@-1.1° S3=71.0px@0.0° S4=39.0px@1.5° S5=18.0px@19.4°",
+        "LIGHT-F@F02:S1=21.4px@-10.8° S2=58.0px@-1.0° S3=63.0px@0.9° S4=34.1px@5.0° S5=16.1px@29.7°",
+        "LIGHT-F@F03:S1=33.1px@-5.2° S2=43.0px@-1.3° S3=41.0px@1.4° S4=23.3px@9.9° S5=12.5px@28.6°",
+        "LIGHT-F@F04:S1=34.2px@-6.7° S2=34.0px@-1.7° S3=23.1px@5.0°",
+        "LIGHT-F@F05:S1=13.6px@-17.1° S2=14.3px@12.1°",
+        "LIGHT-F@F13:S1=11.2px@-26.6° S2=7.1px@-8.1°",
+        "LIGHT-F@F14:S1=17.3px@-10.0° S2=27.0px@2.1° S3=23.3px@9.9°",
+        "LIGHT-F@F15:S1=34.1px@-5.0° S2=42.0px@2.7° S3=55.1px@4.2°",
+        "LIGHT-F@F16:S1=19.6px@-14.7° S2=41.0px@-2.8° S3=53.0px@1.1° S4=53.0px@2.2° S5=21.4px@10.8°"
+      ],
+      "cornerCurvatureSummary": [
+        "LIGHT-F@F01:A2=turn16.4°/interior163.6°/R123.0px A3=turn1.1°/interior178.9°/Rn/a A4=turn1.5°/interior178.5°/Rn/a A5=turn18.0°/interior162.0°/R91.5px",
+        "LIGHT-F@F02:A2=turn9.8°/interior170.2°/R232.6px A3=turn1.9°/interior178.1°/Rn/a A4=turn4.1°/interior175.9°/R673.5px A5=turn24.7°/interior155.3°/R58.9px",
+        "LIGHT-F@F03:A2=turn3.9°/interior176.1°/R564.9px A3=turn2.7°/interior177.3°/Rn/a A4=turn8.5°/interior171.5°/R218.0px A5=turn18.7°/interior161.3°/R55.1px",
+        "LIGHT-F@F04:A2=turn5.0°/interior175.0°/R389.2px A3=turn6.7°/interior173.3°/R246.0px",
+        "LIGHT-F@F05:A2=turn29.2°/interior150.8°/R27.7px",
+        "LIGHT-F@F13:A2=turn18.4°/interior161.6°/R28.5px",
+        "LIGHT-F@F14:A2=turn12.1°/interior167.9°/R104.8px A3=turn7.7°/interior172.3°/R186.4px",
+        "LIGHT-F@F15:A2=turn7.8°/interior172.2°/R281.1px A3=turn1.4°/interior178.6°/Rn/a",
+        "LIGHT-F@F16:A2=turn12.0°/interior168.0°/R145.9px A3=turn3.9°/interior176.1°/R695.8px A4=turn1.1°/interior178.9°/Rn/a A5=turn8.6°/interior171.4°/R247.6px"
+      ]
+    },
+    {
+      "partId": "009",
+      "title": "Linker koplamp",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-13"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "LIGHT-F"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "low",
+      "visibleEvidence": "Lichtgevende zone is zichtbaar als helder vlak; V3 centreert de lange lichtstrip.",
+      "hiddenOrUncertain": "Afzonderlijke emitter, optiek en grens van de koplampunit zijn niet zichtbaar.",
+      "interfaces": [
+        "007",
+        "011"
+      ],
+      "missingData": "Geen lampmodule, emittergrens, optische diepte of fysieke maat.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "LIGHT-F@F01:open/L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/pathToChord1.010/W90.3%/H5.5%",
+        "LIGHT-F@F02:open/L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/pathToChord1.014/W74.2%/H9.4%",
+        "LIGHT-F@F03:open/L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/pathToChord1.012/W50.8%/H8.7%",
+        "LIGHT-F@F04:open/L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/pathToChord1.003/W27.2%/H4.0%",
+        "LIGHT-F@F05:open/L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/pathToChord1.033/W7.9%/H3.5%",
+        "LIGHT-F@F13:open/L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/pathToChord1.017/W5.1%/H5.1%",
+        "LIGHT-F@F14:open/L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/pathToChord1.009/W20.4%/H4.2%",
+        "LIGHT-F@F15:open/L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/pathToChord1.002/W42.7%/H4.8%",
+        "LIGHT-F@F16:open/L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/pathToChord1.006/W79.9%/H5.5%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "LIGHT-F@F01:A1=(79.0,150.0) A2=(98.0,156.0) A3=(148.0,157.0) A4=(219.0,157.0) A5=(258.0,156.0) A6=(275.0,150.0)",
+        "LIGHT-F@F02:A1=(54.0,151.0) A2=(75.0,155.0) A3=(133.0,156.0) A4=(196.0,155.0) A5=(230.0,152.0) A6=(244.0,144.0)",
+        "LIGHT-F@F03:A1=(29.0,153.0) A2=(62.0,156.0) A3=(105.0,157.0) A4=(146.0,156.0) A5=(169.0,152.0) A6=(180.0,146.0)",
+        "LIGHT-F@F04:A1=(8.0,153.0) A2=(42.0,157.0) A3=(76.0,158.0) A4=(99.0,156.0)",
+        "LIGHT-F@F05:A1=(4.0,148.0) A2=(17.0,152.0) A3=(31.0,149.0)",
+        "LIGHT-F@F13:A1=(331.0,140.0) A2=(341.0,145.0) A3=(348.0,146.0)",
+        "LIGHT-F@F14:A1=(275.0,149.0) A2=(292.0,152.0) A3=(319.0,151.0) A4=(342.0,147.0)",
+        "LIGHT-F@F15:A1=(201.0,154.0) A2=(235.0,157.0) A3=(277.0,155.0) A4=(332.0,151.0)",
+        "LIGHT-F@F16:A1=(109.0,151.0) A2=(128.0,156.0) A3=(169.0,158.0) A4=(222.0,157.0) A5=(275.0,155.0) A6=(296.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "LIGHT-F@F01:S1=19.9px@-17.5° S2=50.0px@-1.1° S3=71.0px@0.0° S4=39.0px@1.5° S5=18.0px@19.4°",
+        "LIGHT-F@F02:S1=21.4px@-10.8° S2=58.0px@-1.0° S3=63.0px@0.9° S4=34.1px@5.0° S5=16.1px@29.7°",
+        "LIGHT-F@F03:S1=33.1px@-5.2° S2=43.0px@-1.3° S3=41.0px@1.4° S4=23.3px@9.9° S5=12.5px@28.6°",
+        "LIGHT-F@F04:S1=34.2px@-6.7° S2=34.0px@-1.7° S3=23.1px@5.0°",
+        "LIGHT-F@F05:S1=13.6px@-17.1° S2=14.3px@12.1°",
+        "LIGHT-F@F13:S1=11.2px@-26.6° S2=7.1px@-8.1°",
+        "LIGHT-F@F14:S1=17.3px@-10.0° S2=27.0px@2.1° S3=23.3px@9.9°",
+        "LIGHT-F@F15:S1=34.1px@-5.0° S2=42.0px@2.7° S3=55.1px@4.2°",
+        "LIGHT-F@F16:S1=19.6px@-14.7° S2=41.0px@-2.8° S3=53.0px@1.1° S4=53.0px@2.2° S5=21.4px@10.8°"
+      ],
+      "cornerCurvatureSummary": [
+        "LIGHT-F@F01:A2=turn16.4°/interior163.6°/R123.0px A3=turn1.1°/interior178.9°/Rn/a A4=turn1.5°/interior178.5°/Rn/a A5=turn18.0°/interior162.0°/R91.5px",
+        "LIGHT-F@F02:A2=turn9.8°/interior170.2°/R232.6px A3=turn1.9°/interior178.1°/Rn/a A4=turn4.1°/interior175.9°/R673.5px A5=turn24.7°/interior155.3°/R58.9px",
+        "LIGHT-F@F03:A2=turn3.9°/interior176.1°/R564.9px A3=turn2.7°/interior177.3°/Rn/a A4=turn8.5°/interior171.5°/R218.0px A5=turn18.7°/interior161.3°/R55.1px",
+        "LIGHT-F@F04:A2=turn5.0°/interior175.0°/R389.2px A3=turn6.7°/interior173.3°/R246.0px",
+        "LIGHT-F@F05:A2=turn29.2°/interior150.8°/R27.7px",
+        "LIGHT-F@F13:A2=turn18.4°/interior161.6°/R28.5px",
+        "LIGHT-F@F14:A2=turn12.1°/interior167.9°/R104.8px A3=turn7.7°/interior172.3°/R186.4px",
+        "LIGHT-F@F15:A2=turn7.8°/interior172.2°/R281.1px A3=turn1.4°/interior178.6°/Rn/a",
+        "LIGHT-F@F16:A2=turn12.0°/interior168.0°/R145.9px A3=turn3.9°/interior176.1°/R695.8px A4=turn1.1°/interior178.9°/Rn/a A5=turn8.6°/interior171.4°/R247.6px"
+      ]
+    },
+    {
+      "partId": "010",
+      "title": "Rechter koplamp",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-14"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "LIGHT-F"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "low",
+      "visibleEvidence": "Rechter lichtzone zichtbaar in de frontfoto.",
+      "hiddenOrUncertain": "Afzonderlijke emitter en behuizing niet te onderscheiden van de strip/recess.",
+      "interfaces": [
+        "008",
+        "011"
+      ],
+      "missingData": "Geen lampmodule, emittergrens, optische diepte of fysieke maat.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "LIGHT-F@F01:open/L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/pathToChord1.010/W90.3%/H5.5%",
+        "LIGHT-F@F02:open/L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/pathToChord1.014/W74.2%/H9.4%",
+        "LIGHT-F@F03:open/L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/pathToChord1.012/W50.8%/H8.7%",
+        "LIGHT-F@F04:open/L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/pathToChord1.003/W27.2%/H4.0%",
+        "LIGHT-F@F05:open/L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/pathToChord1.033/W7.9%/H3.5%",
+        "LIGHT-F@F13:open/L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/pathToChord1.017/W5.1%/H5.1%",
+        "LIGHT-F@F14:open/L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/pathToChord1.009/W20.4%/H4.2%",
+        "LIGHT-F@F15:open/L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/pathToChord1.002/W42.7%/H4.8%",
+        "LIGHT-F@F16:open/L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/pathToChord1.006/W79.9%/H5.5%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "LIGHT-F@F01:A1=(79.0,150.0) A2=(98.0,156.0) A3=(148.0,157.0) A4=(219.0,157.0) A5=(258.0,156.0) A6=(275.0,150.0)",
+        "LIGHT-F@F02:A1=(54.0,151.0) A2=(75.0,155.0) A3=(133.0,156.0) A4=(196.0,155.0) A5=(230.0,152.0) A6=(244.0,144.0)",
+        "LIGHT-F@F03:A1=(29.0,153.0) A2=(62.0,156.0) A3=(105.0,157.0) A4=(146.0,156.0) A5=(169.0,152.0) A6=(180.0,146.0)",
+        "LIGHT-F@F04:A1=(8.0,153.0) A2=(42.0,157.0) A3=(76.0,158.0) A4=(99.0,156.0)",
+        "LIGHT-F@F05:A1=(4.0,148.0) A2=(17.0,152.0) A3=(31.0,149.0)",
+        "LIGHT-F@F13:A1=(331.0,140.0) A2=(341.0,145.0) A3=(348.0,146.0)",
+        "LIGHT-F@F14:A1=(275.0,149.0) A2=(292.0,152.0) A3=(319.0,151.0) A4=(342.0,147.0)",
+        "LIGHT-F@F15:A1=(201.0,154.0) A2=(235.0,157.0) A3=(277.0,155.0) A4=(332.0,151.0)",
+        "LIGHT-F@F16:A1=(109.0,151.0) A2=(128.0,156.0) A3=(169.0,158.0) A4=(222.0,157.0) A5=(275.0,155.0) A6=(296.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "LIGHT-F@F01:S1=19.9px@-17.5° S2=50.0px@-1.1° S3=71.0px@0.0° S4=39.0px@1.5° S5=18.0px@19.4°",
+        "LIGHT-F@F02:S1=21.4px@-10.8° S2=58.0px@-1.0° S3=63.0px@0.9° S4=34.1px@5.0° S5=16.1px@29.7°",
+        "LIGHT-F@F03:S1=33.1px@-5.2° S2=43.0px@-1.3° S3=41.0px@1.4° S4=23.3px@9.9° S5=12.5px@28.6°",
+        "LIGHT-F@F04:S1=34.2px@-6.7° S2=34.0px@-1.7° S3=23.1px@5.0°",
+        "LIGHT-F@F05:S1=13.6px@-17.1° S2=14.3px@12.1°",
+        "LIGHT-F@F13:S1=11.2px@-26.6° S2=7.1px@-8.1°",
+        "LIGHT-F@F14:S1=17.3px@-10.0° S2=27.0px@2.1° S3=23.3px@9.9°",
+        "LIGHT-F@F15:S1=34.1px@-5.0° S2=42.0px@2.7° S3=55.1px@4.2°",
+        "LIGHT-F@F16:S1=19.6px@-14.7° S2=41.0px@-2.8° S3=53.0px@1.1° S4=53.0px@2.2° S5=21.4px@10.8°"
+      ],
+      "cornerCurvatureSummary": [
+        "LIGHT-F@F01:A2=turn16.4°/interior163.6°/R123.0px A3=turn1.1°/interior178.9°/Rn/a A4=turn1.5°/interior178.5°/Rn/a A5=turn18.0°/interior162.0°/R91.5px",
+        "LIGHT-F@F02:A2=turn9.8°/interior170.2°/R232.6px A3=turn1.9°/interior178.1°/Rn/a A4=turn4.1°/interior175.9°/R673.5px A5=turn24.7°/interior155.3°/R58.9px",
+        "LIGHT-F@F03:A2=turn3.9°/interior176.1°/R564.9px A3=turn2.7°/interior177.3°/Rn/a A4=turn8.5°/interior171.5°/R218.0px A5=turn18.7°/interior161.3°/R55.1px",
+        "LIGHT-F@F04:A2=turn5.0°/interior175.0°/R389.2px A3=turn6.7°/interior173.3°/R246.0px",
+        "LIGHT-F@F05:A2=turn29.2°/interior150.8°/R27.7px",
+        "LIGHT-F@F13:A2=turn18.4°/interior161.6°/R28.5px",
+        "LIGHT-F@F14:A2=turn12.1°/interior167.9°/R104.8px A3=turn7.7°/interior172.3°/R186.4px",
+        "LIGHT-F@F15:A2=turn7.8°/interior172.2°/R281.1px A3=turn1.4°/interior178.6°/Rn/a",
+        "LIGHT-F@F16:A2=turn12.0°/interior168.0°/R145.9px A3=turn3.9°/interior176.1°/R695.8px A4=turn1.1°/interior178.9°/Rn/a A5=turn8.6°/interior171.4°/R247.6px"
+      ]
+    },
+    {
+      "partId": "011",
+      "title": "Horizontale lichtstrip",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-12",
+            "FRONT-13",
+            "FRONT-14"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "LIGHT-F"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "high",
+      "visibleEvidence": "Doorlopende heldere lijn is duidelijk in frontfoto, deuren-open foto en meerdere V3-frontaanzichten.",
+      "hiddenOrUncertain": "Dikte, lensprofiel, LED-pitch, achterliggende diffuser en exacte eindstukken zijn niet zichtbaar.",
+      "interfaces": [
+        "001",
+        "007",
+        "008",
+        "009",
+        "010",
+        "012"
+      ],
+      "missingData": "Geen doorsnede, emitterdata, stripdiepte of gekalibreerde breedte.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "LIGHT-F@F01:open/L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/pathToChord1.010/W90.3%/H5.5%",
+        "LIGHT-F@F02:open/L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/pathToChord1.014/W74.2%/H9.4%",
+        "LIGHT-F@F03:open/L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/pathToChord1.012/W50.8%/H8.7%",
+        "LIGHT-F@F04:open/L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/pathToChord1.003/W27.2%/H4.0%",
+        "LIGHT-F@F05:open/L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/pathToChord1.033/W7.9%/H3.5%",
+        "LIGHT-F@F13:open/L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/pathToChord1.017/W5.1%/H5.1%",
+        "LIGHT-F@F14:open/L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/pathToChord1.009/W20.4%/H4.2%",
+        "LIGHT-F@F15:open/L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/pathToChord1.002/W42.7%/H4.8%",
+        "LIGHT-F@F16:open/L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/pathToChord1.006/W79.9%/H5.5%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "LIGHT-F@F01:A1=(79.0,150.0) A2=(98.0,156.0) A3=(148.0,157.0) A4=(219.0,157.0) A5=(258.0,156.0) A6=(275.0,150.0)",
+        "LIGHT-F@F02:A1=(54.0,151.0) A2=(75.0,155.0) A3=(133.0,156.0) A4=(196.0,155.0) A5=(230.0,152.0) A6=(244.0,144.0)",
+        "LIGHT-F@F03:A1=(29.0,153.0) A2=(62.0,156.0) A3=(105.0,157.0) A4=(146.0,156.0) A5=(169.0,152.0) A6=(180.0,146.0)",
+        "LIGHT-F@F04:A1=(8.0,153.0) A2=(42.0,157.0) A3=(76.0,158.0) A4=(99.0,156.0)",
+        "LIGHT-F@F05:A1=(4.0,148.0) A2=(17.0,152.0) A3=(31.0,149.0)",
+        "LIGHT-F@F13:A1=(331.0,140.0) A2=(341.0,145.0) A3=(348.0,146.0)",
+        "LIGHT-F@F14:A1=(275.0,149.0) A2=(292.0,152.0) A3=(319.0,151.0) A4=(342.0,147.0)",
+        "LIGHT-F@F15:A1=(201.0,154.0) A2=(235.0,157.0) A3=(277.0,155.0) A4=(332.0,151.0)",
+        "LIGHT-F@F16:A1=(109.0,151.0) A2=(128.0,156.0) A3=(169.0,158.0) A4=(222.0,157.0) A5=(275.0,155.0) A6=(296.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "LIGHT-F@F01:S1=19.9px@-17.5° S2=50.0px@-1.1° S3=71.0px@0.0° S4=39.0px@1.5° S5=18.0px@19.4°",
+        "LIGHT-F@F02:S1=21.4px@-10.8° S2=58.0px@-1.0° S3=63.0px@0.9° S4=34.1px@5.0° S5=16.1px@29.7°",
+        "LIGHT-F@F03:S1=33.1px@-5.2° S2=43.0px@-1.3° S3=41.0px@1.4° S4=23.3px@9.9° S5=12.5px@28.6°",
+        "LIGHT-F@F04:S1=34.2px@-6.7° S2=34.0px@-1.7° S3=23.1px@5.0°",
+        "LIGHT-F@F05:S1=13.6px@-17.1° S2=14.3px@12.1°",
+        "LIGHT-F@F13:S1=11.2px@-26.6° S2=7.1px@-8.1°",
+        "LIGHT-F@F14:S1=17.3px@-10.0° S2=27.0px@2.1° S3=23.3px@9.9°",
+        "LIGHT-F@F15:S1=34.1px@-5.0° S2=42.0px@2.7° S3=55.1px@4.2°",
+        "LIGHT-F@F16:S1=19.6px@-14.7° S2=41.0px@-2.8° S3=53.0px@1.1° S4=53.0px@2.2° S5=21.4px@10.8°"
+      ],
+      "cornerCurvatureSummary": [
+        "LIGHT-F@F01:A2=turn16.4°/interior163.6°/R123.0px A3=turn1.1°/interior178.9°/Rn/a A4=turn1.5°/interior178.5°/Rn/a A5=turn18.0°/interior162.0°/R91.5px",
+        "LIGHT-F@F02:A2=turn9.8°/interior170.2°/R232.6px A3=turn1.9°/interior178.1°/Rn/a A4=turn4.1°/interior175.9°/R673.5px A5=turn24.7°/interior155.3°/R58.9px",
+        "LIGHT-F@F03:A2=turn3.9°/interior176.1°/R564.9px A3=turn2.7°/interior177.3°/Rn/a A4=turn8.5°/interior171.5°/R218.0px A5=turn18.7°/interior161.3°/R55.1px",
+        "LIGHT-F@F04:A2=turn5.0°/interior175.0°/R389.2px A3=turn6.7°/interior173.3°/R246.0px",
+        "LIGHT-F@F05:A2=turn29.2°/interior150.8°/R27.7px",
+        "LIGHT-F@F13:A2=turn18.4°/interior161.6°/R28.5px",
+        "LIGHT-F@F14:A2=turn12.1°/interior167.9°/R104.8px A3=turn7.7°/interior172.3°/R186.4px",
+        "LIGHT-F@F15:A2=turn7.8°/interior172.2°/R281.1px A3=turn1.4°/interior178.6°/Rn/a",
+        "LIGHT-F@F16:A2=turn12.0°/interior168.0°/R145.9px A3=turn3.9°/interior176.1°/R695.8px A4=turn1.1°/interior178.9°/Rn/a A5=turn8.6°/interior171.4°/R247.6px"
+      ]
+    },
+    {
+      "partId": "012",
+      "title": "Zwarte centrale frontplaat",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-15"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "INTAKE"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Zwarte centrale zone is duidelijk afgebakend als beeldgebied.",
+      "hiddenOrUncertain": "Of dit één plaat, grille of samengestelde zone is, is niet bewezen; interne steun en achtervlak verborgen.",
+      "interfaces": [
+        "011",
+        "013",
+        "015",
+        "016"
+      ],
+      "missingData": "Geen afzonderlijke paneelnaad, materiaaldoorsnede of achterconstructie.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "INTAKE@F01:closed/L376.1px/C0.0px/B171.0x28.0px/chordSlopen/a/pathToChordn/a/W78.8%/H21.9%",
+        "INTAKE@F02:closed/L383.6px/C0.0px/B168.0x29.0px/chordSlopen/a/pathToChordn/a/W65.6%/H22.8%",
+        "INTAKE@F03:closed/L307.1px/C0.0px/B131.0x28.0px/chordSlopen/a/pathToChordn/a/W44.1%/H22.2%",
+        "INTAKE@F04:closed/L197.2px/C0.0px/B77.0x27.0px/chordSlopen/a/pathToChordn/a/W23.1%/H21.4%",
+        "INTAKE@F14:closed/L162.4px/C0.0px/B61.0x25.0px/chordSlopen/a/pathToChordn/a/W18.6%/H21.2%",
+        "INTAKE@F15:closed/L291.5px/C0.0px/B122.0x31.0px/chordSlopen/a/pathToChordn/a/W39.7%/H24.6%",
+        "INTAKE@F16:closed/L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/pathToChordn/a/W73.1%/H22.0%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "INTAKE": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "INTAKE@F01:A1=(92.0,163.0) A2=(263.0,163.0) A3=(249.0,191.0) A4=(107.0,191.0) A5=(92.0,163.0)",
+        "INTAKE@F02:A1=(62.0,164.0) A2=(230.0,162.0) A3=(225.0,190.0) A4=(65.0,191.0) A5=(62.0,164.0)",
+        "INTAKE@F03:A1=(35.0,164.0) A2=(166.0,163.0) A3=(155.0,191.0) A4=(36.0,191.0) A5=(35.0,164.0)",
+        "INTAKE@F04:A1=(14.0,165.0) A2=(91.0,166.0) A3=(80.0,192.0) A4=(14.0,191.0) A5=(14.0,165.0)",
+        "INTAKE@F14:A1=(281.0,160.0) A2=(341.0,158.0) A3=(338.0,179.0) A4=(280.0,183.0) A5=(281.0,160.0)",
+        "INTAKE@F15:A1=(210.0,165.0) A2=(330.0,162.0) A3=(321.0,191.0) A4=(208.0,193.0) A5=(210.0,165.0)",
+        "INTAKE@F16:A1=(119.0,165.0) A2=(290.0,164.0) A3=(284.0,191.0) A4=(132.0,192.0) A5=(119.0,165.0)"
+      ],
+      "segmentSlopeSummary": [
+        "INTAKE@F01:S1=171.0px@0.0° S2=31.3px@-116.6° S3=142.0px@-180.0° S4=31.8px@118.2°",
+        "INTAKE@F02:S1=168.0px@0.7° S2=28.4px@-100.1° S3=160.0px@-179.6° S4=27.2px@96.3°",
+        "INTAKE@F03:S1=131.0px@0.4° S2=30.1px@-111.4° S3=119.0px@-180.0° S4=27.0px@92.1°",
+        "INTAKE@F04:S1=77.0px@-0.7° S2=28.2px@-112.9° S3=66.0px@179.1° S4=26.0px@90.0°",
+        "INTAKE@F14:S1=60.0px@1.9° S2=21.2px@-98.1° S3=58.1px@-176.1° S4=23.0px@87.5°",
+        "INTAKE@F15:S1=120.0px@1.4° S2=30.4px@-107.2° S3=113.0px@-179.0° S4=28.1px@85.9°",
+        "INTAKE@F16:S1=171.0px@0.3° S2=27.7px@-102.5° S3=152.0px@-179.6° S4=30.0px@115.7°"
+      ],
+      "cornerCurvatureSummary": [
+        "INTAKE@F01:A1=turn-118.2°/interior61.8°/R89.9px A2=turn-116.6°/interior63.4°/R89.2px A3=turn-63.4°/interior116.6°/R88.6px A4=turn-61.8°/interior118.2°/R90.5px",
+        "INTAKE@F02:A1=turn-95.7°/interior84.3°/R84.2px A2=turn-100.8°/interior79.2°/R84.0px A3=turn-79.5°/interior100.5°/R85.2px A4=turn-84.0°/interior96.0°/R83.0px",
+        "INTAKE@F03:A1=turn-91.7°/interior88.3°/R66.5px A2=turn-111.9°/interior68.1°/R66.3px A3=turn-68.6°/interior111.4°/R71.4px A4=turn-87.9°/interior92.1°/R61.5px",
+        "INTAKE@F04:A1=turn-90.7°/interior89.3°/R40.5px A2=turn-112.2°/interior67.8°/R38.5px A3=turn-67.9°/interior112.1°/R43.7px A4=turn-89.1°/interior90.9°/R35.7px",
+        "INTAKE@F14:A1=turn-85.6°/interior94.4°/R33.1px A2=turn-100.0°/interior80.0°/R30.5px A3=turn-77.9°/interior102.1°/R33.7px A4=turn-96.4°/interior83.6°/R30.2px",
+        "INTAKE@F15:A1=turn-84.5°/interior95.5°/R63.2px A2=turn-108.7°/interior71.3°/R60.2px A3=turn-71.7°/interior108.3°/R66.3px A4=turn-95.1°/interior84.9°/R57.2px",
+        "INTAKE@F16:A1=turn-115.4°/interior64.6°/R88.8px A2=turn-102.9°/interior77.1°/R85.7px A3=turn-77.1°/interior102.9°/R82.3px A4=turn-64.7°/interior115.3°/R92.4px"
+      ]
+    },
+    {
+      "partId": "013",
+      "title": "Onderste luchtopening",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-15",
+            "FRONT-16"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "INTAKE"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        14,
+        15,
+        16
+      ],
+      "confidence": "low",
+      "visibleEvidence": "Donkere opening binnen de centrale frontzone is zichtbaar als openingkandidaat.",
+      "hiddenOrUncertain": "Binnenste duct, diepte, afsluiters en functie niet zichtbaar; INTAKE-trace omsluit een bredere zone.",
+      "interfaces": [
+        "012",
+        "014",
+        "015",
+        "016"
+      ],
+      "missingData": "Geen diepte, binnenwand, doorsnede of functionele bevestiging.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "INTAKE@F01:closed/L376.1px/C0.0px/B171.0x28.0px/chordSlopen/a/pathToChordn/a/W78.8%/H21.9%",
+        "INTAKE@F02:closed/L383.6px/C0.0px/B168.0x29.0px/chordSlopen/a/pathToChordn/a/W65.6%/H22.8%",
+        "INTAKE@F03:closed/L307.1px/C0.0px/B131.0x28.0px/chordSlopen/a/pathToChordn/a/W44.1%/H22.2%",
+        "INTAKE@F04:closed/L197.2px/C0.0px/B77.0x27.0px/chordSlopen/a/pathToChordn/a/W23.1%/H21.4%",
+        "INTAKE@F14:closed/L162.4px/C0.0px/B61.0x25.0px/chordSlopen/a/pathToChordn/a/W18.6%/H21.2%",
+        "INTAKE@F15:closed/L291.5px/C0.0px/B122.0x31.0px/chordSlopen/a/pathToChordn/a/W39.7%/H24.6%",
+        "INTAKE@F16:closed/L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/pathToChordn/a/W73.1%/H22.0%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "INTAKE": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "INTAKE@F01:A1=(92.0,163.0) A2=(263.0,163.0) A3=(249.0,191.0) A4=(107.0,191.0) A5=(92.0,163.0)",
+        "INTAKE@F02:A1=(62.0,164.0) A2=(230.0,162.0) A3=(225.0,190.0) A4=(65.0,191.0) A5=(62.0,164.0)",
+        "INTAKE@F03:A1=(35.0,164.0) A2=(166.0,163.0) A3=(155.0,191.0) A4=(36.0,191.0) A5=(35.0,164.0)",
+        "INTAKE@F04:A1=(14.0,165.0) A2=(91.0,166.0) A3=(80.0,192.0) A4=(14.0,191.0) A5=(14.0,165.0)",
+        "INTAKE@F14:A1=(281.0,160.0) A2=(341.0,158.0) A3=(338.0,179.0) A4=(280.0,183.0) A5=(281.0,160.0)",
+        "INTAKE@F15:A1=(210.0,165.0) A2=(330.0,162.0) A3=(321.0,191.0) A4=(208.0,193.0) A5=(210.0,165.0)",
+        "INTAKE@F16:A1=(119.0,165.0) A2=(290.0,164.0) A3=(284.0,191.0) A4=(132.0,192.0) A5=(119.0,165.0)"
+      ],
+      "segmentSlopeSummary": [
+        "INTAKE@F01:S1=171.0px@0.0° S2=31.3px@-116.6° S3=142.0px@-180.0° S4=31.8px@118.2°",
+        "INTAKE@F02:S1=168.0px@0.7° S2=28.4px@-100.1° S3=160.0px@-179.6° S4=27.2px@96.3°",
+        "INTAKE@F03:S1=131.0px@0.4° S2=30.1px@-111.4° S3=119.0px@-180.0° S4=27.0px@92.1°",
+        "INTAKE@F04:S1=77.0px@-0.7° S2=28.2px@-112.9° S3=66.0px@179.1° S4=26.0px@90.0°",
+        "INTAKE@F14:S1=60.0px@1.9° S2=21.2px@-98.1° S3=58.1px@-176.1° S4=23.0px@87.5°",
+        "INTAKE@F15:S1=120.0px@1.4° S2=30.4px@-107.2° S3=113.0px@-179.0° S4=28.1px@85.9°",
+        "INTAKE@F16:S1=171.0px@0.3° S2=27.7px@-102.5° S3=152.0px@-179.6° S4=30.0px@115.7°"
+      ],
+      "cornerCurvatureSummary": [
+        "INTAKE@F01:A1=turn-118.2°/interior61.8°/R89.9px A2=turn-116.6°/interior63.4°/R89.2px A3=turn-63.4°/interior116.6°/R88.6px A4=turn-61.8°/interior118.2°/R90.5px",
+        "INTAKE@F02:A1=turn-95.7°/interior84.3°/R84.2px A2=turn-100.8°/interior79.2°/R84.0px A3=turn-79.5°/interior100.5°/R85.2px A4=turn-84.0°/interior96.0°/R83.0px",
+        "INTAKE@F03:A1=turn-91.7°/interior88.3°/R66.5px A2=turn-111.9°/interior68.1°/R66.3px A3=turn-68.6°/interior111.4°/R71.4px A4=turn-87.9°/interior92.1°/R61.5px",
+        "INTAKE@F04:A1=turn-90.7°/interior89.3°/R40.5px A2=turn-112.2°/interior67.8°/R38.5px A3=turn-67.9°/interior112.1°/R43.7px A4=turn-89.1°/interior90.9°/R35.7px",
+        "INTAKE@F14:A1=turn-85.6°/interior94.4°/R33.1px A2=turn-100.0°/interior80.0°/R30.5px A3=turn-77.9°/interior102.1°/R33.7px A4=turn-96.4°/interior83.6°/R30.2px",
+        "INTAKE@F15:A1=turn-84.5°/interior95.5°/R63.2px A2=turn-108.7°/interior71.3°/R60.2px A3=turn-71.7°/interior108.3°/R66.3px A4=turn-95.1°/interior84.9°/R57.2px",
+        "INTAKE@F16:A1=turn-115.4°/interior64.6°/R88.8px A2=turn-102.9°/interior77.1°/R85.7px A3=turn-77.1°/interior102.9°/R82.3px A4=turn-64.7°/interior115.3°/R92.4px"
+      ]
+    },
+    {
+      "partId": "014",
+      "title": "Onderste splitter",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-16"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "SPLITTER"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Onderste horizontale/aflopende rand is in front- en lage hoekbeelden zichtbaar.",
+      "hiddenOrUncertain": "Onderzijde, dikte, montagepunten en exacte aansluiting op bumper ontbreken.",
+      "interfaces": [
+        "013",
+        "015",
+        "016"
+      ],
+      "missingData": "Geen underside, dikte, bevestiging of fysieke grondspeling.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "SPLITTER@F01:open/L207.4px/C207.0px/B207.0x5.0px/chordSlope0.3°/pathToChord1.002/W95.4%/H3.9%",
+        "SPLITTER@F02:open/L201.0px/C200.0px/B200.0x7.0px/chordSlope-0.6°/pathToChord1.005/W78.1%/H5.5%",
+        "SPLITTER@F03:open/L158.8px/C158.0px/B158.0x7.0px/chordSlope0.7°/pathToChord1.005/W53.2%/H5.6%",
+        "SPLITTER@F04:open/L126.9px/C126.0px/B126.0x8.0px/chordSlope1.4°/pathToChord1.007/W37.7%/H6.3%",
+        "SPLITTER@F05:open/L43.9px/C43.3px/B43.0x6.0px/chordSlope-6.6°/pathToChord1.014/W12.5%/H5.2%",
+        "SPLITTER@F13:open/L22.0px/C21.6px/B21.0x5.0px/chordSlope13.4°/pathToChord1.019/W6.2%/H4.3%",
+        "SPLITTER@F14:open/L76.6px/C75.5px/B75.0x9.0px/chordSlope6.8°/pathToChord1.015/W22.9%/H7.6%",
+        "SPLITTER@F15:open/L144.8px/C143.2px/B143.0x11.0px/chordSlope2.8°/pathToChord1.011/W46.6%/H8.7%",
+        "SPLITTER@F16:open/L193.6px/C193.0px/B193.0x6.0px/chordSlope0.6°/pathToChord1.003/W82.5%/H4.7%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "SPLITTER": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "SPLITTER@F01:A1=(73.0,195.0) A2=(104.0,198.0) A3=(175.0,199.0) A4=(250.0,198.0) A5=(280.0,194.0)",
+        "SPLITTER@F02:A1=(46.0,192.0) A2=(67.0,198.0) A3=(170.0,199.0) A4=(246.0,194.0)",
+        "SPLITTER@F03:A1=(26.0,194.0) A2=(70.0,199.0) A3=(151.0,198.0) A4=(184.0,192.0)",
+        "SPLITTER@F04:A1=(8.0,194.0) A2=(51.0,199.0) A3=(111.0,196.0) A4=(134.0,191.0)",
+        "SPLITTER@F05:A1=(3.0,176.0) A2=(22.0,182.0) A3=(46.0,181.0)",
+        "SPLITTER@F13:A1=(327.0,176.0) A2=(343.0,174.0) A3=(348.0,171.0)",
+        "SPLITTER@F14:A1=(267.0,185.0) A2=(303.0,185.0) A3=(333.0,181.0) A4=(342.0,176.0)",
+        "SPLITTER@F15:A1=(195.0,195.0) A2=(231.0,199.0) A3=(284.0,198.0) A4=(329.0,193.0) A5=(338.0,188.0)",
+        "SPLITTER@F16:A1=(105.0,195.0) A2=(148.0,199.0) A3=(211.0,199.0) A4=(268.0,198.0) A5=(298.0,193.0)"
+      ],
+      "segmentSlopeSummary": [
+        "SPLITTER@F01:S1=31.1px@-5.5° S2=71.0px@-0.8° S3=75.0px@0.8° S4=30.3px@7.6°",
+        "SPLITTER@F02:S1=21.8px@-15.9° S2=103.0px@-0.6° S3=76.2px@3.8°",
+        "SPLITTER@F03:S1=44.3px@-6.5° S2=81.0px@0.7° S3=33.5px@10.3°",
+        "SPLITTER@F04:S1=43.3px@-6.6° S2=60.1px@2.9° S3=23.5px@12.3°",
+        "SPLITTER@F05:S1=19.9px@-17.5° S2=24.0px@2.4°",
+        "SPLITTER@F13:S1=16.1px@7.1° S2=5.8px@31.0°",
+        "SPLITTER@F14:S1=36.0px@0.0° S2=30.3px@7.6° S3=10.3px@29.1°",
+        "SPLITTER@F15:S1=36.2px@-6.3° S2=53.0px@1.1° S3=45.3px@6.3° S4=10.3px@29.1°",
+        "SPLITTER@F16:S1=43.2px@-5.3° S2=63.0px@0.0° S3=57.0px@1.0° S4=30.4px@9.5°"
+      ],
+      "cornerCurvatureSummary": [
+        "SPLITTER@F01:A2=turn4.7°/interior175.3°/R620.2px A3=turn1.6°/interior178.4°/Rn/a A4=turn6.8°/interior173.2°/R441.9px",
+        "SPLITTER@F02:A2=turn15.4°/interior164.6°/R234.0px A3=turn4.3°/interior175.7°/R1188.4px",
+        "SPLITTER@F03:A2=turn7.2°/interior172.8°/R499.6px A3=turn9.6°/interior170.4°/R342.5px",
+        "SPLITTER@F04:A2=turn9.5°/interior170.5°/R312.3px A3=turn9.4°/interior170.6°/R255.2px",
+        "SPLITTER@F05:A2=turn19.9°/interior160.1°/R63.6px",
+        "SPLITTER@F13:A2=turn23.8°/interior156.2°/R26.7px",
+        "SPLITTER@F14:A2=turn7.6°/interior172.4°/R250.1px A3=turn21.5°/interior158.5°/R54.7px",
+        "SPLITTER@F15:A2=turn7.4°/interior172.6°/R344.7px A3=turn5.3°/interior174.7°/R535.6px A4=turn22.7°/interior157.3°/R71.1px",
+        "SPLITTER@F16:A2=turn5.3°/interior174.7°/R572.6px A3=turn1.0°/interior179.0°/Rn/a A4=turn8.5°/interior171.5°/R296.5px"
+      ]
+    },
+    {
+      "partId": "015",
+      "title": "Linker bumperhoek",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-08",
+            "FRONT-10",
+            "FRONT-16",
+            "FRONT-19"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-03",
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "FASCIA-L",
+        "INTAKE",
+        "SPLITTER"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Linker buitenhoek en overgang naar de zwarte centrale zone zijn zichtbaar.",
+      "hiddenOrUncertain": "FASCIA-L wordt in achteraanzichten ook voor achterzijde gebruikt; alleen frontgerichte frames zijn geldig.",
+      "interfaces": [
+        "005",
+        "007",
+        "012",
+        "013",
+        "014",
+        "017",
+        "019",
+        "021"
+      ],
+      "missingData": "Geen bumperwanddikte, binnenstructuur of bevestigingspunten.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "INTAKE@F01:closed/L376.1px/C0.0px/B171.0x28.0px/chordSlopen/a/pathToChordn/a/W78.8%/H21.9%",
+        "INTAKE@F02:closed/L383.6px/C0.0px/B168.0x29.0px/chordSlopen/a/pathToChordn/a/W65.6%/H22.8%",
+        "INTAKE@F03:closed/L307.1px/C0.0px/B131.0x28.0px/chordSlopen/a/pathToChordn/a/W44.1%/H22.2%",
+        "INTAKE@F04:closed/L197.2px/C0.0px/B77.0x27.0px/chordSlopen/a/pathToChordn/a/W23.1%/H21.4%",
+        "INTAKE@F14:closed/L162.4px/C0.0px/B61.0x25.0px/chordSlopen/a/pathToChordn/a/W18.6%/H21.2%",
+        "INTAKE@F15:closed/L291.5px/C0.0px/B122.0x31.0px/chordSlopen/a/pathToChordn/a/W39.7%/H24.6%",
+        "INTAKE@F16:closed/L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/pathToChordn/a/W73.1%/H22.0%",
+        "SPLITTER@F01:open/L207.4px/C207.0px/B207.0x5.0px/chordSlope0.3°/pathToChord1.002/W95.4%/H3.9%",
+        "SPLITTER@F02:open/L201.0px/C200.0px/B200.0x7.0px/chordSlope-0.6°/pathToChord1.005/W78.1%/H5.5%",
+        "SPLITTER@F03:open/L158.8px/C158.0px/B158.0x7.0px/chordSlope0.7°/pathToChord1.005/W53.2%/H5.6%",
+        "SPLITTER@F04:open/L126.9px/C126.0px/B126.0x8.0px/chordSlope1.4°/pathToChord1.007/W37.7%/H6.3%",
+        "SPLITTER@F05:open/L43.9px/C43.3px/B43.0x6.0px/chordSlope-6.6°/pathToChord1.014/W12.5%/H5.2%",
+        "SPLITTER@F13:open/L22.0px/C21.6px/B21.0x5.0px/chordSlope13.4°/pathToChord1.019/W6.2%/H4.3%",
+        "SPLITTER@F14:open/L76.6px/C75.5px/B75.0x9.0px/chordSlope6.8°/pathToChord1.015/W22.9%/H7.6%",
+        "SPLITTER@F15:open/L144.8px/C143.2px/B143.0x11.0px/chordSlope2.8°/pathToChord1.011/W46.6%/H8.7%",
+        "SPLITTER@F16:open/L193.6px/C193.0px/B193.0x6.0px/chordSlope0.6°/pathToChord1.003/W82.5%/H4.7%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "FASCIA-L": [],
+        "INTAKE": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "SPLITTER": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "INTAKE@F01:A1=(92.0,163.0) A2=(263.0,163.0) A3=(249.0,191.0) A4=(107.0,191.0) A5=(92.0,163.0)",
+        "INTAKE@F02:A1=(62.0,164.0) A2=(230.0,162.0) A3=(225.0,190.0) A4=(65.0,191.0) A5=(62.0,164.0)",
+        "INTAKE@F03:A1=(35.0,164.0) A2=(166.0,163.0) A3=(155.0,191.0) A4=(36.0,191.0) A5=(35.0,164.0)",
+        "INTAKE@F04:A1=(14.0,165.0) A2=(91.0,166.0) A3=(80.0,192.0) A4=(14.0,191.0) A5=(14.0,165.0)",
+        "INTAKE@F14:A1=(281.0,160.0) A2=(341.0,158.0) A3=(338.0,179.0) A4=(280.0,183.0) A5=(281.0,160.0)",
+        "INTAKE@F15:A1=(210.0,165.0) A2=(330.0,162.0) A3=(321.0,191.0) A4=(208.0,193.0) A5=(210.0,165.0)",
+        "INTAKE@F16:A1=(119.0,165.0) A2=(290.0,164.0) A3=(284.0,191.0) A4=(132.0,192.0) A5=(119.0,165.0)",
+        "SPLITTER@F01:A1=(73.0,195.0) A2=(104.0,198.0) A3=(175.0,199.0) A4=(250.0,198.0) A5=(280.0,194.0)",
+        "SPLITTER@F02:A1=(46.0,192.0) A2=(67.0,198.0) A3=(170.0,199.0) A4=(246.0,194.0)",
+        "SPLITTER@F03:A1=(26.0,194.0) A2=(70.0,199.0) A3=(151.0,198.0) A4=(184.0,192.0)",
+        "SPLITTER@F04:A1=(8.0,194.0) A2=(51.0,199.0) A3=(111.0,196.0) A4=(134.0,191.0)",
+        "SPLITTER@F05:A1=(3.0,176.0) A2=(22.0,182.0) A3=(46.0,181.0)",
+        "SPLITTER@F13:A1=(327.0,176.0) A2=(343.0,174.0) A3=(348.0,171.0)",
+        "SPLITTER@F14:A1=(267.0,185.0) A2=(303.0,185.0) A3=(333.0,181.0) A4=(342.0,176.0)",
+        "SPLITTER@F15:A1=(195.0,195.0) A2=(231.0,199.0) A3=(284.0,198.0) A4=(329.0,193.0) A5=(338.0,188.0)",
+        "SPLITTER@F16:A1=(105.0,195.0) A2=(148.0,199.0) A3=(211.0,199.0) A4=(268.0,198.0) A5=(298.0,193.0)"
+      ],
+      "segmentSlopeSummary": [
+        "INTAKE@F01:S1=171.0px@0.0° S2=31.3px@-116.6° S3=142.0px@-180.0° S4=31.8px@118.2°",
+        "INTAKE@F02:S1=168.0px@0.7° S2=28.4px@-100.1° S3=160.0px@-179.6° S4=27.2px@96.3°",
+        "INTAKE@F03:S1=131.0px@0.4° S2=30.1px@-111.4° S3=119.0px@-180.0° S4=27.0px@92.1°",
+        "INTAKE@F04:S1=77.0px@-0.7° S2=28.2px@-112.9° S3=66.0px@179.1° S4=26.0px@90.0°",
+        "INTAKE@F14:S1=60.0px@1.9° S2=21.2px@-98.1° S3=58.1px@-176.1° S4=23.0px@87.5°",
+        "INTAKE@F15:S1=120.0px@1.4° S2=30.4px@-107.2° S3=113.0px@-179.0° S4=28.1px@85.9°",
+        "INTAKE@F16:S1=171.0px@0.3° S2=27.7px@-102.5° S3=152.0px@-179.6° S4=30.0px@115.7°",
+        "SPLITTER@F01:S1=31.1px@-5.5° S2=71.0px@-0.8° S3=75.0px@0.8° S4=30.3px@7.6°",
+        "SPLITTER@F02:S1=21.8px@-15.9° S2=103.0px@-0.6° S3=76.2px@3.8°",
+        "SPLITTER@F03:S1=44.3px@-6.5° S2=81.0px@0.7° S3=33.5px@10.3°",
+        "SPLITTER@F04:S1=43.3px@-6.6° S2=60.1px@2.9° S3=23.5px@12.3°",
+        "SPLITTER@F05:S1=19.9px@-17.5° S2=24.0px@2.4°",
+        "SPLITTER@F13:S1=16.1px@7.1° S2=5.8px@31.0°",
+        "SPLITTER@F14:S1=36.0px@0.0° S2=30.3px@7.6° S3=10.3px@29.1°",
+        "SPLITTER@F15:S1=36.2px@-6.3° S2=53.0px@1.1° S3=45.3px@6.3° S4=10.3px@29.1°",
+        "SPLITTER@F16:S1=43.2px@-5.3° S2=63.0px@0.0° S3=57.0px@1.0° S4=30.4px@9.5°"
+      ],
+      "cornerCurvatureSummary": [
+        "INTAKE@F01:A1=turn-118.2°/interior61.8°/R89.9px A2=turn-116.6°/interior63.4°/R89.2px A3=turn-63.4°/interior116.6°/R88.6px A4=turn-61.8°/interior118.2°/R90.5px",
+        "INTAKE@F02:A1=turn-95.7°/interior84.3°/R84.2px A2=turn-100.8°/interior79.2°/R84.0px A3=turn-79.5°/interior100.5°/R85.2px A4=turn-84.0°/interior96.0°/R83.0px",
+        "INTAKE@F03:A1=turn-91.7°/interior88.3°/R66.5px A2=turn-111.9°/interior68.1°/R66.3px A3=turn-68.6°/interior111.4°/R71.4px A4=turn-87.9°/interior92.1°/R61.5px",
+        "INTAKE@F04:A1=turn-90.7°/interior89.3°/R40.5px A2=turn-112.2°/interior67.8°/R38.5px A3=turn-67.9°/interior112.1°/R43.7px A4=turn-89.1°/interior90.9°/R35.7px",
+        "INTAKE@F14:A1=turn-85.6°/interior94.4°/R33.1px A2=turn-100.0°/interior80.0°/R30.5px A3=turn-77.9°/interior102.1°/R33.7px A4=turn-96.4°/interior83.6°/R30.2px",
+        "INTAKE@F15:A1=turn-84.5°/interior95.5°/R63.2px A2=turn-108.7°/interior71.3°/R60.2px A3=turn-71.7°/interior108.3°/R66.3px A4=turn-95.1°/interior84.9°/R57.2px",
+        "INTAKE@F16:A1=turn-115.4°/interior64.6°/R88.8px A2=turn-102.9°/interior77.1°/R85.7px A3=turn-77.1°/interior102.9°/R82.3px A4=turn-64.7°/interior115.3°/R92.4px",
+        "SPLITTER@F01:A2=turn4.7°/interior175.3°/R620.2px A3=turn1.6°/interior178.4°/Rn/a A4=turn6.8°/interior173.2°/R441.9px",
+        "SPLITTER@F02:A2=turn15.4°/interior164.6°/R234.0px A3=turn4.3°/interior175.7°/R1188.4px",
+        "SPLITTER@F03:A2=turn7.2°/interior172.8°/R499.6px A3=turn9.6°/interior170.4°/R342.5px",
+        "SPLITTER@F04:A2=turn9.5°/interior170.5°/R312.3px A3=turn9.4°/interior170.6°/R255.2px",
+        "SPLITTER@F05:A2=turn19.9°/interior160.1°/R63.6px",
+        "SPLITTER@F13:A2=turn23.8°/interior156.2°/R26.7px",
+        "SPLITTER@F14:A2=turn7.6°/interior172.4°/R250.1px A3=turn21.5°/interior158.5°/R54.7px",
+        "SPLITTER@F15:A2=turn7.4°/interior172.6°/R344.7px A3=turn5.3°/interior174.7°/R535.6px A4=turn22.7°/interior157.3°/R71.1px",
+        "SPLITTER@F16:A2=turn5.3°/interior174.7°/R572.6px A3=turn1.0°/interior179.0°/Rn/a A4=turn8.5°/interior171.5°/R296.5px"
+      ]
+    },
+    {
+      "partId": "016",
+      "title": "Rechter bumperhoek",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-09",
+            "FRONT-11",
+            "FRONT-16",
+            "FRONT-19"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-04",
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "FASCIA-R",
+        "INTAKE",
+        "SPLITTER"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Rechter buitenhoek zichtbaar in front- en rechtervoorbeelden.",
+      "hiddenOrUncertain": "FASCIA-R wordt in achteraanzichten ook voor achterzijde gebruikt; alleen frontgerichte frames zijn geldig.",
+      "interfaces": [
+        "006",
+        "008",
+        "012",
+        "013",
+        "014",
+        "018",
+        "020",
+        "022"
+      ],
+      "missingData": "Geen bumperwanddikte, binnenstructuur of bevestigingspunten.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "INTAKE@F01:closed/L376.1px/C0.0px/B171.0x28.0px/chordSlopen/a/pathToChordn/a/W78.8%/H21.9%",
+        "INTAKE@F02:closed/L383.6px/C0.0px/B168.0x29.0px/chordSlopen/a/pathToChordn/a/W65.6%/H22.8%",
+        "INTAKE@F03:closed/L307.1px/C0.0px/B131.0x28.0px/chordSlopen/a/pathToChordn/a/W44.1%/H22.2%",
+        "INTAKE@F04:closed/L197.2px/C0.0px/B77.0x27.0px/chordSlopen/a/pathToChordn/a/W23.1%/H21.4%",
+        "INTAKE@F14:closed/L162.4px/C0.0px/B61.0x25.0px/chordSlopen/a/pathToChordn/a/W18.6%/H21.2%",
+        "INTAKE@F15:closed/L291.5px/C0.0px/B122.0x31.0px/chordSlopen/a/pathToChordn/a/W39.7%/H24.6%",
+        "INTAKE@F16:closed/L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/pathToChordn/a/W73.1%/H22.0%",
+        "SPLITTER@F01:open/L207.4px/C207.0px/B207.0x5.0px/chordSlope0.3°/pathToChord1.002/W95.4%/H3.9%",
+        "SPLITTER@F02:open/L201.0px/C200.0px/B200.0x7.0px/chordSlope-0.6°/pathToChord1.005/W78.1%/H5.5%",
+        "SPLITTER@F03:open/L158.8px/C158.0px/B158.0x7.0px/chordSlope0.7°/pathToChord1.005/W53.2%/H5.6%",
+        "SPLITTER@F04:open/L126.9px/C126.0px/B126.0x8.0px/chordSlope1.4°/pathToChord1.007/W37.7%/H6.3%",
+        "SPLITTER@F05:open/L43.9px/C43.3px/B43.0x6.0px/chordSlope-6.6°/pathToChord1.014/W12.5%/H5.2%",
+        "SPLITTER@F13:open/L22.0px/C21.6px/B21.0x5.0px/chordSlope13.4°/pathToChord1.019/W6.2%/H4.3%",
+        "SPLITTER@F14:open/L76.6px/C75.5px/B75.0x9.0px/chordSlope6.8°/pathToChord1.015/W22.9%/H7.6%",
+        "SPLITTER@F15:open/L144.8px/C143.2px/B143.0x11.0px/chordSlope2.8°/pathToChord1.011/W46.6%/H8.7%",
+        "SPLITTER@F16:open/L193.6px/C193.0px/B193.0x6.0px/chordSlope0.6°/pathToChord1.003/W82.5%/H4.7%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "FASCIA-R": [],
+        "INTAKE": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "SPLITTER": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "INTAKE@F01:A1=(92.0,163.0) A2=(263.0,163.0) A3=(249.0,191.0) A4=(107.0,191.0) A5=(92.0,163.0)",
+        "INTAKE@F02:A1=(62.0,164.0) A2=(230.0,162.0) A3=(225.0,190.0) A4=(65.0,191.0) A5=(62.0,164.0)",
+        "INTAKE@F03:A1=(35.0,164.0) A2=(166.0,163.0) A3=(155.0,191.0) A4=(36.0,191.0) A5=(35.0,164.0)",
+        "INTAKE@F04:A1=(14.0,165.0) A2=(91.0,166.0) A3=(80.0,192.0) A4=(14.0,191.0) A5=(14.0,165.0)",
+        "INTAKE@F14:A1=(281.0,160.0) A2=(341.0,158.0) A3=(338.0,179.0) A4=(280.0,183.0) A5=(281.0,160.0)",
+        "INTAKE@F15:A1=(210.0,165.0) A2=(330.0,162.0) A3=(321.0,191.0) A4=(208.0,193.0) A5=(210.0,165.0)",
+        "INTAKE@F16:A1=(119.0,165.0) A2=(290.0,164.0) A3=(284.0,191.0) A4=(132.0,192.0) A5=(119.0,165.0)",
+        "SPLITTER@F01:A1=(73.0,195.0) A2=(104.0,198.0) A3=(175.0,199.0) A4=(250.0,198.0) A5=(280.0,194.0)",
+        "SPLITTER@F02:A1=(46.0,192.0) A2=(67.0,198.0) A3=(170.0,199.0) A4=(246.0,194.0)",
+        "SPLITTER@F03:A1=(26.0,194.0) A2=(70.0,199.0) A3=(151.0,198.0) A4=(184.0,192.0)",
+        "SPLITTER@F04:A1=(8.0,194.0) A2=(51.0,199.0) A3=(111.0,196.0) A4=(134.0,191.0)",
+        "SPLITTER@F05:A1=(3.0,176.0) A2=(22.0,182.0) A3=(46.0,181.0)",
+        "SPLITTER@F13:A1=(327.0,176.0) A2=(343.0,174.0) A3=(348.0,171.0)",
+        "SPLITTER@F14:A1=(267.0,185.0) A2=(303.0,185.0) A3=(333.0,181.0) A4=(342.0,176.0)",
+        "SPLITTER@F15:A1=(195.0,195.0) A2=(231.0,199.0) A3=(284.0,198.0) A4=(329.0,193.0) A5=(338.0,188.0)",
+        "SPLITTER@F16:A1=(105.0,195.0) A2=(148.0,199.0) A3=(211.0,199.0) A4=(268.0,198.0) A5=(298.0,193.0)"
+      ],
+      "segmentSlopeSummary": [
+        "INTAKE@F01:S1=171.0px@0.0° S2=31.3px@-116.6° S3=142.0px@-180.0° S4=31.8px@118.2°",
+        "INTAKE@F02:S1=168.0px@0.7° S2=28.4px@-100.1° S3=160.0px@-179.6° S4=27.2px@96.3°",
+        "INTAKE@F03:S1=131.0px@0.4° S2=30.1px@-111.4° S3=119.0px@-180.0° S4=27.0px@92.1°",
+        "INTAKE@F04:S1=77.0px@-0.7° S2=28.2px@-112.9° S3=66.0px@179.1° S4=26.0px@90.0°",
+        "INTAKE@F14:S1=60.0px@1.9° S2=21.2px@-98.1° S3=58.1px@-176.1° S4=23.0px@87.5°",
+        "INTAKE@F15:S1=120.0px@1.4° S2=30.4px@-107.2° S3=113.0px@-179.0° S4=28.1px@85.9°",
+        "INTAKE@F16:S1=171.0px@0.3° S2=27.7px@-102.5° S3=152.0px@-179.6° S4=30.0px@115.7°",
+        "SPLITTER@F01:S1=31.1px@-5.5° S2=71.0px@-0.8° S3=75.0px@0.8° S4=30.3px@7.6°",
+        "SPLITTER@F02:S1=21.8px@-15.9° S2=103.0px@-0.6° S3=76.2px@3.8°",
+        "SPLITTER@F03:S1=44.3px@-6.5° S2=81.0px@0.7° S3=33.5px@10.3°",
+        "SPLITTER@F04:S1=43.3px@-6.6° S2=60.1px@2.9° S3=23.5px@12.3°",
+        "SPLITTER@F05:S1=19.9px@-17.5° S2=24.0px@2.4°",
+        "SPLITTER@F13:S1=16.1px@7.1° S2=5.8px@31.0°",
+        "SPLITTER@F14:S1=36.0px@0.0° S2=30.3px@7.6° S3=10.3px@29.1°",
+        "SPLITTER@F15:S1=36.2px@-6.3° S2=53.0px@1.1° S3=45.3px@6.3° S4=10.3px@29.1°",
+        "SPLITTER@F16:S1=43.2px@-5.3° S2=63.0px@0.0° S3=57.0px@1.0° S4=30.4px@9.5°"
+      ],
+      "cornerCurvatureSummary": [
+        "INTAKE@F01:A1=turn-118.2°/interior61.8°/R89.9px A2=turn-116.6°/interior63.4°/R89.2px A3=turn-63.4°/interior116.6°/R88.6px A4=turn-61.8°/interior118.2°/R90.5px",
+        "INTAKE@F02:A1=turn-95.7°/interior84.3°/R84.2px A2=turn-100.8°/interior79.2°/R84.0px A3=turn-79.5°/interior100.5°/R85.2px A4=turn-84.0°/interior96.0°/R83.0px",
+        "INTAKE@F03:A1=turn-91.7°/interior88.3°/R66.5px A2=turn-111.9°/interior68.1°/R66.3px A3=turn-68.6°/interior111.4°/R71.4px A4=turn-87.9°/interior92.1°/R61.5px",
+        "INTAKE@F04:A1=turn-90.7°/interior89.3°/R40.5px A2=turn-112.2°/interior67.8°/R38.5px A3=turn-67.9°/interior112.1°/R43.7px A4=turn-89.1°/interior90.9°/R35.7px",
+        "INTAKE@F14:A1=turn-85.6°/interior94.4°/R33.1px A2=turn-100.0°/interior80.0°/R30.5px A3=turn-77.9°/interior102.1°/R33.7px A4=turn-96.4°/interior83.6°/R30.2px",
+        "INTAKE@F15:A1=turn-84.5°/interior95.5°/R63.2px A2=turn-108.7°/interior71.3°/R60.2px A3=turn-71.7°/interior108.3°/R66.3px A4=turn-95.1°/interior84.9°/R57.2px",
+        "INTAKE@F16:A1=turn-115.4°/interior64.6°/R88.8px A2=turn-102.9°/interior77.1°/R85.7px A3=turn-77.1°/interior102.9°/R82.3px A4=turn-64.7°/interior115.3°/R92.4px",
+        "SPLITTER@F01:A2=turn4.7°/interior175.3°/R620.2px A3=turn1.6°/interior178.4°/Rn/a A4=turn6.8°/interior173.2°/R441.9px",
+        "SPLITTER@F02:A2=turn15.4°/interior164.6°/R234.0px A3=turn4.3°/interior175.7°/R1188.4px",
+        "SPLITTER@F03:A2=turn7.2°/interior172.8°/R499.6px A3=turn9.6°/interior170.4°/R342.5px",
+        "SPLITTER@F04:A2=turn9.5°/interior170.5°/R312.3px A3=turn9.4°/interior170.6°/R255.2px",
+        "SPLITTER@F05:A2=turn19.9°/interior160.1°/R63.6px",
+        "SPLITTER@F13:A2=turn23.8°/interior156.2°/R26.7px",
+        "SPLITTER@F14:A2=turn7.6°/interior172.4°/R250.1px A3=turn21.5°/interior158.5°/R54.7px",
+        "SPLITTER@F15:A2=turn7.4°/interior172.6°/R344.7px A3=turn5.3°/interior174.7°/R535.6px A4=turn22.7°/interior157.3°/R71.1px",
+        "SPLITTER@F16:A2=turn5.3°/interior174.7°/R572.6px A3=turn1.0°/interior179.0°/Rn/a A4=turn8.5°/interior171.5°/R296.5px"
+      ]
+    },
+    {
+      "partId": "017",
+      "title": "Linker spatbord bovenoppervlak",
+      "originalReferences": [
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-10",
+            "SIDE-15",
+            "SIDE-17",
+            "SIDE-23"
+          ]
+        },
+        {
+          "imageKey": "quarter",
+          "file": "shared/references/original/02-rear-quarter.webp",
+          "annotationIds": [
+            "QUARTER-17"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-02"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "ARCH-F-L",
+        "SHOULDER-L",
+        "HOOD-L"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Voorste wielkastboog en schouderlijn begrenzen delen van het zichtbare spatbord; V3 frame05 en 07 tonen de boog.",
+      "hiddenOrUncertain": "Het volledige spatbordoppervlak en de 3D-kromming zijn niet als oppervlak gemeten.",
+      "interfaces": [
+        "015",
+        "019",
+        "021",
+        "023",
+        "025",
+        "095",
+        "103"
+      ],
+      "missingData": "Geen depth map, binnenscherm, echte wielkastdiepte of oppervlaktesampling.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "ARCH-F-L@F03:open/L78.9px/C41.2px/B40.0x35.0px/chordSlope14.0°/pathToChord1.915/W13.5%/H27.8%",
+        "ARCH-F-L@F04:open/L106.3px/C61.2px/B61.0x40.0px/chordSlope-4.7°/pathToChord1.737/W18.3%/H31.7%",
+        "ARCH-F-L@F05:open/L110.8px/C69.1px/B69.0x36.0px/chordSlope-2.5°/pathToChord1.603/W20.1%/H31.3%",
+        "ARCH-F-L@F06:open/L87.2px/C52.5px/B52.0x33.0px/chordSlope-7.7°/pathToChord1.661/W15.8%/H29.2%",
+        "ARCH-F-L@F07:open/L66.2px/C29.0px/B29.0x27.0px/chordSlope0.0°/pathToChord2.283/W9.6%/H21.8%",
+        "SHOULDER-L@F02:open/L45.9px/C39.3px/B39.0x12.0px/chordSlope-7.3°/pathToChord1.168/W15.2%/H9.4%",
+        "SHOULDER-L@F03:open/L118.8px/C118.4px/B118.0x11.0px/chordSlope4.8°/pathToChord1.003/W39.7%/H8.7%",
+        "SHOULDER-L@F04:open/L185.8px/C185.5px/B185.0x13.0px/chordSlope4.0°/pathToChord1.002/W55.4%/H10.3%",
+        "SHOULDER-L@F05:open/L219.6px/C219.4px/B219.0x14.0px/chordSlope3.4°/pathToChord1.001/W63.8%/H12.2%",
+        "SHOULDER-L@F06:open/L229.9px/C229.7px/B229.0x18.0px/chordSlope4.5°/pathToChord1.001/W69.4%/H15.9%",
+        "SHOULDER-L@F07:open/L186.0px/C184.0px/B184.0x12.0px/chordSlope0.3°/pathToChord1.011/W60.7%/H9.7%",
+        "HOOD-L@F01:open/L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/pathToChord1.002/W9.2%/H30.5%",
+        "HOOD-L@F02:open/L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/pathToChord1.000/W7.0%/H30.7%",
+        "HOOD-L@F03:open/L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/pathToChord1.002/W15.5%/H29.4%",
+        "HOOD-L@F04:open/L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/pathToChord1.000/W14.7%/H23.8%",
+        "HOOD-L@F05:open/L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/pathToChord1.005/W25.9%/H32.2%",
+        "HOOD-L@F06:open/L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/pathToChord1.026/W19.7%/H28.3%",
+        "HOOD-L@F15:open/L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/pathToChord1.003/W17.3%/H27.8%",
+        "HOOD-L@F16:open/L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/pathToChord1.004/W14.1%/H33.9%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "SHOULDER-L": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "ARCH-F-L@F03:A1=(195.0,160.0) A2=(197.0,139.0) A3=(206.0,128.0) A4=(219.0,125.0) A5=(229.0,135.0) A6=(235.0,150.0)",
+        "ARCH-F-L@F04:A1=(130.0,159.0) A2=(136.0,138.0) A3=(148.0,128.0) A4=(163.0,124.0) A5=(177.0,130.0) A6=(189.0,146.0) A7=(191.0,164.0)",
+        "ARCH-F-L@F05:A1=(54.0,157.0) A2=(58.0,138.0) A3=(68.0,128.0) A4=(82.0,124.0) A5=(99.0,125.0) A6=(115.0,134.0) A7=(121.0,149.0) A8=(123.0,160.0)",
+        "ARCH-F-L@F06:A1=(24.0,150.0) A2=(29.0,133.0) A3=(40.0,126.0) A4=(54.0,124.0) A5=(65.0,130.0) A6=(74.0,144.0) A7=(76.0,157.0)",
+        "ARCH-F-L@F07:A1=(36.0,151.0) A2=(40.0,133.0) A3=(49.0,124.0) A4=(56.0,125.0) A5=(62.0,135.0) A6=(65.0,151.0)",
+        "SHOULDER-L@F02:A1=(256.0,110.0) A2=(274.0,103.0) A3=(285.0,103.0) A4=(295.0,115.0)",
+        "SHOULDER-L@F03:A1=(190.0,112.0) A2=(228.0,107.0) A3=(268.0,101.0) A4=(308.0,102.0)",
+        "SHOULDER-L@F04:A1=(141.0,113.0) A2=(180.0,112.0) A3=(224.0,105.0) A4=(280.0,100.0) A5=(326.0,100.0)",
+        "SHOULDER-L@F05:A1=(110.0,119.0) A2=(151.0,116.0) A3=(200.0,111.0) A4=(250.0,107.0) A5=(288.0,105.0) A6=(329.0,106.0)",
+        "SHOULDER-L@F06:A1=(78.0,121.0) A2=(124.0,118.0) A3=(174.0,113.0) A4=(223.0,109.0) A5=(269.0,103.0) A6=(307.0,103.0)",
+        "SHOULDER-L@F07:A1=(66.0,117.0) A2=(111.0,114.0) A3=(151.0,110.0) A4=(187.0,105.0) A5=(224.0,108.0) A6=(250.0,116.0)",
+        "HOOD-L@F01:A1=(100.0,113.0) A2=(109.0,128.0) A3=(120.0,152.0)",
+        "HOOD-L@F02:A1=(91.0,112.0) A2=(84.0,128.0) A3=(73.0,151.0)",
+        "HOOD-L@F03:A1=(88.0,114.0) A2=(69.0,127.0) A3=(42.0,151.0)",
+        "HOOD-L@F04:A1=(62.0,121.0) A2=(36.0,135.0) A3=(13.0,151.0)",
+        "HOOD-L@F05:A1=(3.0,147.0) A2=(20.0,138.0) A3=(53.0,121.0) A4=(92.0,110.0)",
+        "HOOD-L@F06:A1=(14.0,144.0) A2=(30.0,128.0) A3=(58.0,117.0) A4=(79.0,112.0)",
+        "HOOD-L@F15:A1=(279.0,115.0) A2=(306.0,130.0) A3=(332.0,150.0)",
+        "HOOD-L@F16:A1=(99.0,112.0) A2=(116.0,130.0) A3=(132.0,155.0)"
+      ],
+      "segmentSlopeSummary": [
+        "ARCH-F-L@F03:S1=21.1px@84.6° S2=14.2px@50.7° S3=13.3px@13.0° S4=14.1px@-45.0° S5=16.2px@-68.2°",
+        "ARCH-F-L@F04:S1=21.8px@74.1° S2=15.6px@39.8° S3=15.5px@14.9° S4=15.2px@-23.2° S5=20.0px@-53.1° S6=18.1px@-83.7°",
+        "ARCH-F-L@F05:S1=19.4px@78.1° S2=14.1px@45.0° S3=14.6px@15.9° S4=17.0px@-3.4° S5=18.4px@-29.4° S6=16.2px@-68.2° S7=11.2px@-79.7°",
+        "ARCH-F-L@F06:S1=17.7px@73.6° S2=13.0px@32.5° S3=14.1px@8.1° S4=12.5px@-28.6° S5=16.6px@-57.3° S6=13.2px@-81.3°",
+        "ARCH-F-L@F07:S1=18.4px@77.5° S2=12.7px@45.0° S3=7.1px@-8.1° S4=11.7px@-59.0° S5=16.3px@-79.4°",
+        "SHOULDER-L@F02:S1=19.3px@21.3° S2=11.0px@0.0° S3=15.6px@-50.2°",
+        "SHOULDER-L@F03:S1=38.3px@7.5° S2=40.4px@8.5° S3=40.0px@-1.4°",
+        "SHOULDER-L@F04:S1=39.0px@1.5° S2=44.6px@9.0° S3=56.2px@5.1° S4=46.0px@0.0°",
+        "SHOULDER-L@F05:S1=41.1px@4.2° S2=49.3px@5.8° S3=50.2px@4.6° S4=38.1px@3.0° S5=41.0px@-1.4°",
+        "SHOULDER-L@F06:S1=46.1px@3.7° S2=50.2px@5.7° S3=49.2px@4.7° S4=46.4px@7.4° S5=38.0px@0.0°",
+        "SHOULDER-L@F07:S1=45.1px@3.8° S2=40.2px@5.7° S3=36.3px@7.9° S4=37.1px@-4.6° S5=27.2px@-17.1°",
+        "HOOD-L@F01:S1=17.5px@-59.0° S2=26.4px@-65.4°",
+        "HOOD-L@F02:S1=17.5px@-113.6° S2=25.5px@-115.6°",
+        "HOOD-L@F03:S1=23.0px@-145.6° S2=36.1px@-138.4°",
+        "HOOD-L@F04:S1=29.5px@-151.7° S2=28.0px@-145.2°",
+        "HOOD-L@F05:S1=19.2px@27.9° S2=37.1px@27.3° S3=40.5px@15.8°",
+        "HOOD-L@F06:S1=22.6px@45.0° S2=30.1px@21.4° S3=21.6px@13.4°",
+        "HOOD-L@F15:S1=30.9px@-29.1° S2=32.8px@-37.6°",
+        "HOOD-L@F16:S1=24.8px@-46.6° S2=29.7px@-57.4°"
+      ],
+      "cornerCurvatureSummary": [
+        "ARCH-F-L@F03:A2=turn-33.8°/interior146.2°/R30.4px A3=turn-37.7°/interior142.3°/R21.3px A4=turn-58.0°/interior122.0°/R14.2px A5=turn-23.2°/interior156.8°/R37.7px",
+        "ARCH-F-L@F04:A2=turn-34.2°/interior145.8°/R31.8px A3=turn-24.9°/interior155.1°/R36.2px A4=turn-38.1°/interior141.9°/R23.5px A5=turn-29.9°/interior150.1°/R34.1px A6=turn-30.5°/interior149.5°/R36.2px",
+        "ARCH-F-L@F05:A2=turn-33.1°/interior146.9°/R29.5px A3=turn-29.1°/interior150.9°/R28.6px A4=turn-19.3°/interior160.7°/R47.1px A5=turn-26.0°/interior154.0°/R39.3px A6=turn-38.8°/interior141.2°/R26.0px A7=turn-11.5°/interior168.5°/R68.2px",
+        "ARCH-F-L@F06:A2=turn-41.1°/interior138.9°/R21.9px A3=turn-24.3°/interior155.7°/R32.2px A4=turn-36.7°/interior143.3°/R21.2px A5=turn-28.7°/interior151.3°/R29.5px A6=turn-24.0°/interior156.0°/R35.9px",
+        "ARCH-F-L@F07:A2=turn-32.5°/interior147.5°/R27.9px A3=turn-53.1°/interior126.9°/R11.2px A4=turn-50.9°/interior129.1°/R11.0px A5=turn-20.3°/interior159.7°/R39.6px",
+        "SHOULDER-L@F02:A2=turn-21.3°/interior158.7°/R41.2px A3=turn-50.2°/interior129.8°/R15.7px",
+        "SHOULDER-L@F03:A2=turn1.0°/interior179.0°/Rn/a A3=turn-10.0°/interior170.0°/R231.7px",
+        "SHOULDER-L@F04:A2=turn7.6°/interior172.4°/R316.5px A3=turn-3.9°/interior176.1°/R733.4px A4=turn-5.1°/interior174.9°/R574.2px",
+        "SHOULDER-L@F05:A2=turn1.6°/interior178.4°/Rn/a A3=turn-1.3°/interior178.7°/Rn/a A4=turn-1.6°/interior178.4°/Rn/a A5=turn-4.4°/interior175.6°/R513.7px",
+        "SHOULDER-L@F06:A2=turn2.0°/interior178.0°/Rn/a A3=turn-1.0°/interior179.0°/Rn/a A4=turn2.8°/interior177.2°/Rn/a A5=turn-7.4°/interior172.6°/R325.6px",
+        "SHOULDER-L@F07:A2=turn1.9°/interior178.1°/Rn/a A3=turn2.2°/interior177.8°/Rn/a A4=turn-12.5°/interior167.5°/R168.1px A5=turn-12.5°/interior167.5°/R148.1px",
+        "HOOD-L@F01:A2=turn-6.3°/interior173.7°/R198.4px",
+        "HOOD-L@F02:A2=turn-1.9°/interior178.1°/Rn/a",
+        "HOOD-L@F03:A2=turn7.3°/interior172.7°/R233.8px",
+        "HOOD-L@F04:A2=turn6.5°/interior173.5°/R252.8px",
+        "HOOD-L@F05:A2=turn-0.6°/interior179.4°/Rn/a A3=turn-11.5°/interior168.5°/R193.7px",
+        "HOOD-L@F06:A2=turn-23.6°/interior156.4°/R64.6px A3=turn-8.1°/interior171.9°/R183.9px",
+        "HOOD-L@F15:A2=turn-8.5°/interior171.5°/R214.5px",
+        "HOOD-L@F16:A2=turn-10.7°/interior169.3°/R145.4px"
+      ]
+    },
+    {
+      "partId": "018",
+      "title": "Rechter spatbord bovenoppervlak",
+      "originalReferences": [
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-02"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "ARCH-F-R",
+        "SHOULDER-R",
+        "HOOD-R"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "low",
+      "visibleEvidence": "V3 rechtervoorbeelden tonen wielkastboog en schouderlijn; topfoto geeft globale planvorm.",
+      "hiddenOrUncertain": "Geen originele rechterzijfoto; oppervlak is slechts door contourlijnen begrensd.",
+      "interfaces": [
+        "016",
+        "020",
+        "022",
+        "024",
+        "026",
+        "095",
+        "103"
+      ],
+      "missingData": "Rechterzijfoto, 3D-oppervlak en gekalibreerde wielkastmaat ontbreken.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "ARCH-F-R@F10:open/L48.0px/C16.6px/B15.0x25.0px/chordSlope25.0°/pathToChord2.892/W5.9%/H20.3%",
+        "ARCH-F-R@F11:open/L71.6px/C31.0px/B31.0x29.0px/chordSlope0.0°/pathToChord2.310/W10.4%/H23.6%",
+        "ARCH-F-R@F12:open/L80.3px/C50.0px/B50.0x28.0px/chordSlope2.3°/pathToChord1.606/W15.2%/H23.1%",
+        "ARCH-F-R@F13:open/L103.0px/C63.0px/B63.0x35.0px/chordSlope-0.9°/pathToChord1.635/W18.8%/H29.9%",
+        "ARCH-F-R@F14:open/L101.8px/C60.4px/B60.0x38.0px/chordSlope-6.7°/pathToChord1.685/W18.3%/H32.2%",
+        "ARCH-F-R@F15:open/L99.2px/C45.0px/B45.0x40.0px/chordSlope-2.5°/pathToChord2.204/W14.7%/H31.7%",
+        "ARCH-F-R@F16:open/L81.9px/C31.1px/B23.0x48.0px/chordSlope-42.4°/pathToChord2.633/W9.8%/H37.8%",
+        "SHOULDER-R@F12:open/L265.7px/C265.3px/B265.0x15.0px/chordSlope-2.8°/pathToChord1.002/W80.3%/H12.4%",
+        "SHOULDER-R@F13:open/L271.4px/C270.7px/B270.0x20.0px/chordSlope-4.2°/pathToChord1.003/W80.4%/H17.1%",
+        "SHOULDER-R@F14:open/L223.0px/C222.7px/B222.0x18.0px/chordSlope-4.6°/pathToChord1.001/W67.7%/H15.3%",
+        "SHOULDER-R@F15:open/L130.2px/C129.3px/B126.0x29.0px/chordSlope-13.0°/pathToChord1.007/W41.0%/H23.0%",
+        "SHOULDER-R@F16:open/L40.5px/C31.9px/B24.0x25.0px/chordSlope-41.2°/pathToChord1.270/W10.3%/H19.7%",
+        "HOOD-R@F01:open/L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/pathToChord1.000/W10.6%/H32.0%",
+        "HOOD-R@F02:open/L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/pathToChord1.000/W12.5%/H32.3%",
+        "HOOD-R@F03:open/L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/pathToChord1.000/W16.8%/H32.5%",
+        "HOOD-R@F04:open/L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/pathToChord1.005/W12.9%/H34.1%",
+        "HOOD-R@F12:open/L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/pathToChord1.015/W22.4%/H33.1%",
+        "HOOD-R@F13:open/L103.4px/C103.1px/B95.0x40.0px/chordSlope-22.8°/pathToChord1.003/W28.3%/H34.2%",
+        "HOOD-R@F14:open/L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/pathToChord1.007/W18.9%/H29.7%",
+        "HOOD-R@F15:open/L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/pathToChord1.003/W18.2%/H29.4%",
+        "HOOD-R@F16:open/L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/pathToChord1.000/W9.0%/H33.1%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-R": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "SHOULDER-R": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "ARCH-F-R@F10:A1=(279.0,146.0) A2=(280.0,128.0) A3=(285.0,121.0) A4=(290.0,124.0) A5=(294.0,139.0)",
+        "ARCH-F-R@F11:A1=(285.0,151.0) A2=(287.0,133.0) A3=(295.0,122.0) A4=(305.0,124.0) A5=(313.0,136.0) A6=(316.0,151.0)",
+        "ARCH-F-R@F12:A1=(280.0,151.0) A2=(284.0,134.0) A3=(296.0,124.0) A4=(309.0,123.0) A5=(320.0,131.0) A6=(330.0,149.0)",
+        "ARCH-F-R@F13:A1=(260.0,156.0) A2=(265.0,137.0) A3=(279.0,125.0) A4=(294.0,122.0) A5=(310.0,128.0) A6=(320.0,142.0) A7=(323.0,157.0)",
+        "ARCH-F-R@F14:A1=(199.0,155.0) A2=(204.0,137.0) A3=(215.0,126.0) A4=(231.0,124.0) A5=(246.0,130.0) A6=(256.0,145.0) A7=(259.0,162.0)",
+        "ARCH-F-R@F15:A1=(137.0,164.0) A2=(141.0,140.0) A3=(150.0,129.0) A4=(162.0,126.0) A5=(174.0,133.0) A6=(181.0,150.0) A7=(182.0,166.0)",
+        "ARCH-F-R@F16:A1=(77.0,149.0) A2=(79.0,132.0) A3=(87.0,122.0) A4=(95.0,130.0) A5=(100.0,150.0) A6=(100.0,170.0)",
+        "SHOULDER-R@F12:A1=(42.0,110.0) A2=(90.0,108.0) A3=(139.0,109.0) A4=(191.0,113.0) A5=(241.0,117.0) A6=(286.0,120.0) A7=(307.0,123.0)",
+        "SHOULDER-R@F13:A1=(45.0,110.0) A2=(94.0,111.0) A3=(142.0,113.0) A4=(191.0,116.0) A5=(240.0,119.0) A6=(285.0,122.0) A7=(315.0,130.0)",
+        "SHOULDER-R@F14:A1=(46.0,111.0) A2=(92.0,115.0) A3=(141.0,117.0) A4=(190.0,120.0) A5=(231.0,122.0) A6=(268.0,129.0)",
+        "SHOULDER-R@F15:A1=(54.0,104.0) A2=(92.0,112.0) A3=(132.0,119.0) A4=(161.0,123.0) A5=(180.0,133.0)",
+        "SHOULDER-R@F16:A1=(80.0,107.0) A2=(91.0,103.0) A3=(99.0,112.0) A4=(104.0,128.0)",
+        "HOOD-R@F01:A1=(256.0,112.0) A2=(245.0,130.0) A3=(233.0,153.0)",
+        "HOOD-R@F02:A1=(256.0,110.0) A2=(242.0,128.0) A3=(224.0,151.0)",
+        "HOOD-R@F03:A1=(190.0,112.0) A2=(167.0,130.0) A3=(140.0,153.0)",
+        "HOOD-R@F04:A1=(142.0,113.0) A2=(121.0,130.0) A3=(99.0,156.0)",
+        "HOOD-R@F12:A1=(265.0,105.0) A2=(296.0,114.0) A3=(320.0,129.0) A4=(339.0,145.0)",
+        "HOOD-R@F13:A1=(253.0,106.0) A2=(286.0,116.0) A3=(313.0,129.0) A4=(335.0,140.0) A5=(348.0,146.0)",
+        "HOOD-R@F14:A1=(273.0,113.0) A2=(294.0,121.0) A3=(316.0,133.0) A4=(335.0,148.0)",
+        "HOOD-R@F15:A1=(180.0,117.0) A2=(207.0,132.0) A3=(236.0,154.0)",
+        "HOOD-R@F16:A1=(256.0,112.0) A2=(266.0,132.0) A3=(277.0,154.0)"
+      ],
+      "segmentSlopeSummary": [
+        "ARCH-F-R@F10:S1=18.0px@86.8° S2=8.6px@54.5° S3=5.8px@-31.0° S4=15.5px@-75.1°",
+        "ARCH-F-R@F11:S1=18.1px@83.7° S2=13.6px@54.0° S3=10.2px@-11.3° S4=14.4px@-56.3° S5=15.3px@-78.7°",
+        "ARCH-F-R@F12:S1=17.5px@76.8° S2=15.6px@39.8° S3=13.0px@4.4° S4=13.6px@-36.0° S5=20.6px@-60.9°",
+        "ARCH-F-R@F13:S1=19.6px@75.3° S2=18.4px@40.6° S3=15.3px@11.3° S4=17.1px@-20.6° S5=17.2px@-54.5° S6=15.3px@-78.7°",
+        "ARCH-F-R@F14:S1=18.7px@74.5° S2=15.6px@45.0° S3=16.1px@7.1° S4=16.2px@-21.8° S5=18.0px@-56.3° S6=17.3px@-80.0°",
+        "ARCH-F-R@F15:S1=24.3px@80.5° S2=14.2px@50.7° S3=12.4px@14.0° S4=13.9px@-30.3° S5=18.4px@-67.6° S6=16.0px@-86.4°",
+        "ARCH-F-R@F16:S1=17.1px@83.3° S2=12.8px@51.3° S3=11.3px@-45.0° S4=20.6px@-76.0° S5=20.0px@-90.0°",
+        "SHOULDER-R@F12:S1=48.0px@2.4° S2=49.0px@-1.2° S3=52.2px@-4.4° S4=50.2px@-4.6° S5=45.1px@-3.8° S6=21.2px@-8.1°",
+        "SHOULDER-R@F13:S1=49.0px@-1.2° S2=48.0px@-2.4° S3=49.1px@-3.5° S4=49.1px@-3.5° S5=45.1px@-3.8° S6=31.0px@-14.9°",
+        "SHOULDER-R@F14:S1=46.2px@-5.0° S2=49.0px@-2.3° S3=49.1px@-3.5° S4=41.0px@-2.8° S5=37.7px@-10.7°",
+        "SHOULDER-R@F15:S1=38.8px@-11.9° S2=40.6px@-9.9° S3=29.3px@-7.9° S4=21.5px@-27.8°",
+        "SHOULDER-R@F16:S1=11.7px@20.0° S2=12.0px@-48.4° S3=16.8px@-72.6°",
+        "HOOD-R@F01:S1=21.1px@-121.4° S2=25.9px@-117.6°",
+        "HOOD-R@F02:S1=22.8px@-127.9° S2=29.2px@-128.0°",
+        "HOOD-R@F03:S1=29.2px@-142.0° S2=35.5px@-139.6°",
+        "HOOD-R@F04:S1=27.0px@-141.0° S2=34.1px@-130.2°",
+        "HOOD-R@F12:S1=32.3px@-16.2° S2=28.3px@-32.0° S3=24.8px@-40.1°",
+        "HOOD-R@F13:S1=34.5px@-16.9° S2=30.0px@-25.7° S3=24.6px@-26.6° S4=14.3px@-24.8°",
+        "HOOD-R@F14:S1=22.5px@-20.9° S2=25.1px@-28.6° S3=24.2px@-38.3°",
+        "HOOD-R@F15:S1=30.9px@-29.1° S2=36.4px@-37.2°",
+        "HOOD-R@F16:S1=22.4px@-63.4° S2=24.6px@-63.4°"
+      ],
+      "cornerCurvatureSummary": [
+        "ARCH-F-R@F10:A2=turn-32.4°/interior147.6°/R24.0px A3=turn-85.4°/interior94.6°/R5.4px A4=turn-44.1°/interior135.9°/R14.5px",
+        "ARCH-F-R@F11:A2=turn-29.7°/interior150.3°/R31.0px A3=turn-65.3°/interior114.7°/R11.1px A4=turn-45.0°/interior135.0°/R16.1px A5=turn-22.4°/interior157.6°/R38.3px",
+        "ARCH-F-R@F12:A2=turn-37.0°/interior143.0°/R26.1px A3=turn-35.4°/interior144.6°/R23.6px A4=turn-40.4°/interior139.6°/R19.3px A5=turn-24.9°/interior155.1°/R39.7px",
+        "ARCH-F-R@F13:A2=turn-34.7°/interior145.3°/R32.0px A3=turn-29.3°/interior150.7°/R33.4px A4=turn-31.9°/interior148.1°/R29.5px A5=turn-33.9°/interior146.1°/R29.4px A6=turn-24.2°/interior155.8°/R38.7px",
+        "ARCH-F-R@F14:A2=turn-29.5°/interior150.5°/R33.7px A3=turn-37.9°/interior142.1°/R24.4px A4=turn-28.9°/interior151.1°/R32.3px A5=turn-34.5°/interior145.5°/R28.8px A6=turn-23.7°/interior156.3°/R43.0px",
+        "ARCH-F-R@F15:A2=turn-29.8°/interior150.2°/R37.5px A3=turn-36.7°/interior143.3°/R21.1px A4=turn-44.3°/interior135.7°/R17.4px A5=turn-37.4°/interior142.6°/R25.2px A6=turn-18.8°/interior161.2°/R52.7px",
+        "ARCH-F-R@F16:A2=turn-31.9°/interior148.1°/R27.2px A3=turn-96.3°/interior83.7°/R8.1px A4=turn-31.0°/interior149.0°/R30.0px A5=turn-14.0°/interior166.0°/R83.1px",
+        "SHOULDER-R@F12:A2=turn-3.6°/interior176.4°/R782.2px A3=turn-3.2°/interior176.8°/R897.5px A4=turn-0.2°/interior179.8°/Rn/a A5=turn0.8°/interior179.2°/Rn/a A6=turn-4.3°/interior175.7°/R440.3px",
+        "SHOULDER-R@F13:A2=turn-1.2°/interior178.8°/Rn/a A3=turn-1.1°/interior178.9°/Rn/a A4=turn0.0°/interior180.0°/Rn/a A5=turn-0.3°/interior179.7°/Rn/a A6=turn-11.1°/interior168.9°/R196.6px",
+        "SHOULDER-R@F14:A2=turn2.6°/interior177.4°/Rn/a A3=turn-1.2°/interior178.8°/Rn/a A4=turn0.7°/interior179.3°/Rn/a A5=turn-7.9°/interior172.1°/R284.9px",
+        "SHOULDER-R@F15:A2=turn2.0°/interior178.0°/Rn/a A3=turn2.1°/interior177.9°/Rn/a A4=turn-19.9°/interior160.1°/R73.4px",
+        "SHOULDER-R@F16:A2=turn-68.3°/interior111.7°/R10.6px A3=turn-24.3°/interior155.7°/R34.3px",
+        "HOOD-R@F01:A2=turn3.9°/interior176.1°/R347.7px",
+        "HOOD-R@F02:A2=turn-0.2°/interior179.8°/Rn/a",
+        "HOOD-R@F03:A2=turn2.4°/interior177.6°/Rn/a",
+        "HOOD-R@F04:A2=turn10.8°/interior169.2°/R162.7px",
+        "HOOD-R@F12:A2=turn-15.8°/interior164.2°/R110.1px A3=turn-8.1°/interior171.9°/R188.2px",
+        "HOOD-R@F13:A2=turn-8.9°/interior171.1°/R208.8px A3=turn-0.9°/interior179.1°/Rn/a A4=turn1.8°/interior178.2°/Rn/a",
+        "HOOD-R@F14:A2=turn-7.8°/interior172.2°/R175.7px A3=turn-9.7°/interior170.3°/R146.0px",
+        "HOOD-R@F15:A2=turn-8.1°/interior171.9°/R237.3px",
+        "HOOD-R@F16:A2=turn0.0°/interior180.0°/Rn/a"
+      ]
+    },
+    {
+      "partId": "019",
+      "title": "Linker wielkastopening",
+      "originalReferences": [
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-15",
+            "SIDE-17"
+          ]
+        },
+        {
+          "imageKey": "quarter",
+          "file": "shared/references/original/02-rear-quarter.webp",
+          "annotationIds": [
+            "QUARTER-17"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "ARCH-F-L"
+      ],
+      "availableFrames": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "allIndexedFrames": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Groene ARCH-F-L-trace volgt de zichtbare boog in V3 frames03–07; originele side/quarter tonen voorwielzone.",
+      "hiddenOrUncertain": "Binnenste wielkastliner, verborgen bovenboog en bandvrijloop niet zichtbaar.",
+      "interfaces": [
+        "017",
+        "021",
+        "095",
+        "103",
+        "111",
+        "142"
+      ],
+      "missingData": "Geen echte wielkastdiepte, liner, veerweg of stuurhoek.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "ARCH-F-L@F03:open/L78.9px/C41.2px/B40.0x35.0px/chordSlope14.0°/pathToChord1.915/W13.5%/H27.8%",
+        "ARCH-F-L@F04:open/L106.3px/C61.2px/B61.0x40.0px/chordSlope-4.7°/pathToChord1.737/W18.3%/H31.7%",
+        "ARCH-F-L@F05:open/L110.8px/C69.1px/B69.0x36.0px/chordSlope-2.5°/pathToChord1.603/W20.1%/H31.3%",
+        "ARCH-F-L@F06:open/L87.2px/C52.5px/B52.0x33.0px/chordSlope-7.7°/pathToChord1.661/W15.8%/H29.2%",
+        "ARCH-F-L@F07:open/L66.2px/C29.0px/B29.0x27.0px/chordSlope0.0°/pathToChord2.283/W9.6%/H21.8%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "pixelAnchorSummary": [
+        "ARCH-F-L@F03:A1=(195.0,160.0) A2=(197.0,139.0) A3=(206.0,128.0) A4=(219.0,125.0) A5=(229.0,135.0) A6=(235.0,150.0)",
+        "ARCH-F-L@F04:A1=(130.0,159.0) A2=(136.0,138.0) A3=(148.0,128.0) A4=(163.0,124.0) A5=(177.0,130.0) A6=(189.0,146.0) A7=(191.0,164.0)",
+        "ARCH-F-L@F05:A1=(54.0,157.0) A2=(58.0,138.0) A3=(68.0,128.0) A4=(82.0,124.0) A5=(99.0,125.0) A6=(115.0,134.0) A7=(121.0,149.0) A8=(123.0,160.0)",
+        "ARCH-F-L@F06:A1=(24.0,150.0) A2=(29.0,133.0) A3=(40.0,126.0) A4=(54.0,124.0) A5=(65.0,130.0) A6=(74.0,144.0) A7=(76.0,157.0)",
+        "ARCH-F-L@F07:A1=(36.0,151.0) A2=(40.0,133.0) A3=(49.0,124.0) A4=(56.0,125.0) A5=(62.0,135.0) A6=(65.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "ARCH-F-L@F03:S1=21.1px@84.6° S2=14.2px@50.7° S3=13.3px@13.0° S4=14.1px@-45.0° S5=16.2px@-68.2°",
+        "ARCH-F-L@F04:S1=21.8px@74.1° S2=15.6px@39.8° S3=15.5px@14.9° S4=15.2px@-23.2° S5=20.0px@-53.1° S6=18.1px@-83.7°",
+        "ARCH-F-L@F05:S1=19.4px@78.1° S2=14.1px@45.0° S3=14.6px@15.9° S4=17.0px@-3.4° S5=18.4px@-29.4° S6=16.2px@-68.2° S7=11.2px@-79.7°",
+        "ARCH-F-L@F06:S1=17.7px@73.6° S2=13.0px@32.5° S3=14.1px@8.1° S4=12.5px@-28.6° S5=16.6px@-57.3° S6=13.2px@-81.3°",
+        "ARCH-F-L@F07:S1=18.4px@77.5° S2=12.7px@45.0° S3=7.1px@-8.1° S4=11.7px@-59.0° S5=16.3px@-79.4°"
+      ],
+      "cornerCurvatureSummary": [
+        "ARCH-F-L@F03:A2=turn-33.8°/interior146.2°/R30.4px A3=turn-37.7°/interior142.3°/R21.3px A4=turn-58.0°/interior122.0°/R14.2px A5=turn-23.2°/interior156.8°/R37.7px",
+        "ARCH-F-L@F04:A2=turn-34.2°/interior145.8°/R31.8px A3=turn-24.9°/interior155.1°/R36.2px A4=turn-38.1°/interior141.9°/R23.5px A5=turn-29.9°/interior150.1°/R34.1px A6=turn-30.5°/interior149.5°/R36.2px",
+        "ARCH-F-L@F05:A2=turn-33.1°/interior146.9°/R29.5px A3=turn-29.1°/interior150.9°/R28.6px A4=turn-19.3°/interior160.7°/R47.1px A5=turn-26.0°/interior154.0°/R39.3px A6=turn-38.8°/interior141.2°/R26.0px A7=turn-11.5°/interior168.5°/R68.2px",
+        "ARCH-F-L@F06:A2=turn-41.1°/interior138.9°/R21.9px A3=turn-24.3°/interior155.7°/R32.2px A4=turn-36.7°/interior143.3°/R21.2px A5=turn-28.7°/interior151.3°/R29.5px A6=turn-24.0°/interior156.0°/R35.9px",
+        "ARCH-F-L@F07:A2=turn-32.5°/interior147.5°/R27.9px A3=turn-53.1°/interior126.9°/R11.2px A4=turn-50.9°/interior129.1°/R11.0px A5=turn-20.3°/interior159.7°/R39.6px"
+      ]
+    },
+    {
+      "partId": "020",
+      "title": "Rechter wielkastopening",
+      "originalReferences": [
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-02"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "ARCH-F-R"
+      ],
+      "availableFrames": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "low",
+      "visibleEvidence": "Groene ARCH-F-R-trace volgt de rechter voorwielboog in V3 frames10–16.",
+      "hiddenOrUncertain": "Geen originele rechterzijfoto; perspectief en occlusie beïnvloeden boogvorm.",
+      "interfaces": [
+        "018",
+        "022",
+        "095",
+        "103",
+        "111",
+        "142"
+      ],
+      "missingData": "Rechter zijreferentie, liner, veerweg, stuurhoek en fysieke diameter.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "ARCH-F-R@F10:open/L48.0px/C16.6px/B15.0x25.0px/chordSlope25.0°/pathToChord2.892/W5.9%/H20.3%",
+        "ARCH-F-R@F11:open/L71.6px/C31.0px/B31.0x29.0px/chordSlope0.0°/pathToChord2.310/W10.4%/H23.6%",
+        "ARCH-F-R@F12:open/L80.3px/C50.0px/B50.0x28.0px/chordSlope2.3°/pathToChord1.606/W15.2%/H23.1%",
+        "ARCH-F-R@F13:open/L103.0px/C63.0px/B63.0x35.0px/chordSlope-0.9°/pathToChord1.635/W18.8%/H29.9%",
+        "ARCH-F-R@F14:open/L101.8px/C60.4px/B60.0x38.0px/chordSlope-6.7°/pathToChord1.685/W18.3%/H32.2%",
+        "ARCH-F-R@F15:open/L99.2px/C45.0px/B45.0x40.0px/chordSlope-2.5°/pathToChord2.204/W14.7%/H31.7%",
+        "ARCH-F-R@F16:open/L81.9px/C31.1px/B23.0x48.0px/chordSlope-42.4°/pathToChord2.633/W9.8%/H37.8%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-R": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "ARCH-F-R@F10:A1=(279.0,146.0) A2=(280.0,128.0) A3=(285.0,121.0) A4=(290.0,124.0) A5=(294.0,139.0)",
+        "ARCH-F-R@F11:A1=(285.0,151.0) A2=(287.0,133.0) A3=(295.0,122.0) A4=(305.0,124.0) A5=(313.0,136.0) A6=(316.0,151.0)",
+        "ARCH-F-R@F12:A1=(280.0,151.0) A2=(284.0,134.0) A3=(296.0,124.0) A4=(309.0,123.0) A5=(320.0,131.0) A6=(330.0,149.0)",
+        "ARCH-F-R@F13:A1=(260.0,156.0) A2=(265.0,137.0) A3=(279.0,125.0) A4=(294.0,122.0) A5=(310.0,128.0) A6=(320.0,142.0) A7=(323.0,157.0)",
+        "ARCH-F-R@F14:A1=(199.0,155.0) A2=(204.0,137.0) A3=(215.0,126.0) A4=(231.0,124.0) A5=(246.0,130.0) A6=(256.0,145.0) A7=(259.0,162.0)",
+        "ARCH-F-R@F15:A1=(137.0,164.0) A2=(141.0,140.0) A3=(150.0,129.0) A4=(162.0,126.0) A5=(174.0,133.0) A6=(181.0,150.0) A7=(182.0,166.0)",
+        "ARCH-F-R@F16:A1=(77.0,149.0) A2=(79.0,132.0) A3=(87.0,122.0) A4=(95.0,130.0) A5=(100.0,150.0) A6=(100.0,170.0)"
+      ],
+      "segmentSlopeSummary": [
+        "ARCH-F-R@F10:S1=18.0px@86.8° S2=8.6px@54.5° S3=5.8px@-31.0° S4=15.5px@-75.1°",
+        "ARCH-F-R@F11:S1=18.1px@83.7° S2=13.6px@54.0° S3=10.2px@-11.3° S4=14.4px@-56.3° S5=15.3px@-78.7°",
+        "ARCH-F-R@F12:S1=17.5px@76.8° S2=15.6px@39.8° S3=13.0px@4.4° S4=13.6px@-36.0° S5=20.6px@-60.9°",
+        "ARCH-F-R@F13:S1=19.6px@75.3° S2=18.4px@40.6° S3=15.3px@11.3° S4=17.1px@-20.6° S5=17.2px@-54.5° S6=15.3px@-78.7°",
+        "ARCH-F-R@F14:S1=18.7px@74.5° S2=15.6px@45.0° S3=16.1px@7.1° S4=16.2px@-21.8° S5=18.0px@-56.3° S6=17.3px@-80.0°",
+        "ARCH-F-R@F15:S1=24.3px@80.5° S2=14.2px@50.7° S3=12.4px@14.0° S4=13.9px@-30.3° S5=18.4px@-67.6° S6=16.0px@-86.4°",
+        "ARCH-F-R@F16:S1=17.1px@83.3° S2=12.8px@51.3° S3=11.3px@-45.0° S4=20.6px@-76.0° S5=20.0px@-90.0°"
+      ],
+      "cornerCurvatureSummary": [
+        "ARCH-F-R@F10:A2=turn-32.4°/interior147.6°/R24.0px A3=turn-85.4°/interior94.6°/R5.4px A4=turn-44.1°/interior135.9°/R14.5px",
+        "ARCH-F-R@F11:A2=turn-29.7°/interior150.3°/R31.0px A3=turn-65.3°/interior114.7°/R11.1px A4=turn-45.0°/interior135.0°/R16.1px A5=turn-22.4°/interior157.6°/R38.3px",
+        "ARCH-F-R@F12:A2=turn-37.0°/interior143.0°/R26.1px A3=turn-35.4°/interior144.6°/R23.6px A4=turn-40.4°/interior139.6°/R19.3px A5=turn-24.9°/interior155.1°/R39.7px",
+        "ARCH-F-R@F13:A2=turn-34.7°/interior145.3°/R32.0px A3=turn-29.3°/interior150.7°/R33.4px A4=turn-31.9°/interior148.1°/R29.5px A5=turn-33.9°/interior146.1°/R29.4px A6=turn-24.2°/interior155.8°/R38.7px",
+        "ARCH-F-R@F14:A2=turn-29.5°/interior150.5°/R33.7px A3=turn-37.9°/interior142.1°/R24.4px A4=turn-28.9°/interior151.1°/R32.3px A5=turn-34.5°/interior145.5°/R28.8px A6=turn-23.7°/interior156.3°/R43.0px",
+        "ARCH-F-R@F15:A2=turn-29.8°/interior150.2°/R37.5px A3=turn-36.7°/interior143.3°/R21.1px A4=turn-44.3°/interior135.7°/R17.4px A5=turn-37.4°/interior142.6°/R25.2px A6=turn-18.8°/interior161.2°/R52.7px",
+        "ARCH-F-R@F16:A2=turn-31.9°/interior148.1°/R27.2px A3=turn-96.3°/interior83.7°/R8.1px A4=turn-31.0°/interior149.0°/R30.0px A5=turn-14.0°/interior166.0°/R83.1px"
+      ]
+    },
+    {
+      "partId": "021",
+      "title": "Linker wielkastrand",
+      "originalReferences": [
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-15"
+          ]
+        },
+        {
+          "imageKey": "quarter",
+          "file": "shared/references/original/02-rear-quarter.webp",
+          "annotationIds": [
+            "QUARTER-17"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "ARCH-F-L"
+      ],
+      "availableFrames": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "allIndexedFrames": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "confidence": "low",
+      "visibleEvidence": "De zichtbare rand valt in de beelden grotendeels samen met de wielkastopeningtrace.",
+      "hiddenOrUncertain": "Openinggrens en buitenste lip zijn niet afzonderlijk getraceerd; randdikte verborgen.",
+      "interfaces": [
+        "017",
+        "019",
+        "095",
+        "103"
+      ],
+      "missingData": "Geen afzonderlijke lipfeature, randdoorsnede of dikte.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "ARCH-F-L@F03:open/L78.9px/C41.2px/B40.0x35.0px/chordSlope14.0°/pathToChord1.915/W13.5%/H27.8%",
+        "ARCH-F-L@F04:open/L106.3px/C61.2px/B61.0x40.0px/chordSlope-4.7°/pathToChord1.737/W18.3%/H31.7%",
+        "ARCH-F-L@F05:open/L110.8px/C69.1px/B69.0x36.0px/chordSlope-2.5°/pathToChord1.603/W20.1%/H31.3%",
+        "ARCH-F-L@F06:open/L87.2px/C52.5px/B52.0x33.0px/chordSlope-7.7°/pathToChord1.661/W15.8%/H29.2%",
+        "ARCH-F-L@F07:open/L66.2px/C29.0px/B29.0x27.0px/chordSlope0.0°/pathToChord2.283/W9.6%/H21.8%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "pixelAnchorSummary": [
+        "ARCH-F-L@F03:A1=(195.0,160.0) A2=(197.0,139.0) A3=(206.0,128.0) A4=(219.0,125.0) A5=(229.0,135.0) A6=(235.0,150.0)",
+        "ARCH-F-L@F04:A1=(130.0,159.0) A2=(136.0,138.0) A3=(148.0,128.0) A4=(163.0,124.0) A5=(177.0,130.0) A6=(189.0,146.0) A7=(191.0,164.0)",
+        "ARCH-F-L@F05:A1=(54.0,157.0) A2=(58.0,138.0) A3=(68.0,128.0) A4=(82.0,124.0) A5=(99.0,125.0) A6=(115.0,134.0) A7=(121.0,149.0) A8=(123.0,160.0)",
+        "ARCH-F-L@F06:A1=(24.0,150.0) A2=(29.0,133.0) A3=(40.0,126.0) A4=(54.0,124.0) A5=(65.0,130.0) A6=(74.0,144.0) A7=(76.0,157.0)",
+        "ARCH-F-L@F07:A1=(36.0,151.0) A2=(40.0,133.0) A3=(49.0,124.0) A4=(56.0,125.0) A5=(62.0,135.0) A6=(65.0,151.0)"
+      ],
+      "segmentSlopeSummary": [
+        "ARCH-F-L@F03:S1=21.1px@84.6° S2=14.2px@50.7° S3=13.3px@13.0° S4=14.1px@-45.0° S5=16.2px@-68.2°",
+        "ARCH-F-L@F04:S1=21.8px@74.1° S2=15.6px@39.8° S3=15.5px@14.9° S4=15.2px@-23.2° S5=20.0px@-53.1° S6=18.1px@-83.7°",
+        "ARCH-F-L@F05:S1=19.4px@78.1° S2=14.1px@45.0° S3=14.6px@15.9° S4=17.0px@-3.4° S5=18.4px@-29.4° S6=16.2px@-68.2° S7=11.2px@-79.7°",
+        "ARCH-F-L@F06:S1=17.7px@73.6° S2=13.0px@32.5° S3=14.1px@8.1° S4=12.5px@-28.6° S5=16.6px@-57.3° S6=13.2px@-81.3°",
+        "ARCH-F-L@F07:S1=18.4px@77.5° S2=12.7px@45.0° S3=7.1px@-8.1° S4=11.7px@-59.0° S5=16.3px@-79.4°"
+      ],
+      "cornerCurvatureSummary": [
+        "ARCH-F-L@F03:A2=turn-33.8°/interior146.2°/R30.4px A3=turn-37.7°/interior142.3°/R21.3px A4=turn-58.0°/interior122.0°/R14.2px A5=turn-23.2°/interior156.8°/R37.7px",
+        "ARCH-F-L@F04:A2=turn-34.2°/interior145.8°/R31.8px A3=turn-24.9°/interior155.1°/R36.2px A4=turn-38.1°/interior141.9°/R23.5px A5=turn-29.9°/interior150.1°/R34.1px A6=turn-30.5°/interior149.5°/R36.2px",
+        "ARCH-F-L@F05:A2=turn-33.1°/interior146.9°/R29.5px A3=turn-29.1°/interior150.9°/R28.6px A4=turn-19.3°/interior160.7°/R47.1px A5=turn-26.0°/interior154.0°/R39.3px A6=turn-38.8°/interior141.2°/R26.0px A7=turn-11.5°/interior168.5°/R68.2px",
+        "ARCH-F-L@F06:A2=turn-41.1°/interior138.9°/R21.9px A3=turn-24.3°/interior155.7°/R32.2px A4=turn-36.7°/interior143.3°/R21.2px A5=turn-28.7°/interior151.3°/R29.5px A6=turn-24.0°/interior156.0°/R35.9px",
+        "ARCH-F-L@F07:A2=turn-32.5°/interior147.5°/R27.9px A3=turn-53.1°/interior126.9°/R11.2px A4=turn-50.9°/interior129.1°/R11.0px A5=turn-20.3°/interior159.7°/R39.6px"
+      ]
+    },
+    {
+      "partId": "022",
+      "title": "Rechter wielkastrand",
+      "originalReferences": [
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-02"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "ARCH-F-R"
+      ],
+      "availableFrames": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "low",
+      "visibleEvidence": "Rechterboog zichtbaar in V3, maar niet als afzonderlijke lip.",
+      "hiddenOrUncertain": "Opening en lip zijn in dezelfde trace samengevoegd; rechter originele side view ontbreekt.",
+      "interfaces": [
+        "018",
+        "020",
+        "095",
+        "103"
+      ],
+      "missingData": "Geen afzonderlijke lipfeature, randdoorsnede of dikte.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "ARCH-F-R@F10:open/L48.0px/C16.6px/B15.0x25.0px/chordSlope25.0°/pathToChord2.892/W5.9%/H20.3%",
+        "ARCH-F-R@F11:open/L71.6px/C31.0px/B31.0x29.0px/chordSlope0.0°/pathToChord2.310/W10.4%/H23.6%",
+        "ARCH-F-R@F12:open/L80.3px/C50.0px/B50.0x28.0px/chordSlope2.3°/pathToChord1.606/W15.2%/H23.1%",
+        "ARCH-F-R@F13:open/L103.0px/C63.0px/B63.0x35.0px/chordSlope-0.9°/pathToChord1.635/W18.8%/H29.9%",
+        "ARCH-F-R@F14:open/L101.8px/C60.4px/B60.0x38.0px/chordSlope-6.7°/pathToChord1.685/W18.3%/H32.2%",
+        "ARCH-F-R@F15:open/L99.2px/C45.0px/B45.0x40.0px/chordSlope-2.5°/pathToChord2.204/W14.7%/H31.7%",
+        "ARCH-F-R@F16:open/L81.9px/C31.1px/B23.0x48.0px/chordSlope-42.4°/pathToChord2.633/W9.8%/H37.8%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-R": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "pixelAnchorSummary": [
+        "ARCH-F-R@F10:A1=(279.0,146.0) A2=(280.0,128.0) A3=(285.0,121.0) A4=(290.0,124.0) A5=(294.0,139.0)",
+        "ARCH-F-R@F11:A1=(285.0,151.0) A2=(287.0,133.0) A3=(295.0,122.0) A4=(305.0,124.0) A5=(313.0,136.0) A6=(316.0,151.0)",
+        "ARCH-F-R@F12:A1=(280.0,151.0) A2=(284.0,134.0) A3=(296.0,124.0) A4=(309.0,123.0) A5=(320.0,131.0) A6=(330.0,149.0)",
+        "ARCH-F-R@F13:A1=(260.0,156.0) A2=(265.0,137.0) A3=(279.0,125.0) A4=(294.0,122.0) A5=(310.0,128.0) A6=(320.0,142.0) A7=(323.0,157.0)",
+        "ARCH-F-R@F14:A1=(199.0,155.0) A2=(204.0,137.0) A3=(215.0,126.0) A4=(231.0,124.0) A5=(246.0,130.0) A6=(256.0,145.0) A7=(259.0,162.0)",
+        "ARCH-F-R@F15:A1=(137.0,164.0) A2=(141.0,140.0) A3=(150.0,129.0) A4=(162.0,126.0) A5=(174.0,133.0) A6=(181.0,150.0) A7=(182.0,166.0)",
+        "ARCH-F-R@F16:A1=(77.0,149.0) A2=(79.0,132.0) A3=(87.0,122.0) A4=(95.0,130.0) A5=(100.0,150.0) A6=(100.0,170.0)"
+      ],
+      "segmentSlopeSummary": [
+        "ARCH-F-R@F10:S1=18.0px@86.8° S2=8.6px@54.5° S3=5.8px@-31.0° S4=15.5px@-75.1°",
+        "ARCH-F-R@F11:S1=18.1px@83.7° S2=13.6px@54.0° S3=10.2px@-11.3° S4=14.4px@-56.3° S5=15.3px@-78.7°",
+        "ARCH-F-R@F12:S1=17.5px@76.8° S2=15.6px@39.8° S3=13.0px@4.4° S4=13.6px@-36.0° S5=20.6px@-60.9°",
+        "ARCH-F-R@F13:S1=19.6px@75.3° S2=18.4px@40.6° S3=15.3px@11.3° S4=17.1px@-20.6° S5=17.2px@-54.5° S6=15.3px@-78.7°",
+        "ARCH-F-R@F14:S1=18.7px@74.5° S2=15.6px@45.0° S3=16.1px@7.1° S4=16.2px@-21.8° S5=18.0px@-56.3° S6=17.3px@-80.0°",
+        "ARCH-F-R@F15:S1=24.3px@80.5° S2=14.2px@50.7° S3=12.4px@14.0° S4=13.9px@-30.3° S5=18.4px@-67.6° S6=16.0px@-86.4°",
+        "ARCH-F-R@F16:S1=17.1px@83.3° S2=12.8px@51.3° S3=11.3px@-45.0° S4=20.6px@-76.0° S5=20.0px@-90.0°"
+      ],
+      "cornerCurvatureSummary": [
+        "ARCH-F-R@F10:A2=turn-32.4°/interior147.6°/R24.0px A3=turn-85.4°/interior94.6°/R5.4px A4=turn-44.1°/interior135.9°/R14.5px",
+        "ARCH-F-R@F11:A2=turn-29.7°/interior150.3°/R31.0px A3=turn-65.3°/interior114.7°/R11.1px A4=turn-45.0°/interior135.0°/R16.1px A5=turn-22.4°/interior157.6°/R38.3px",
+        "ARCH-F-R@F12:A2=turn-37.0°/interior143.0°/R26.1px A3=turn-35.4°/interior144.6°/R23.6px A4=turn-40.4°/interior139.6°/R19.3px A5=turn-24.9°/interior155.1°/R39.7px",
+        "ARCH-F-R@F13:A2=turn-34.7°/interior145.3°/R32.0px A3=turn-29.3°/interior150.7°/R33.4px A4=turn-31.9°/interior148.1°/R29.5px A5=turn-33.9°/interior146.1°/R29.4px A6=turn-24.2°/interior155.8°/R38.7px",
+        "ARCH-F-R@F14:A2=turn-29.5°/interior150.5°/R33.7px A3=turn-37.9°/interior142.1°/R24.4px A4=turn-28.9°/interior151.1°/R32.3px A5=turn-34.5°/interior145.5°/R28.8px A6=turn-23.7°/interior156.3°/R43.0px",
+        "ARCH-F-R@F15:A2=turn-29.8°/interior150.2°/R37.5px A3=turn-36.7°/interior143.3°/R21.1px A4=turn-44.3°/interior135.7°/R17.4px A5=turn-37.4°/interior142.6°/R25.2px A6=turn-18.8°/interior161.2°/R52.7px",
+        "ARCH-F-R@F16:A2=turn-31.9°/interior148.1°/R27.2px A3=turn-96.3°/interior83.7°/R8.1px A4=turn-31.0°/interior149.0°/R30.0px A5=turn-14.0°/interior166.0°/R83.1px"
+      ]
+    },
+    {
+      "partId": "023",
+      "title": "Linker overgang naar motorkap",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-04",
+            "FRONT-05",
+            "FRONT-07",
+            "FRONT-10"
+          ]
+        },
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-10"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "COWL",
+        "HOOD-L",
+        "WINDSHIELD"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Kap-/cowlzone en linker diagonaal kunnen over front, top en linkerzijde worden vergeleken.",
+      "hiddenOrUncertain": "De exacte paneelnaad onder de voorruit en reflectiegrens zijn niet betrouwbaar scheidbaar.",
+      "interfaces": [
+        "002",
+        "003",
+        "005",
+        "017",
+        "043",
+        "044",
+        "045"
+      ],
+      "missingData": "Geen fysieke naadpositie, hoogte of hoek.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "COWL@F01:open/L156.2px/C156.0px/B156.0x2.0px/chordSlope0.0°/pathToChord1.001/W71.9%/H1.6%",
+        "COWL@F02:open/L164.4px/C164.0px/B164.0x6.0px/chordSlope0.7°/pathToChord1.002/W64.1%/H4.7%",
+        "COWL@F03:open/L102.4px/C102.0px/B102.0x4.0px/chordSlope1.1°/pathToChord1.004/W34.3%/H3.2%",
+        "COWL@F04:open/L80.4px/C80.4px/B80.0x8.0px/chordSlope5.7°/pathToChord1.000/W24.0%/H6.3%",
+        "COWL@F14:open/L41.0px/C41.0px/B41.0x1.0px/chordSlope1.4°/pathToChord1.000/W12.5%/H0.8%",
+        "COWL@F15:open/L99.1px/C99.0px/B99.0x3.0px/chordSlope1.2°/pathToChord1.001/W32.2%/H2.4%",
+        "COWL@F16:open/L157.2px/C157.0px/B157.0x3.0px/chordSlope0.0°/pathToChord1.001/W67.1%/H2.4%",
+        "HOOD-L@F01:open/L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/pathToChord1.002/W9.2%/H30.5%",
+        "HOOD-L@F02:open/L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/pathToChord1.000/W7.0%/H30.7%",
+        "HOOD-L@F03:open/L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/pathToChord1.002/W15.5%/H29.4%",
+        "HOOD-L@F04:open/L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/pathToChord1.000/W14.7%/H23.8%",
+        "HOOD-L@F05:open/L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/pathToChord1.005/W25.9%/H32.2%",
+        "HOOD-L@F06:open/L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/pathToChord1.026/W19.7%/H28.3%",
+        "HOOD-L@F15:open/L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/pathToChord1.003/W17.3%/H27.8%",
+        "HOOD-L@F16:open/L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/pathToChord1.004/W14.1%/H33.9%",
+        "WINDSHIELD@F03:open/L76.8px/C76.5px/B67.0x37.0px/chordSlope28.9°/pathToChord1.004/W22.6%/H29.4%",
+        "WINDSHIELD@F04:open/L73.2px/C73.0px/B67.0x29.0px/chordSlope23.4°/pathToChord1.003/W20.1%/H23.0%",
+        "WINDSHIELD@F12:open/L74.3px/C74.3px/B70.0x25.0px/chordSlope-19.7°/pathToChord1.000/W21.2%/H20.7%",
+        "WINDSHIELD@F13:open/L71.9px/C71.9px/B67.0x26.0px/chordSlope-21.2°/pathToChord1.000/W19.9%/H22.2%",
+        "WINDSHIELD@F14:open/L108.4px/C108.2px/B102.0x36.0px/chordSlope-19.4°/pathToChord1.002/W31.1%/H30.5%",
+        "WINDSHIELD@F15:open/L75.4px/C75.2px/B66.0x36.0px/chordSlope-28.6°/pathToChord1.003/W21.5%/H28.6%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "COWL": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ],
+        "WINDSHIELD": [
+          3,
+          4,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "pixelAnchorSummary": [
+        "COWL@F01:A1=(100.0,112.0) A2=(125.0,114.0) A3=(175.0,114.0) A4=(230.0,114.0) A5=(256.0,112.0)",
+        "COWL@F02:A1=(92.0,112.0) A2=(123.0,116.0) A3=(183.0,115.0) A4=(256.0,110.0)",
+        "COWL@F03:A1=(88.0,114.0) A2=(122.0,116.0) A3=(166.0,116.0) A4=(190.0,112.0)",
+        "COWL@F04:A1=(62.0,121.0) A2=(101.0,116.0) A3=(142.0,113.0)",
+        "COWL@F14:A1=(232.0,114.0) A2=(254.0,113.0) A3=(273.0,113.0)",
+        "COWL@F15:A1=(180.0,117.0) A2=(220.0,118.0) A3=(259.0,116.0) A4=(279.0,115.0)",
+        "COWL@F16:A1=(99.0,112.0) A2=(126.0,115.0) A3=(180.0,115.0) A4=(225.0,114.0) A5=(256.0,112.0)",
+        "HOOD-L@F01:A1=(100.0,113.0) A2=(109.0,128.0) A3=(120.0,152.0)",
+        "HOOD-L@F02:A1=(91.0,112.0) A2=(84.0,128.0) A3=(73.0,151.0)",
+        "HOOD-L@F03:A1=(88.0,114.0) A2=(69.0,127.0) A3=(42.0,151.0)",
+        "HOOD-L@F04:A1=(62.0,121.0) A2=(36.0,135.0) A3=(13.0,151.0)",
+        "HOOD-L@F05:A1=(3.0,147.0) A2=(20.0,138.0) A3=(53.0,121.0) A4=(92.0,110.0)",
+        "HOOD-L@F06:A1=(14.0,144.0) A2=(30.0,128.0) A3=(58.0,117.0) A4=(79.0,112.0)",
+        "HOOD-L@F15:A1=(279.0,115.0) A2=(306.0,130.0) A3=(332.0,150.0)",
+        "HOOD-L@F16:A1=(99.0,112.0) A2=(116.0,130.0) A3=(132.0,155.0)",
+        "WINDSHIELD@F03:A1=(88.0,114.0) A2=(105.0,104.0) A3=(127.0,89.0) A4=(155.0,77.0)",
+        "WINDSHIELD@F04:A1=(104.0,109.0) A2=(139.0,91.0) A3=(171.0,80.0)",
+        "WINDSHIELD@F12:A1=(195.0,80.0) A2=(231.0,93.0) A3=(265.0,105.0)",
+        "WINDSHIELD@F13:A1=(186.0,80.0) A2=(217.0,91.0) A3=(253.0,106.0)",
+        "WINDSHIELD@F14:A1=(171.0,77.0) A2=(200.0,86.0) A3=(232.0,101.0) A4=(273.0,113.0)",
+        "WINDSHIELD@F15:A1=(213.0,79.0) A2=(244.0,93.0) A3=(279.0,115.0)"
+      ],
+      "segmentSlopeSummary": [
+        "COWL@F01:S1=25.1px@-4.6° S2=50.0px@0.0° S3=55.0px@0.0° S4=26.1px@4.4°",
+        "COWL@F02:S1=31.3px@-7.4° S2=60.0px@1.0° S3=73.2px@3.9°",
+        "COWL@F03:S1=34.1px@-3.4° S2=44.0px@0.0° S3=24.3px@9.5°",
+        "COWL@F04:S1=39.3px@7.3° S2=41.1px@4.2°",
+        "COWL@F14:S1=22.0px@2.6° S2=19.0px@0.0°",
+        "COWL@F15:S1=40.0px@-1.4° S2=39.1px@2.9° S3=20.0px@2.9°",
+        "COWL@F16:S1=27.2px@-6.3° S2=54.0px@0.0° S3=45.0px@1.3° S4=31.1px@3.7°",
+        "HOOD-L@F01:S1=17.5px@-59.0° S2=26.4px@-65.4°",
+        "HOOD-L@F02:S1=17.5px@-113.6° S2=25.5px@-115.6°",
+        "HOOD-L@F03:S1=23.0px@-145.6° S2=36.1px@-138.4°",
+        "HOOD-L@F04:S1=29.5px@-151.7° S2=28.0px@-145.2°",
+        "HOOD-L@F05:S1=19.2px@27.9° S2=37.1px@27.3° S3=40.5px@15.8°",
+        "HOOD-L@F06:S1=22.6px@45.0° S2=30.1px@21.4° S3=21.6px@13.4°",
+        "HOOD-L@F15:S1=30.9px@-29.1° S2=32.8px@-37.6°",
+        "HOOD-L@F16:S1=24.8px@-46.6° S2=29.7px@-57.4°",
+        "WINDSHIELD@F03:S1=19.7px@30.5° S2=26.6px@34.3° S3=30.5px@23.2°",
+        "WINDSHIELD@F04:S1=39.4px@27.2° S2=33.8px@19.0°",
+        "WINDSHIELD@F12:S1=38.3px@-19.9° S2=36.1px@-19.4°",
+        "WINDSHIELD@F13:S1=32.9px@-19.5° S2=39.0px@-22.6°",
+        "WINDSHIELD@F14:S1=30.4px@-17.2° S2=35.3px@-25.1° S3=42.7px@-16.3°",
+        "WINDSHIELD@F15:S1=34.0px@-24.3° S2=41.3px@-32.2°"
+      ],
+      "cornerCurvatureSummary": [
+        "COWL@F01:A2=turn4.6°/interior175.4°/R470.4px A3=turn0.0°/interior180.0°/Rn/a A4=turn4.4°/interior175.6°/R528.2px",
+        "COWL@F02:A2=turn8.3°/interior171.7°/R315.1px A3=turn3.0°/interior177.0°/Rn/a",
+        "COWL@F03:A2=turn3.4°/interior176.6°/R664.4px A3=turn9.5°/interior170.5°/R207.2px",
+        "COWL@F04:A2=turn-3.1°/interior176.9°/R738.4px",
+        "COWL@F14:A2=turn-2.6°/interior177.4°/Rn/a",
+        "COWL@F15:A2=turn4.4°/interior175.6°/R518.7px A3=turn-0.1°/interior179.9°/Rn/a",
+        "COWL@F16:A2=turn6.3°/interior173.7°/R367.0px A3=turn1.3°/interior178.7°/Rn/a A4=turn2.4°/interior177.6°/Rn/a",
+        "HOOD-L@F01:A2=turn-6.3°/interior173.7°/R198.4px",
+        "HOOD-L@F02:A2=turn-1.9°/interior178.1°/Rn/a",
+        "HOOD-L@F03:A2=turn7.3°/interior172.7°/R233.8px",
+        "HOOD-L@F04:A2=turn6.5°/interior173.5°/R252.8px",
+        "HOOD-L@F05:A2=turn-0.6°/interior179.4°/Rn/a A3=turn-11.5°/interior168.5°/R193.7px",
+        "HOOD-L@F06:A2=turn-23.6°/interior156.4°/R64.6px A3=turn-8.1°/interior171.9°/R183.9px",
+        "HOOD-L@F15:A2=turn-8.5°/interior171.5°/R214.5px",
+        "HOOD-L@F16:A2=turn-10.7°/interior169.3°/R145.4px",
+        "WINDSHIELD@F03:A2=turn3.8°/interior176.2°/R347.5px A3=turn-11.1°/interior168.9°/R147.7px",
+        "WINDSHIELD@F04:A2=turn-8.2°/interior171.8°/R254.5px",
+        "WINDSHIELD@F12:A2=turn0.4°/interior179.6°/Rn/a",
+        "WINDSHIELD@F13:A2=turn-3.1°/interior176.9°/R668.1px",
+        "WINDSHIELD@F14:A2=turn-7.9°/interior172.1°/R239.3px A3=turn8.8°/interior171.2°/R254.4px",
+        "WINDSHIELD@F15:A2=turn-7.8°/interior172.2°/R275.3px"
+      ]
+    },
+    {
+      "partId": "024",
+      "title": "Rechter overgang naar motorkap",
+      "originalReferences": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-04",
+            "FRONT-06",
+            "FRONT-07",
+            "FRONT-11"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "COWL",
+        "HOOD-R",
+        "WINDSHIELD"
+      ],
+      "availableFrames": [
+        1,
+        2,
+        3,
+        4,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "medium",
+      "visibleEvidence": "Rechter kap-/cowlzone zichtbaar in front en V3 rechtervoorbeelden.",
+      "hiddenOrUncertain": "Geen originele rechterzijfoto; cowl en kapvlakgrens deels overlappend.",
+      "interfaces": [
+        "002",
+        "004",
+        "006",
+        "018",
+        "043",
+        "044",
+        "046"
+      ],
+      "missingData": "Geen fysieke naadpositie, hoogte of hoek.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "COWL@F01:open/L156.2px/C156.0px/B156.0x2.0px/chordSlope0.0°/pathToChord1.001/W71.9%/H1.6%",
+        "COWL@F02:open/L164.4px/C164.0px/B164.0x6.0px/chordSlope0.7°/pathToChord1.002/W64.1%/H4.7%",
+        "COWL@F03:open/L102.4px/C102.0px/B102.0x4.0px/chordSlope1.1°/pathToChord1.004/W34.3%/H3.2%",
+        "COWL@F04:open/L80.4px/C80.4px/B80.0x8.0px/chordSlope5.7°/pathToChord1.000/W24.0%/H6.3%",
+        "COWL@F14:open/L41.0px/C41.0px/B41.0x1.0px/chordSlope1.4°/pathToChord1.000/W12.5%/H0.8%",
+        "COWL@F15:open/L99.1px/C99.0px/B99.0x3.0px/chordSlope1.2°/pathToChord1.001/W32.2%/H2.4%",
+        "COWL@F16:open/L157.2px/C157.0px/B157.0x3.0px/chordSlope0.0°/pathToChord1.001/W67.1%/H2.4%",
+        "HOOD-R@F01:open/L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/pathToChord1.000/W10.6%/H32.0%",
+        "HOOD-R@F02:open/L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/pathToChord1.000/W12.5%/H32.3%",
+        "HOOD-R@F03:open/L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/pathToChord1.000/W16.8%/H32.5%",
+        "HOOD-R@F04:open/L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/pathToChord1.005/W12.9%/H34.1%",
+        "HOOD-R@F12:open/L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/pathToChord1.015/W22.4%/H33.1%",
+        "HOOD-R@F13:open/L103.4px/C103.1px/B95.0x40.0px/chordSlope-22.8°/pathToChord1.003/W28.3%/H34.2%",
+        "HOOD-R@F14:open/L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/pathToChord1.007/W18.9%/H29.7%",
+        "HOOD-R@F15:open/L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/pathToChord1.003/W18.2%/H29.4%",
+        "HOOD-R@F16:open/L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/pathToChord1.000/W9.0%/H33.1%",
+        "WINDSHIELD@F03:open/L76.8px/C76.5px/B67.0x37.0px/chordSlope28.9°/pathToChord1.004/W22.6%/H29.4%",
+        "WINDSHIELD@F04:open/L73.2px/C73.0px/B67.0x29.0px/chordSlope23.4°/pathToChord1.003/W20.1%/H23.0%",
+        "WINDSHIELD@F12:open/L74.3px/C74.3px/B70.0x25.0px/chordSlope-19.7°/pathToChord1.000/W21.2%/H20.7%",
+        "WINDSHIELD@F13:open/L71.9px/C71.9px/B67.0x26.0px/chordSlope-21.2°/pathToChord1.000/W19.9%/H22.2%",
+        "WINDSHIELD@F14:open/L108.4px/C108.2px/B102.0x36.0px/chordSlope-19.4°/pathToChord1.002/W31.1%/H30.5%",
+        "WINDSHIELD@F15:open/L75.4px/C75.2px/B66.0x36.0px/chordSlope-28.6°/pathToChord1.003/W21.5%/H28.6%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "COWL": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "WINDSHIELD": [
+          3,
+          4,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "pixelAnchorSummary": [
+        "COWL@F01:A1=(100.0,112.0) A2=(125.0,114.0) A3=(175.0,114.0) A4=(230.0,114.0) A5=(256.0,112.0)",
+        "COWL@F02:A1=(92.0,112.0) A2=(123.0,116.0) A3=(183.0,115.0) A4=(256.0,110.0)",
+        "COWL@F03:A1=(88.0,114.0) A2=(122.0,116.0) A3=(166.0,116.0) A4=(190.0,112.0)",
+        "COWL@F04:A1=(62.0,121.0) A2=(101.0,116.0) A3=(142.0,113.0)",
+        "COWL@F14:A1=(232.0,114.0) A2=(254.0,113.0) A3=(273.0,113.0)",
+        "COWL@F15:A1=(180.0,117.0) A2=(220.0,118.0) A3=(259.0,116.0) A4=(279.0,115.0)",
+        "COWL@F16:A1=(99.0,112.0) A2=(126.0,115.0) A3=(180.0,115.0) A4=(225.0,114.0) A5=(256.0,112.0)",
+        "HOOD-R@F01:A1=(256.0,112.0) A2=(245.0,130.0) A3=(233.0,153.0)",
+        "HOOD-R@F02:A1=(256.0,110.0) A2=(242.0,128.0) A3=(224.0,151.0)",
+        "HOOD-R@F03:A1=(190.0,112.0) A2=(167.0,130.0) A3=(140.0,153.0)",
+        "HOOD-R@F04:A1=(142.0,113.0) A2=(121.0,130.0) A3=(99.0,156.0)",
+        "HOOD-R@F12:A1=(265.0,105.0) A2=(296.0,114.0) A3=(320.0,129.0) A4=(339.0,145.0)",
+        "HOOD-R@F13:A1=(253.0,106.0) A2=(286.0,116.0) A3=(313.0,129.0) A4=(335.0,140.0) A5=(348.0,146.0)",
+        "HOOD-R@F14:A1=(273.0,113.0) A2=(294.0,121.0) A3=(316.0,133.0) A4=(335.0,148.0)",
+        "HOOD-R@F15:A1=(180.0,117.0) A2=(207.0,132.0) A3=(236.0,154.0)",
+        "HOOD-R@F16:A1=(256.0,112.0) A2=(266.0,132.0) A3=(277.0,154.0)",
+        "WINDSHIELD@F03:A1=(88.0,114.0) A2=(105.0,104.0) A3=(127.0,89.0) A4=(155.0,77.0)",
+        "WINDSHIELD@F04:A1=(104.0,109.0) A2=(139.0,91.0) A3=(171.0,80.0)",
+        "WINDSHIELD@F12:A1=(195.0,80.0) A2=(231.0,93.0) A3=(265.0,105.0)",
+        "WINDSHIELD@F13:A1=(186.0,80.0) A2=(217.0,91.0) A3=(253.0,106.0)",
+        "WINDSHIELD@F14:A1=(171.0,77.0) A2=(200.0,86.0) A3=(232.0,101.0) A4=(273.0,113.0)",
+        "WINDSHIELD@F15:A1=(213.0,79.0) A2=(244.0,93.0) A3=(279.0,115.0)"
+      ],
+      "segmentSlopeSummary": [
+        "COWL@F01:S1=25.1px@-4.6° S2=50.0px@0.0° S3=55.0px@0.0° S4=26.1px@4.4°",
+        "COWL@F02:S1=31.3px@-7.4° S2=60.0px@1.0° S3=73.2px@3.9°",
+        "COWL@F03:S1=34.1px@-3.4° S2=44.0px@0.0° S3=24.3px@9.5°",
+        "COWL@F04:S1=39.3px@7.3° S2=41.1px@4.2°",
+        "COWL@F14:S1=22.0px@2.6° S2=19.0px@0.0°",
+        "COWL@F15:S1=40.0px@-1.4° S2=39.1px@2.9° S3=20.0px@2.9°",
+        "COWL@F16:S1=27.2px@-6.3° S2=54.0px@0.0° S3=45.0px@1.3° S4=31.1px@3.7°",
+        "HOOD-R@F01:S1=21.1px@-121.4° S2=25.9px@-117.6°",
+        "HOOD-R@F02:S1=22.8px@-127.9° S2=29.2px@-128.0°",
+        "HOOD-R@F03:S1=29.2px@-142.0° S2=35.5px@-139.6°",
+        "HOOD-R@F04:S1=27.0px@-141.0° S2=34.1px@-130.2°",
+        "HOOD-R@F12:S1=32.3px@-16.2° S2=28.3px@-32.0° S3=24.8px@-40.1°",
+        "HOOD-R@F13:S1=34.5px@-16.9° S2=30.0px@-25.7° S3=24.6px@-26.6° S4=14.3px@-24.8°",
+        "HOOD-R@F14:S1=22.5px@-20.9° S2=25.1px@-28.6° S3=24.2px@-38.3°",
+        "HOOD-R@F15:S1=30.9px@-29.1° S2=36.4px@-37.2°",
+        "HOOD-R@F16:S1=22.4px@-63.4° S2=24.6px@-63.4°",
+        "WINDSHIELD@F03:S1=19.7px@30.5° S2=26.6px@34.3° S3=30.5px@23.2°",
+        "WINDSHIELD@F04:S1=39.4px@27.2° S2=33.8px@19.0°",
+        "WINDSHIELD@F12:S1=38.3px@-19.9° S2=36.1px@-19.4°",
+        "WINDSHIELD@F13:S1=32.9px@-19.5° S2=39.0px@-22.6°",
+        "WINDSHIELD@F14:S1=30.4px@-17.2° S2=35.3px@-25.1° S3=42.7px@-16.3°",
+        "WINDSHIELD@F15:S1=34.0px@-24.3° S2=41.3px@-32.2°"
+      ],
+      "cornerCurvatureSummary": [
+        "COWL@F01:A2=turn4.6°/interior175.4°/R470.4px A3=turn0.0°/interior180.0°/Rn/a A4=turn4.4°/interior175.6°/R528.2px",
+        "COWL@F02:A2=turn8.3°/interior171.7°/R315.1px A3=turn3.0°/interior177.0°/Rn/a",
+        "COWL@F03:A2=turn3.4°/interior176.6°/R664.4px A3=turn9.5°/interior170.5°/R207.2px",
+        "COWL@F04:A2=turn-3.1°/interior176.9°/R738.4px",
+        "COWL@F14:A2=turn-2.6°/interior177.4°/Rn/a",
+        "COWL@F15:A2=turn4.4°/interior175.6°/R518.7px A3=turn-0.1°/interior179.9°/Rn/a",
+        "COWL@F16:A2=turn6.3°/interior173.7°/R367.0px A3=turn1.3°/interior178.7°/Rn/a A4=turn2.4°/interior177.6°/Rn/a",
+        "HOOD-R@F01:A2=turn3.9°/interior176.1°/R347.7px",
+        "HOOD-R@F02:A2=turn-0.2°/interior179.8°/Rn/a",
+        "HOOD-R@F03:A2=turn2.4°/interior177.6°/Rn/a",
+        "HOOD-R@F04:A2=turn10.8°/interior169.2°/R162.7px",
+        "HOOD-R@F12:A2=turn-15.8°/interior164.2°/R110.1px A3=turn-8.1°/interior171.9°/R188.2px",
+        "HOOD-R@F13:A2=turn-8.9°/interior171.1°/R208.8px A3=turn-0.9°/interior179.1°/Rn/a A4=turn1.8°/interior178.2°/Rn/a",
+        "HOOD-R@F14:A2=turn-7.8°/interior172.2°/R175.7px A3=turn-9.7°/interior170.3°/R146.0px",
+        "HOOD-R@F15:A2=turn-8.1°/interior171.9°/R237.3px",
+        "HOOD-R@F16:A2=turn0.0°/interior180.0°/Rn/a",
+        "WINDSHIELD@F03:A2=turn3.8°/interior176.2°/R347.5px A3=turn-11.1°/interior168.9°/R147.7px",
+        "WINDSHIELD@F04:A2=turn-8.2°/interior171.8°/R254.5px",
+        "WINDSHIELD@F12:A2=turn0.4°/interior179.6°/Rn/a",
+        "WINDSHIELD@F13:A2=turn-3.1°/interior176.9°/R668.1px",
+        "WINDSHIELD@F14:A2=turn-7.9°/interior172.1°/R239.3px A3=turn8.8°/interior171.2°/R254.4px",
+        "WINDSHIELD@F15:A2=turn-7.8°/interior172.2°/R275.3px"
+      ]
+    },
+    {
+      "partId": "025",
+      "title": "Linker overgang naar deur",
+      "originalReferences": [
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-09",
+            "SIDE-10",
+            "SIDE-11",
+            "SIDE-12"
+          ]
+        },
+        {
+          "imageKey": "quarter",
+          "file": "shared/references/original/02-rear-quarter.webp",
+          "annotationIds": [
+            "QUARTER-06",
+            "QUARTER-07"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-09",
+            "DOORS-13",
+            "DOORS-15"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "SHOULDER-L",
+        "DOOR-F-L",
+        "SILL-L",
+        "GLASS-SIDE-L",
+        "PILLAR-L"
+      ],
+      "availableFrames": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "allIndexedFrames": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "confidence": "low",
+      "visibleEvidence": "Zijschouder, voorste deurtrace en dorpellijn bieden nabije referenties.",
+      "hiddenOrUncertain": "De deurenfoto toont geopende deuren; gesloten naad, flushness en scharnierpositie zijn niet zichtbaar.",
+      "interfaces": [
+        "017",
+        "027",
+        "029",
+        "033",
+        "035",
+        "041",
+        "144"
+      ],
+      "missingData": "Gesloten deurbeeld, echte naad, scharnier/draaipunt en paneelspeling.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "SHOULDER-L@F02:open/L45.9px/C39.3px/B39.0x12.0px/chordSlope-7.3°/pathToChord1.168/W15.2%/H9.4%",
+        "SHOULDER-L@F03:open/L118.8px/C118.4px/B118.0x11.0px/chordSlope4.8°/pathToChord1.003/W39.7%/H8.7%",
+        "SHOULDER-L@F04:open/L185.8px/C185.5px/B185.0x13.0px/chordSlope4.0°/pathToChord1.002/W55.4%/H10.3%",
+        "SHOULDER-L@F05:open/L219.6px/C219.4px/B219.0x14.0px/chordSlope3.4°/pathToChord1.001/W63.8%/H12.2%",
+        "SHOULDER-L@F06:open/L229.9px/C229.7px/B229.0x18.0px/chordSlope4.5°/pathToChord1.001/W69.4%/H15.9%",
+        "SHOULDER-L@F07:open/L186.0px/C184.0px/B184.0x12.0px/chordSlope0.3°/pathToChord1.011/W60.7%/H9.7%",
+        "DOOR-F-L@F05:open/L53.2px/C53.1px/B3.0x53.0px/chordSlope-93.2°/pathToChord1.002/W0.9%/H46.1%",
+        "DOOR-F-L@F06:open/L48.2px/C48.2px/B4.0x48.0px/chordSlope-94.8°/pathToChord1.000/W1.2%/H42.5%",
+        "SILL-L@F05:open/L157.8px/C157.6px/B157.0x14.0px/chordSlope5.1°/pathToChord1.001/W45.8%/H12.2%",
+        "SILL-L@F06:open/L147.0px/C143.0px/B143.0x9.0px/chordSlope-0.8°/pathToChord1.028/W43.3%/H8.0%",
+        "GLASS-SIDE-L@F03:open/L103.2px/C103.1px/B102.0x15.0px/chordSlope8.4°/pathToChord1.001/W34.3%/H11.9%",
+        "GLASS-SIDE-L@F04:open/L179.8px/C179.6px/B179.0x15.0px/chordSlope4.8°/pathToChord1.001/W53.6%/H11.9%",
+        "GLASS-SIDE-L@F05:open/L219.6px/C219.5px/B219.0x15.0px/chordSlope3.9°/pathToChord1.000/W63.8%/H13.0%",
+        "GLASS-SIDE-L@F06:open/L223.4px/C223.4px/B223.0x13.0px/chordSlope3.3°/pathToChord1.000/W67.6%/H11.5%",
+        "GLASS-SIDE-L@F07:open/L137.9px/C137.1px/B137.0x10.0px/chordSlope2.1°/pathToChord1.006/W45.2%/H8.1%",
+        "PILLAR-L@F03:open/L59.5px/C59.1px/B49.0x33.0px/chordSlope34.0°/pathToChord1.007/W16.5%/H26.2%",
+        "PILLAR-L@F04:open/L77.2px/C76.9px/B69.0x34.0px/chordSlope26.2°/pathToChord1.004/W20.7%/H27.0%",
+        "PILLAR-L@F05:open/L44.2px/C44.2px/B35.0x27.0px/chordSlope37.6°/pathToChord1.000/W10.2%/H23.5%",
+        "PILLAR-L@F06:open/L61.1px/C61.1px/B52.0x32.0px/chordSlope31.6°/pathToChord1.000/W15.8%/H28.3%",
+        "PILLAR-L@F07:open/L40.1px/C40.0px/B34.0x21.0px/chordSlope31.7°/pathToChord1.002/W11.2%/H16.9%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "SHOULDER-L": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "DOOR-F-L": [
+          5,
+          6
+        ],
+        "SILL-L": [
+          5,
+          6
+        ],
+        "GLASS-SIDE-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "PILLAR-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "pixelAnchorSummary": [
+        "SHOULDER-L@F02:A1=(256.0,110.0) A2=(274.0,103.0) A3=(285.0,103.0) A4=(295.0,115.0)",
+        "SHOULDER-L@F03:A1=(190.0,112.0) A2=(228.0,107.0) A3=(268.0,101.0) A4=(308.0,102.0)",
+        "SHOULDER-L@F04:A1=(141.0,113.0) A2=(180.0,112.0) A3=(224.0,105.0) A4=(280.0,100.0) A5=(326.0,100.0)",
+        "SHOULDER-L@F05:A1=(110.0,119.0) A2=(151.0,116.0) A3=(200.0,111.0) A4=(250.0,107.0) A5=(288.0,105.0) A6=(329.0,106.0)",
+        "SHOULDER-L@F06:A1=(78.0,121.0) A2=(124.0,118.0) A3=(174.0,113.0) A4=(223.0,109.0) A5=(269.0,103.0) A6=(307.0,103.0)",
+        "SHOULDER-L@F07:A1=(66.0,117.0) A2=(111.0,114.0) A3=(151.0,110.0) A4=(187.0,105.0) A5=(224.0,108.0) A6=(250.0,116.0)",
+        "DOOR-F-L@F05:A1=(126.0,123.0) A2=(126.0,149.0) A3=(123.0,176.0)",
+        "DOOR-F-L@F06:A1=(82.0,122.0) A2=(80.0,147.0) A3=(78.0,170.0)",
+        "SILL-L@F05:A1=(126.0,177.0) A2=(161.0,172.0) A3=(202.0,168.0) A4=(244.0,164.0) A5=(283.0,163.0)",
+        "SILL-L@F06:A1=(81.0,169.0) A2=(125.0,164.0) A3=(176.0,162.0) A4=(219.0,164.0) A5=(224.0,171.0)",
+        "GLASS-SIDE-L@F03:A1=(190.0,112.0) A2=(230.0,105.0) A3=(266.0,99.0) A4=(292.0,97.0)",
+        "GLASS-SIDE-L@F04:A1=(142.0,113.0) A2=(195.0,109.0) A3=(246.0,105.0) A4=(287.0,99.0) A5=(321.0,98.0)",
+        "GLASS-SIDE-L@F05:A1=(101.0,116.0) A2=(145.0,112.0) A3=(193.0,109.0) A4=(241.0,104.0) A5=(290.0,101.0) A6=(320.0,101.0)",
+        "GLASS-SIDE-L@F06:A1=(79.0,112.0) A2=(126.0,109.0) A3=(176.0,105.0) A4=(222.0,103.0) A5=(267.0,101.0) A6=(302.0,99.0)",
+        "GLASS-SIDE-L@F07:A1=(87.0,106.0) A2=(121.0,103.0) A3=(158.0,99.0) A4=(194.0,96.0) A5=(224.0,101.0)",
+        "PILLAR-L@F03:A1=(190.0,112.0) A2=(211.0,94.0) A3=(231.0,82.0) A4=(239.0,79.0)",
+        "PILLAR-L@F04:A1=(142.0,113.0) A2=(171.0,97.0) A3=(195.0,84.0) A4=(211.0,79.0)",
+        "PILLAR-L@F05:A1=(145.0,112.0) A2=(166.0,96.0) A3=(180.0,85.0)",
+        "PILLAR-L@F06:A1=(124.0,110.0) A2=(153.0,94.0) A3=(176.0,78.0)",
+        "PILLAR-L@F07:A1=(158.0,99.0) A2=(178.0,85.0) A3=(192.0,78.0)"
+      ],
+      "segmentSlopeSummary": [
+        "SHOULDER-L@F02:S1=19.3px@21.3° S2=11.0px@0.0° S3=15.6px@-50.2°",
+        "SHOULDER-L@F03:S1=38.3px@7.5° S2=40.4px@8.5° S3=40.0px@-1.4°",
+        "SHOULDER-L@F04:S1=39.0px@1.5° S2=44.6px@9.0° S3=56.2px@5.1° S4=46.0px@0.0°",
+        "SHOULDER-L@F05:S1=41.1px@4.2° S2=49.3px@5.8° S3=50.2px@4.6° S4=38.1px@3.0° S5=41.0px@-1.4°",
+        "SHOULDER-L@F06:S1=46.1px@3.7° S2=50.2px@5.7° S3=49.2px@4.7° S4=46.4px@7.4° S5=38.0px@0.0°",
+        "SHOULDER-L@F07:S1=45.1px@3.8° S2=40.2px@5.7° S3=36.3px@7.9° S4=37.1px@-4.6° S5=27.2px@-17.1°",
+        "DOOR-F-L@F05:S1=26.0px@-90.0° S2=27.2px@-96.3°",
+        "DOOR-F-L@F06:S1=25.1px@-94.6° S2=23.1px@-95.0°",
+        "SILL-L@F05:S1=35.4px@8.1° S2=41.2px@5.6° S3=42.2px@5.4° S4=39.0px@1.5°",
+        "SILL-L@F06:S1=44.3px@6.5° S2=51.0px@2.2° S3=43.0px@-2.7° S4=8.6px@-54.5°",
+        "GLASS-SIDE-L@F03:S1=40.6px@9.9° S2=36.5px@9.5° S3=26.1px@4.4°",
+        "GLASS-SIDE-L@F04:S1=53.2px@4.3° S2=51.2px@4.5° S3=41.4px@8.3° S4=34.0px@1.7°",
+        "GLASS-SIDE-L@F05:S1=44.2px@5.2° S2=48.1px@3.6° S3=48.3px@5.9° S4=49.1px@3.5° S5=30.0px@0.0°",
+        "GLASS-SIDE-L@F06:S1=47.1px@3.7° S2=50.2px@4.6° S3=46.0px@2.5° S4=45.0px@2.5° S5=35.1px@3.3°",
+        "GLASS-SIDE-L@F07:S1=34.1px@5.0° S2=37.2px@6.2° S3=36.1px@4.8° S4=30.4px@-9.5°",
+        "PILLAR-L@F03:S1=27.7px@40.6° S2=23.3px@31.0° S3=8.5px@20.6°",
+        "PILLAR-L@F04:S1=33.1px@28.9° S2=27.3px@28.4° S3=16.8px@17.4°",
+        "PILLAR-L@F05:S1=26.4px@37.3° S2=17.8px@38.2°",
+        "PILLAR-L@F06:S1=33.1px@28.9° S2=28.0px@34.8°",
+        "PILLAR-L@F07:S1=24.4px@35.0° S2=15.7px@26.6°"
+      ],
+      "cornerCurvatureSummary": [
+        "SHOULDER-L@F02:A2=turn-21.3°/interior158.7°/R41.2px A3=turn-50.2°/interior129.8°/R15.7px",
+        "SHOULDER-L@F03:A2=turn1.0°/interior179.0°/Rn/a A3=turn-10.0°/interior170.0°/R231.7px",
+        "SHOULDER-L@F04:A2=turn7.6°/interior172.4°/R316.5px A3=turn-3.9°/interior176.1°/R733.4px A4=turn-5.1°/interior174.9°/R574.2px",
+        "SHOULDER-L@F05:A2=turn1.6°/interior178.4°/Rn/a A3=turn-1.3°/interior178.7°/Rn/a A4=turn-1.6°/interior178.4°/Rn/a A5=turn-4.4°/interior175.6°/R513.7px",
+        "SHOULDER-L@F06:A2=turn2.0°/interior178.0°/Rn/a A3=turn-1.0°/interior179.0°/Rn/a A4=turn2.8°/interior177.2°/Rn/a A5=turn-7.4°/interior172.6°/R325.6px",
+        "SHOULDER-L@F07:A2=turn1.9°/interior178.1°/Rn/a A3=turn2.2°/interior177.8°/Rn/a A4=turn-12.5°/interior167.5°/R168.1px A5=turn-12.5°/interior167.5°/R148.1px",
+        "DOOR-F-L@F05:A2=turn-6.3°/interior173.7°/R240.4px",
+        "DOOR-F-L@F06:A2=turn-0.4°/interior179.6°/Rn/a",
+        "SILL-L@F05:A2=turn-2.6°/interior177.4°/Rn/a A3=turn-0.1°/interior179.9°/Rn/a A4=turn-4.0°/interior176.0°/R585.9px",
+        "SILL-L@F06:A2=turn-4.2°/interior175.8°/R644.6px A3=turn-4.9°/interior175.1°/R549.3px A4=turn-51.8°/interior128.2°/R31.1px",
+        "GLASS-SIDE-L@F03:A2=turn-0.5°/interior179.5°/Rn/a A3=turn-5.1°/interior174.9°/R354.1px",
+        "GLASS-SIDE-L@F04:A2=turn0.2°/interior179.8°/Rn/a A3=turn3.8°/interior176.2°/R690.7px A4=turn-6.6°/interior173.4°/R325.7px",
+        "GLASS-SIDE-L@F05:A2=turn-1.6°/interior178.4°/Rn/a A3=turn2.4°/interior177.6°/Rn/a A4=turn-2.4°/interior177.6°/Rn/a A5=turn-3.5°/interior176.5°/R646.8px",
+        "GLASS-SIDE-L@F06:A2=turn0.9°/interior179.1°/Rn/a A3=turn-2.1°/interior177.9°/Rn/a A4=turn0.1°/interior179.9°/Rn/a A5=turn0.7°/interior179.3°/Rn/a",
+        "GLASS-SIDE-L@F07:A2=turn1.1°/interior178.9°/Rn/a A3=turn-1.4°/interior178.6°/Rn/a A4=turn-14.2°/interior165.8°/R134.3px",
+        "PILLAR-L@F03:A2=turn-9.6°/interior170.4°/R151.7px A3=turn-10.4°/interior169.6°/R87.9px",
+        "PILLAR-L@F04:A2=turn-0.4°/interior179.6°/Rn/a A3=turn-11.1°/interior168.9°/R114.0px",
+        "PILLAR-L@F05:A2=turn0.9°/interior179.1°/Rn/a",
+        "PILLAR-L@F06:A2=turn5.9°/interior174.1°/R295.1px",
+        "PILLAR-L@F07:A2=turn-8.4°/interior171.6°/R136.3px"
+      ]
+    },
+    {
+      "partId": "026",
+      "title": "Rechter overgang naar deur",
+      "originalReferences": [
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-10",
+            "DOORS-14",
+            "DOORS-15"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-08",
+            "TOP-09"
+          ]
+        }
+      ],
+      "v3FeatureIds": [
+        "SHOULDER-R",
+        "DOOR-F-R",
+        "SILL-R",
+        "GLASS-SIDE-R",
+        "PILLAR-R"
+      ],
+      "availableFrames": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "allIndexedFrames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "confidence": "low",
+      "visibleEvidence": "V3 rechterzijde levert aanvullende shoulder-, deur- en dorpeltraces.",
+      "hiddenOrUncertain": "Geen originele rechterzijfoto; open deurbeeld en feature-traces bewijzen geen gesloten paneelnaad.",
+      "interfaces": [
+        "018",
+        "028",
+        "030",
+        "034",
+        "036",
+        "042",
+        "145"
+      ],
+      "missingData": "Gesloten rechterzijfoto, echte naad, scharnier/draaipunt en paneelspeling.",
+      "physicalDimensionsMm": null,
+      "physicalAnglesDeg": null,
+      "physicalRadiiMm": null,
+      "imageSpaceMeasurementSummary": [
+        "SHOULDER-R@F12:open/L265.7px/C265.3px/B265.0x15.0px/chordSlope-2.8°/pathToChord1.002/W80.3%/H12.4%",
+        "SHOULDER-R@F13:open/L271.4px/C270.7px/B270.0x20.0px/chordSlope-4.2°/pathToChord1.003/W80.4%/H17.1%",
+        "SHOULDER-R@F14:open/L223.0px/C222.7px/B222.0x18.0px/chordSlope-4.6°/pathToChord1.001/W67.7%/H15.3%",
+        "SHOULDER-R@F15:open/L130.2px/C129.3px/B126.0x29.0px/chordSlope-13.0°/pathToChord1.007/W41.0%/H23.0%",
+        "SHOULDER-R@F16:open/L40.5px/C31.9px/B24.0x25.0px/chordSlope-41.2°/pathToChord1.270/W10.3%/H19.7%",
+        "DOOR-F-R@F12:open/L51.1px/C51.0px/B2.0x51.0px/chordSlope-91.1°/pathToChord1.002/W0.6%/H42.1%",
+        "DOOR-F-R@F13:open/L51.8px/C51.8px/B9.0x51.0px/chordSlope-80.0°/pathToChord1.000/W2.7%/H43.6%",
+        "SILL-R@F12:open/L141.3px/C140.1px/B140.0x10.0px/chordSlope1.6°/pathToChord1.009/W42.4%/H8.3%",
+        "SILL-R@F13:open/L158.5px/C157.0px/B157.0x9.0px/chordSlope0.0°/pathToChord1.010/W46.7%/H7.7%",
+        "GLASS-SIDE-R@F12:open/L224.6px/C224.0px/B224.0x9.0px/chordSlope-0.8°/pathToChord1.003/W67.9%/H7.4%",
+        "GLASS-SIDE-R@F13:open/L208.5px/C208.1px/B208.0x9.0px/chordSlope-1.7°/pathToChord1.002/W61.9%/H7.7%",
+        "GLASS-SIDE-R@F14:open/L184.4px/C184.3px/B184.0x10.0px/chordSlope-3.1°/pathToChord1.001/W56.1%/H8.5%",
+        "GLASS-SIDE-R@F15:open/L111.1px/C111.0px/B110.0x15.0px/chordSlope-7.8°/pathToChord1.001/W35.8%/H11.9%",
+        "PILLAR-R@F12:open/L56.0px/C49.8px/B49.0x17.0px/chordSlope10.4°/pathToChord1.124/W14.8%/H14.0%",
+        "PILLAR-R@F13:open/L39.2px/C35.5px/B33.0x16.0px/chordSlope21.5°/pathToChord1.104/W9.8%/H13.7%",
+        "PILLAR-R@F14:open/L69.9px/C69.8px/B61.0x34.0px/chordSlope150.9°/pathToChord1.001/W18.6%/H28.8%",
+        "PILLAR-R@F15:open/L63.9px/C63.8px/B52.0x37.0px/chordSlope144.6°/pathToChord1.002/W16.9%/H29.4%"
+      ],
+      "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "SHOULDER-R": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "DOOR-F-R": [
+          12,
+          13
+        ],
+        "SILL-R": [
+          12,
+          13
+        ],
+        "GLASS-SIDE-R": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "PILLAR-R": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "pixelAnchorSummary": [
+        "SHOULDER-R@F12:A1=(42.0,110.0) A2=(90.0,108.0) A3=(139.0,109.0) A4=(191.0,113.0) A5=(241.0,117.0) A6=(286.0,120.0) A7=(307.0,123.0)",
+        "SHOULDER-R@F13:A1=(45.0,110.0) A2=(94.0,111.0) A3=(142.0,113.0) A4=(191.0,116.0) A5=(240.0,119.0) A6=(285.0,122.0) A7=(315.0,130.0)",
+        "SHOULDER-R@F14:A1=(46.0,111.0) A2=(92.0,115.0) A3=(141.0,117.0) A4=(190.0,120.0) A5=(231.0,122.0) A6=(268.0,129.0)",
+        "SHOULDER-R@F15:A1=(54.0,104.0) A2=(92.0,112.0) A3=(132.0,119.0) A4=(161.0,123.0) A5=(180.0,133.0)",
+        "SHOULDER-R@F16:A1=(80.0,107.0) A2=(91.0,103.0) A3=(99.0,112.0) A4=(104.0,128.0)",
+        "DOOR-F-R@F12:A1=(276.0,118.0) A2=(274.0,144.0) A3=(275.0,169.0)",
+        "DOOR-F-R@F13:A1=(250.0,120.0) A2=(255.0,144.0) A3=(259.0,171.0)",
+        "SILL-R@F12:A1=(136.0,178.0) A2=(176.0,170.0) A3=(218.0,168.0) A4=(257.0,170.0) A5=(276.0,174.0)",
+        "SILL-R@F13:A1=(104.0,174.0) A2=(151.0,165.0) A3=(198.0,167.0) A4=(238.0,169.0) A5=(261.0,174.0)",
+        "GLASS-SIDE-R@F12:A1=(41.0,106.0) A2=(86.0,101.0) A3=(132.0,100.0) A4=(182.0,102.0) A5=(229.0,107.0) A6=(265.0,109.0)",
+        "GLASS-SIDE-R@F13:A1=(45.0,104.0) A2=(90.0,101.0) A3=(135.0,101.0) A4=(184.0,104.0) A5=(221.0,108.0) A6=(253.0,110.0)",
+        "GLASS-SIDE-R@F14:A1=(48.0,104.0) A2=(94.0,104.0) A3=(142.0,107.0) A4=(186.0,111.0) A5=(232.0,114.0)",
+        "GLASS-SIDE-R@F15:A1=(70.0,102.0) A2=(104.0,105.0) A3=(141.0,110.0) A4=(180.0,117.0)",
+        "PILLAR-R@F12:A1=(182.0,102.0) A2=(204.0,85.0) A3=(231.0,93.0)",
+        "PILLAR-R@F13:A1=(184.0,104.0) A2=(203.0,88.0) A3=(217.0,91.0)",
+        "PILLAR-R@F14:A1=(232.0,114.0) A2=(200.0,95.0) A3=(171.0,80.0)",
+        "PILLAR-R@F15:A1=(180.0,117.0) A2=(150.0,94.0) A3=(128.0,80.0)"
+      ],
+      "segmentSlopeSummary": [
+        "SHOULDER-R@F12:S1=48.0px@2.4° S2=49.0px@-1.2° S3=52.2px@-4.4° S4=50.2px@-4.6° S5=45.1px@-3.8° S6=21.2px@-8.1°",
+        "SHOULDER-R@F13:S1=49.0px@-1.2° S2=48.0px@-2.4° S3=49.1px@-3.5° S4=49.1px@-3.5° S5=45.1px@-3.8° S6=31.0px@-14.9°",
+        "SHOULDER-R@F14:S1=46.2px@-5.0° S2=49.0px@-2.3° S3=49.1px@-3.5° S4=41.0px@-2.8° S5=37.7px@-10.7°",
+        "SHOULDER-R@F15:S1=38.8px@-11.9° S2=40.6px@-9.9° S3=29.3px@-7.9° S4=21.5px@-27.8°",
+        "SHOULDER-R@F16:S1=11.7px@20.0° S2=12.0px@-48.4° S3=16.8px@-72.6°",
+        "DOOR-F-R@F12:S1=26.1px@-94.4° S2=25.0px@-87.7°",
+        "DOOR-F-R@F13:S1=24.5px@-78.2° S2=27.3px@-81.6°",
+        "SILL-R@F12:S1=40.8px@11.3° S2=42.0px@2.7° S3=39.1px@-2.9° S4=19.4px@-11.9°",
+        "SILL-R@F13:S1=47.9px@10.8° S2=47.0px@-2.4° S3=40.0px@-2.9° S4=23.5px@-12.3°",
+        "GLASS-SIDE-R@F12:S1=45.3px@6.3° S2=46.0px@1.2° S3=50.0px@-2.3° S4=47.3px@-6.1° S5=36.1px@-3.2°",
+        "GLASS-SIDE-R@F13:S1=45.1px@3.8° S2=45.0px@0.0° S3=49.1px@-3.5° S4=37.2px@-6.2° S5=32.1px@-3.6°",
+        "GLASS-SIDE-R@F14:S1=46.0px@0.0° S2=48.1px@-3.6° S3=44.2px@-5.2° S4=46.1px@-3.7°",
+        "GLASS-SIDE-R@F15:S1=34.1px@-5.0° S2=37.3px@-7.7° S3=39.6px@-10.2°",
+        "PILLAR-R@F12:S1=27.8px@37.7° S2=28.2px@-16.5°",
+        "PILLAR-R@F13:S1=24.8px@40.1° S2=14.3px@-12.1°",
+        "PILLAR-R@F14:S1=37.2px@149.3° S2=32.6px@152.7°",
+        "PILLAR-R@F15:S1=37.8px@142.5° S2=26.1px@147.5°"
+      ],
+      "cornerCurvatureSummary": [
+        "SHOULDER-R@F12:A2=turn-3.6°/interior176.4°/R782.2px A3=turn-3.2°/interior176.8°/R897.5px A4=turn-0.2°/interior179.8°/Rn/a A5=turn0.8°/interior179.2°/Rn/a A6=turn-4.3°/interior175.7°/R440.3px",
+        "SHOULDER-R@F13:A2=turn-1.2°/interior178.8°/Rn/a A3=turn-1.1°/interior178.9°/Rn/a A4=turn0.0°/interior180.0°/Rn/a A5=turn-0.3°/interior179.7°/Rn/a A6=turn-11.1°/interior168.9°/R196.6px",
+        "SHOULDER-R@F14:A2=turn2.6°/interior177.4°/Rn/a A3=turn-1.2°/interior178.8°/Rn/a A4=turn0.7°/interior179.3°/Rn/a A5=turn-7.9°/interior172.1°/R284.9px",
+        "SHOULDER-R@F15:A2=turn2.0°/interior178.0°/Rn/a A3=turn2.1°/interior177.9°/Rn/a A4=turn-19.9°/interior160.1°/R73.4px",
+        "SHOULDER-R@F16:A2=turn-68.3°/interior111.7°/R10.6px A3=turn-24.3°/interior155.7°/R34.3px",
+        "DOOR-F-R@F12:A2=turn6.7°/interior173.3°/R219.0px",
+        "DOOR-F-R@F13:A2=turn-3.3°/interior176.7°/R444.3px",
+        "SILL-R@F12:A2=turn-8.6°/interior171.4°/R276.7px A3=turn-5.7°/interior174.3°/R410.5px A4=turn-9.0°/interior171.0°/R187.3px",
+        "SILL-R@F13:A2=turn-13.3°/interior166.7°/R205.2px A3=turn-0.4°/interior179.6°/Rn/a A4=turn-9.4°/interior170.6°/R194.0px",
+        "GLASS-SIDE-R@F12:A2=turn-5.1°/interior174.9°/R513.5px A3=turn-3.5°/interior176.5°/R778.3px A4=turn-3.8°/interior176.2°/R737.2px A5=turn2.9°/interior177.1°/Rn/a",
+        "GLASS-SIDE-R@F13:A2=turn-3.8°/interior176.2°/R676.9px A3=turn-3.5°/interior176.5°/R769.5px A4=turn-2.7°/interior177.3°/Rn/a A5=turn2.6°/interior177.4°/Rn/a",
+        "GLASS-SIDE-R@F14:A2=turn-3.6°/interior176.4°/R753.9px A3=turn-1.6°/interior178.4°/Rn/a A4=turn1.5°/interior178.5°/Rn/a",
+        "GLASS-SIDE-R@F15:A2=turn-2.7°/interior177.3°/Rn/a A3=turn-2.5°/interior177.5°/Rn/a",
+        "PILLAR-R@F12:A2=turn-54.2°/interior125.8°/R30.7px",
+        "PILLAR-R@F13:A2=turn-52.2°/interior127.8°/R22.4px",
+        "PILLAR-R@F14:A2=turn3.3°/interior176.7°/R597.6px",
+        "PILLAR-R@F15:A2=turn5.0°/interior175.0°/R365.8px"
+      ]
+    }
+  ]
+}
