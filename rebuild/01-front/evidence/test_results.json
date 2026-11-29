@@ -37,5 +37,6 @@
     "noPhysicalAnglesOrRadiiInferred": true,
     "no3dGeometryCreated": true,
     "websiteNotIndependentlyVerified": true
-  }
+  },
+  "correction": "Feature IDs in part measurement summaries are now explicitly bound to their own observations; frame lists exclude rear-context FASCIA/SHOULDER and rear-side door/pillar traces."
 }

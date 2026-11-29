@@ -13053,7 +13053,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct left door/sill view"
       },
       {
         "frame": 3,
@@ -13166,7 +13166,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct left door/sill view"
       },
       {
         "frame": 4,
@@ -13279,7 +13279,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct left door/sill view"
       },
       {
         "frame": 5,
@@ -13420,7 +13420,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "left side sill interface trace"
       },
       {
         "frame": 6,
@@ -13561,7 +13561,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "left side sill interface trace"
       },
       {
         "frame": 7,
@@ -13674,7 +13674,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct left door/sill view"
       },
       {
         "frame": 8,
@@ -13759,7 +13759,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct left door/sill view"
       }
     ],
     "SILL-R": [
@@ -13874,7 +13874,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct right door/sill view"
       },
       {
         "frame": 11,
@@ -13987,7 +13987,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct right door/sill view"
       },
       {
         "frame": 12,
@@ -14128,7 +14128,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "right side sill interface trace"
       },
       {
         "frame": 13,
@@ -14269,7 +14269,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "right side sill interface trace"
       },
       {
         "frame": 14,
@@ -14382,7 +14382,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct right door/sill view"
       },
       {
         "frame": 15,
@@ -14495,7 +14495,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct right door/sill view"
       },
       {
         "frame": 16,
@@ -14580,7 +14580,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side lower interface trace"
+        "viewContext": "not a direct right door/sill view"
       }
     ],
     "DOOR-F-L": [
@@ -14667,7 +14667,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front door boundary candidate; not a confirmed production seam"
+        "viewContext": "left front-door seam candidate in side view"
       },
       {
         "frame": 6,
@@ -14752,7 +14752,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front door boundary candidate; not a confirmed production seam"
+        "viewContext": "left front-door seam candidate in side view"
       }
     ],
     "DOOR-F-R": [
@@ -14839,7 +14839,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front door boundary candidate; not a confirmed production seam"
+        "viewContext": "right front-door seam candidate in side view"
       },
       {
         "frame": 13,
@@ -14924,7 +14924,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front door boundary candidate; not a confirmed production seam"
+        "viewContext": "right front-door seam candidate in side view"
       }
     ],
     "WINDSHIELD": [
@@ -15890,7 +15890,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left side-glass/door-top adjacent trace"
       },
       {
         "frame": 4,
@@ -16031,7 +16031,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left side-glass/door-top adjacent trace"
       },
       {
         "frame": 5,
@@ -16200,7 +16200,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left side-glass/door-top adjacent trace"
       },
       {
         "frame": 6,
@@ -16369,7 +16369,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "left side-glass/door-top adjacent trace"
       },
       {
         "frame": 7,
@@ -16510,7 +16510,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "left side-glass/door-top adjacent trace"
       }
     ],
     "GLASS-SIDE-R": [
@@ -16597,7 +16597,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "rear side-glass context"
       },
       {
         "frame": 11,
@@ -16738,7 +16738,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "rear side-glass context"
       },
       {
         "frame": 12,
@@ -16907,7 +16907,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right side-glass/door-top adjacent trace"
       },
       {
         "frame": 13,
@@ -17076,7 +17076,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right side-glass/door-top adjacent trace"
       },
       {
         "frame": 14,
@@ -17217,7 +17217,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right side-glass/door-top adjacent trace"
       },
       {
         "frame": 15,
@@ -17330,7 +17330,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right side-glass/door-top adjacent trace"
       }
     ],
     "PILLAR-L": [
@@ -17445,7 +17445,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
       },
       {
         "frame": 4,
@@ -17558,7 +17558,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
       },
       {
         "frame": 5,
@@ -17643,7 +17643,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
       },
       {
         "frame": 6,
@@ -17728,7 +17728,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
       },
       {
         "frame": 7,
@@ -17813,7 +17813,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "left pillar candidate; exact A/B-pillar role unconfirmed"
       }
     ],
     "PILLAR-R": [
@@ -17900,7 +17900,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "rear pillar context; excluded"
       },
       {
         "frame": 11,
@@ -17985,7 +17985,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "side/rear context; compare cautiously"
+        "viewContext": "rear pillar context; excluded"
       },
       {
         "frame": 12,
@@ -18070,7 +18070,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed"
       },
       {
         "frame": 13,
@@ -18155,7 +18155,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed"
       },
       {
         "frame": 14,
@@ -18240,7 +18240,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed"
       },
       {
         "frame": 15,
@@ -18325,7 +18325,7 @@
         ],
         "physicalAngleDeg": null,
         "physicalRadiusMm": null,
-        "viewContext": "front-facing candidate trace"
+        "viewContext": "right pillar candidate; exact A/B-pillar role unconfirmed"
       }
     ]
   },

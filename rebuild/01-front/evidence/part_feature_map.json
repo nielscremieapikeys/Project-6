@@ -77,7 +77,20 @@
         "LIGHT-F@F16:L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/W79.9%/H5.5%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "002",
@@ -163,22 +176,58 @@
         "COWL@F14:L41.0px/C41.0px/B41.0x1.0px/chordSlope1.4°/W12.5%/H0.8%",
         "COWL@F15:L99.1px/C99.0px/B99.0x3.0px/chordSlope1.2°/W32.2%/H2.4%",
         "COWL@F16:L157.2px/C157.0px/B157.0x3.0px/chordSlope0.0°/W67.1%/H2.4%",
-        "COWL@F01:L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/W9.2%/H30.5%",
-        "COWL@F02:L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/W7.0%/H30.7%",
-        "COWL@F03:L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/W15.5%/H29.4%",
-        "COWL@F04:L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/W14.7%/H23.8%",
+        "HOOD-L@F01:L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/W9.2%/H30.5%",
+        "HOOD-L@F02:L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/W7.0%/H30.7%",
+        "HOOD-L@F03:L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/W15.5%/H29.4%",
+        "HOOD-L@F04:L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/W14.7%/H23.8%",
         "HOOD-L@F05:L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/W25.9%/H32.2%",
         "HOOD-L@F06:L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/W19.7%/H28.3%",
-        "COWL@F15:L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/W17.3%/H27.8%",
-        "COWL@F16:L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/W14.1%/H33.9%",
-        "COWL@F01:L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/W10.6%/H32.0%",
-        "COWL@F02:L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/W12.5%/H32.3%",
-        "COWL@F03:L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/W16.8%/H32.5%",
-        "COWL@F04:L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/W12.9%/H34.1%",
-        "HOOD-R@F12:L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/W22.4%/H33.1%"
+        "HOOD-L@F15:L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/W17.3%/H27.8%",
+        "HOOD-L@F16:L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/W14.1%/H33.9%",
+        "HOOD-R@F01:L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/W10.6%/H32.0%",
+        "HOOD-R@F02:L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/W12.5%/H32.3%",
+        "HOOD-R@F03:L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/W16.8%/H32.5%",
+        "HOOD-R@F04:L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/W12.9%/H34.1%",
+        "HOOD-R@F12:L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/W22.4%/H33.1%",
+        "HOOD-R@F13:L103.4px/C103.1px/B95.0x40.0px/chordSlope-22.8°/W28.3%/H34.2%",
+        "HOOD-R@F14:L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/W18.9%/H29.7%",
+        "HOOD-R@F15:L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/W18.2%/H29.4%",
+        "HOOD-R@F16:L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/W9.0%/H33.1%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "COWL": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ],
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "003",
@@ -254,7 +303,19 @@
         "HOOD-L@F16:L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/W14.1%/H33.9%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "004",
@@ -333,7 +394,20 @@
         "HOOD-R@F16:L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/W9.0%/H33.1%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "005",
@@ -408,24 +482,56 @@
         "FASCIA-L@F05:L31.3px/C31.3px/B9.0x30.0px/chordSlope-73.3°/W2.6%/H26.1%",
         "FASCIA-L@F15:L36.4px/C36.3px/B5.0x36.0px/chordSlope-82.1°/W1.6%/H28.6%",
         "FASCIA-L@F16:L41.3px/C40.0px/B6.0x40.0px/chordSlope-87.1°/W2.6%/H31.5%",
-        "FASCIA-L@F01:L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/W9.2%/H30.5%",
-        "FASCIA-L@F02:L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/W7.0%/H30.7%",
+        "HOOD-L@F01:L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/W9.2%/H30.5%",
+        "HOOD-L@F02:L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/W7.0%/H30.7%",
         "HOOD-L@F03:L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/W15.5%/H29.4%",
         "HOOD-L@F04:L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/W14.7%/H23.8%",
-        "FASCIA-L@F05:L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/W25.9%/H32.2%",
+        "HOOD-L@F05:L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/W25.9%/H32.2%",
         "HOOD-L@F06:L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/W19.7%/H28.3%",
-        "FASCIA-L@F15:L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/W17.3%/H27.8%",
-        "FASCIA-L@F16:L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/W14.1%/H33.9%",
-        "FASCIA-L@F01:L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/W90.3%/H5.5%",
-        "FASCIA-L@F02:L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/W74.2%/H9.4%",
-        "HOOD-L@F03:L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/W50.8%/H8.7%",
-        "HOOD-L@F04:L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/W27.2%/H4.0%",
-        "FASCIA-L@F05:L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/W7.9%/H3.5%",
+        "HOOD-L@F15:L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/W17.3%/H27.8%",
+        "HOOD-L@F16:L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/W14.1%/H33.9%",
+        "LIGHT-F@F01:L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/W90.3%/H5.5%",
+        "LIGHT-F@F02:L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/W74.2%/H9.4%",
+        "LIGHT-F@F03:L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/W50.8%/H8.7%",
+        "LIGHT-F@F04:L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/W27.2%/H4.0%",
+        "LIGHT-F@F05:L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/W7.9%/H3.5%",
         "LIGHT-F@F13:L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/W5.1%/H5.1%",
-        "LIGHT-F@F14:L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/W20.4%/H4.2%"
+        "LIGHT-F@F14:L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/W20.4%/H4.2%",
+        "LIGHT-F@F15:L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/W42.7%/H4.8%",
+        "LIGHT-F@F16:L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/W79.9%/H5.5%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "FASCIA-L": [
+          1,
+          2,
+          5,
+          15,
+          16
+        ],
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ],
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "006",
@@ -505,21 +611,61 @@
         "FASCIA-R@F14:L34.1px/C33.4px/B6.0x33.0px/chordSlope-98.6°/W1.8%/H28.0%",
         "FASCIA-R@F15:L38.6px/C38.1px/B4.0x38.0px/chordSlope-93.0°/W1.3%/H30.2%",
         "FASCIA-R@F16:L39.3px/C39.0px/B3.0x39.0px/chordSlope-88.5°/W1.3%/H30.7%",
-        "FASCIA-R@F01:L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/W10.6%/H32.0%",
-        "FASCIA-R@F02:L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/W12.5%/H32.3%",
-        "FASCIA-R@F03:L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/W16.8%/H32.5%",
-        "FASCIA-R@F04:L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/W12.9%/H34.1%",
-        "FASCIA-R@F12:L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/W22.4%/H33.1%",
+        "HOOD-R@F01:L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/W10.6%/H32.0%",
+        "HOOD-R@F02:L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/W12.5%/H32.3%",
+        "HOOD-R@F03:L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/W16.8%/H32.5%",
+        "HOOD-R@F04:L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/W12.9%/H34.1%",
+        "HOOD-R@F12:L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/W22.4%/H33.1%",
         "HOOD-R@F13:L103.4px/C103.1px/B95.0x40.0px/chordSlope-22.8°/W28.3%/H34.2%",
-        "FASCIA-R@F14:L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/W18.9%/H29.7%",
-        "FASCIA-R@F15:L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/W18.2%/H29.4%",
-        "FASCIA-R@F16:L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/W9.0%/H33.1%",
-        "FASCIA-R@F01:L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/W90.3%/H5.5%",
-        "FASCIA-R@F02:L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/W74.2%/H9.4%",
-        "FASCIA-R@F03:L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/W50.8%/H8.7%"
+        "HOOD-R@F14:L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/W18.9%/H29.7%",
+        "HOOD-R@F15:L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/W18.2%/H29.4%",
+        "HOOD-R@F16:L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/W9.0%/H33.1%",
+        "LIGHT-F@F01:L198.0px/C196.0px/B196.0x7.0px/chordSlope0.0°/W90.3%/H5.5%",
+        "LIGHT-F@F02:L192.7px/C190.1px/B190.0x12.0px/chordSlope2.1°/W74.2%/H9.4%",
+        "LIGHT-F@F03:L153.0px/C151.2px/B151.0x11.0px/chordSlope2.7°/W50.8%/H8.7%",
+        "LIGHT-F@F04:L91.3px/C91.0px/B91.0x5.0px/chordSlope-1.9°/W27.2%/H4.0%",
+        "LIGHT-F@F05:L27.9px/C27.0px/B27.0x4.0px/chordSlope-2.1°/W7.9%/H3.5%",
+        "LIGHT-F@F13:L18.3px/C18.0px/B17.0x6.0px/chordSlope-19.4°/W5.1%/H5.1%",
+        "LIGHT-F@F14:L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/W20.4%/H4.2%",
+        "LIGHT-F@F15:L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/W42.7%/H4.8%",
+        "LIGHT-F@F16:L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/W79.9%/H5.5%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "FASCIA-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          14,
+          15,
+          16
+        ],
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "007",
@@ -594,14 +740,34 @@
         "LIGHT-F@F14:L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/W20.4%/H4.2%",
         "LIGHT-F@F15:L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/W42.7%/H4.8%",
         "LIGHT-F@F16:L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/W79.9%/H5.5%",
-        "LIGHT-F@F01:L44.7px/C44.0px/B13.0x42.0px/chordSlope-72.8°/W6.0%/H32.8%",
-        "LIGHT-F@F02:L39.3px/C39.0px/B3.0x39.0px/chordSlope-88.5°/W1.2%/H30.7%",
-        "LIGHT-F@F05:L31.3px/C31.3px/B9.0x30.0px/chordSlope-73.3°/W2.6%/H26.1%",
-        "LIGHT-F@F15:L36.4px/C36.3px/B5.0x36.0px/chordSlope-82.1°/W1.6%/H28.6%",
-        "LIGHT-F@F16:L41.3px/C40.0px/B6.0x40.0px/chordSlope-87.1°/W2.6%/H31.5%"
+        "FASCIA-L@F01:L44.7px/C44.0px/B13.0x42.0px/chordSlope-72.8°/W6.0%/H32.8%",
+        "FASCIA-L@F02:L39.3px/C39.0px/B3.0x39.0px/chordSlope-88.5°/W1.2%/H30.7%",
+        "FASCIA-L@F05:L31.3px/C31.3px/B9.0x30.0px/chordSlope-73.3°/W2.6%/H26.1%",
+        "FASCIA-L@F15:L36.4px/C36.3px/B5.0x36.0px/chordSlope-82.1°/W1.6%/H28.6%",
+        "FASCIA-L@F16:L41.3px/C40.0px/B6.0x40.0px/chordSlope-87.1°/W2.6%/H31.5%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ],
+        "FASCIA-L": [
+          1,
+          2,
+          5,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "008",
@@ -680,17 +846,40 @@
         "LIGHT-F@F14:L67.6px/C67.0px/B67.0x5.0px/chordSlope1.7°/W20.4%/H4.2%",
         "LIGHT-F@F15:L131.3px/C131.0px/B131.0x6.0px/chordSlope1.3°/W42.7%/H4.8%",
         "LIGHT-F@F16:L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/W79.9%/H5.5%",
-        "LIGHT-F@F01:L45.0px/C44.6px/B12.0x43.0px/chordSlope-105.6°/W5.5%/H33.6%",
-        "LIGHT-F@F02:L47.9px/C46.0px/B6.0x46.0px/chordSlope-90.0°/W2.3%/H36.2%",
-        "LIGHT-F@F03:L47.3px/C44.1px/B10.0x44.0px/chordSlope-86.1°/W3.4%/H34.9%",
-        "LIGHT-F@F04:L39.5px/C39.0px/B15.0x36.0px/chordSlope-67.4°/W4.5%/H28.6%",
+        "FASCIA-R@F01:L45.0px/C44.6px/B12.0x43.0px/chordSlope-105.6°/W5.5%/H33.6%",
+        "FASCIA-R@F02:L47.9px/C46.0px/B6.0x46.0px/chordSlope-90.0°/W2.3%/H36.2%",
+        "FASCIA-R@F03:L47.3px/C44.1px/B10.0x44.0px/chordSlope-86.1°/W3.4%/H34.9%",
+        "FASCIA-R@F04:L39.5px/C39.0px/B15.0x36.0px/chordSlope-67.4°/W4.5%/H28.6%",
         "FASCIA-R@F12:L40.6px/C40.4px/B6.0x40.0px/chordSlope-81.5°/W1.8%/H33.1%",
-        "LIGHT-F@F14:L34.1px/C33.4px/B6.0x33.0px/chordSlope-98.6°/W1.8%/H28.0%",
-        "LIGHT-F@F15:L38.6px/C38.1px/B4.0x38.0px/chordSlope-93.0°/W1.3%/H30.2%",
-        "LIGHT-F@F16:L39.3px/C39.0px/B3.0x39.0px/chordSlope-88.5°/W1.3%/H30.7%"
+        "FASCIA-R@F14:L34.1px/C33.4px/B6.0x33.0px/chordSlope-98.6°/W1.8%/H28.0%",
+        "FASCIA-R@F15:L38.6px/C38.1px/B4.0x38.0px/chordSlope-93.0°/W1.3%/H30.2%",
+        "FASCIA-R@F16:L39.3px/C39.0px/B3.0x39.0px/chordSlope-88.5°/W1.3%/H30.7%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ],
+        "FASCIA-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "009",
@@ -759,7 +948,20 @@
         "LIGHT-F@F16:L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/W79.9%/H5.5%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "010",
@@ -828,7 +1030,20 @@
         "LIGHT-F@F16:L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/W79.9%/H5.5%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "011",
@@ -903,7 +1118,20 @@
         "LIGHT-F@F16:L188.1px/C187.0px/B187.0x7.0px/chordSlope0.0°/W79.9%/H5.5%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "LIGHT-F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "012",
@@ -968,7 +1196,18 @@
         "INTAKE@F16:L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/W73.1%/H22.0%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "INTAKE": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "013",
@@ -1034,7 +1273,18 @@
         "INTAKE@F16:L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/W73.1%/H22.0%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "INTAKE": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "014",
@@ -1104,7 +1354,20 @@
         "SPLITTER@F16:L193.6px/C193.0px/B193.0x6.0px/chordSlope0.6°/W82.5%/H4.7%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "SPLITTER": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "015",
@@ -1183,24 +1446,54 @@
         "FASCIA-L@F05:L31.3px/C31.3px/B9.0x30.0px/chordSlope-73.3°/W2.6%/H26.1%",
         "FASCIA-L@F15:L36.4px/C36.3px/B5.0x36.0px/chordSlope-82.1°/W1.6%/H28.6%",
         "FASCIA-L@F16:L41.3px/C40.0px/B6.0x40.0px/chordSlope-87.1°/W2.6%/H31.5%",
-        "FASCIA-L@F01:L376.1px/C0.0px/B171.0x28.0px/chordSlopen/a/W78.8%/H21.9%",
-        "FASCIA-L@F02:L383.6px/C0.0px/B168.0x29.0px/chordSlopen/a/W65.6%/H22.8%",
+        "INTAKE@F01:L376.1px/C0.0px/B171.0x28.0px/chordSlopen/a/W78.8%/H21.9%",
+        "INTAKE@F02:L383.6px/C0.0px/B168.0x29.0px/chordSlopen/a/W65.6%/H22.8%",
         "INTAKE@F03:L307.1px/C0.0px/B131.0x28.0px/chordSlopen/a/W44.1%/H22.2%",
         "INTAKE@F04:L197.2px/C0.0px/B77.0x27.0px/chordSlopen/a/W23.1%/H21.4%",
         "INTAKE@F14:L162.4px/C0.0px/B61.0x25.0px/chordSlopen/a/W18.6%/H21.2%",
-        "FASCIA-L@F15:L291.5px/C0.0px/B122.0x31.0px/chordSlopen/a/W39.7%/H24.6%",
-        "FASCIA-L@F16:L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/W73.1%/H22.0%",
-        "FASCIA-L@F01:L207.4px/C207.0px/B207.0x5.0px/chordSlope0.3°/W95.4%/H3.9%",
-        "FASCIA-L@F02:L201.0px/C200.0px/B200.0x7.0px/chordSlope-0.6°/W78.1%/H5.5%",
-        "INTAKE@F03:L158.8px/C158.0px/B158.0x7.0px/chordSlope0.7°/W53.2%/H5.6%",
-        "INTAKE@F04:L126.9px/C126.0px/B126.0x8.0px/chordSlope1.4°/W37.7%/H6.3%",
-        "FASCIA-L@F05:L43.9px/C43.3px/B43.0x6.0px/chordSlope-6.6°/W12.5%/H5.2%",
+        "INTAKE@F15:L291.5px/C0.0px/B122.0x31.0px/chordSlopen/a/W39.7%/H24.6%",
+        "INTAKE@F16:L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/W73.1%/H22.0%",
+        "SPLITTER@F01:L207.4px/C207.0px/B207.0x5.0px/chordSlope0.3°/W95.4%/H3.9%",
+        "SPLITTER@F02:L201.0px/C200.0px/B200.0x7.0px/chordSlope-0.6°/W78.1%/H5.5%",
+        "SPLITTER@F03:L158.8px/C158.0px/B158.0x7.0px/chordSlope0.7°/W53.2%/H5.6%",
+        "SPLITTER@F04:L126.9px/C126.0px/B126.0x8.0px/chordSlope1.4°/W37.7%/H6.3%",
+        "SPLITTER@F05:L43.9px/C43.3px/B43.0x6.0px/chordSlope-6.6°/W12.5%/H5.2%",
         "SPLITTER@F13:L22.0px/C21.6px/B21.0x5.0px/chordSlope13.4°/W6.2%/H4.3%",
-        "INTAKE@F14:L76.6px/C75.5px/B75.0x9.0px/chordSlope6.8°/W22.9%/H7.6%",
-        "FASCIA-L@F15:L144.8px/C143.2px/B143.0x11.0px/chordSlope2.8°/W46.6%/H8.7%"
+        "SPLITTER@F14:L76.6px/C75.5px/B75.0x9.0px/chordSlope6.8°/W22.9%/H7.6%",
+        "SPLITTER@F15:L144.8px/C143.2px/B143.0x11.0px/chordSlope2.8°/W46.6%/H8.7%",
+        "SPLITTER@F16:L193.6px/C193.0px/B193.0x6.0px/chordSlope0.6°/W82.5%/H4.7%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "FASCIA-L": [
+          1,
+          2,
+          5,
+          15,
+          16
+        ],
+        "INTAKE": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "SPLITTER": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "016",
@@ -1286,21 +1579,57 @@
         "FASCIA-R@F14:L34.1px/C33.4px/B6.0x33.0px/chordSlope-98.6°/W1.8%/H28.0%",
         "FASCIA-R@F15:L38.6px/C38.1px/B4.0x38.0px/chordSlope-93.0°/W1.3%/H30.2%",
         "FASCIA-R@F16:L39.3px/C39.0px/B3.0x39.0px/chordSlope-88.5°/W1.3%/H30.7%",
-        "FASCIA-R@F01:L376.1px/C0.0px/B171.0x28.0px/chordSlopen/a/W78.8%/H21.9%",
-        "FASCIA-R@F02:L383.6px/C0.0px/B168.0x29.0px/chordSlopen/a/W65.6%/H22.8%",
-        "FASCIA-R@F03:L307.1px/C0.0px/B131.0x28.0px/chordSlopen/a/W44.1%/H22.2%",
-        "FASCIA-R@F04:L197.2px/C0.0px/B77.0x27.0px/chordSlopen/a/W23.1%/H21.4%",
-        "FASCIA-R@F14:L162.4px/C0.0px/B61.0x25.0px/chordSlopen/a/W18.6%/H21.2%",
-        "FASCIA-R@F15:L291.5px/C0.0px/B122.0x31.0px/chordSlopen/a/W39.7%/H24.6%",
-        "FASCIA-R@F16:L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/W73.1%/H22.0%",
-        "FASCIA-R@F01:L207.4px/C207.0px/B207.0x5.0px/chordSlope0.3°/W95.4%/H3.9%",
-        "FASCIA-R@F02:L201.0px/C200.0px/B200.0x7.0px/chordSlope-0.6°/W78.1%/H5.5%",
-        "FASCIA-R@F03:L158.8px/C158.0px/B158.0x7.0px/chordSlope0.7°/W53.2%/H5.6%",
-        "FASCIA-R@F04:L126.9px/C126.0px/B126.0x8.0px/chordSlope1.4°/W37.7%/H6.3%",
-        "SPLITTER@F05:L43.9px/C43.3px/B43.0x6.0px/chordSlope-6.6°/W12.5%/H5.2%"
+        "INTAKE@F01:L376.1px/C0.0px/B171.0x28.0px/chordSlopen/a/W78.8%/H21.9%",
+        "INTAKE@F02:L383.6px/C0.0px/B168.0x29.0px/chordSlopen/a/W65.6%/H22.8%",
+        "INTAKE@F03:L307.1px/C0.0px/B131.0x28.0px/chordSlopen/a/W44.1%/H22.2%",
+        "INTAKE@F04:L197.2px/C0.0px/B77.0x27.0px/chordSlopen/a/W23.1%/H21.4%",
+        "INTAKE@F14:L162.4px/C0.0px/B61.0x25.0px/chordSlopen/a/W18.6%/H21.2%",
+        "INTAKE@F15:L291.5px/C0.0px/B122.0x31.0px/chordSlopen/a/W39.7%/H24.6%",
+        "INTAKE@F16:L380.6px/C0.0px/B171.0x28.0px/chordSlopen/a/W73.1%/H22.0%",
+        "SPLITTER@F01:L207.4px/C207.0px/B207.0x5.0px/chordSlope0.3°/W95.4%/H3.9%",
+        "SPLITTER@F02:L201.0px/C200.0px/B200.0x7.0px/chordSlope-0.6°/W78.1%/H5.5%",
+        "SPLITTER@F03:L158.8px/C158.0px/B158.0x7.0px/chordSlope0.7°/W53.2%/H5.6%",
+        "SPLITTER@F04:L126.9px/C126.0px/B126.0x8.0px/chordSlope1.4°/W37.7%/H6.3%",
+        "SPLITTER@F05:L43.9px/C43.3px/B43.0x6.0px/chordSlope-6.6°/W12.5%/H5.2%",
+        "SPLITTER@F13:L22.0px/C21.6px/B21.0x5.0px/chordSlope13.4°/W6.2%/H4.3%",
+        "SPLITTER@F14:L76.6px/C75.5px/B75.0x9.0px/chordSlope6.8°/W22.9%/H7.6%",
+        "SPLITTER@F15:L144.8px/C143.2px/B143.0x11.0px/chordSlope2.8°/W46.6%/H8.7%",
+        "SPLITTER@F16:L193.6px/C193.0px/B193.0x6.0px/chordSlope0.6°/W82.5%/H4.7%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "FASCIA-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          14,
+          15,
+          16
+        ],
+        "INTAKE": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "SPLITTER": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "017",
@@ -1344,8 +1673,6 @@
         5,
         6,
         7,
-        8,
-        9,
         15,
         16
       ],
@@ -1385,23 +1712,49 @@
         "ARCH-F-L@F06:L87.2px/C52.5px/B52.0x33.0px/chordSlope-7.7°/W15.8%/H29.2%",
         "ARCH-F-L@F07:L66.2px/C29.0px/B29.0x27.0px/chordSlope0.0°/W9.6%/H21.8%",
         "SHOULDER-L@F02:L45.9px/C39.3px/B39.0x12.0px/chordSlope-7.3°/W15.2%/H9.4%",
-        "ARCH-F-L@F03:L118.8px/C118.4px/B118.0x11.0px/chordSlope4.8°/W39.7%/H8.7%",
-        "ARCH-F-L@F04:L185.8px/C185.5px/B185.0x13.0px/chordSlope4.0°/W55.4%/H10.3%",
-        "ARCH-F-L@F05:L219.6px/C219.4px/B219.0x14.0px/chordSlope3.4°/W63.8%/H12.2%",
-        "ARCH-F-L@F06:L229.9px/C229.7px/B229.0x18.0px/chordSlope4.5°/W69.4%/H15.9%",
-        "ARCH-F-L@F07:L186.0px/C184.0px/B184.0x12.0px/chordSlope0.3°/W60.7%/H9.7%",
-        "SHOULDER-L@F08:L74.7px/C73.0px/B73.0x8.0px/chordSlope1.6°/W31.9%/H6.6%",
-        "SHOULDER-L@F09:L56.6px/C29.5px/B29.0x27.0px/chordSlope-114.0°/W15.1%/H20.9%",
+        "SHOULDER-L@F03:L118.8px/C118.4px/B118.0x11.0px/chordSlope4.8°/W39.7%/H8.7%",
+        "SHOULDER-L@F04:L185.8px/C185.5px/B185.0x13.0px/chordSlope4.0°/W55.4%/H10.3%",
+        "SHOULDER-L@F05:L219.6px/C219.4px/B219.0x14.0px/chordSlope3.4°/W63.8%/H12.2%",
+        "SHOULDER-L@F06:L229.9px/C229.7px/B229.0x18.0px/chordSlope4.5°/W69.4%/H15.9%",
+        "SHOULDER-L@F07:L186.0px/C184.0px/B184.0x12.0px/chordSlope0.3°/W60.7%/H9.7%",
         "HOOD-L@F01:L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/W9.2%/H30.5%",
-        "SHOULDER-L@F02:L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/W7.0%/H30.7%",
-        "ARCH-F-L@F03:L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/W15.5%/H29.4%",
-        "ARCH-F-L@F04:L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/W14.7%/H23.8%",
-        "ARCH-F-L@F05:L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/W25.9%/H32.2%",
-        "ARCH-F-L@F06:L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/W19.7%/H28.3%",
-        "HOOD-L@F15:L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/W17.3%/H27.8%"
+        "HOOD-L@F02:L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/W7.0%/H30.7%",
+        "HOOD-L@F03:L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/W15.5%/H29.4%",
+        "HOOD-L@F04:L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/W14.7%/H23.8%",
+        "HOOD-L@F05:L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/W25.9%/H32.2%",
+        "HOOD-L@F06:L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/W19.7%/H28.3%",
+        "HOOD-L@F15:L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/W17.3%/H27.8%",
+        "HOOD-L@F16:L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/W14.1%/H33.9%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "SHOULDER-L": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "018",
@@ -1425,8 +1778,6 @@
         2,
         3,
         4,
-        8,
-        9,
         10,
         11,
         12,
@@ -1474,22 +1825,52 @@
         "ARCH-F-R@F14:L101.8px/C60.4px/B60.0x38.0px/chordSlope-6.7°/W18.3%/H32.2%",
         "ARCH-F-R@F15:L99.2px/C45.0px/B45.0x40.0px/chordSlope-2.5°/W14.7%/H31.7%",
         "ARCH-F-R@F16:L81.9px/C31.1px/B23.0x48.0px/chordSlope-42.4°/W9.8%/H37.8%",
-        "SHOULDER-R@F08:L31.4px/C28.7px/B25.0x14.0px/chordSlope-29.2°/W10.9%/H11.5%",
-        "SHOULDER-R@F09:L55.7px/C30.0px/B29.0x27.0px/chordSlope-64.3°/W15.1%/H20.9%",
-        "ARCH-F-R@F10:L124.4px/C122.0px/B122.0x11.0px/chordSlope-0.9°/W47.8%/H8.9%",
-        "ARCH-F-R@F11:L201.6px/C201.2px/B201.0x12.0px/chordSlope-2.3°/W67.2%/H9.8%",
-        "ARCH-F-R@F12:L265.7px/C265.3px/B265.0x15.0px/chordSlope-2.8°/W80.3%/H12.4%",
-        "ARCH-F-R@F13:L271.4px/C270.7px/B270.0x20.0px/chordSlope-4.2°/W80.4%/H17.1%",
-        "ARCH-F-R@F14:L223.0px/C222.7px/B222.0x18.0px/chordSlope-4.6°/W67.7%/H15.3%",
-        "ARCH-F-R@F15:L130.2px/C129.3px/B126.0x29.0px/chordSlope-13.0°/W41.0%/H23.0%",
-        "ARCH-F-R@F16:L40.5px/C31.9px/B24.0x25.0px/chordSlope-41.2°/W10.3%/H19.7%",
+        "SHOULDER-R@F12:L265.7px/C265.3px/B265.0x15.0px/chordSlope-2.8°/W80.3%/H12.4%",
+        "SHOULDER-R@F13:L271.4px/C270.7px/B270.0x20.0px/chordSlope-4.2°/W80.4%/H17.1%",
+        "SHOULDER-R@F14:L223.0px/C222.7px/B222.0x18.0px/chordSlope-4.6°/W67.7%/H15.3%",
+        "SHOULDER-R@F15:L130.2px/C129.3px/B126.0x29.0px/chordSlope-13.0°/W41.0%/H23.0%",
+        "SHOULDER-R@F16:L40.5px/C31.9px/B24.0x25.0px/chordSlope-41.2°/W10.3%/H19.7%",
         "HOOD-R@F01:L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/W10.6%/H32.0%",
         "HOOD-R@F02:L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/W12.5%/H32.3%",
         "HOOD-R@F03:L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/W16.8%/H32.5%",
-        "HOOD-R@F04:L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/W12.9%/H34.1%"
+        "HOOD-R@F04:L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/W12.9%/H34.1%",
+        "HOOD-R@F12:L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/W22.4%/H33.1%",
+        "HOOD-R@F13:L103.4px/C103.1px/B95.0x40.0px/chordSlope-22.8°/W28.3%/H34.2%",
+        "HOOD-R@F14:L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/W18.9%/H29.7%",
+        "HOOD-R@F15:L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/W18.2%/H29.4%",
+        "HOOD-R@F16:L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/W9.0%/H33.1%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-R": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "SHOULDER-R": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "019",
@@ -1551,7 +1932,16 @@
         "ARCH-F-L@F07:L66.2px/C29.0px/B29.0x27.0px/chordSlope0.0°/W9.6%/H21.8%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
     },
     {
       "partId": "020",
@@ -1611,7 +2001,18 @@
         "ARCH-F-R@F16:L81.9px/C31.1px/B23.0x48.0px/chordSlope-42.4°/W9.8%/H37.8%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-R": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "021",
@@ -1670,7 +2071,16 @@
         "ARCH-F-L@F07:L66.2px/C29.0px/B29.0x27.0px/chordSlope0.0°/W9.6%/H21.8%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
     },
     {
       "partId": "022",
@@ -1728,7 +2138,18 @@
         "ARCH-F-R@F16:L81.9px/C31.1px/B23.0x48.0px/chordSlope-42.4°/W9.8%/H37.8%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "ARCH-F-R": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
     },
     {
       "partId": "023",
@@ -1771,7 +2192,6 @@
         4,
         5,
         6,
-        7,
         12,
         13,
         14,
@@ -1816,22 +2236,52 @@
         "COWL@F14:L41.0px/C41.0px/B41.0x1.0px/chordSlope1.4°/W12.5%/H0.8%",
         "COWL@F15:L99.1px/C99.0px/B99.0x3.0px/chordSlope1.2°/W32.2%/H2.4%",
         "COWL@F16:L157.2px/C157.0px/B157.0x3.0px/chordSlope0.0°/W67.1%/H2.4%",
-        "COWL@F01:L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/W9.2%/H30.5%",
-        "COWL@F02:L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/W7.0%/H30.7%",
-        "COWL@F03:L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/W15.5%/H29.4%",
-        "COWL@F04:L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/W14.7%/H23.8%",
+        "HOOD-L@F01:L43.9px/C43.8px/B20.0x39.0px/chordSlope-62.9°/W9.2%/H30.5%",
+        "HOOD-L@F02:L43.0px/C43.0px/B18.0x39.0px/chordSlope-114.8°/W7.0%/H30.7%",
+        "HOOD-L@F03:L59.1px/C59.0px/B46.0x37.0px/chordSlope-141.2°/W15.5%/H29.4%",
+        "HOOD-L@F04:L57.5px/C57.5px/B49.0x30.0px/chordSlope-148.5°/W14.7%/H23.8%",
         "HOOD-L@F05:L96.9px/C96.4px/B89.0x37.0px/chordSlope22.6°/W25.9%/H32.2%",
         "HOOD-L@F06:L74.3px/C72.4px/B65.0x32.0px/chordSlope26.2°/W19.7%/H28.3%",
-        "COWL@F15:L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/W17.3%/H27.8%",
-        "COWL@F16:L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/W14.1%/H33.9%",
-        "COWL@F03:L76.8px/C76.5px/B67.0x37.0px/chordSlope28.9°/W22.6%/H29.4%",
-        "COWL@F04:L73.2px/C73.0px/B67.0x29.0px/chordSlope23.4°/W20.1%/H23.0%",
-        "HOOD-L@F05:L92.4px/C92.0px/B87.0x30.0px/chordSlope19.0°/W25.4%/H26.1%",
-        "HOOD-L@F06:L82.0px/C81.9px/B75.0x33.0px/chordSlope23.7°/W22.7%/H29.2%",
-        "WINDSHIELD@F07:L62.4px/C62.2px/B57.0x25.0px/chordSlope23.7°/W18.8%/H20.2%"
+        "HOOD-L@F15:L63.7px/C63.5px/B53.0x35.0px/chordSlope-33.4°/W17.3%/H27.8%",
+        "HOOD-L@F16:L54.4px/C54.2px/B33.0x43.0px/chordSlope-52.5°/W14.1%/H33.9%",
+        "WINDSHIELD@F03:L76.8px/C76.5px/B67.0x37.0px/chordSlope28.9°/W22.6%/H29.4%",
+        "WINDSHIELD@F04:L73.2px/C73.0px/B67.0x29.0px/chordSlope23.4°/W20.1%/H23.0%",
+        "WINDSHIELD@F12:L74.3px/C74.3px/B70.0x25.0px/chordSlope-19.7°/W21.2%/H20.7%",
+        "WINDSHIELD@F13:L71.9px/C71.9px/B67.0x26.0px/chordSlope-21.2°/W19.9%/H22.2%",
+        "WINDSHIELD@F14:L108.4px/C108.2px/B102.0x36.0px/chordSlope-19.4°/W31.1%/H30.5%",
+        "WINDSHIELD@F15:L75.4px/C75.2px/B66.0x36.0px/chordSlope-28.6°/W21.5%/H28.6%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "COWL": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "HOOD-L": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          15,
+          16
+        ],
+        "WINDSHIELD": [
+          3,
+          4,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
     },
     {
       "partId": "024",
@@ -1865,9 +2315,6 @@
         2,
         3,
         4,
-        5,
-        6,
-        7,
         12,
         13,
         14,
@@ -1912,22 +2359,54 @@
         "COWL@F14:L41.0px/C41.0px/B41.0x1.0px/chordSlope1.4°/W12.5%/H0.8%",
         "COWL@F15:L99.1px/C99.0px/B99.0x3.0px/chordSlope1.2°/W32.2%/H2.4%",
         "COWL@F16:L157.2px/C157.0px/B157.0x3.0px/chordSlope0.0°/W67.1%/H2.4%",
-        "COWL@F01:L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/W10.6%/H32.0%",
-        "COWL@F02:L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/W12.5%/H32.3%",
-        "COWL@F03:L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/W16.8%/H32.5%",
-        "COWL@F04:L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/W12.9%/H34.1%",
+        "HOOD-R@F01:L47.0px/C47.0px/B23.0x41.0px/chordSlope-119.3°/W10.6%/H32.0%",
+        "HOOD-R@F02:L52.0px/C52.0px/B32.0x41.0px/chordSlope-128.0°/W12.5%/H32.3%",
+        "HOOD-R@F03:L64.7px/C64.7px/B50.0x41.0px/chordSlope-140.6°/W16.8%/H32.5%",
+        "HOOD-R@F04:L61.1px/C60.8px/B43.0x43.0px/chordSlope-135.0°/W12.9%/H34.1%",
         "HOOD-R@F12:L85.4px/C84.1px/B74.0x40.0px/chordSlope-28.4°/W22.4%/H33.1%",
         "HOOD-R@F13:L103.4px/C103.1px/B95.0x40.0px/chordSlope-22.8°/W28.3%/H34.2%",
-        "COWL@F14:L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/W18.9%/H29.7%",
-        "COWL@F15:L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/W18.2%/H29.4%",
-        "COWL@F16:L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/W9.0%/H33.1%",
-        "COWL@F03:L76.8px/C76.5px/B67.0x37.0px/chordSlope28.9°/W22.6%/H29.4%",
-        "COWL@F04:L73.2px/C73.0px/B67.0x29.0px/chordSlope23.4°/W20.1%/H23.0%",
-        "WINDSHIELD@F05:L92.4px/C92.0px/B87.0x30.0px/chordSlope19.0°/W25.4%/H26.1%",
-        "WINDSHIELD@F06:L82.0px/C81.9px/B75.0x33.0px/chordSlope23.7°/W22.7%/H29.2%"
+        "HOOD-R@F14:L71.7px/C71.2px/B62.0x35.0px/chordSlope-29.4°/W18.9%/H29.7%",
+        "HOOD-R@F15:L67.3px/C67.1px/B56.0x37.0px/chordSlope-33.5°/W18.2%/H29.4%",
+        "HOOD-R@F16:L47.0px/C47.0px/B21.0x42.0px/chordSlope-63.4°/W9.0%/H33.1%",
+        "WINDSHIELD@F03:L76.8px/C76.5px/B67.0x37.0px/chordSlope28.9°/W22.6%/H29.4%",
+        "WINDSHIELD@F04:L73.2px/C73.0px/B67.0x29.0px/chordSlope23.4°/W20.1%/H23.0%",
+        "WINDSHIELD@F12:L74.3px/C74.3px/B70.0x25.0px/chordSlope-19.7°/W21.2%/H20.7%",
+        "WINDSHIELD@F13:L71.9px/C71.9px/B67.0x26.0px/chordSlope-21.2°/W19.9%/H22.2%",
+        "WINDSHIELD@F14:L108.4px/C108.2px/B102.0x36.0px/chordSlope-19.4°/W31.1%/H30.5%",
+        "WINDSHIELD@F15:L75.4px/C75.2px/B66.0x36.0px/chordSlope-28.6°/W21.5%/H28.6%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "COWL": [
+          1,
+          2,
+          3,
+          4,
+          14,
+          15,
+          16
+        ],
+        "HOOD-R": [
+          1,
+          2,
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "WINDSHIELD": [
+          3,
+          4,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
     },
     {
       "partId": "025",
@@ -1974,9 +2453,7 @@
         4,
         5,
         6,
-        7,
-        8,
-        9
+        7
       ],
       "allIndexedFrames": [
         2,
@@ -2011,23 +2488,55 @@
         "SHOULDER-L@F05:L219.6px/C219.4px/B219.0x14.0px/chordSlope3.4°/W63.8%/H12.2%",
         "SHOULDER-L@F06:L229.9px/C229.7px/B229.0x18.0px/chordSlope4.5°/W69.4%/H15.9%",
         "SHOULDER-L@F07:L186.0px/C184.0px/B184.0x12.0px/chordSlope0.3°/W60.7%/H9.7%",
-        "SHOULDER-L@F08:L74.7px/C73.0px/B73.0x8.0px/chordSlope1.6°/W31.9%/H6.6%",
-        "SHOULDER-L@F09:L56.6px/C29.5px/B29.0x27.0px/chordSlope-114.0°/W15.1%/H20.9%",
-        "SHOULDER-L@F05:L53.2px/C53.1px/B3.0x53.0px/chordSlope-93.2°/W0.9%/H46.1%",
-        "SHOULDER-L@F06:L48.2px/C48.2px/B4.0x48.0px/chordSlope-94.8°/W1.2%/H42.5%",
-        "SHOULDER-L@F02:L29.3px/C29.2px/B25.0x15.0px/chordSlope31.0°/W9.8%/H11.8%",
-        "SHOULDER-L@F03:L72.3px/C71.1px/B69.0x19.0px/chordSlope13.8°/W23.2%/H15.1%",
-        "SHOULDER-L@F04:L115.0px/C114.1px/B113.0x18.0px/chordSlope8.1°/W33.8%/H14.3%",
-        "SHOULDER-L@F05:L157.8px/C157.6px/B157.0x14.0px/chordSlope5.1°/W45.8%/H12.2%",
-        "SHOULDER-L@F06:L147.0px/C143.0px/B143.0x9.0px/chordSlope-0.8°/W43.3%/H8.0%",
-        "SHOULDER-L@F07:L98.0px/C97.5px/B97.0x10.0px/chordSlope-5.9°/W32.0%/H8.1%",
-        "SHOULDER-L@F08:L32.6px/C32.3px/B30.0x12.0px/chordSlope-21.8°/W13.1%/H9.8%",
-        "SHOULDER-L@F03:L103.2px/C103.1px/B102.0x15.0px/chordSlope8.4°/W34.3%/H11.9%",
-        "SHOULDER-L@F04:L179.8px/C179.6px/B179.0x15.0px/chordSlope4.8°/W53.6%/H11.9%",
-        "SHOULDER-L@F05:L219.6px/C219.5px/B219.0x15.0px/chordSlope3.9°/W63.8%/H13.0%"
+        "DOOR-F-L@F05:L53.2px/C53.1px/B3.0x53.0px/chordSlope-93.2°/W0.9%/H46.1%",
+        "DOOR-F-L@F06:L48.2px/C48.2px/B4.0x48.0px/chordSlope-94.8°/W1.2%/H42.5%",
+        "SILL-L@F05:L157.8px/C157.6px/B157.0x14.0px/chordSlope5.1°/W45.8%/H12.2%",
+        "SILL-L@F06:L147.0px/C143.0px/B143.0x9.0px/chordSlope-0.8°/W43.3%/H8.0%",
+        "GLASS-SIDE-L@F03:L103.2px/C103.1px/B102.0x15.0px/chordSlope8.4°/W34.3%/H11.9%",
+        "GLASS-SIDE-L@F04:L179.8px/C179.6px/B179.0x15.0px/chordSlope4.8°/W53.6%/H11.9%",
+        "GLASS-SIDE-L@F05:L219.6px/C219.5px/B219.0x15.0px/chordSlope3.9°/W63.8%/H13.0%",
+        "GLASS-SIDE-L@F06:L223.4px/C223.4px/B223.0x13.0px/chordSlope3.3°/W67.6%/H11.5%",
+        "GLASS-SIDE-L@F07:L137.9px/C137.1px/B137.0x10.0px/chordSlope2.1°/W45.2%/H8.1%",
+        "PILLAR-L@F03:L59.5px/C59.1px/B49.0x33.0px/chordSlope34.0°/W16.5%/H26.2%",
+        "PILLAR-L@F04:L77.2px/C76.9px/B69.0x34.0px/chordSlope26.2°/W20.7%/H27.0%",
+        "PILLAR-L@F05:L44.2px/C44.2px/B35.0x27.0px/chordSlope37.6°/W10.2%/H23.5%",
+        "PILLAR-L@F06:L61.1px/C61.1px/B52.0x32.0px/chordSlope31.6°/W15.8%/H28.3%",
+        "PILLAR-L@F07:L40.1px/C40.0px/B34.0x21.0px/chordSlope31.7°/W11.2%/H16.9%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "SHOULDER-L": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "DOOR-F-L": [
+          5,
+          6
+        ],
+        "SILL-L": [
+          5,
+          6
+        ],
+        "GLASS-SIDE-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "PILLAR-L": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
     },
     {
       "partId": "026",
@@ -2059,10 +2568,6 @@
         "PILLAR-R"
       ],
       "availableFrames": [
-        8,
-        9,
-        10,
-        11,
         12,
         13,
         14,
@@ -2097,29 +2602,55 @@
       "physicalAnglesDeg": null,
       "physicalRadiiMm": null,
       "imageSpaceMeasurementSummary": [
-        "SHOULDER-R@F08:L31.4px/C28.7px/B25.0x14.0px/chordSlope-29.2°/W10.9%/H11.5%",
-        "SHOULDER-R@F09:L55.7px/C30.0px/B29.0x27.0px/chordSlope-64.3°/W15.1%/H20.9%",
-        "SHOULDER-R@F10:L124.4px/C122.0px/B122.0x11.0px/chordSlope-0.9°/W47.8%/H8.9%",
-        "SHOULDER-R@F11:L201.6px/C201.2px/B201.0x12.0px/chordSlope-2.3°/W67.2%/H9.8%",
         "SHOULDER-R@F12:L265.7px/C265.3px/B265.0x15.0px/chordSlope-2.8°/W80.3%/H12.4%",
         "SHOULDER-R@F13:L271.4px/C270.7px/B270.0x20.0px/chordSlope-4.2°/W80.4%/H17.1%",
         "SHOULDER-R@F14:L223.0px/C222.7px/B222.0x18.0px/chordSlope-4.6°/W67.7%/H15.3%",
         "SHOULDER-R@F15:L130.2px/C129.3px/B126.0x29.0px/chordSlope-13.0°/W41.0%/H23.0%",
         "SHOULDER-R@F16:L40.5px/C31.9px/B24.0x25.0px/chordSlope-41.2°/W10.3%/H19.7%",
-        "SHOULDER-R@F12:L51.1px/C51.0px/B2.0x51.0px/chordSlope-91.1°/W0.6%/H42.1%",
-        "SHOULDER-R@F13:L51.8px/C51.8px/B9.0x51.0px/chordSlope-80.0°/W2.7%/H43.6%",
-        "SHOULDER-R@F10:L56.1px/C56.1px/B55.0x11.0px/chordSlope11.3°/W21.6%/H8.9%",
-        "SHOULDER-R@F11:L100.6px/C100.3px/B100.0x9.0px/chordSlope4.6°/W33.4%/H7.3%",
-        "SHOULDER-R@F12:L141.3px/C140.1px/B140.0x10.0px/chordSlope1.6°/W42.4%/H8.3%",
-        "SHOULDER-R@F13:L158.5px/C157.0px/B157.0x9.0px/chordSlope0.0°/W46.7%/H7.7%",
-        "SHOULDER-R@F14:L135.6px/C134.0px/B134.0x11.0px/chordSlope-1.3°/W40.9%/H9.3%",
-        "SHOULDER-R@F15:L75.3px/C75.0px/B72.0x21.0px/chordSlope-16.3°/W23.5%/H16.7%",
-        "SHOULDER-R@F16:L32.3px/C32.2px/B26.0x19.0px/chordSlope-36.2°/W11.1%/H15.0%",
-        "SHOULDER-R@F10:L84.4px/C84.1px/B84.0x5.0px/chordSlope2.7°/W32.9%/H4.1%",
-        "SHOULDER-R@F11:L178.4px/C178.0px/B178.0x7.0px/chordSlope0.6°/W59.5%/H5.7%"
+        "DOOR-F-R@F12:L51.1px/C51.0px/B2.0x51.0px/chordSlope-91.1°/W0.6%/H42.1%",
+        "DOOR-F-R@F13:L51.8px/C51.8px/B9.0x51.0px/chordSlope-80.0°/W2.7%/H43.6%",
+        "SILL-R@F12:L141.3px/C140.1px/B140.0x10.0px/chordSlope1.6°/W42.4%/H8.3%",
+        "SILL-R@F13:L158.5px/C157.0px/B157.0x9.0px/chordSlope0.0°/W46.7%/H7.7%",
+        "GLASS-SIDE-R@F12:L224.6px/C224.0px/B224.0x9.0px/chordSlope-0.8°/W67.9%/H7.4%",
+        "GLASS-SIDE-R@F13:L208.5px/C208.1px/B208.0x9.0px/chordSlope-1.7°/W61.9%/H7.7%",
+        "GLASS-SIDE-R@F14:L184.4px/C184.3px/B184.0x10.0px/chordSlope-3.1°/W56.1%/H8.5%",
+        "GLASS-SIDE-R@F15:L111.1px/C111.0px/B110.0x15.0px/chordSlope-7.8°/W35.8%/H11.9%",
+        "PILLAR-R@F12:L56.0px/C49.8px/B49.0x17.0px/chordSlope10.4°/W14.8%/H14.0%",
+        "PILLAR-R@F13:L39.2px/C35.5px/B33.0x16.0px/chordSlope21.5°/W9.8%/H13.7%",
+        "PILLAR-R@F14:L69.9px/C69.8px/B61.0x34.0px/chordSlope150.9°/W18.6%/H28.8%",
+        "PILLAR-R@F15:L63.9px/C63.8px/B52.0x37.0px/chordSlope144.6°/W16.9%/H29.4%"
       ],
       "anchorCoordinateReference": "evidence/feature_observations.json; native per-frame points_px and segments/corners",
-      "status": "P0 evidence only; no geometry or approval"
+      "status": "P0 evidence only; no geometry or approval",
+      "perFeatureFrames": {
+        "SHOULDER-R": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "DOOR-F-R": [
+          12,
+          13
+        ],
+        "SILL-R": [
+          12,
+          13
+        ],
+        "GLASS-SIDE-R": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "PILLAR-R": [
+          12,
+          13,
+          14,
+          15
+        ]
+      }
     }
   ]
 }
