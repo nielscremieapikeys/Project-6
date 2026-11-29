@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "runtime": "isolated JavaScript connector V8; exact version unavailable",
+  "method": "SHA256 of fetched original bytes and V3 index; JSON and arithmetic assertions",
+  "checks": [
+    {
+      "name": "SHA256 known vector",
+      "pass": true
+    },
+    {
+      "name": "roadster-front-photo.webp SHA256",
+      "pass": true
+    },
+    {
+      "name": "roadster-front-photo.webp blob",
+      "pass": true
+    },
+    {
+      "name": "01-side.webp SHA256",
+      "pass": true
+    },
+    {
+      "name": "01-side.webp blob",
+      "pass": true
+    },
+    {
+      "name": "02-rear-quarter.webp SHA256",
+      "pass": true
+    },
+    {
+      "name": "02-rear-quarter.webp blob",
+      "pass": true
+    },
+    {
+      "name": "03-doors-open.webp SHA256",
+      "pass": true
+    },
+    {
+      "name": "03-doors-open.webp blob",
+      "pass": true
+    },
+    {
+      "name": "05-top.webp SHA256",
+      "pass": true
+    },
+    {
+      "name": "05-top.webp blob",
+      "pass": true
+    },
+    {
+      "name": "06-rear.webp SHA256",
+      "pass": true
+    },
+    {
+      "name": "06-rear.webp blob",
+      "pass": true
+    },
+    {
+      "name": "V3 index blob",
+      "pass": true
+    },
+    {
+      "name": "V3 index SHA256",
+      "pass": true
+    },
+    {
+      "name": "P0 IDs 113–127",
+      "pass": true
+    },
+    {
+      "name": "15 central crosswalk rows no direct trace",
+      "pass": true
+    },
+    {
+      "name": "P0 physical values unknown",
+      "pass": true
+    },
+    {
+      "name": "V3 16 views / 45 features / 247 crops",
+      "pass": true
+    },
+    {
+      "name": "native doors dimensions and low confidence",
+      "pass": true
+    },
+    {
+      "name": "datum P1-A meters no calibration/hidden geometry",
+      "pass": true
+    },
+    {
+      "name": "datum envelope L/W/H",
+      "pass": true
+    },
+    {
+      "name": "wheelbase",
+      "pass": true
+    },
+    {
+      "name": "overhangs",
+      "pass": true
+    },
+    {
+      "name": "transform right handed",
+      "pass": true
+    },
+    {
+      "name": "wheel AABBs inside datum and touch ground",
+      "pass": true
+    },
+    {
+      "name": "interface part IDs valid and complete",
+      "pass": true
+    },
+    {
+      "name": "all 15 blocked; no meshes or approved interfaces",
+      "pass": true
+    }
+  ],
+  "passed": 28,
+  "failed": 0,
+  "notRun": [
+    "Native Node validation",
+    "Blender",
+    "mesh checks",
+    "render and camera fit",
+    "all V3 crop hashes"
+  ],
+  "sourceMain": "020b778daa29d3f2c558ef4de007220ae9c34a2e"
+}
