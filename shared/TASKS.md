@@ -13,6 +13,7 @@ Shared: alle zes. Harmoniseer beeldcoördinaten, source hashes, pixelankers, ver
 - [x] 6 originele foto-overlays en 16 V3-frame-overlays.
 - [x] Camera-/coördinatenconventies, cross-view analyse, ontbrekende data en checksumrunner.
 - [x] P0-bronhashaudit en testrapport toegevoegd onder shared/p0/.
+- [x] Pull request #30 geopend naar main; coördinatorissue #23 bijgewerkt.
 
 ## Open voor coördinatorreview
 
