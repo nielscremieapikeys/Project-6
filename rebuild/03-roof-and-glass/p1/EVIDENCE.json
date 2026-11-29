@@ -1,0 +1,1504 @@
+{
+  "schema": "project6-p1a-roof-glass-r1",
+  "source_main": "020b778daa29d3f2c558ef4de007220ae9c34a2e",
+  "source_blobs": [
+    {
+      "path": "shared/p1/DATUM_CONTRACT.json",
+      "sha": "6549a3ab012275c00b6ecc5306e2348233f0b9c1"
+    },
+    {
+      "path": "shared/references/original/SHA256SUMS",
+      "sha": "ff4748404d8ad96e521b05e2dd363370d61acccc"
+    },
+    {
+      "path": "shared/references/ATLAS.json",
+      "sha": "505749d7935ec857604ff4a94ae7f647d0d8265a"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/measurements.json",
+      "sha": "7775eaa05a80c1a098b7d81b965e602e8fdfa713"
+    },
+    {
+      "path": "rebuild/03-roof-and-glass/evidence_matrix.json",
+      "sha": "839de85fee88bda29bcda4d7415240a65331ffcf"
+    },
+    {
+      "path": "rebuild/03-roof-and-glass/v3_feature_measurements.json",
+      "sha": "9fc7c55d448dbad58ff18dfd356fef9e6b52c7cd"
+    },
+    {
+      "path": "rebuild/03-roof-and-glass/original_annotation_measurements.json",
+      "sha": "ed288a32e99bda2c750a92d80842f06db0ccdee3"
+    },
+    {
+      "path": "shared/p0/PART_FEATURE_CROSSWALK.csv",
+      "sha": "b968e6bc5edbb85e9ca5028dd993468e2b863b64"
+    }
+  ],
+  "parts": [
+    {
+      "part_id": "043",
+      "status": "guide only: outline",
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-04",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-07",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-05",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-07",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-08",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "feature_ids": [
+        "WINDSHIELD",
+        "GLASS-L",
+        "GLASS-R",
+        "COWL",
+        "ROOF"
+      ],
+      "interfaces": [
+        {
+          "part_id": "044",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "045",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "046",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "002",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Gekalibreerde camera/scale",
+        "Fysieke breedte/hoogte/rake",
+        "Exacte bonding/seal en 045/046 overlap"
+      ],
+      "hidden": [
+        "Glasdikte, afdichting, verborgen onderste hoeken, binnenzijde."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "044",
+      "status": "candidate: visible windshield",
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-17",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-04",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-05",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-07",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-08",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "feature_ids": [
+        "WINDSHIELD",
+        "GLASS-L",
+        "GLASS-R",
+        "COWL",
+        "ROOF"
+      ],
+      "interfaces": [
+        {
+          "part_id": "043",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "045",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "046",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "002",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "051",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Glascurvature/normals",
+        "Dikte/transmissie/reflectie",
+        "Fysieke rake en diepte"
+      ],
+      "hidden": [
+        "Binnenzijde, optische dikte, seals, verborgen cowl-overlap."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "045",
+      "status": "guide only: outer edge, no pillar width",
+      "original_annotation_refs": [
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-01",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-04",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-06",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-07",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-03",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-04",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-05",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-11",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-13",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "feature_ids": [
+        "PILLAR-L",
+        "WINDSHIELD",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "ROOF"
+      ],
+      "interfaces": [
+        {
+          "part_id": "043",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "044",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "047",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "002",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Fysieke dikte/breedte",
+        "Binnen-/buitenprofiel",
+        "Glasrubber en cowl-overlap"
+      ],
+      "hidden": [
+        "Stijlbinnenzijde, versteviging, seals, A-stijlvoet."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "046",
+      "status": "guide only: outer edge; mirrored working hypothesis",
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-05",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-12",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-14",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "feature_ids": [
+        "PILLAR-R",
+        "WINDSHIELD",
+        "GLASS-SIDE-R",
+        "GLASS-TAIL-R",
+        "ROOF"
+      ],
+      "interfaces": [
+        {
+          "part_id": "043",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "044",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "048",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "002",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Originele rechter zijfoto",
+        "Fysieke breedte/dikte",
+        "Asymmetrie links/rechts"
+      ],
+      "hidden": [
+        "Binnenprofiel, seals, stijlvoet en gesloten deurglasrand."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "047",
+      "status": "candidate: contiguous left visible glass region, no 049 seam",
+      "original_annotation_refs": [
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-06",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-07",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-08",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-03",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-04",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-06",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-11",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "feature_ids": [
+        "GLASS-SIDE-L",
+        "PILLAR-L",
+        "GLASS-TAIL-L",
+        "ROOF",
+        "SHOULDER-L"
+      ],
+      "interfaces": [
+        {
+          "part_id": "045",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "049",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "035",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Volledige glasomtrek",
+        "Glasdikte/curvature",
+        "Gesloten deurpositie"
+      ],
+      "hidden": [
+        "Boven-/voor-/achterrand buiten trace, seals, verborgen deurframe."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "048",
+      "status": "candidate: contiguous right visible glass region, provisional symmetry; no 050 seam",
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-06",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "doors",
+          "annotation_id": "DOORS-12",
+          "source_path": "shared/references/original/03-doors-open.webp"
+        }
+      ],
+      "feature_ids": [
+        "GLASS-SIDE-R",
+        "PILLAR-R",
+        "GLASS-TAIL-R",
+        "ROOF",
+        "SHOULDER-R"
+      ],
+      "interfaces": [
+        {
+          "part_id": "046",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "050",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "036",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Originele rechter zijfoto",
+        "Volledige omtrek",
+        "Glaswelving/dikte"
+      ],
+      "hidden": [
+        "Bovenrand, gesloten deurframe, seals, verborgen glasoppervlak."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "049",
+      "status": "blocked independent segmentation; context included in 047 region",
+      "original_annotation_refs": [
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-08",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-01",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-03",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-04",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        }
+      ],
+      "feature_ids": [
+        "GLASS-TAIL-L",
+        "GLASS-SIDE-L",
+        "GLASS-REAR",
+        "ROOF",
+        "SHOULDER-L"
+      ],
+      "interfaces": [
+        {
+          "part_id": "047",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "055",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "057",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Exacte glas-/trimgrens",
+        "Rechterflank primaire referentie",
+        "Fysieke rake/curvature"
+      ],
+      "hidden": [
+        "C-stijl, seals, binnenzijde en glas-/trimoverlap."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "050",
+      "status": "blocked independent segmentation; context included in 048 region",
+      "original_annotation_refs": [
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-04",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        }
+      ],
+      "feature_ids": [
+        "GLASS-TAIL-R",
+        "GLASS-SIDE-R",
+        "GLASS-REAR",
+        "ROOF",
+        "SHOULDER-R"
+      ],
+      "interfaces": [
+        {
+          "part_id": "048",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "056",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "058",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Originele rechter zij-/quarterfoto",
+        "Volledige contour",
+        "Glasdikte/curvature"
+      ],
+      "hidden": [
+        "C-stijl, seals, binnenzijde en verborgen paneelranden."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "051",
+      "status": "canopy guide only; no verified glass panel",
+      "original_annotation_refs": [
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-04",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-06",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-08",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-09",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-12",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-13",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-14",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-15",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-16",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        }
+      ],
+      "feature_ids": [
+        "ROOF",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R",
+        "GLASS-REAR"
+      ],
+      "interfaces": [
+        {
+          "part_id": "044",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Unieke dakglas-ID ontbreekt",
+        "Volledige omtrek",
+        "Glas versus donkere lak/reflection"
+      ],
+      "hidden": [
+        "Paneelranden, seals, dakconstructie onder glas."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "052",
+      "status": "candidate: visible rear glass region, provisional perimeter",
+      "original_annotation_refs": [
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-16",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-10",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        }
+      ],
+      "feature_ids": [
+        "GLASS-REAR",
+        "GLASS-TAIL-L",
+        "GLASS-TAIL-R",
+        "ROOF",
+        "SHOULDER-L",
+        "SHOULDER-R"
+      ],
+      "interfaces": [
+        {
+          "part_id": "049",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "050",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "051",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "055",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "056",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "067",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Exacte glasrand/split",
+        "Glasrake/curvature",
+        "GLASS-REAR frames 10/11 consistentie"
+      ],
+      "hidden": [
+        "Onderste glasrand, seals, binnenzijde en achterdekoverlap."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "053",
+      "status": "blocked: trim vs reflection unresolved",
+      "original_annotation_refs": [
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-01",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-05",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-06",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-07",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-01",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-03",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-04",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-06",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-08",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-08",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-09",
+          "source_path": "shared/references/original/05-top.webp"
+        }
+      ],
+      "feature_ids": [
+        "ROOF",
+        "PILLAR-L",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "SHOULDER-L"
+      ],
+      "interfaces": [
+        {
+          "part_id": "045",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "047",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "049",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "055",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "057",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Trim versus reflectie/lak",
+        "Exacte begin/eindpunten",
+        "Dwarsdoorsnede/dikte"
+      ],
+      "hidden": [
+        "Trimonderzijde, bevestiging, seam en materiaalgrens."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "054",
+      "status": "blocked: trim vs reflection unresolved",
+      "original_annotation_refs": [
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-02",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "front",
+          "annotation_id": "FRONT-03",
+          "source_path": "shared/references/original/roadster-front-photo.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-01",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-03",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-04",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-08",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-09",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        }
+      ],
+      "feature_ids": [
+        "ROOF",
+        "PILLAR-R",
+        "GLASS-SIDE-R",
+        "GLASS-TAIL-R",
+        "SHOULDER-R"
+      ],
+      "interfaces": [
+        {
+          "part_id": "046",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "048",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "050",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "056",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "058",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Originele rechter zijfoto",
+        "Trim versus reflectie/lak",
+        "Exacte contour/dikte"
+      ],
+      "hidden": [
+        "Trimonderzijde, bevestiging, seam en verborgen randen."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "055",
+      "status": "guide only: transition edge, no deck surface",
+      "original_annotation_refs": [
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-06",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-08",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-09",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-02",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "side",
+          "annotation_id": "SIDE-13",
+          "source_path": "shared/references/original/01-side.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-08",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-10",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-03",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-06",
+          "source_path": "shared/references/original/06-rear.webp"
+        }
+      ],
+      "feature_ids": [
+        "SHOULDER-L",
+        "ROOF",
+        "GLASS-TAIL-L",
+        "GLASS-REAR",
+        "SHOULDER-R"
+      ],
+      "interfaces": [
+        {
+          "part_id": "049",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "053",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "057",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "067",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "068",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Exacte deknaad",
+        "Surface continuity/diepte",
+        "Fysieke tangent/hoek"
+      ],
+      "hidden": [
+        "Dekonderzijde, paneeloverlap, bevestiging, glasafdichting."
+      ],
+      "physical_calibration": null
+    },
+    {
+      "part_id": "056",
+      "status": "guide only: transition edge, no deck surface",
+      "original_annotation_refs": [
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-02",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-04",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-05",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "rear",
+          "annotation_id": "REAR-06",
+          "source_path": "shared/references/original/06-rear.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-07",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-09",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-10",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "top",
+          "annotation_id": "TOP-11",
+          "source_path": "shared/references/original/05-top.webp"
+        },
+        {
+          "photo_key": "quarter",
+          "annotation_id": "QUARTER-05",
+          "source_path": "shared/references/original/02-rear-quarter.webp"
+        }
+      ],
+      "feature_ids": [
+        "SHOULDER-R",
+        "ROOF",
+        "GLASS-TAIL-R",
+        "GLASS-REAR",
+        "SHOULDER-L"
+      ],
+      "interfaces": [
+        {
+          "part_id": "050",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "052",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "054",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "058",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "067",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        },
+        {
+          "part_id": "069",
+          "status": "candidate adjacency only; no seam/contact accepted"
+        }
+      ],
+      "unknowns": [
+        "Originele rechter quarter/zijfoto",
+        "Exacte deknaad",
+        "Fysieke tangent/diepte"
+      ],
+      "hidden": [
+        "Dekonderzijde, afdichting, verborgen paneelranden."
+      ],
+      "physical_calibration": null
+    }
+  ],
+  "controls": [
+    [
+      -1.25,
+      0.765,
+      0.755,
+      0.027
+    ],
+    [
+      -0.95,
+      0.745,
+      0.899,
+      0.038
+    ],
+    [
+      -0.58,
+      0.68,
+      1.083,
+      0.036
+    ],
+    [
+      -0.38,
+      0.643,
+      1.127,
+      0.041
+    ],
+    [
+      -0.1,
+      0.638,
+      1.13,
+      0.041
+    ],
+    [
+      0.28,
+      0.615,
+      1.125,
+      0.04
+    ],
+    [
+      0.48,
+      0.58,
+      1.115,
+      0.037
+    ],
+    [
+      0.82,
+      0.475,
+      1.065,
+      0.034
+    ],
+    [
+      1.17,
+      0.36,
+      0.984,
+      0.028
+    ],
+    [
+      1.48,
+      0.273,
+      0.902,
+      0.02
+    ],
+    [
+      1.66,
+      0.242,
+      0.863,
+      0.013
+    ]
+  ],
+  "controls_note": "Provisional manually chosen 3D control stations [z, half_width, edge_y, crown]; not calibrated. Original TOP-04/05/07/15/16, SIDE-05/06/07/08, FRONT-02/03 and REAR-02/16 establish design intent. Right side symmetry is explicit hypothesis. No variant selection.",
+  "tests": {
+    "source_records_exact": 140,
+    "geometry_checks": 145887,
+    "failures": [],
+    "stats": [
+      {
+        "id": "044",
+        "guide": false,
+        "vertices": 3185,
+        "quads": 3072,
+        "minimum_quad_area_m2": 0.0003682707911187768,
+        "minimum_adjacent_normal_dot": 0.9982639557653347,
+        "minimum_outward_component": 0.8748514633454151,
+        "open_boundary_edges": 224,
+        "bounds": [
+          [
+            -0.765,
+            0.765
+          ],
+          [
+            0.755,
+            1.168
+          ],
+          [
+            -1.295,
+            -0.38
+          ]
+        ]
+      },
+      {
+        "id": "051",
+        "guide": true,
+        "vertices": 3185,
+        "quads": 3072,
+        "minimum_quad_area_m2": 0.0003270408363700916,
+        "minimum_adjacent_normal_dot": 0.9999555256266229,
+        "minimum_outward_component": 0.9873026174063826,
+        "open_boundary_edges": 224,
+        "bounds": [
+          [
+            -0.643,
+            0.643
+          ],
+          [
+            1.115,
+            1.170997433039669
+          ],
+          [
+            -0.38,
+            0.48
+          ]
+        ]
+      },
+      {
+        "id": "052",
+        "guide": false,
+        "vertices": 4225,
+        "quads": 4096,
+        "minimum_quad_area_m2": 0.00014479416911656467,
+        "minimum_adjacent_normal_dot": 0.9999125257361033,
+        "minimum_outward_component": 0.9420340758809878,
+        "open_boundary_edges": 256,
+        "bounds": [
+          [
+            -0.58,
+            0.58
+          ],
+          [
+            0.863,
+            1.152
+          ],
+          [
+            0.48,
+            1.66
+          ]
+        ]
+      },
+      {
+        "id": "047",
+        "guide": false,
+        "vertices": 3977,
+        "quads": 3840,
+        "minimum_quad_area_m2": 0.000023735581746090423,
+        "minimum_adjacent_normal_dot": 0.9837491724594113,
+        "minimum_outward_component": 0.3715849578072253,
+        "open_boundary_edges": 272,
+        "bounds": [
+          [
+            -0.7919516324935515,
+            -0.242
+          ],
+          [
+            0.755,
+            1.1299994125846191
+          ],
+          [
+            -1.25,
+            1.6600000000000004
+          ]
+        ]
+      },
+      {
+        "id": "048",
+        "guide": false,
+        "vertices": 3977,
+        "quads": 3840,
+        "minimum_quad_area_m2": 0.000023735581746090423,
+        "minimum_adjacent_normal_dot": 0.9837491724594113,
+        "minimum_outward_component": 0.3715849578072253,
+        "open_boundary_edges": 272,
+        "bounds": [
+          [
+            0.242,
+            0.7919516324935515
+          ],
+          [
+            0.755,
+            1.1299994125846191
+          ],
+          [
+            -1.25,
+            1.6600000000000004
+          ]
+        ]
+      }
+    ],
+    "analytic_boundary_residual_m": 3.188872858294072e-16,
+    "limitations": [
+      "No full mesh BVH self-intersection or other-department collision check",
+      "Analytic seam matching does not prove tessellated seam welding or physical interface",
+      "No calibrated camera fit; no image-space residual claimed"
+    ]
+  }
+}
