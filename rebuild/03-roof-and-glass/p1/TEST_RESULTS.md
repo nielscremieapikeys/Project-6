@@ -1,0 +1,3 @@
+# Geometry and evidence checks
+
+Executed JavaScript build in analysis runtime: 145887 checks, zero failures. 140 source records exactly compared with main (96 V3 measurements and 44 original annotation paths). Analytic common boundary residual 3.188872858294072e-16 m. Per-mesh statistics: EVIDENCE.json. All five surface meshes checked for finite vertices, envelope, unique vertices, valid quad indices, nondegenerate winding, outward normals, adjacent normals and open perimeter; monotone parametric strips checked. No independent collision/BVH or actual Blender render executed; technical SVGs generated from mesh vertices and face normals. Blender import script provided but not executed. Full binary source verification and calibrated camera fit not claimed.
