@@ -1,0 +1,844 @@
+{
+  "schema": "project6-p1-interior-interface-proposal-v1",
+  "release": "P1-A",
+  "sourceMain": "020b778daa29d3f2c558ef4de007220ae9c34a2e",
+  "status": "PROPOSAL_ONLY_NOT_A_MODEL",
+  "units": "m",
+  "axes": {
+    "origin": "vehicle envelope longitudinal midpoint at ground",
+    "right": "+X",
+    "up": "+Y",
+    "forward": "-Z",
+    "blender_transform": "(x,y,z) -> (x,-z,y)"
+  },
+  "outerVehicleBounds": {
+    "x": [
+      -1,
+      1
+    ],
+    "y": [
+      0,
+      1.172
+    ],
+    "z": [
+      -2.25,
+      2.25
+    ],
+    "ground_clearance_hypothesis": 0.105
+  },
+  "cabinBounds": null,
+  "cabinSurface": null,
+  "cabinVolume_m3": null,
+  "interpretation": "The cabin must eventually lie within the shared outer vehicle envelope and inside reviewed inner shell/glazing boundaries. The full vehicle envelope is a necessary outer bound only, not a cabin box. No coordinates or dimensions for the cabin are inferred.",
+  "staticTyreBroadPhase": [
+    {
+      "id": "front_left",
+      "center": [
+        -0.815,
+        0.359,
+        -1.411
+      ],
+      "projectAabb": {
+        "x": [
+          -0.9424999999999999,
+          -0.6875
+        ],
+        "y": [
+          0,
+          0.718
+        ],
+        "z": [
+          -1.77,
+          -1.052
+        ]
+      },
+      "purpose": "static tyre broad-phase only; not full wheel motion or cabin clearance"
+    },
+    {
+      "id": "front_right",
+      "center": [
+        0.815,
+        0.359,
+        -1.411
+      ],
+      "projectAabb": {
+        "x": [
+          0.6875,
+          0.9424999999999999
+        ],
+        "y": [
+          0,
+          0.718
+        ],
+        "z": [
+          -1.77,
+          -1.052
+        ]
+      },
+      "purpose": "static tyre broad-phase only; not full wheel motion or cabin clearance"
+    },
+    {
+      "id": "rear_left",
+      "center": [
+        -0.815,
+        0.386,
+        1.478
+      ],
+      "projectAabb": {
+        "x": [
+          -0.96,
+          -0.6699999999999999
+        ],
+        "y": [
+          0,
+          0.772
+        ],
+        "z": [
+          1.092,
+          1.8639999999999999
+        ]
+      },
+      "purpose": "static tyre broad-phase only; not full wheel motion or cabin clearance"
+    },
+    {
+      "id": "rear_right",
+      "center": [
+        0.815,
+        0.386,
+        1.478
+      ],
+      "projectAabb": {
+        "x": [
+          0.6699999999999999,
+          0.96
+        ],
+        "y": [
+          0,
+          0.772
+        ],
+        "z": [
+          1.092,
+          1.8639999999999999
+        ]
+      },
+      "purpose": "static tyre broad-phase only; not full wheel motion or cabin clearance"
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "CAB-FRONT",
+      "name": "Front bulkhead/cowl and windscreen base",
+      "owners": [
+        "01-front",
+        "03-roof-and-glass",
+        "shared"
+      ],
+      "externalPartIds": [
+        43,
+        44
+      ],
+      "interiorPartIds": [
+        113,
+        118,
+        121,
+        123,
+        124
+      ],
+      "evidence": "Cowl exterior and windshield edge are contextual; no firewall inner face.",
+      "needed": "Provide provisional cowl and firewall keepout curves/inner surfaces; no assumed thickness.",
+      "status": "PROPOSED_UNRESOLVED",
+      "curve": null,
+      "surface": null,
+      "position_m": null,
+      "clearance_m": null,
+      "tolerance_m": null,
+      "approval": null,
+      "lock": false
+    },
+    {
+      "id": "CAB-SILL-L",
+      "name": "Left lower enclosure",
+      "owners": [
+        "02-side-and-doors",
+        "shared"
+      ],
+      "externalPartIds": [
+        29,
+        31,
+        33,
+        35,
+        41,
+        144
+      ],
+      "interiorPartIds": [
+        113,
+        117,
+        125
+      ],
+      "evidence": "Closed outer door/sill silhouette and open-door dark zone are context.",
+      "needed": "Provide inner sill/door aperture and reviewed motion sweep, not a hinge hypothesis.",
+      "status": "PROPOSED_UNRESOLVED",
+      "curve": null,
+      "surface": null,
+      "position_m": null,
+      "clearance_m": null,
+      "tolerance_m": null,
+      "approval": null,
+      "lock": false
+    },
+    {
+      "id": "CAB-SILL-R",
+      "name": "Right lower enclosure",
+      "owners": [
+        "02-side-and-doors",
+        "shared"
+      ],
+      "externalPartIds": [
+        30,
+        32,
+        34,
+        36,
+        42,
+        145
+      ],
+      "interiorPartIds": [
+        113,
+        117,
+        126
+      ],
+      "evidence": "Closed outer door/sill silhouette and open-door dark zone are context.",
+      "needed": "Provide inner sill/door aperture and reviewed motion sweep, not a hinge hypothesis.",
+      "status": "PROPOSED_UNRESOLVED",
+      "curve": null,
+      "surface": null,
+      "position_m": null,
+      "clearance_m": null,
+      "tolerance_m": null,
+      "approval": null,
+      "lock": false
+    },
+    {
+      "id": "CAB-ROOF",
+      "name": "Upper enclosure, glazing and headroom",
+      "owners": [
+        "03-roof-and-glass",
+        "shared"
+      ],
+      "externalPartIds": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "interiorPartIds": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "evidence": "Outer canopy only; inner roof and glass thickness unknown.",
+      "needed": "Provide reviewed interior-facing canopy boundary and glazing keepout; headroom and trim thickness unresolved.",
+      "status": "PROPOSED_UNRESOLVED",
+      "curve": null,
+      "surface": null,
+      "position_m": null,
+      "clearance_m": null,
+      "tolerance_m": null,
+      "approval": null,
+      "lock": false
+    },
+    {
+      "id": "CAB-REAR",
+      "name": "Rear cabin separation",
+      "owners": [
+        "04-rear-and-spoiler",
+        "03-roof-and-glass",
+        "shared"
+      ],
+      "externalPartIds": [
+        55,
+        56,
+        57,
+        58
+      ],
+      "interiorPartIds": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        127
+      ],
+      "evidence": "Exterior shoulder and rear glass do not locate rear bulkhead.",
+      "needed": "Provide rear inner separation surface; no inferred seat positions.",
+      "status": "PROPOSED_UNRESOLVED",
+      "curve": null,
+      "surface": null,
+      "position_m": null,
+      "clearance_m": null,
+      "tolerance_m": null,
+      "approval": null,
+      "lock": false
+    },
+    {
+      "id": "CAB-WHEEL",
+      "name": "Static tyre clearance",
+      "owners": [
+        "05-wheels",
+        "shared"
+      ],
+      "externalPartIds": [
+        95,
+        96,
+        97,
+        98
+      ],
+      "interiorPartIds": [
+        113,
+        123,
+        124,
+        125,
+        126
+      ],
+      "evidence": "Datum centres/radii/widths only, no wheel motion or chassis inner boundary.",
+      "needed": "Provide validated wheel envelopes and future sweep/clearance; current static AABBs are screening only.",
+      "status": "PROPOSED_UNRESOLVED",
+      "curve": null,
+      "surface": null,
+      "position_m": null,
+      "clearance_m": null,
+      "tolerance_m": null,
+      "approval": null,
+      "lock": false
+    },
+    {
+      "id": "CAB-FLOOR",
+      "name": "Floor and internal mounts",
+      "owners": [
+        "06-interior",
+        "shared"
+      ],
+      "externalPartIds": [],
+      "interiorPartIds": [
+        113,
+        114,
+        115,
+        117,
+        121,
+        122,
+        123,
+        124
+      ],
+      "evidence": "Entire floor and mounts occluded.",
+      "needed": "Require floor plane/shape, battery/chassis separation and mounting evidence or separately authorized assumptions.",
+      "status": "PROPOSED_UNRESOLVED",
+      "curve": null,
+      "surface": null,
+      "position_m": null,
+      "clearance_m": null,
+      "tolerance_m": null,
+      "approval": null,
+      "lock": false
+    },
+    {
+      "id": "CAB-INTERNAL",
+      "name": "Occupant controls and trim",
+      "owners": [
+        "06-interior",
+        "08-animations"
+      ],
+      "externalPartIds": [],
+      "interiorPartIds": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "evidence": "No direct V3 interior trace.",
+      "needed": "Require cockpit reference and component interfaces; no geometry, pivot, range, or exact placement.",
+      "status": "PROPOSED_UNRESOLVED",
+      "curve": null,
+      "surface": null,
+      "position_m": null,
+      "clearance_m": null,
+      "tolerance_m": null,
+      "approval": null,
+      "lock": false
+    }
+  ],
+  "parts": [
+    {
+      "partId": 113,
+      "name": "Interieurvloer",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [],
+      "validV3ContextIds": [
+        "SILL-L",
+        "SILL-R"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Geen vloeroppervlak zichtbaar; carrosserie en donkere cabine-opening blokkeren zicht.",
+      "hiddenOrUncertainZones": "Vloer, tunnel, voetruimte, firewall-aansluiting en achterste vloergrens onbekend.",
+      "requiredInterfaces": [
+        "CAB-FRONT",
+        "CAB-SILL-L",
+        "CAB-SILL-R",
+        "CAB-REAR",
+        "CAB-WHEEL",
+        "CAB-FLOOR"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 114,
+      "name": "Bestuurdersstoel",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [
+        "WINDSHIELD",
+        "GLASS-SIDE-L",
+        "PILLAR-L",
+        "COWL"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "low",
+      "visibleEvidence": "Alleen samengevoegde donkere cabine/stoelzone; geen stoelcontour.",
+      "hiddenOrUncertainZones": "Zitting, rugleuning, rails, hoogte en positie niet betrouwbaar zichtbaar.",
+      "requiredInterfaces": [
+        "CAB-ROOF",
+        "CAB-REAR",
+        "CAB-FLOOR",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 115,
+      "name": "Passagiersstoel",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [
+        "WINDSHIELD",
+        "GLASS-SIDE-R",
+        "PILLAR-R",
+        "COWL"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "low",
+      "visibleEvidence": "Zelfde ongescheiden donkere cabinezone; linker/rechter zitplaats niet apart afleesbaar.",
+      "hiddenOrUncertainZones": "Geen afzonderlijke stoelrand, zitting, rugleuning, rail of positie.",
+      "requiredInterfaces": [
+        "CAB-ROOF",
+        "CAB-REAR",
+        "CAB-FLOOR",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 116,
+      "name": "Hoofdsteunen",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [
+        "ROOF",
+        "PILLAR-L",
+        "PILLAR-R",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Geen afzonderlijke hoofdsteun herkenbaar.",
+      "hiddenOrUncertainZones": "Aantal, contour, hoogte, bevestiging en afstand tot dak onbekend.",
+      "requiredInterfaces": [
+        "CAB-ROOF",
+        "CAB-REAR",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 117,
+      "name": "Veiligheidsgordels",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [
+        "PILLAR-L",
+        "PILLAR-R",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Geen gordelband, gesp of ankerpunt betrouwbaar zichtbaar.",
+      "hiddenOrUncertainZones": "Bandloop, oproller, ankers en gesp onbekend.",
+      "requiredInterfaces": [
+        "CAB-SILL-L",
+        "CAB-SILL-R",
+        "CAB-ROOF",
+        "CAB-REAR",
+        "CAB-FLOOR",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 118,
+      "name": "Dashboard",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-07",
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [
+        "COWL",
+        "WINDSHIELD",
+        "GLASS-L",
+        "GLASS-R"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "low",
+      "visibleEvidence": "Donkere massa achter voorruit; niet te scheiden van reflectie/cabineschaduw.",
+      "hiddenOrUncertainZones": "Bovenrand, breedte, hoogte, diepte, instrumenten en bevestigingen onbekend.",
+      "requiredInterfaces": [
+        "CAB-FRONT",
+        "CAB-ROOF",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 119,
+      "name": "Touchscreen",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [
+        "COWL",
+        "WINDSHIELD"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Geen afzonderlijk scherm of schermcontour herkenbaar.",
+      "hiddenOrUncertainZones": "Positie, diagonaal, aspectratio, oriëntatie, bezel en montage onbekend.",
+      "requiredInterfaces": [
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 120,
+      "name": "Stuur",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [
+        "WINDSHIELD",
+        "COWL"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Geen herkenbaar stuurwiel; donkere vormen niet van reflecties te scheiden.",
+      "hiddenOrUncertainZones": "Buitenrand, naaf, spaken, diameter, tilt en positie onbekend.",
+      "requiredInterfaces": [
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 121,
+      "name": "Stuurkolom",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [
+        "COWL",
+        "WINDSHIELD"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Niet afzonderlijk zichtbaar.",
+      "hiddenOrUncertainZones": "Lengte, as, hoek, telescopische positie en montage onbekend.",
+      "requiredInterfaces": [
+        "CAB-FRONT",
+        "CAB-FLOOR",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 122,
+      "name": "Middenconsole",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [
+        "COWL",
+        "WINDSHIELD"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Geen afzonderlijke middenconsolecontour zichtbaar.",
+      "hiddenOrUncertainZones": "Breedte, hoogte, lengte, armsteun, bediening en vloerinterface onbekend.",
+      "requiredInterfaces": [
+        "CAB-FLOOR",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 123,
+      "name": "Gaspedaal",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Voetruimte en pedalen niet zichtbaar.",
+      "hiddenOrUncertainZones": "Pedaalvlak, scharnier, bedieningshoek, afstand en bevestiging onbekend.",
+      "requiredInterfaces": [
+        "CAB-FRONT",
+        "CAB-WHEEL",
+        "CAB-FLOOR",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 124,
+      "name": "Rempedaal",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-16"
+      ],
+      "validV3ContextIds": [],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Voetruimte en pedalen niet zichtbaar.",
+      "hiddenOrUncertainZones": "Pedaalvlak, scharnier, bedieningshoek, afstand en bevestiging onbekend.",
+      "requiredInterfaces": [
+        "CAB-FRONT",
+        "CAB-WHEEL",
+        "CAB-FLOOR",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 125,
+      "name": "Linker binnendeurpaneel",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-11"
+      ],
+      "validV3ContextIds": [
+        "DOOR-F-L",
+        "DOOR-R-L",
+        "GLASS-SIDE-L",
+        "PILLAR-L"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "low",
+      "visibleEvidence": "Donkere linker deurzone; atlas noemt dit deurglas/donkere binnenzone, geen bevestigd paneel.",
+      "hiddenOrUncertainZones": "Trimgrens, armsteun, handgreep, speaker, bekleding en bevestigingen onbekend.",
+      "requiredInterfaces": [
+        "CAB-SILL-L",
+        "CAB-ROOF",
+        "CAB-WHEEL",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 126,
+      "name": "Rechter binnendeurpaneel",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [
+        "DOORS-12"
+      ],
+      "validV3ContextIds": [
+        "DOOR-F-R",
+        "DOOR-R-R",
+        "GLASS-SIDE-R",
+        "PILLAR-R"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "low",
+      "visibleEvidence": "Donkere rechter deurzone; niet als binnendeurpaneel geclassificeerd.",
+      "hiddenOrUncertainZones": "Trimgrens, armsteun, handgreep, speaker, bekleding en bevestigingen onbekend.",
+      "requiredInterfaces": [
+        "CAB-SILL-R",
+        "CAB-ROOF",
+        "CAB-WHEEL",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    },
+    {
+      "partId": 127,
+      "name": "Binnenbekleding dak",
+      "status": "BLOCKED_NO_DIRECT_EVIDENCE",
+      "directFeatureIds": [],
+      "originalContext": [],
+      "validV3ContextIds": [
+        "ROOF",
+        "PILLAR-L",
+        "PILLAR-R",
+        "GLASS-SIDE-L",
+        "GLASS-SIDE-R"
+      ],
+      "unmatchedP0ContextIds": [],
+      "confidence": "none",
+      "visibleEvidence": "Geen dakbinnenkant zichtbaar; alleen buitenste dak/glaspanelen.",
+      "hiddenOrUncertainZones": "Binnenoppervlak, dikte, hemelcontour, zonnekleppen, bevestigingen en hoofdruimte onbekend.",
+      "requiredInterfaces": [
+        "CAB-ROOF",
+        "CAB-REAR",
+        "CAB-INTERNAL"
+      ],
+      "physicalDimensions": null,
+      "geometry": null,
+      "approval": null
+    }
+  ],
+  "sourceBlobs": {
+    "shared/p1/DATUM_CONTRACT.json": "6549a3ab012275c00b6ecc5306e2348233f0b9c1",
+    "06-interior/evidence/P0-EVIDENCE-MATRIX.json": "ecdf67498aa1eb92d204920d06c9c720c1fe103f",
+    "shared/references/ATLAS.json": "505749d7935ec857604ff4a94ae7f647d0d8265a",
+    "shared/p0/PART_FEATURE_CROSSWALK.csv": "b968e6bc5edbb85e9ca5028dd993468e2b863b64",
+    "shared/references/original/SHA256SUMS": "ff4748404d8ad96e521b05e2dd363370d61acccc",
+    "shared/references/component-visibility-v3/component_visibility_index.json": "6dce928cc64acc9cbbb4908dad166246ee087673",
+    "06-interior/evidence/SOURCE-INTEGRITY.json": "05e0c5fdfe72fe78557ea37c66ade27dbc61b625",
+    "00-coordinator/PARTS_CATALOG.json": "4a366b4f5881e223f7626c42321349c1d3a38ee9"
+  },
+  "originalPhotoHashes": [
+    {
+      "file": "roadster-front-photo.webp",
+      "gitBlob": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "expectedBlob": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+      "expectedSha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+      "p0Sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c"
+    },
+    {
+      "file": "01-side.webp",
+      "gitBlob": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "expectedBlob": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "sha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+      "expectedSha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+      "p0Sha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d"
+    },
+    {
+      "file": "02-rear-quarter.webp",
+      "gitBlob": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "expectedBlob": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "sha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+      "expectedSha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+      "p0Sha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe"
+    },
+    {
+      "file": "03-doors-open.webp",
+      "gitBlob": "2bb59552362194251c5258706001e6d870f13a9b",
+      "expectedBlob": "2bb59552362194251c5258706001e6d870f13a9b",
+      "sha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+      "expectedSha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+      "p0Sha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f"
+    },
+    {
+      "file": "05-top.webp",
+      "gitBlob": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "expectedBlob": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "sha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+      "expectedSha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+      "p0Sha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37"
+    },
+    {
+      "file": "06-rear.webp",
+      "gitBlob": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "expectedBlob": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "sha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+      "expectedSha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+      "p0Sha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a"
+    }
+  ]
+}
