@@ -13,6 +13,7 @@ Phase P0 only. No 3D geometry, no variant choice, no approval/lock changes.
 - `evidence/source-integrity.json`: exact Git blob IDs and SHA-256 manifest values.
 - `evidence/cross-view-comparison.md`, `evidence/interfaces-and-missing.md`, `evidence/measurement-conventions.md`, `evidence/visual-review-log.md`.
 - `evidence/overlay-index.md` and five annotated source-frame SVG overlays.
+- `evidence/360-provenance-note.md`: unresolved distinction between the missing masterprompt originals and the available V2/V3 atlas frames.
 - `tests/verify_evidence.mjs`: native Node integrity and schema checks.
 
 ## Key findings
@@ -26,4 +27,4 @@ Phase P0 only. No 3D geometry, no variant choice, no approval/lock changes.
 The route reports deployed. The connected browser tab still exposed cached six-photo atlas/inventory content and did not show the V3 section. Canonical V3 GitHub assets were inspected directly; no website modification or deployment was attempted.
 
 ## Reproducibility
-From repository root, run `node rebuild/04-rear-and-spoiler/tests/verify_evidence.mjs` after checkout.
+Run `node rebuild/04-rear-and-spoiler/tests/verify_evidence.mjs` from repository root after checkout. The script is included but has not been run in a local repository checkout during this session.

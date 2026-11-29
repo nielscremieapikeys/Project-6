@@ -25817,6 +25817,7 @@
     "Original right-side primary photo absent; V3 right-side views are supplemental generated views.",
     "No physical panel thickness, 3D curvature, seam gap, overlap, fastener, mount, underside or hidden surface.",
     "No pixel-to-millimetre conversion or physical angle/radius inferred.",
-    "Round openings remain function-unknown; OUTLET label is not proof of exhaust function."
+    "Round openings remain function-unknown; OUTLET label is not proof of exhaust function.",
+    "Provenance conflict: WORK_RELEASE_P0.md states the 16 generated images from the older 360-masterprompt are missing. The pinned V2/V3 package contains 16 supplemental 354x257 camera frames and 16 overview images, but equivalence to those missing masterprompt originals is not established; do not treat them as replacements without coordinator confirmation."
   ]
 }
