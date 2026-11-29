@@ -11,8 +11,9 @@
 - This is supplemental visual evidence only. The six original user photographs remain primary. No new 3D parts, approvals or active locks are created by this import.
 
 ## Component visibility atlas V3
-- 16 enlarged neutral-background full-car views.
-- 16 per-view component visibility sheets, each with a full view and individual feature detail tiles.
-- 247 individual feature crops covering 45 distinct feature IDs; the 263 original traces include 16 overall silhouettes.
-- Includes original 360 frames, neutral-background cut-outs, central feature index JSON/CSV, and the V2 measurement JSON/CSV registers.
-- Visibility/framing enhancement only. No new geometry, approvals, or active locks created. Hidden/occluded interior and underbody parts remain unsupported by this exterior-only atlas.
+- Prepared 16 enlarged neutral-background full-car views.
+- Prepared 16 per-view component visibility sheets with enlarged detail crops.
+- Prepared 247 individual feature crops covering 45 distinct feature IDs; the 263 original traces include 16 overall silhouettes.
+- Package contains the original 360 frames, neutral-background cut-outs, central JSON/CSV feature index, and V2 measurement JSON/CSV registers.
+- The complete binary package is hosted at the verified archive URL in shared/references/component-visibility-v3/README.md; the GitHub folder contains the download guide and integrity details.
+- Visibility/framing enhancement only. Source cut-outs are 354×257 px; upscaling does not add detail. No new geometry, approvals, or active locks created. Hidden/occluded interior and underbody parts remain unsupported by this exterior-only atlas.
