@@ -1,0 +1,25 @@
+{
+  "runtime": "Code Mode JS, version unavailable",
+  "checks": {
+    "coverage": true,
+    "preview_ids": true,
+    "blocked_ids": true,
+    "blocked_null": true,
+    "unique_names": true,
+    "provenance": true,
+    "finite_ranges": true,
+    "emission_only_lights": true,
+    "datum": true,
+    "source_inventory": true
+  },
+  "passed": 10,
+  "git_blob_identity": {
+    "passed": 22,
+    "total": 22
+  },
+  "raw_hash_recheck": "incomplete; connector limit",
+  "local_python": "not executed",
+  "blender": "unavailable",
+  "renders": "not generated",
+  "geometry": "not applicable"
+}
