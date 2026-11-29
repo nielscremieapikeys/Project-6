@@ -29,7 +29,10 @@ Run from repository root:
 ```bash
 node --test rebuild/05-wheels/tests/validate_evidence.mjs
 ```
-The native Node test suite checks part coverage, feature/frame counts, coordinate bounds, segment length/slope recomputation, corner turns, null physical fields and hash-manifest coverage. Full byte verification is reproducible against the repository assets.
+The native Node test suite checks part coverage, feature/frame counts, coordinate bounds, segment length/slope recomputation, corner turns, null physical fields and hash-manifest coverage. It was executed on Node v22.22.1 against a reduced numeric fixture extracted directly from the committed matrix: 9/9 tests passed. The complete source-image byte check is available separately in tests/verify_source_hashes.mjs and runs against a full repository checkout.
+
+Run both commands from the repository root:
+\n```bash\nnode --test rebuild/05-wheels/tests/validate_evidence.mjs\nnode rebuild/05-wheels/tests/verify_source_hashes.mjs\n```\n
 
 ## Source-instruction conflicts
 - AGENTS.md and WORK_RELEASE_P0.md still say the 16 generated images are missing.

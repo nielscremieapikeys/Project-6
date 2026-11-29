@@ -17,7 +17,8 @@ The assigned catalogue range is 095–112 (18 parts). This package maps those pr
 - [MISSING_DATA.md](MISSING_DATA.md): hidden/unknown geometry and required interfaces.
 - [TECHNICAL_CHECKS.md](TECHNICAL_CHECKS.md): performed checks, limitations and source conflicts.
 - [PROGRESS.md](PROGRESS.md): department progress.
-- [tests/validate_evidence.mjs](tests/validate_evidence.mjs): native Node validation suite.
+- [tests/validate_evidence.mjs](tests/validate_evidence.mjs): native Node numerical validation suite.
+- [tests/verify_source_hashes.mjs](tests/verify_source_hashes.mjs): native Node SHA-256 verification for all 6 original photos and 36 relevant V3 crops.
 - [overlays/](overlays/): 15 annotated SVG views. V3 overlays reference unchanged canonical clean-source images by relative path.
 
 ## Visual overlays

@@ -9,6 +9,7 @@
 - Numeric exports: 36 feature instances, 183 projected segments, 151 projected corner records.
 - Annotated overlays: 15 SVGs (2 original-photo overlays + 13 V3 frame overlays).
 - Source hash checks: 6/6 original photos and 36/36 relevant V3 crops passed.
+- Native Node validation: Node v22.22.1, 9/9 numerical evidence tests passed against a fixture extracted from the committed matrix.
 - Geometry created: 0. Approvals changed: 0. Locks changed: 0. Production activation: 0.
 - Remaining blockers: calibrated physical wheel data, rim/hub internals, tyre tread, brake stack, steering/suspension envelope and dynamic clearances.
 - Coordinator note: stale "16 frames missing" wording in AGENTS.md and WORK_RELEASE_P0.md conflicts with the later V3 prompt and committed V3 atlas. V3 SHA256SUMS.txt also uses escaped newline separators. Both are documented in TECHNICAL_CHECKS.md; neither shared source was modified.
