@@ -1,0 +1,1927 @@
+{
+  "main_commit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "files": [
+    {
+      "path": "shared/references/original/roadster-front-photo.webp",
+      "kind": "primary-original-photo",
+      "sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+      "git_blob_sha": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/original/01-side.webp",
+      "kind": "primary-original-photo",
+      "sha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+      "git_blob_sha": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/original/02-rear-quarter.webp",
+      "kind": "primary-original-photo",
+      "sha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+      "git_blob_sha": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/original/03-doors-open.webp",
+      "kind": "primary-original-photo",
+      "sha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+      "git_blob_sha": "2bb59552362194251c5258706001e6d870f13a9b",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/original/05-top.webp",
+      "kind": "primary-original-photo",
+      "sha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+      "git_blob_sha": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/original/06-rear.webp",
+      "kind": "primary-original-photo",
+      "sha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+      "git_blob_sha": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/annotated/front.svg",
+      "kind": "original-annotation-svg",
+      "sha256": null,
+      "git_blob_sha": "f29cd423a1da0c6526efb49e461ac431461a8268",
+      "manifest_present": false,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/annotated/side.svg",
+      "kind": "original-annotation-svg",
+      "sha256": null,
+      "git_blob_sha": "df44b8377c4e4b9f4bca21e5a94f925ae91c19ac",
+      "manifest_present": false,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/annotated/quarter.svg",
+      "kind": "original-annotation-svg",
+      "sha256": null,
+      "git_blob_sha": "2748a346301ac7fca38be64aaa3813daa13a61e1",
+      "manifest_present": false,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/annotated/doors.svg",
+      "kind": "original-annotation-svg",
+      "sha256": null,
+      "git_blob_sha": "b2f0dc48de847a0062708da000934ce2c514acbf",
+      "manifest_present": false,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/annotated/top.svg",
+      "kind": "original-annotation-svg",
+      "sha256": null,
+      "git_blob_sha": "a609091d092e7589240b3b68a8062494d678b645",
+      "manifest_present": false,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/annotated/rear.svg",
+      "kind": "original-annotation-svg",
+      "sha256": null,
+      "git_blob_sha": "e8f2d0cf4c7278e28214820b4a4aaf1997f3af90",
+      "manifest_present": false,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_01.png",
+      "kind": "V2-source-frame",
+      "sha256": "a5aa83f7ab2e234c5564309a7ae2a90d0e78f9cf279e02d0779916be411ced18",
+      "git_blob_sha": "c03cd9c112dcbc7f8bdceca51a70436e77fb8f0f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_01_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "6bb7b3fce1a80661a0b54fb5ff0520cbcf7a5cd39971c9c1cfdc288a7a1fc88d",
+      "git_blob_sha": "099d392db9cb6d023904a408d44917739b680fd8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_01_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "4ebb7d0676338d69c862ed7a81504fb17485d5882c6988ccb56bd82005acb61a",
+      "git_blob_sha": "5d0069a62f09bfe04eccb300914e2b3b5c762219",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_01_large.png",
+      "kind": "V3-overview",
+      "sha256": "b01e8b2f428a9d4e6814e6d121ea64e170ee979999787f8e7aad12c25716e2a4",
+      "git_blob_sha": "997d02f11c62226e6c5f68537083efda8a7936d8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_01_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "301daaa779d9669e47cbc7e8d8d94bfb840e0ca1804510ccd3f2e71f9e683f96",
+      "git_blob_sha": "8182796b5e9eb503586debcdc25bfccfff7835aa",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_01.png",
+      "kind": "V3-source-frame",
+      "sha256": "a5aa83f7ab2e234c5564309a7ae2a90d0e78f9cf279e02d0779916be411ced18",
+      "git_blob_sha": "c03cd9c112dcbc7f8bdceca51a70436e77fb8f0f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_01.png",
+      "kind": "V3-clean-source",
+      "sha256": "32f1c9220b15028549dd5f95fcfe922946d11e15a02955af9c04cc31f028a9e6",
+      "git_blob_sha": "c535b0fbe94d131c0da914e3047848878be351b4",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_02.png",
+      "kind": "V2-source-frame",
+      "sha256": "37ca89601dae78b180a500b42a27234bc8a4728ecddb2fa77917945be65f15ed",
+      "git_blob_sha": "733aef40e302a5c17cc2106956a2328c47361133",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_02_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "cddd52ed007a21e158edc316463cba75df7532deba9daddfedb00d3d21422afe",
+      "git_blob_sha": "fb8672a3a2f869d3d9a7a330e0010362265891bf",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_02_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "c581cbf4320de7f24c3311ae5b2f173aaa720bf0fc646b4aff0011aa89f72b07",
+      "git_blob_sha": "65bcd1f2cdbd44d739c406e4c18e292edc112671",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_02_large.png",
+      "kind": "V3-overview",
+      "sha256": "3ad0b51b906900316544aafecde8e909ea9cf74c074fb4dcbcf7aec11b76c2c2",
+      "git_blob_sha": "2e869901ae21da2dcb9985f7e6049e5f53b693fb",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_02_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "ba6fe2f9c576a2a00302aa9f34430473619fa708a27bc2f932b3b09ce1bbe1db",
+      "git_blob_sha": "695168028fbee7642f2f52af736d1448d62030dd",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_02.png",
+      "kind": "V3-source-frame",
+      "sha256": "37ca89601dae78b180a500b42a27234bc8a4728ecddb2fa77917945be65f15ed",
+      "git_blob_sha": "733aef40e302a5c17cc2106956a2328c47361133",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_02.png",
+      "kind": "V3-clean-source",
+      "sha256": "df511d7e00645e7f50372e86aa32b10191894f63b4d9e4846387cd3c66262c44",
+      "git_blob_sha": "78c67cac0c92404edc8f114f82e0feea901953b6",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_03.png",
+      "kind": "V2-source-frame",
+      "sha256": "3a953991c0f0357e9ca9e35575d541c6bee54fdab1beb4c7bb0f1e9dd6c1b007",
+      "git_blob_sha": "0795d339788fa39a2b3a25f8ab781de2ca603a78",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_03_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "e02efeeba78b6b4eede7dbacfd330cf70d5605861e4becd394ae13b4186dd129",
+      "git_blob_sha": "9ae899119dc7ffc55e2a4305238f258640023dde",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_03_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "6032b2f3be13af8e5f7def6fccc1a89c08eef63b04814b729cc58d7b31a10dc9",
+      "git_blob_sha": "6fe086f7a662471d178ace8b56a56ceef3580c19",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_03_large.png",
+      "kind": "V3-overview",
+      "sha256": "a53a545ae68506a75313729082dbffa32b85433e1212689a8940c69e615f9adc",
+      "git_blob_sha": "4b182073cc91d3c65d0b16fb75df6f0ee59746f6",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_03_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "bfee2835c594ae7bab0dfff8a6136f24b03084b92c68b1493616b8cdbdc10a7e",
+      "git_blob_sha": "1c47d1f743e5286249694b3b185828af303e2a35",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_03.png",
+      "kind": "V3-source-frame",
+      "sha256": "3a953991c0f0357e9ca9e35575d541c6bee54fdab1beb4c7bb0f1e9dd6c1b007",
+      "git_blob_sha": "0795d339788fa39a2b3a25f8ab781de2ca603a78",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_03.png",
+      "kind": "V3-clean-source",
+      "sha256": "1ad0c3e7eea8acc31fcc97937427b6357fbed3be28b0fbf64b72cd6c746a124f",
+      "git_blob_sha": "43fb80b9d2fe7ded6f11e49f4609ce7d525ef925",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_04.png",
+      "kind": "V2-source-frame",
+      "sha256": "4f9a680c57d251320662c918c4f19442114d6ad9e207e393bfa8ee825bdb7426",
+      "git_blob_sha": "d89ad4425eb316706fec02c43808591e1c2e5cc1",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_04_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "ce33e14394f600c2a2d29a8daacf07f6faf07a1384ec4bb8931c55498e57c570",
+      "git_blob_sha": "43b64f1728bd3ea7b77bc46f806e64b5e5f52f92",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_04_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "14a96dcf49035ad58750e927cfb3ad6e9a1415351d1b2ad7a5e0cca205d8fc34",
+      "git_blob_sha": "d2ec8f033588c147f670be6568657208a23c926e",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_04_large.png",
+      "kind": "V3-overview",
+      "sha256": "dcd09e12ea2be2a4647999107768f780e09bba31261ed549a0ae5caefe879084",
+      "git_blob_sha": "4c8fc2c9b0f72ee5465766dbba3ee1fc78b0e4ad",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_04_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "52378964c1930d0e8b38741d723fc4a10060c306c474958c7c9ca59153b3c486",
+      "git_blob_sha": "43dce67c1d250717fe98811e0a24c68d7ea25a7a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_04.png",
+      "kind": "V3-source-frame",
+      "sha256": "4f9a680c57d251320662c918c4f19442114d6ad9e207e393bfa8ee825bdb7426",
+      "git_blob_sha": "d89ad4425eb316706fec02c43808591e1c2e5cc1",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_04.png",
+      "kind": "V3-clean-source",
+      "sha256": "da706f0a0bc148890bd6f8ca19f5dcfd9574f1201521d18d4b59295d3ba01d1a",
+      "git_blob_sha": "cf2b79ce03ab55a08b67e259fd7a73ad039551c2",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_05.png",
+      "kind": "V2-source-frame",
+      "sha256": "0a6a6a6ae2333418088a4d41cb76300f2a64a359d45922dfe4f736aaf8a6fda3",
+      "git_blob_sha": "6cae56f08077c5b676e9aaa3a474b734b1af8286",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_05_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "0497621c6240aa436b8808994aac10fb273feb08eac6bd46ff73340cb41ab408",
+      "git_blob_sha": "3b85bf95f7851d3bf277a8ea5d1890ce8c8be2d5",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_05_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "79283c40b7ebdc4e2caaa3535867da9267a24cb14f5b335adf36213840dbd956",
+      "git_blob_sha": "7a995994f833123fbfdb7de3e8cc81bd1a73d476",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_05_large.png",
+      "kind": "V3-overview",
+      "sha256": "e593cb338432906753aa2ce2b6b3498d416c67f5fb07c032e43c3f3c0b79e5ea",
+      "git_blob_sha": "154286e68728209189710a1250ff41b6358e06ad",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_05_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "1f2dfe50fdf8e640a58b60947d4f0cee68d7dd2bfeb6bd0bcc07587d14f349eb",
+      "git_blob_sha": "b9a7bbf9c6ff0fae6ded0043322ea8309aa8a648",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_05.png",
+      "kind": "V3-source-frame",
+      "sha256": "0a6a6a6ae2333418088a4d41cb76300f2a64a359d45922dfe4f736aaf8a6fda3",
+      "git_blob_sha": "6cae56f08077c5b676e9aaa3a474b734b1af8286",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_05.png",
+      "kind": "V3-clean-source",
+      "sha256": "8c1549b8dfa574e91ed550af1993e17a8a254801abd9044a3586db2ed1dfc9aa",
+      "git_blob_sha": "a440b67d71808493bc8bd96e80b5a2b83c0660bb",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_06.png",
+      "kind": "V2-source-frame",
+      "sha256": "d670e408c700c07a69691fad7348a00d6b45deb489591d13fef6eecb8e03ef01",
+      "git_blob_sha": "bd439ee2d10f2ec78ecdb23ab538f5846a3d138d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_06_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "37c55c79b4e8f913f46300724db9396deee5f9856235b985ec860ac52bcdcc86",
+      "git_blob_sha": "8e79c6df726c8098acaf38619b2a16f225a4db95",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_06_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "6763ee82192409ead4ad3d4a91adf621b86dd741f8eba4e75310babdbc4b03a4",
+      "git_blob_sha": "9782ef4dd54b4d8f6bf57c04809a89634b142248",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_06_large.png",
+      "kind": "V3-overview",
+      "sha256": "20d15b3a957443d34e0219ec521fe3c6c9da0438a8e84dd85d0666ad583c2c22",
+      "git_blob_sha": "775b49f58ab51b18425231ceab0a0733f275e2a0",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_06_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "e2f45237183a9f1af70de9d31bbbf7bd9b5a9e223d6ac06bb02c35b9de76ba72",
+      "git_blob_sha": "8d9fe6760e7106b6ae58d30c9cd9a04b9aeaeafa",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_06.png",
+      "kind": "V3-source-frame",
+      "sha256": "d670e408c700c07a69691fad7348a00d6b45deb489591d13fef6eecb8e03ef01",
+      "git_blob_sha": "bd439ee2d10f2ec78ecdb23ab538f5846a3d138d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_06.png",
+      "kind": "V3-clean-source",
+      "sha256": "956713bc31315824b4b6a662f05bc806630ad25acccecaf0896aa494310161fd",
+      "git_blob_sha": "9fb1c871d4a4712f806e3d04e5fb4e754756a732",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_07.png",
+      "kind": "V2-source-frame",
+      "sha256": "2b7fa5c5d303d06b41a57e4af02070e9d10395db7570c8aa3c98fc5777aac9c6",
+      "git_blob_sha": "59948a82c31ec0ecfeb6106dd8b5e1f58ade9941",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_07_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "854c303cd0033292eed5f98a28835f4618b13c29007be7a29cbfbfdf8734efef",
+      "git_blob_sha": "58f89d51a896553b5c7a7c58a31be64063158279",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_07_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "e0c23c8d87a8be9d481cc0f774e7273d456b0c859b6dbcb23c060558584a0dbd",
+      "git_blob_sha": "7eeabb3594e16bedbeb9a3a50bcf53c8a30571c3",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_07_large.png",
+      "kind": "V3-overview",
+      "sha256": "a083739feb4f448c7b6dc46954601ac95c03918899cb9826976738d1e15de2dd",
+      "git_blob_sha": "0c9c6e0355e38fa07515119d793d92b58caf331f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_07_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "35914685482d95310898e2f8bfbcedb7c5ae829e2297f559509c66d03d083cbe",
+      "git_blob_sha": "3fe5c389a8a6b8b6fb79d235e21e9983178c2233",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_07.png",
+      "kind": "V3-source-frame",
+      "sha256": "2b7fa5c5d303d06b41a57e4af02070e9d10395db7570c8aa3c98fc5777aac9c6",
+      "git_blob_sha": "59948a82c31ec0ecfeb6106dd8b5e1f58ade9941",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_07.png",
+      "kind": "V3-clean-source",
+      "sha256": "b788a8bbe84f09ed2469c51f1bb129923ffcfff859bdf253d81634d323f353fe",
+      "git_blob_sha": "e9b81d0755d9d9e4fad69f50a6b81b2ca860ce01",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_08.png",
+      "kind": "V2-source-frame",
+      "sha256": "94f891fd61a4616719ebf9825abc16ea518bddf450a9a617b7e53c2047406890",
+      "git_blob_sha": "29b924d0296261ca84383651852170f55310ac03",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_08_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "b498cf59d7461078adaecca88c460612058c3b227bf0d0891b04355aac9e4307",
+      "git_blob_sha": "cafb255caea27e62a287909db49fff8cd9cb504b",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_08_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "3d4f9cab585f0ee75fdb078faeec6286a5e37e013cdea325417d11a78e2d1474",
+      "git_blob_sha": "66c978d7f61a4617f6a8ea66a3ac38268c7abff5",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_08_large.png",
+      "kind": "V3-overview",
+      "sha256": "25add329b9f5df8147425fb6111ce6f4a911e7f6a08ad8b6035be8148b192e44",
+      "git_blob_sha": "61d42b4e7a841a92fa9997512de4648e1ddd7f80",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_08_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "a7cd05e2ed73d4c78e662b31e84f98eadb9321de350151e1ae32dd1eb13a951d",
+      "git_blob_sha": "91e6a83dafd1aedd7299f6281b8d5d1312f86714",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_08.png",
+      "kind": "V3-source-frame",
+      "sha256": "94f891fd61a4616719ebf9825abc16ea518bddf450a9a617b7e53c2047406890",
+      "git_blob_sha": "29b924d0296261ca84383651852170f55310ac03",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_08.png",
+      "kind": "V3-clean-source",
+      "sha256": "809f5362fc4e5d57a912d776bd5422f8bde957753984a82660f5722b3ac18a8a",
+      "git_blob_sha": "8d219631014ac52b3d0386db02484f1f5990c2c0",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_09.png",
+      "kind": "V2-source-frame",
+      "sha256": "c51244a64c65eb4c143ab0b2ebca1dfb74f3c76a06167f4da44c268a5e866253",
+      "git_blob_sha": "a18cb8184d510870379f07f2d31e7b2ae9d13d2d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_09_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "1b15e708f94a95e32e0538f6cebc1eab99478633aa4be316d28361975c2da26c",
+      "git_blob_sha": "5909ed25e13e852ccccb8b03a356df2c1361e1b4",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_09_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "740e261112d85fdb861e444b74bfcc60ab2b308b7630541b6d1de36521cf818b",
+      "git_blob_sha": "8ac93b7ea91f376e4903d9cc9cdc0ebdcfb2d467",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_09_large.png",
+      "kind": "V3-overview",
+      "sha256": "36ff7ca0a434bccd0c227c450eed9c07af7eefdd6d2d6a5f27592f0a333a6621",
+      "git_blob_sha": "33483271f4efce58c874dd898ed5ee743a858cd8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_09_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "51f27c28ad2c30ccdf34e7d2285ad19906401ae38758efdcdb0ddf444ab3da9c",
+      "git_blob_sha": "eaad5b63239b30b9270db45bcfd206b0c936bba0",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_09.png",
+      "kind": "V3-source-frame",
+      "sha256": "c51244a64c65eb4c143ab0b2ebca1dfb74f3c76a06167f4da44c268a5e866253",
+      "git_blob_sha": "a18cb8184d510870379f07f2d31e7b2ae9d13d2d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_09.png",
+      "kind": "V3-clean-source",
+      "sha256": "f359b42f40ad4a8b066f788a3757b2fe0cd72847fedb696f47a168a36dfef81a",
+      "git_blob_sha": "fa7cde8ea4b862b849bd4ac1719a475b00e16b71",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_10.png",
+      "kind": "V2-source-frame",
+      "sha256": "6dc1de4a53538456a20f6f449734798d9ddd2518629ef664fa0b9514049660a3",
+      "git_blob_sha": "ac6d7ef4cba8a510d8a07b17c3c4cc0bde963f76",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_10_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "8fc08711117729d009829bbfa8c7bcc8017305a4e69afb19524eed6fb758362c",
+      "git_blob_sha": "d898ca61eb5d62951bebd7a2e66240e107cd7540",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_10_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "d012695055b0bbc3854c3dfbbc34799ee138a4c43eb5401e421847e7a8564772",
+      "git_blob_sha": "d59605369a1e66f7878f9ba931ea0d3667644d3a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_10_large.png",
+      "kind": "V3-overview",
+      "sha256": "def53ffeb3116d115170fd27e500366dba45c0d9ffc8fc5fa11d3afb4f4956ac",
+      "git_blob_sha": "251263d04691282c42d2a1855c56716795e15430",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_10_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "d6deef60305bae021c5d2e6fbebb321d8ef1a0e2d57f9ce3295d9c6f5eee4f72",
+      "git_blob_sha": "4a0309cd8461d21cf8eb057e0b5337d06d41fe56",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_10.png",
+      "kind": "V3-source-frame",
+      "sha256": "6dc1de4a53538456a20f6f449734798d9ddd2518629ef664fa0b9514049660a3",
+      "git_blob_sha": "ac6d7ef4cba8a510d8a07b17c3c4cc0bde963f76",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_10.png",
+      "kind": "V3-clean-source",
+      "sha256": "a3cfd0bb70fe0ae929651ee5a025b917b9272bafa6c3b7ab920482207fb6548c",
+      "git_blob_sha": "01c874377dc5af22766b3536f5cef0a6cf703ee6",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_11.png",
+      "kind": "V2-source-frame",
+      "sha256": "750f4979e476a3f2c26b02444fb27082d2ee8e51ffb956d261d827d141efa636",
+      "git_blob_sha": "46a66bcec6e7e4e3b668427fe3a2128791965562",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_11_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "bd9c61937788a4821eb1bb8dddda010742d2eccaab66dfd296132b4780d282b5",
+      "git_blob_sha": "5d3548ea6bf130ada9a9168236f3c691f95d7b7a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_11_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "46de8c6e33c9d589d896314e6726e3e4e02bd5579cd35bc3245f2cedb54ba9e6",
+      "git_blob_sha": "068b0bbccd69a29d08e341569acf7930aa7b8f20",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_11_large.png",
+      "kind": "V3-overview",
+      "sha256": "13c7531a35924ea66a89ce98db7ff8d704a5ce81f6b6fea77213e65ff1dfab10",
+      "git_blob_sha": "9f04c541e3c87c0612af5fa7894e8722805982e0",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_11_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "7e2133503bc4e7ffb2087898fc545fdd3a915807b479a819ae2f73383587ef88",
+      "git_blob_sha": "2df7ebe33e16b71436506f84fbaede4132c0c04c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_11.png",
+      "kind": "V3-source-frame",
+      "sha256": "750f4979e476a3f2c26b02444fb27082d2ee8e51ffb956d261d827d141efa636",
+      "git_blob_sha": "46a66bcec6e7e4e3b668427fe3a2128791965562",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_11.png",
+      "kind": "V3-clean-source",
+      "sha256": "08ad3033d6456e5714afd795945c47740986e5ebd1b4e3686aed5e6de86eb943",
+      "git_blob_sha": "cbe0a05c98dfd83be92fb7de75ee8d02c3d6fe1d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_12.png",
+      "kind": "V2-source-frame",
+      "sha256": "8d82229902f4826b80b77e06354894f0a0144abbb9d2a60f27014f70937933b1",
+      "git_blob_sha": "26a1b6f14ab3ac219f15d722242c41a2ae32409f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_12_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "696c91d7f414d4e7dd46fd8de4c5a4609a63c91fadf9f984b7b7da68ee96893b",
+      "git_blob_sha": "80db9dd84d4d05c7af0323648fac7f7bb00bad33",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_12_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "ef9235ae6a651e54330cfb2cb48af37d555a6602af322cc0caa82e06c8cecca4",
+      "git_blob_sha": "0465e1eec01ff62fa6a2a5c9cb47ec4466cf7af8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_12_large.png",
+      "kind": "V3-overview",
+      "sha256": "4dbc80522288fd7c6efdbde64834b5b4db76f6b30a1c18411bdbe3d1e0dc8130",
+      "git_blob_sha": "1121141f82de41d21f0048f71e9a8f8e7c98ab77",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_12_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "6b4b5faa40416f5805ef8289da4623808c73b80b97cac15e0f43149c13c1fd58",
+      "git_blob_sha": "70ef6b1962cdbfdd8904a9cf422c0f4075be1b6a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_12.png",
+      "kind": "V3-source-frame",
+      "sha256": "8d82229902f4826b80b77e06354894f0a0144abbb9d2a60f27014f70937933b1",
+      "git_blob_sha": "26a1b6f14ab3ac219f15d722242c41a2ae32409f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_12.png",
+      "kind": "V3-clean-source",
+      "sha256": "ffa1e25bcb31ef387affb7f30f91386a6ff59f3cad0ba7a5bafda9a5bc0e1d94",
+      "git_blob_sha": "fe7bcb397459fbbfe869d1f0605e62b765b0329a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_13.png",
+      "kind": "V2-source-frame",
+      "sha256": "e9d0a772769579f02fed8a8ce260bec94955351216309f2a20a810e94833627a",
+      "git_blob_sha": "daf00f789beb69068b31f150202649763da4c1cb",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_13_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "0a3e77d08654178428712a7640e074ff09280d512206f9d1f1c4e25e2ce589eb",
+      "git_blob_sha": "dcb1d0aaec0060e10240191450e8701269465915",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_13_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "22b1232ade1b4c46806692f115798839b5823ecf57c918dd2f6e808e8765b717",
+      "git_blob_sha": "26b6fad863ae920a00bb2fc2f5dbe16cc8e93116",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_13_large.png",
+      "kind": "V3-overview",
+      "sha256": "929a88ec97463cbb4a796303050190eed696c0645affea1864f06409130379df",
+      "git_blob_sha": "24405b9016740728dccf7d45ec40a58c91c220a9",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_13_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "243bb8d18335175a6d3b710559f93409d666d5773733a98974599e9cbf0e8476",
+      "git_blob_sha": "46e5e05e06d67f4f9aa82cf450e2888bf61d258b",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_13.png",
+      "kind": "V3-source-frame",
+      "sha256": "e9d0a772769579f02fed8a8ce260bec94955351216309f2a20a810e94833627a",
+      "git_blob_sha": "daf00f789beb69068b31f150202649763da4c1cb",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_13.png",
+      "kind": "V3-clean-source",
+      "sha256": "43094385cd0bb6009b19d4a3338f77e981beaa67e0ba639bb933b580599dd919",
+      "git_blob_sha": "ea598febddfbcdffdb439d010066bdf205cc9b7b",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_14.png",
+      "kind": "V2-source-frame",
+      "sha256": "ca0cc6891d7277d26941523de535bc2d1a1f311c0092eb2ca6acf7cdf1b920ac",
+      "git_blob_sha": "59e56f360bb0ecb3f55546e8ddd460696f751475",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_14_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "8b0daa3f8d1ac16f298dd189a151d6ee6bc9b2b66724ca7f06b362bca2f4deed",
+      "git_blob_sha": "3889f6119cf30743ef2bd9eef015703a55afc9f4",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_14_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "caa3bd9a8b49c0a0fd987fe2e321a2410e835616bb57c1d44cd3c954c8194ec3",
+      "git_blob_sha": "4d3fd5af5944eddf0df5354044534e644dfca26e",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_14_large.png",
+      "kind": "V3-overview",
+      "sha256": "8eb92ec2ab3fc0216514a94132a5307b5136c4008e613e8053fca37c1b536e1d",
+      "git_blob_sha": "2b2b2427bd409036a2583d0a09fb206c67f3bbbc",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_14_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "958f2a92f0db765b126d27982faa70e065fadbc1e2dced9813ac3f446532b7be",
+      "git_blob_sha": "3c2d13e145265a57f74de69540a3153aeb2ac5ba",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_14.png",
+      "kind": "V3-source-frame",
+      "sha256": "ca0cc6891d7277d26941523de535bc2d1a1f311c0092eb2ca6acf7cdf1b920ac",
+      "git_blob_sha": "59e56f360bb0ecb3f55546e8ddd460696f751475",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_14.png",
+      "kind": "V3-clean-source",
+      "sha256": "316b448a0d6bb5f921c7ccb8f68563b647196441f6796185b589d398fd2b7dee",
+      "git_blob_sha": "a892bcd4fdb53c58306855d407c95fe47af98fe4",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_15.png",
+      "kind": "V2-source-frame",
+      "sha256": "2f58b0898665d877146611e3af8f56910e5123d4ec0d74ddd85e5834699729dc",
+      "git_blob_sha": "50ea077ff7c8a33279453e80867e874b81551cae",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_15_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "4e9cae241523e999ff9cb720d43c32ccc5af4c6227e2ce97a32a5bab20758d5e",
+      "git_blob_sha": "7ac86ef11dab3e411172de3a8c3b088085abc6b4",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_15_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "47f8551833daa4036f7dae1217c0c4b2a62dd508bd9609ad6cbb35f2f06ca39d",
+      "git_blob_sha": "69e3a1a45339e6a86eab7b0b04a7f4f2e76e0ac0",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_15_large.png",
+      "kind": "V3-overview",
+      "sha256": "b8efb57babee44c49f437de0ce1444dd3453e6dedb3a13930ca7469d75dce7aa",
+      "git_blob_sha": "6e951965f236a21432cd53157f15e8fc4ce7f118",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_15_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "52ebe2280ad5a8bc82b57b5405531bfac61fc98534a92b90f77d771fa26829ec",
+      "git_blob_sha": "d6d553a5ffd2ba6750298830ae8fd0ed19d03ba4",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_15.png",
+      "kind": "V3-source-frame",
+      "sha256": "2f58b0898665d877146611e3af8f56910e5123d4ec0d74ddd85e5834699729dc",
+      "git_blob_sha": "50ea077ff7c8a33279453e80867e874b81551cae",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_15.png",
+      "kind": "V3-clean-source",
+      "sha256": "e70a3adb67388852c2d3788361a4bc6f7e19cb06606ed0ce637047b66191e6b7",
+      "git_blob_sha": "60883f13291874be166134c6e79749bd871cabc6",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/source/frame_16.png",
+      "kind": "V2-source-frame",
+      "sha256": "4fcf639afad570ea363e6cc3e062529bb389f9af442ff50b63626bc247615c35",
+      "git_blob_sha": "1f7360fc5c9173061c0d626f9cc3b875e115d5b7",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_16_measurements.png",
+      "kind": "V2-measurement-sheet",
+      "sha256": "63450e04db025bd6e792878019ce1e0e77a31c0b51fae5ae47a831c8817e5b5f",
+      "git_blob_sha": "f2a4c28fd024942394928bc06852ec6d57e96a79",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/angle-atlas-v2/frame_16_angle_details.png",
+      "kind": "V2-angle-sheet",
+      "sha256": "444522c3c54af1f041bffec788c491f868bce214b34546edabc7d06413c640c5",
+      "git_blob_sha": "b581952226a891a0aec4a583f66229c399a27b86",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/overview/frame_16_large.png",
+      "kind": "V3-overview",
+      "sha256": "e56ee177befead0c6098a0c6380c2fd3e419f4213a81c656562b6190b2eca825",
+      "git_blob_sha": "e9112419b4139dd22c4f25ac328e19575fbc6eaf",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/component_sheets/frame_16_component_visibility.png",
+      "kind": "V3-component-sheet",
+      "sha256": "acbfaef1a70d6c226a6af9373142b886bdf7c54573330fa270330d47fb200b90",
+      "git_blob_sha": "86bf2efd5b7935e866e25bd1bfc5474f7d33d5b3",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/source/frame_16.png",
+      "kind": "V3-source-frame",
+      "sha256": "4fcf639afad570ea363e6cc3e062529bb389f9af442ff50b63626bc247615c35",
+      "git_blob_sha": "1f7360fc5c9173061c0d626f9cc3b875e115d5b7",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/clean_source/clean_16.png",
+      "kind": "V3-clean-source",
+      "sha256": "4ad236f2b1076891b65a007a756e65327b93185b76088af1b92b466e9a407914",
+      "git_blob_sha": "3bf6f5e7b042549f58123882ae0d33b4c55afee1",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_02/13_SHOULDER-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "db834aa0fb34bb5c0adde65939516c44acf68631e852fc768d0334857944add4",
+      "git_blob_sha": "5656a022924e25737d6dc28cb5b74e6d4e167371",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/14_SHOULDER-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "38df6029e7e7a514e6476b37ebe40f1a3b7558ed0f35e23fdb7c111a1927b385",
+      "git_blob_sha": "f190e042ff30965c40ba7d4e8aa3f4761ac9bceb",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/14_SHOULDER-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "e0c08bc47ffdbf3349c0b2fd22f94abe29d6c79478c97db709ff92508c082189",
+      "git_blob_sha": "ee7b77bf51ca908c47f402ddc58fed0ecf9a5d3a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/10_SHOULDER-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "74ea7e23e5fb6a53ebbe5357589e040e04df913144f5ccfbcd978e0f75ad1d7a",
+      "git_blob_sha": "e05b8ab72474c7b3db2c0456bfe610a0ee10b569",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/08_SHOULDER-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "5ad81f3676265e173bc877e64e35e16f83a4b45cb1a3c3de9e5433d4816bfded",
+      "git_blob_sha": "f38051ef0c7be8007f4703664cd205880ee3897c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/07_SHOULDER-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "ed805feffcafc9f41749813b79df8280a24bf4c098f28a0384e1c5588d3c0196",
+      "git_blob_sha": "85548df6f7e00cdf5ad6c546437bf36a099430fd",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/06_SHOULDER-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "b167a14be10a687bbd0f3c91017f69c2a423884f17e7e60613b2e8034e5896a3",
+      "git_blob_sha": "0cdba467df971eccb8b0a1de7226d9d02b1d2330",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/06_SHOULDER-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "af2eb7b6bc60a8555b843682ccf9d6312360b0b46594021a67a56d82dbc75fe1",
+      "git_blob_sha": "f9d82d8de1c7b96b9fe3a87b8d079440e6a6d48c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/07_SHOULDER-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "6772c607d793dc36d712bbf34a1a39b76d5913c59a1135e84e8cc26cc291c0a8",
+      "git_blob_sha": "168a34540d19642bb6015ffeeddb4f78ad6b59b5",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/07_SHOULDER-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "fd09c7d7fb5bfda1fa5dfe57b99794f811cbd695dab9af8173b955249ab56f3c",
+      "git_blob_sha": "b6addec83d73d63de7be4377286dc6277a6585c8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/07_SHOULDER-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "a513059511ac1cd16be0826ea46028eacb922a9552dcfcd125a5a2541af44a53",
+      "git_blob_sha": "b2f99f7a8d18076766ee4d83f40535447fb86962",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/07_SHOULDER-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "a753a6f9fa568fe5198ffeb5569171199ba6172d9b278ea6e88a9ce84883e2c0",
+      "git_blob_sha": "6d9dddacc6fb0d6c4e9b3400c9be7c08453975ba",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/08_SHOULDER-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "aaa54b1bd25dd21abfc1971cf99af90495b6738f9a5be4bdd83126811d369c51",
+      "git_blob_sha": "b51cd5096223815bb88f0b70fc8871f74a9e564d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/09_SHOULDER-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "e0887be37ea88d5452e43903b4e18af6fa06b66a80ea2419fa34b13490575168",
+      "git_blob_sha": "0636245a7da94f005f47cb9a47cbee1e2a04c692",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/09_SHOULDER-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "ba756f5418b13e573619e09b61e5044b66c27c14e99957086b09295b81ec86f3",
+      "git_blob_sha": "f9b92f9058587a5d7f12635479f960fdd7b4b950",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/10_SHOULDER-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "2bebd0e89c81b40f27f1012aa6396deb16ab64683c0b0ed5fbd7376d097e9d2c",
+      "git_blob_sha": "5099cb2226dc3b38037bf52633a3b2e89bfa9d1d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_16/13_SHOULDER-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "5de2772450c05407e15fa4c8d1bb70a5945648f3aa9be85debe2997ec505211e",
+      "git_blob_sha": "8e39be82f4f2585c558f30569019914010fdaccc",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/17_ARCH-R-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "8fe3077d294f36d23e496edeec0992ef7a8a82d4a21fd9ef4b7f8b0dc601bfb2",
+      "git_blob_sha": "bab07dde6ae6936071fe758e2344e58cb9304a84",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/17_ARCH-R-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "3e65d6b1f044f3e13c739e732e8135d9f324de224e67f5bb71d3bccaf8c7791c",
+      "git_blob_sha": "8adf1192d297fef5ae006aca911734980f206abf",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/15_ARCH-R-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "6d0909a433c18252fdbb14d07e1c59702b4600a0c34c26f5dd7a76dd9efe1b6d",
+      "git_blob_sha": "628b5151665ad0651d7aedff80001b0b82f02d44",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/13_ARCH-R-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "10f99a20383445d2470a2ee6671a4675070a07cd6d98e48e567fffbd9b0b6d61",
+      "git_blob_sha": "98db319bf97fbf9af2443c2ed4a6c2904c1cd8d8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/10_ARCH-R-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "fa2fe9605fb0c90c88f40400df32c82adb1d89fbd4740e326bbba3e326169ead",
+      "git_blob_sha": "59475562ba1120a1cc1c6750e5e86b751bf5cd4b",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/14_ARCH-R-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "b633186294f7843a8be0cc6f884155fac4327065d94e4117dc091fc5fcac8914",
+      "git_blob_sha": "b76b8ffd1af131f017210015f479d5d90f4a9c0c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/18_WHEEL-R-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "65622a5cad692c0a94b80e347cfeccceac0e57371f54e518bed446791c2360a5",
+      "git_blob_sha": "d57a4f7480335c1690cccf6b774168e2e34a01f8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/19_WB-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "bff89c6e7e242351f99178398349c09cb996ff40580a9dba6b0fd82e34a35347",
+      "git_blob_sha": "e695db6333121d9547933838cfa810253d02d18c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/17_WB-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "54a24b1dfd975c4a97b102c0a7acb0194a749fb2043e87e8864f488c0465b64d",
+      "git_blob_sha": "5d6f5eb1485d609cf43b7c7002fafbe676e4d7a4",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/17_WB-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "69b1f399361a6c0b07a9235a5adcd06a3f517d1b5923fed81ff0080fa5847b3e",
+      "git_blob_sha": "334416aff5f4b48351a56e65e14a7dcd78594749",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_02/14_SILL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "52046b86fd663b60abb38f551b5e03f5c67aec8441187745886369cf1ec5fdee",
+      "git_blob_sha": "122ccb64ecab33e388ab73d6464d9dc3e4a20b85",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/15_SILL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "89fed80f07e96b3ad6f4934fb7b87b7bc1d40f1826f71a541bd4c59cbc6b6c17",
+      "git_blob_sha": "18466e15f13c45673cc448c57f27b414526b5008",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/15_SILL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "ff67e4d3ad11d0b095fb4c41bb505b90a6d6d7c01ea67cc7fe930ae0425828e9",
+      "git_blob_sha": "65b2cb278249f56a5b91feb9120169c485c30e4e",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/11_SILL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "3ddb6f0e3311f8337af9e98ac2eca6db247c8fa9f6a79c734b3d2ad9e312b60b",
+      "git_blob_sha": "1921022fc8840ab7c5b97517b219b9f791f4439c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/11_SILL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "f122c539a5d133bd4f193f6123eefdc0c89dd35f6e8cfad51601b1ef68338578",
+      "git_blob_sha": "6d05a4210192e3f52225aabe897d5713130d0f9c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/08_SILL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "7a4aa1cf9250c0c1c4a8e966aaa9badc8eea81e51202d05c66fb7147ff22335e",
+      "git_blob_sha": "9b0a3c71f1bde64de65524eab945e8eacff53a3e",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/15_SILL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "720f7d810f20e5c4ae6fb0041c8e2ee62908444e76e09226865e7d827d77a1c8",
+      "git_blob_sha": "287ed991e5a90a32f8b3f93949bb644a14fa6d59",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/15_ARCH-R-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "314dac2750e4d877544d4261427cf1606d32c9c736f592251f1cfb81102dd273",
+      "git_blob_sha": "9faf868ea317d00a0db98c2993a195ba84e46fee",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/13_ARCH-R-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "1d67b11d4ed477da3c883f02092b8aad6316bfc95f036a9c100c48d152d91805",
+      "git_blob_sha": "4309776dcaa429b158a33d32e04eae408dc491e8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/12_ARCH-R-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "5c0c262aef009fed59958f030cfa2b7a2fab6d71c4c1b932409242b1cff75e64",
+      "git_blob_sha": "1882a857d0713d6e72e258ff3131f3451ccb1e95",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/13_ARCH-R-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "89e460ae421c293704365b3267bf4fe4cd98c4ef3180d069d34c4d864f25f40c",
+      "git_blob_sha": "0051ed5bda7c9fef406a02085d97e61bd1be166d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/12_ARCH-R-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "7ca8280f5f88138f8c894262928cbd9c3a5e6fea8b5e98010ecfde21e01671d6",
+      "git_blob_sha": "fb4e80636ad540c28a6f41151ed15a5499739dc8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/12_ARCH-R-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "7b379d3a6917c91c561d2d1e2aeb403aa9ea2e6460f28cc7f409dff1249d7988",
+      "git_blob_sha": "04b6eeeecc4973611c32834aff5816efd242cc95",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/15_WHEEL-R-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "edb518003cfb25d56ec76148c2f5565c003ea2a0074378e7df4e316946dad3b6",
+      "git_blob_sha": "26e434e58886f6b4c466ef7f80536a3eca617ebc",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/15_WB-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "2a4e76ad2edea61010c7fad598aab17ef34410cbdb0cc9639bc870fa3146e1fd",
+      "git_blob_sha": "7d51dec0cdd3ce6805ba1c195accebe562784f2f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/17_WB-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "08b6a5fa316d491d32600319a69580b26a59e1b778f03347ea2285726fefe5c9",
+      "git_blob_sha": "6cfb8ca3041cc2a82ab23752569a2d3eb3a177bf",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/17_WB-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "2c03afb12dfb3f8a8d9ae331760310d35400b9bd3bf40e1ac4778a30742bdfe0",
+      "git_blob_sha": "4b52e543eabc523789199e5490b684d7f5901455",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/18_WB-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "03239e35809fc6d45c9ee5823b1df0e2abc23555a4dace3b9d59e0f1f22d5f4e",
+      "git_blob_sha": "a7bd169d314f0c5c6a4a69ccb6d65514db78f41e",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/19_WB-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "c11451a553cdefc53c655d5f0b4dd95fb5a27402bf39c69d25bb4b164f51f8a7",
+      "git_blob_sha": "129e2f667394050866c4decee0e1796781753b05",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/14_SILL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "0bd8167966798f0e5173a2c96b7261231ea6cc8de9cba92c684681f9ebb01e53",
+      "git_blob_sha": "7a6f44ca59ad76062f3f8524d4a071e942e7ecc2",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/12_SILL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "4d3694be75c078c18d46bf3069376e1da680a6ad08224e47ecbb6376807c87e0",
+      "git_blob_sha": "581f91608169af11eef4a82288cd319cd5cdad88",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/11_SILL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "8ee34349b902849296ac7edc8f18fb425a4c32f862c94a74be0e4dae5f649ad5",
+      "git_blob_sha": "7c973203ce6c8e5827862fcbdd06db12c3d3f11d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/12_SILL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "96aa3997b98a3716b13ba9387c50eec54ad86ebde19768777b309b545980112b",
+      "git_blob_sha": "cb9d149ca36ae4089f6c9afab6b311263f8bfb0f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/11_SILL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "81b620af95dc07441e9bbfe072e6e84b4a28fa59831714b29b16f6db052ea4a7",
+      "git_blob_sha": "e3d97a280f54282179c88993cabd555bb70a72d5",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/11_SILL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "0ee85d9fb881271005e5a51896a25f27e1c4b029a05e01c236b0d89f5585b361",
+      "git_blob_sha": "265352fc805ba1ff91204887e262e13106fcc345",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_16/15_SILL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "11383957f2ce22b7473645df65cd73527ec267dc97988845731d93bc8b1a4c9f",
+      "git_blob_sha": "1b260202023f667953bdc9457ce8e954149b93c7",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/12_FASCIA-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "08fb29f221296c2be12979477b2e1f9a1327f395ddb114bffd6e1dc45c91c08e",
+      "git_blob_sha": "0b2d405bf12a4494401efb89486d8a7c1a34b1f2",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/09_FASCIA-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "effcf8b01ff646b52df35c4a848c8fe04ba91e6a81a9bdd20a65cd7f84c93c4a",
+      "git_blob_sha": "7d59a2f3f89f6586ebb9a4fbb2c3890174114888",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/09_FASCIA-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "8eb8bfa75ab18c39174595cb93307756b53a6b17e2ab2bc225193c43a291e946",
+      "git_blob_sha": "ca04cea153e928eccf084ac33558a3641adfed16",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/09_FASCIA-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "9a268f4eb330dd965b299e73a011d48900d6a018d0336a98edc5f5138cc5f70c",
+      "git_blob_sha": "fe5991fe2168411a7f6e7a95869da63415897e4c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/14_REAR-PANEL.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "ec00512eb14ffb4c4a6591ce92801f529d2dd0efdbee3fc2234fd7960893b1f6",
+      "git_blob_sha": "103e28063366381980923512f9b58430df0aece8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/11_REAR-PANEL.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "44f5f5d41f854868caaf73c255c16d49468b5391515aa05f9ce5c0f1d2b544a6",
+      "git_blob_sha": "73b887e966d5c6de0e8f6d4d84b4b49b7080d70a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/11_REAR-PANEL.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "88e7ffac2fdf4935d8e3830af0e478437dffdbecb1a566dd621734464a126ad9",
+      "git_blob_sha": "8f5f8af9bf92635d965a55682eea6b7538225b8f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/11_REAR-PANEL.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "ec542773325b72da6e96bad3e7326da159325f44044078ff509669dc8fd82c11",
+      "git_blob_sha": "40577da90dd28f79dc09597a4a59a9fbf0ec212f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/10_REAR-PANEL.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "a999da34e923c08d6848011b9ddba6d5c39cf71a20fa37c3ff7c1756c8c4b339",
+      "git_blob_sha": "88aa8ab4e7e800d8a6b01b4cd02ad5f9de3d0265",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/16_DIFFUSER.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "afd7db57b7651facdb6e8d0dccfa10e58225c5bffd11542761e37dafecb79fab",
+      "git_blob_sha": "e153635f5c960ca704d22583127b14bf71842251",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/15_DIFFUSER.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "4e34261d95893fd2090a616bf9b98326c7bf97dc7b52249cfc4d3121706a13fa",
+      "git_blob_sha": "45ace744a53dd7ef4a951042237bd93678d82129",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/12_DIFFUSER.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "a0394b9f63d9cd319cb2b4d96b8c3a678bd14e79bfbd552e40a7feafef043a79",
+      "git_blob_sha": "b531c43c16fc33e5eb06042166fe4db10d80593c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/13_DIFFUSER.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "7354cebf346083c1a3080144d3b114e9a2a6fdc4b5df2dcfdb77e930e29c3473",
+      "git_blob_sha": "ce169e32051c4c92fe45f0ef5de0c798d7ddca7e",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/13_DIFFUSER.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "d273c40208eea18ce8c02e701e0657ff6e4cc8df7d64a480b8a67c2003058362",
+      "git_blob_sha": "9d0fb994cb473af16a7eb34e0bf2c009591d2749",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/11_DIFFUSER.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "2430928614860b6565712ede4fbcc77e0b1cd1dd92b1780fdfb86e83467346c5",
+      "git_blob_sha": "aff6efb79a3d69371eb108db689100c35920d11f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/16_DIFFUSER.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "9af2e9fd866f5ebb840e4d4b664e19012af18345763f4d921c33d32912f1b884",
+      "git_blob_sha": "2c2deec34b35e3c4998b4db21d445bfd22f7442c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/15_FASCIA-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "af110355dfcb6342328ebf38246a111e75b60ff75ca9f6ea9058cba3157d1132",
+      "git_blob_sha": "265e591681e47cd5cf3159f03d84dfc66014e281",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/13_FASCIA-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "42bb301e223c8a9140e53ea08deb00bcf09d137ecb4abbd2e2114f2f782dba80",
+      "git_blob_sha": "9d89420311c457c66c3ad26cb9cde7bf6d676070",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/10_FASCIA-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "040e3e278922f72ca80ea215228bf79a1a5b37cb6a98a775c94be526cabba2c1",
+      "git_blob_sha": "1466cb3ef4ee318dfca55d6b1dd965d2a4585365",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/10_FASCIA-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "6fae9ef7d5f58694d8576b6aeaf2d07cca94e69fcb0ddd3ee7cfd09dc9bd18c2",
+      "git_blob_sha": "e581b7d963f0c2a479f4354a735e8fae8b438ab7",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/10_FASCIA-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "4597040028cdcb023f5a9de049ded590f54b6623d3b756bfd9f3459d8558ad28",
+      "git_blob_sha": "73f3d7d928963d5704041abb12004c582c2f3ffa",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/09_FASCIA-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "60eb09bfd44d43cafa711ce2637085b3cc26fbd3ad41a3dc056fe33c7bca5e37",
+      "git_blob_sha": "05e93209bd080d6827fa89a0b84300e3a0bf8e61",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/15_FASCIA-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "fcaa6c5d2af9ea7d08ef7d3e3d49500c08c193194818309299fb2c7a5d4c9c8f",
+      "git_blob_sha": "1eb2872dd6d37fd264f55b2a667673f6185066e6",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/02_ROOF.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "865cbb5654ff9c91f28e6d30ceda80d43e290956316703c85e3c8014da8bb120",
+      "git_blob_sha": "b0988ebdd2f26b160f45ff0dca11a375c2b23106",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/02_ROOF.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "84da4b4ec0a3c92b65645f9c37b25a9958a7e6da8478be44d4d1be03dfeac093",
+      "git_blob_sha": "fcace87e55001aede60a26384a70304848605e8d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/02_ROOF.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "8a72c3756427e00d4dbfdb0bab0f5285bb97ce2091a65747885f8886139b79c2",
+      "git_blob_sha": "18efbe4298d39f6b3cf97b82b8feca9b3284c865",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/02_ROOF.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "330c901c6fe370347fdd23e423959f22365f2fb6f0d5d2dee2e576be95e6f242",
+      "git_blob_sha": "7cbaff462e5145e48d2e6c24be9bde3c51bbee2e",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/02_ROOF.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "c068a7bd6be4195fe61f5ab103e095934b88e3657005d7a9a9d471c3489b73ef",
+      "git_blob_sha": "10ee9279c5c6888ba8c180bf5c3eb51da4b8be1c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/05_GLASS-REAR.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "55ca0c8f4a389f3ab38981889987d9a85ac54ed1e739ddc0e012487d3a74ce65",
+      "git_blob_sha": "81b6f524402fdd064320cb79427e64439b21db97",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/05_GLASS-REAR.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "917b4e6000d949e99e5f7aaaf783f5b7a1f4fdde03b7caae9cdabf79466a40e3",
+      "git_blob_sha": "30af71e52e7bef7d1b3a37b0c4e7e5fb69c520ea",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/04_GLASS-REAR.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "c2420bab2e996211af13f662ac7470616f0ebf65dbd7b8df9b573831a3faf844",
+      "git_blob_sha": "58be8e619c8c60502e8377ba811a434002fc820f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/03_GLASS-REAR.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "ad7ab7606549e12002765d081c27d7f8540ef11481dbc75303127ee5a644df66",
+      "git_blob_sha": "9cbe3a9d83cc46f515fa9aece9d92d3f426103f8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/07_GLASS-TAIL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "b7108e883fb116c783e3113df27a43432e1bad855832c31a6c7e1366295e2145",
+      "git_blob_sha": "44d34fea445080900856c167e78dd7a53d82ae08",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/07_GLASS-TAIL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "42d8b7f70ee11530c4758c45b4a2cd4f05aab860e4ae085083dab874cd945bcb",
+      "git_blob_sha": "05f3cad4ecf05fc94e976e78243c12f18817d1a8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/05_GLASS-TAIL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "2fcc78c2300af0302ed0ec4c9f4a31d3be7f278b4156b74baf5bef516d79e361",
+      "git_blob_sha": "9d88abd7fa45415b338e24f931cb6c4cadd518a8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/06_GLASS-TAIL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "3b36521b76a9e3138396249f4c98e3df204f9ec622064c6941bfc8b86409ee9e",
+      "git_blob_sha": "57a87fda2abf374fb111389d7cb1ac37f1f0c96c",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/05_GLASS-TAIL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "a2c22543549ed48e99c8aae4b068f1c6337a5e3fc57988189353dd1cf96f023a",
+      "git_blob_sha": "b755510a43c5fc564da0a5ecb8cda5ce5b0f08ae",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/03_GLASS-TAIL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "31d8bf7a02a954dc4cd825bd0664193b3d6111f8923a51e9cac84111e52422f2",
+      "git_blob_sha": "0520995bf46f60cdd31a9aab29beedec0f31fd78",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/03_GLASS-TAIL-L.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "c10dfefd9aeafac3507e080384b99c472b96b38d40bb4a287e0335293fac7ec9",
+      "git_blob_sha": "5d05b64c1b3bea3345a54665bcc1a439620edc89",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/04_GLASS-TAIL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "9eeeedffb69676f45f476d67b46a7e5dd86de1e80aa64f03d9e587306b6b9ae0",
+      "git_blob_sha": "6dc5263e3c6b476049c14207d4f480560058052d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/04_GLASS-TAIL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "98475023be4aaaad9c798100e692558fe930fb9e22a774a8187d4e3a3ac3da6e",
+      "git_blob_sha": "7f2d94257f1e2b7782281ef6f499b6e34050425a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/03_GLASS-TAIL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "fe7cfc25366b5ed25dee15f7e5c4794d73f22228de931f569b760a862a388b55",
+      "git_blob_sha": "dddb115044871bcddb4bbb4458422ddd4f7f661a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/04_GLASS-TAIL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "9b444b54c9b9f4cccdb53f675a05a6c9df3edd40ab03c0abf651c733721a405c",
+      "git_blob_sha": "912f96af7835b1a6cd611032b63c6f527575352d",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/03_GLASS-TAIL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "868f52a9212a5329c2eda470f86c54f1c58b16f6ff25c685ec268c6e2978d778",
+      "git_blob_sha": "ff35f4e1c06f8354cdd22c2d06c88c57a737dcb7",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/04_GLASS-TAIL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "64b3b44a010628237274c5834c816c3543f24a138b63af7f15518c38a1a54c95",
+      "git_blob_sha": "b7ff96754feac14df44255e5c687837cdf5f62af",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/03_GLASS-TAIL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "4664a43f93321da80e727ceddbca52700b7e281e1744dafaeaf5a038bdb1a896",
+      "git_blob_sha": "e3f6e43d76715bce4aad237c69c6d7dd578d5e9b",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/03_GLASS-TAIL-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "51d473f6fa68fd9790cf9fcaf2100c36b3cc00781fc341a99a1d98a219c64826",
+      "git_blob_sha": "9e2e7755c3368b7d106b2045be68b0d939de94fd",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/14_LIGHT-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "4569873d54dd03fad14af57ccf8e7121b625e49e80a1a07c31fa9ac28f7cbb7d",
+      "git_blob_sha": "84673fd478fbfc55b7bdd557acc7ec4ebf9389c6",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/11_LIGHT-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "1a4b1c37f50ab227914b6a4bb8d7c372b92431c87f3ee4c4a5310e0b101282a5",
+      "git_blob_sha": "2e45ba6de8ac6e7212b49739a352c9aea8bcb275",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/08_LIGHT-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "f73e357b9f48afeff8715297825e8ac355b6aa81892d13806874eed3de748d8c",
+      "git_blob_sha": "c7411adb583606c5ead6e2cf5089323c1182d774",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/08_LIGHT-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "7b870bce85b244bcec153ff9306372e7d0776bbd835ed13614005dfc0fdfa83c",
+      "git_blob_sha": "559ffc5714817cbb4a52fb228c5de95b7a63d95f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/08_LIGHT-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "bc24e7a4ebbe46d5147aa22c5bcf24588616e68079ff07025f1cb0a229d0b9d4",
+      "git_blob_sha": "a48e8f94bd11da3cdf0ef6248d08d9138987b45a",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/08_LIGHT-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "8dba2d35d1bb36774a97252023cac5c46a3ac0dfb192b39fb5800fd321ab6bd2",
+      "git_blob_sha": "b25371b850021474adec7531774cf8c266fa74b8",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/14_LIGHT-R.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "fdcfe4f32a73a17e36cec045f8c906e43907b567c58881ff710a1448f229d327",
+      "git_blob_sha": "824a8755c2974a529a40282bb5e9f7544d3ec334",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/16_PLATE.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "a7713f69487c870cfd317c9d918dbc639ecd1812399d63c3f1cddff81c934ae7",
+      "git_blob_sha": "15f3f2ccca6925e4ded948406160394de7771f32",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/13_PLATE.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "cfc5039b64a5a31a43a40552c9ce38cc13a0511b17cf92581def32544a9709c2",
+      "git_blob_sha": "5db529b2ed166adeb7197e1be1940b8194f3b3ce",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/12_PLATE.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "c441b0d5fb20b5b424cbdf5bd343a2bba639cb557e26a0b5f7daef3621b00f97",
+      "git_blob_sha": "1a852ca7596d112b529b196be59c0cec2893bfb0",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/12_PLATE.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "5285f099c54b7aeff3d9ad5d86c7036131370b9d7c72206a7778fdb451eb4f42",
+      "git_blob_sha": "c3c1941c45e67d54c8f82b1f635a17230dd03d7b",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/14_OUTLET-1.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "abbe691635cb428ff640fd751b772d89a18749d69aefa1df99b63b19d2b79e41",
+      "git_blob_sha": "c510b7eafa6782f6f2657a9ab46d2fb68fd66c9f",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/15_OUTLET-2.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "48859a9aadfa9366a4a24931f86e2f253530cf64f03f9ea6e18f075089a2673c",
+      "git_blob_sha": "111e6e085b01ecef8a7d6c48e658de959e1c06ff",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/16_OUTLET-3.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "0c43814271673f5fa226ccbef72a3b9738382f6b4f4ceb16c9c2c377b0a822f6",
+      "git_blob_sha": "fadd358a1dd726afc8b952d574261757d956630e",
+      "manifest_present": true,
+      "git_object_present": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_09/17_OUTLET-4.jpg",
+      "kind": "V3-relevant-crop",
+      "sha256": "65beb766195e46aebbce0e0370c0ff5dda731bbb5b8744503d6c4d442f3821f8",
+      "git_blob_sha": "d86010207d3cf56440ac34766c118b1c39a9edf1",
+      "manifest_present": true,
+      "git_object_present": true
+    }
+  ],
+  "missing": [],
+  "original_blob_matches": true,
+  "v2_v3_measurements_identical": true,
+  "frame_hashes_match": true,
+  "manifests": {
+    "original": "ff4748404d8ad96e521b05e2dd363370d61acccc",
+    "v2": "e9b7e02b46b3fc69b5f308fbfb2bd28b5d41b379",
+    "v3": "18305cf1a7187881a5516d7ddbb793d06d4ac571"
+  },
+  "note": "SHA-256 values are from canonical committed manifests; exact Git blob SHAs are from pinned main. tests/verify_evidence.mjs rehashes the listed files after checkout."
+}
