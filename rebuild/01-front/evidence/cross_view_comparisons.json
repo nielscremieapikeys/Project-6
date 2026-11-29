@@ -1,0 +1,941 @@
+{
+  "schema": "project6-front-cross-view-comparison-v1",
+  "pairs": [
+    {
+      "frames": [
+        3,
+        15
+      ],
+      "azimuths": [
+        45,
+        315
+      ],
+      "commonFeatureIds": [
+        "COWL",
+        "HOOD-L",
+        "HOOD-R",
+        "LIGHT-F",
+        "FASCIA-R",
+        "INTAKE",
+        "SPLITTER",
+        "WINDSHIELD"
+      ],
+      "comparisons": [
+        {
+          "featureId": "COWL",
+          "frameA": 3,
+          "frameB": 15,
+          "lengthPx": [
+            102.4,
+            99.1
+          ],
+          "projectedLengthRatio": 0.9677734374999999,
+          "bboxPx": [
+            [
+              102,
+              4
+            ],
+            [
+              99,
+              3
+            ]
+          ],
+          "chordPx": [
+            102,
+            99
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "HOOD-L",
+          "frameA": 3,
+          "frameB": 15,
+          "lengthPx": [
+            59.1,
+            63.7
+          ],
+          "projectedLengthRatio": 1.077834179357022,
+          "bboxPx": [
+            [
+              46,
+              37
+            ],
+            [
+              53,
+              35
+            ]
+          ],
+          "chordPx": [
+            59,
+            63.5
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "HOOD-R",
+          "frameA": 3,
+          "frameB": 15,
+          "lengthPx": [
+            64.7,
+            67.3
+          ],
+          "projectedLengthRatio": 1.0401854714064913,
+          "bboxPx": [
+            [
+              50,
+              41
+            ],
+            [
+              56,
+              37
+            ]
+          ],
+          "chordPx": [
+            64.7,
+            67.1
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "LIGHT-F",
+          "frameA": 3,
+          "frameB": 15,
+          "lengthPx": [
+            153,
+            131.3
+          ],
+          "projectedLengthRatio": 0.8581699346405229,
+          "bboxPx": [
+            [
+              151,
+              11
+            ],
+            [
+              131,
+              6
+            ]
+          ],
+          "chordPx": [
+            151.2,
+            131
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "FASCIA-R",
+          "frameA": 3,
+          "frameB": 15,
+          "lengthPx": [
+            47.3,
+            38.6
+          ],
+          "projectedLengthRatio": 0.8160676532769556,
+          "bboxPx": [
+            [
+              10,
+              44
+            ],
+            [
+              4,
+              38
+            ]
+          ],
+          "chordPx": [
+            44.1,
+            38.1
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "INTAKE",
+          "frameA": 3,
+          "frameB": 15,
+          "lengthPx": [
+            307.1,
+            291.5
+          ],
+          "projectedLengthRatio": 0.9492022142624551,
+          "bboxPx": [
+            [
+              131,
+              28
+            ],
+            [
+              122,
+              31
+            ]
+          ],
+          "chordPx": [
+            0,
+            0
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "SPLITTER",
+          "frameA": 3,
+          "frameB": 15,
+          "lengthPx": [
+            158.8,
+            144.8
+          ],
+          "projectedLengthRatio": 0.9118387909319899,
+          "bboxPx": [
+            [
+              158,
+              7
+            ],
+            [
+              143,
+              11
+            ]
+          ],
+          "chordPx": [
+            158,
+            143.2
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "WINDSHIELD",
+          "frameA": 3,
+          "frameB": 15,
+          "lengthPx": [
+            76.8,
+            75.4
+          ],
+          "projectedLengthRatio": 0.9817708333333335,
+          "bboxPx": [
+            [
+              67,
+              37
+            ],
+            [
+              66,
+              36
+            ]
+          ],
+          "chordPx": [
+            76.5,
+            75.2
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        }
+      ]
+    },
+    {
+      "frames": [
+        4,
+        14
+      ],
+      "azimuths": [
+        67.5,
+        292.5
+      ],
+      "commonFeatureIds": [
+        "COWL",
+        "HOOD-R",
+        "LIGHT-F",
+        "FASCIA-R",
+        "INTAKE",
+        "SPLITTER",
+        "WINDSHIELD"
+      ],
+      "comparisons": [
+        {
+          "featureId": "COWL",
+          "frameA": 4,
+          "frameB": 14,
+          "lengthPx": [
+            80.4,
+            41
+          ],
+          "projectedLengthRatio": 0.5099502487562189,
+          "bboxPx": [
+            [
+              80,
+              8
+            ],
+            [
+              41,
+              1
+            ]
+          ],
+          "chordPx": [
+            80.4,
+            41
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "HOOD-R",
+          "frameA": 4,
+          "frameB": 14,
+          "lengthPx": [
+            61.1,
+            71.7
+          ],
+          "projectedLengthRatio": 1.1734860883797054,
+          "bboxPx": [
+            [
+              43,
+              43
+            ],
+            [
+              62,
+              35
+            ]
+          ],
+          "chordPx": [
+            60.8,
+            71.2
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "LIGHT-F",
+          "frameA": 4,
+          "frameB": 14,
+          "lengthPx": [
+            91.3,
+            67.6
+          ],
+          "projectedLengthRatio": 0.7404162102957283,
+          "bboxPx": [
+            [
+              91,
+              5
+            ],
+            [
+              67,
+              5
+            ]
+          ],
+          "chordPx": [
+            91,
+            67
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "FASCIA-R",
+          "frameA": 4,
+          "frameB": 14,
+          "lengthPx": [
+            39.5,
+            34.1
+          ],
+          "projectedLengthRatio": 0.8632911392405064,
+          "bboxPx": [
+            [
+              15,
+              36
+            ],
+            [
+              6,
+              33
+            ]
+          ],
+          "chordPx": [
+            39,
+            33.4
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "INTAKE",
+          "frameA": 4,
+          "frameB": 14,
+          "lengthPx": [
+            197.2,
+            162.4
+          ],
+          "projectedLengthRatio": 0.823529411764706,
+          "bboxPx": [
+            [
+              77,
+              27
+            ],
+            [
+              61,
+              25
+            ]
+          ],
+          "chordPx": [
+            0,
+            0
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "SPLITTER",
+          "frameA": 4,
+          "frameB": 14,
+          "lengthPx": [
+            126.9,
+            76.6
+          ],
+          "projectedLengthRatio": 0.6036249014972419,
+          "bboxPx": [
+            [
+              126,
+              8
+            ],
+            [
+              75,
+              9
+            ]
+          ],
+          "chordPx": [
+            126,
+            75.5
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "WINDSHIELD",
+          "frameA": 4,
+          "frameB": 14,
+          "lengthPx": [
+            73.2,
+            108.4
+          ],
+          "projectedLengthRatio": 1.4808743169398908,
+          "bboxPx": [
+            [
+              67,
+              29
+            ],
+            [
+              102,
+              36
+            ]
+          ],
+          "chordPx": [
+            73,
+            108.2
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        }
+      ]
+    },
+    {
+      "frames": [
+        5,
+        13
+      ],
+      "azimuths": [
+        90,
+        270
+      ],
+      "commonFeatureIds": [
+        "LIGHT-F",
+        "SPLITTER",
+        "WINDSHIELD"
+      ],
+      "comparisons": [
+        {
+          "featureId": "LIGHT-F",
+          "frameA": 5,
+          "frameB": 13,
+          "lengthPx": [
+            27.9,
+            18.3
+          ],
+          "projectedLengthRatio": 0.6559139784946237,
+          "bboxPx": [
+            [
+              27,
+              4
+            ],
+            [
+              17,
+              6
+            ]
+          ],
+          "chordPx": [
+            27,
+            18
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "SPLITTER",
+          "frameA": 5,
+          "frameB": 13,
+          "lengthPx": [
+            43.9,
+            22
+          ],
+          "projectedLengthRatio": 0.5011389521640092,
+          "bboxPx": [
+            [
+              43,
+              6
+            ],
+            [
+              21,
+              5
+            ]
+          ],
+          "chordPx": [
+            43.3,
+            21.6
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "WINDSHIELD",
+          "frameA": 5,
+          "frameB": 13,
+          "lengthPx": [
+            92.4,
+            71.9
+          ],
+          "projectedLengthRatio": 0.7781385281385281,
+          "bboxPx": [
+            [
+              87,
+              30
+            ],
+            [
+              67,
+              26
+            ]
+          ],
+          "chordPx": [
+            92,
+            71.9
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        }
+      ]
+    },
+    {
+      "frames": [
+        6,
+        12
+      ],
+      "azimuths": [
+        112.5,
+        247.5
+      ],
+      "commonFeatureIds": [
+        "FASCIA-R",
+        "WINDSHIELD"
+      ],
+      "comparisons": [
+        {
+          "featureId": "FASCIA-R",
+          "frameA": 6,
+          "frameB": 12,
+          "lengthPx": [
+            50,
+            40.6
+          ],
+          "projectedLengthRatio": 0.812,
+          "bboxPx": [
+            [
+              8,
+              48
+            ],
+            [
+              6,
+              40
+            ]
+          ],
+          "chordPx": [
+            48,
+            40.4
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "WINDSHIELD",
+          "frameA": 6,
+          "frameB": 12,
+          "lengthPx": [
+            82,
+            74.3
+          ],
+          "projectedLengthRatio": 0.9060975609756097,
+          "bboxPx": [
+            [
+              75,
+              33
+            ],
+            [
+              70,
+              25
+            ]
+          ],
+          "chordPx": [
+            81.9,
+            74.3
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        }
+      ]
+    },
+    {
+      "frames": [
+        7,
+        11
+      ],
+      "azimuths": [
+        135,
+        225
+      ],
+      "commonFeatureIds": [
+        "FASCIA-R"
+      ],
+      "comparisons": [
+        {
+          "featureId": "FASCIA-R",
+          "frameA": 7,
+          "frameB": 11,
+          "lengthPx": [
+            41.5,
+            41.4
+          ],
+          "projectedLengthRatio": 0.9975903614457831,
+          "bboxPx": [
+            [
+              4,
+              41
+            ],
+            [
+              7,
+              40
+            ]
+          ],
+          "chordPx": [
+            41,
+            40.2
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        }
+      ]
+    },
+    {
+      "frames": [
+        8,
+        10
+      ],
+      "azimuths": [
+        157.5,
+        202.5
+      ],
+      "commonFeatureIds": [
+        "FASCIA-L",
+        "FASCIA-R",
+        "SHOULDER-R"
+      ],
+      "comparisons": [
+        {
+          "featureId": "FASCIA-L",
+          "frameA": 8,
+          "frameB": 10,
+          "lengthPx": [
+            43,
+            42.4
+          ],
+          "projectedLengthRatio": 0.9860465116279069,
+          "bboxPx": [
+            [
+              5,
+              42
+            ],
+            [
+              4,
+              42
+            ]
+          ],
+          "chordPx": [
+            42,
+            42.2
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "FASCIA-R",
+          "frameA": 8,
+          "frameB": 10,
+          "lengthPx": [
+            41.3,
+            43.7
+          ],
+          "projectedLengthRatio": 1.0581113801452786,
+          "bboxPx": [
+            [
+              3,
+              41
+            ],
+            [
+              15,
+              41
+            ]
+          ],
+          "chordPx": [
+            41,
+            43.7
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "SHOULDER-R",
+          "frameA": 8,
+          "frameB": 10,
+          "lengthPx": [
+            31.4,
+            124.4
+          ],
+          "projectedLengthRatio": 3.9617834394904463,
+          "bboxPx": [
+            [
+              25,
+              14
+            ],
+            [
+              122,
+              11
+            ]
+          ],
+          "chordPx": [
+            28.7,
+            122
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        }
+      ]
+    },
+    {
+      "frames": [
+        1,
+        16
+      ],
+      "azimuths": [
+        0,
+        337.5
+      ],
+      "commonFeatureIds": [
+        "COWL",
+        "HOOD-L",
+        "HOOD-R",
+        "LIGHT-F",
+        "FASCIA-L",
+        "FASCIA-R",
+        "INTAKE",
+        "SPLITTER"
+      ],
+      "comparisons": [
+        {
+          "featureId": "COWL",
+          "frameA": 1,
+          "frameB": 16,
+          "lengthPx": [
+            156.2,
+            157.2
+          ],
+          "projectedLengthRatio": 1.0064020486555698,
+          "bboxPx": [
+            [
+              156,
+              2
+            ],
+            [
+              157,
+              3
+            ]
+          ],
+          "chordPx": [
+            156,
+            157
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "HOOD-L",
+          "frameA": 1,
+          "frameB": 16,
+          "lengthPx": [
+            43.9,
+            54.4
+          ],
+          "projectedLengthRatio": 1.2391799544419135,
+          "bboxPx": [
+            [
+              20,
+              39
+            ],
+            [
+              33,
+              43
+            ]
+          ],
+          "chordPx": [
+            43.8,
+            54.2
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "HOOD-R",
+          "frameA": 1,
+          "frameB": 16,
+          "lengthPx": [
+            47,
+            47
+          ],
+          "projectedLengthRatio": 1,
+          "bboxPx": [
+            [
+              23,
+              41
+            ],
+            [
+              21,
+              42
+            ]
+          ],
+          "chordPx": [
+            47,
+            47
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "LIGHT-F",
+          "frameA": 1,
+          "frameB": 16,
+          "lengthPx": [
+            198,
+            188.1
+          ],
+          "projectedLengthRatio": 0.95,
+          "bboxPx": [
+            [
+              196,
+              7
+            ],
+            [
+              187,
+              7
+            ]
+          ],
+          "chordPx": [
+            196,
+            187
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "FASCIA-L",
+          "frameA": 1,
+          "frameB": 16,
+          "lengthPx": [
+            44.7,
+            41.3
+          ],
+          "projectedLengthRatio": 0.9239373601789708,
+          "bboxPx": [
+            [
+              13,
+              42
+            ],
+            [
+              6,
+              40
+            ]
+          ],
+          "chordPx": [
+            44,
+            40
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "FASCIA-R",
+          "frameA": 1,
+          "frameB": 16,
+          "lengthPx": [
+            45,
+            39.3
+          ],
+          "projectedLengthRatio": 0.8733333333333333,
+          "bboxPx": [
+            [
+              12,
+              43
+            ],
+            [
+              3,
+              39
+            ]
+          ],
+          "chordPx": [
+            44.6,
+            39
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "INTAKE",
+          "frameA": 1,
+          "frameB": 16,
+          "lengthPx": [
+            376.1,
+            380.6
+          ],
+          "projectedLengthRatio": 1.0119649029513427,
+          "bboxPx": [
+            [
+              171,
+              28
+            ],
+            [
+              171,
+              28
+            ]
+          ],
+          "chordPx": [
+            0,
+            0
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        },
+        {
+          "featureId": "SPLITTER",
+          "frameA": 1,
+          "frameB": 16,
+          "lengthPx": [
+            207.4,
+            193.6
+          ],
+          "projectedLengthRatio": 0.9334619093539055,
+          "bboxPx": [
+            [
+              207,
+              5
+            ],
+            [
+              193,
+              6
+            ]
+          ],
+          "chordPx": [
+            207,
+            193
+          ],
+          "note": "Projected ratio only; cameras are not calibrated and feature suffix semantics are not a physical symmetry constraint."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Pairs 3/15, 4/14, 5/13 and 6/12 are nominal opposite-side azimuth pairs; they are not camera-calibrated stereo pairs.",
+    "Length ratios are pixel-space only; differing perspective, crop and occlusion prevent physical dimension inference.",
+    "Frames 8–9 are rear-only and excluded from direct front-part matching.",
+    "FASCIA-L/R are reused on rear views; never equate those rear traces with front bumper parts."
+  ]
+}

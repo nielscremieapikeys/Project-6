@@ -1,0 +1,41 @@
+{
+  "schema": "project6-front-p0-test-results-v1",
+  "mainCommit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "branch": "rebuild/01-front",
+  "counts": {
+    "partsMapped": 26,
+    "originalPhotos": 6,
+    "originalAnnotations": 113,
+    "v3Frames": 16,
+    "v3FeatureIds": 45,
+    "v3Crops": 247,
+    "selectedFeatureIds": 21,
+    "selectedInstances": 150,
+    "features": 263,
+    "segments": 1220,
+    "corners": 1001,
+    "originalOverlays": 6,
+    "v3Overlays": 16
+  },
+  "consistency": {
+    "segmentRowsMatchedFeatures": true,
+    "maxSegmentLengthRoundingErrorPx": 0.049970553582248556,
+    "maxSegmentSlopeRoundingErrorDeg": 0.04987578006989679,
+    "failedSegmentChecks": 0,
+    "physicalAngleAndRadiusFieldsBlank": true
+  },
+  "hashes": {
+    "originalPhotosVerified": 6,
+    "v3SourceFramesVerified": 16,
+    "v3CleanCutoutsVerified": 16,
+    "actualSha256Matches": 38,
+    "importManifestReports318PerFileChecksumsVerified": true
+  },
+  "limits": {
+    "noCalibratedCameraMatrices": true,
+    "noPhysicalPartDimensionsInferred": true,
+    "noPhysicalAnglesOrRadiiInferred": true,
+    "no3dGeometryCreated": true,
+    "websiteNotIndependentlyVerified": true
+  }
+}
