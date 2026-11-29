@@ -35,3 +35,9 @@ All ten department reference submissions are integrated into `main`: #24 Front, 
 - Reference integration is not final approval. Department-reported test results were read, not all rerun independently. GitHub combined commit status checks returned no reported statuses for the first nine department heads. Full local source-hash/test replay and remaining individual crop visual audits are open.
 - V2/V3 are supplemental uncalibrated views; equivalence with the older missing 360-masterprompt image set is unproven. Original six photos take precedence. V3 manifest uses escaped newline separators and retains an archive README checksum exception; no canonical source edits made.
 - Open evidence: interior, spoiler mechanism and underbody, calibrated physical dimensions, true panel boundaries and hidden interfaces. No P1 release issued. No production model, user approval, activation or active lock changed: 0/150 developed, 0/150 approved, 0/150 active.
+
+## 2026-11-29 — P1-A explicitly released
+- User authorized starting P1. See `WORK_RELEASE_P1.md` for assignments and review gates for all ten departments.
+- `shared/p1/DATUM_CONTRACT.json` freezes only a common provisional working convention, not a physical dimension approval or interface lock. 10/10 arithmetic datum checks passed.
+- `shared/p1/create_datum_guides.py` supplies a reproducible Blender guide-scene generator (22 non-production guide objects); Blender execution/render inspection not performed in this connector session. No `.blend` output is claimed.
+- Fresh p1/* branch policy; P0 evidence remains immutable. Interior details and spoiler mechanism remain blocked. No candidate part has yet been verified, so 0/150 developed, 0/150 approved, 0/150 active.
