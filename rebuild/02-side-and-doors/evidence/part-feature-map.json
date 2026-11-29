@@ -1,0 +1,461 @@
+{
+  "source_main_commit": "312aac3bf3e75705f8eeefaa00a7044194f10486",
+  "department": "02-side-and-doors",
+  "rule": "Feature-ID is not production-part ID; original photos override generated V2/V3.",
+  "parts": [
+    {
+      "id": "027",
+      "name": "Linker schouderlijn",
+      "primary_features": [
+        "SHOULDER-L"
+      ],
+      "candidate_features": [],
+      "context_features": [
+        "PILLAR-L",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "SILL-L",
+        "ARCH-F-L",
+        "ARCH-R-L"
+      ],
+      "original_photo_annotation_ids": {
+        "side": [
+          "SIDE-09",
+          "SIDE-13"
+        ],
+        "quarter": [
+          "QUARTER-06",
+          "QUARTER-08"
+        ],
+        "rear": [
+          "REAR-03",
+          "REAR-04"
+        ],
+        "top": [
+          "TOP-08",
+          "TOP-09"
+        ]
+      },
+      "confidence": "medium-high 2D; low physical",
+      "visible": "Left shoulder trace from front/door transition to rear quarter; frame 05 is the strongest side-on view.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "028",
+      "name": "Rechter schouderlijn",
+      "primary_features": [
+        "SHOULDER-R"
+      ],
+      "candidate_features": [],
+      "context_features": [
+        "PILLAR-R",
+        "GLASS-SIDE-R",
+        "GLASS-TAIL-R",
+        "SILL-R",
+        "ARCH-F-R",
+        "ARCH-R-R"
+      ],
+      "original_photo_annotation_ids": {
+        "rear": [
+          "REAR-04"
+        ],
+        "top": [
+          "TOP-08",
+          "TOP-09"
+        ]
+      },
+      "confidence": "medium generated 2D; low original cross-check",
+      "visible": "Right shoulder trace; no original right-side profile photograph.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "029",
+      "name": "Linker deurpaneel",
+      "primary_features": [],
+      "candidate_features": [
+        "DOOR-F-L",
+        "DOOR-R-L"
+      ],
+      "context_features": [
+        "SHOULDER-L",
+        "SILL-L",
+        "PILLAR-L",
+        "GLASS-SIDE-L",
+        "GLASS-TAIL-L",
+        "ARCH-F-L",
+        "ARCH-R-L"
+      ],
+      "original_photo_annotation_ids": {
+        "side": [
+          "SIDE-11",
+          "SIDE-12"
+        ],
+        "quarter": [
+          "QUARTER-07",
+          "QUARTER-16"
+        ],
+        "doors": [
+          "DOORS-09",
+          "DOORS-11",
+          "DOORS-13",
+          "DOORS-15"
+        ],
+        "top": [
+          "TOP-08",
+          "TOP-09",
+          "TOP-12"
+        ]
+      },
+      "confidence": "medium broad skin region; low seam",
+      "visible": "Left door skin region is visible; closed panel boundary and inner skin are not established.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "030",
+      "name": "Rechter deurpaneel",
+      "primary_features": [],
+      "candidate_features": [
+        "DOOR-F-R",
+        "DOOR-R-R"
+      ],
+      "context_features": [
+        "SHOULDER-R",
+        "SILL-R",
+        "PILLAR-R",
+        "GLASS-SIDE-R",
+        "GLASS-TAIL-R",
+        "ARCH-F-R",
+        "ARCH-R-R"
+      ],
+      "original_photo_annotation_ids": {
+        "doors": [
+          "DOORS-10",
+          "DOORS-12",
+          "DOORS-14",
+          "DOORS-15"
+        ],
+        "top": [
+          "TOP-08",
+          "TOP-09",
+          "TOP-12"
+        ]
+      },
+      "confidence": "medium open-door outline; low seam",
+      "visible": "Right open-door outline and generated seam candidates; no original right-side closed-door photo.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "031",
+      "name": "Linker zwarte onderzijde",
+      "primary_features": [],
+      "candidate_features": [],
+      "context_features": [
+        "SILL-L",
+        "ARCH-F-L",
+        "ARCH-R-L"
+      ],
+      "original_photo_annotation_ids": {
+        "side": [
+          "SIDE-03",
+          "SIDE-14"
+        ],
+        "quarter": [
+          "QUARTER-16",
+          "QUARTER-13",
+          "QUARTER-21"
+        ],
+        "rear": [
+          "REAR-10",
+          "REAR-12",
+          "REAR-13"
+        ]
+      },
+      "confidence": "medium visible dark band; low part split",
+      "visible": "Left dark lower band; no underbody cross-section or complete underside.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "032",
+      "name": "Rechter zwarte onderzijde",
+      "primary_features": [],
+      "candidate_features": [],
+      "context_features": [
+        "SILL-R",
+        "ARCH-F-R",
+        "ARCH-R-R"
+      ],
+      "original_photo_annotation_ids": {
+        "quarter": [
+          "QUARTER-13",
+          "QUARTER-21"
+        ],
+        "rear": [
+          "REAR-10",
+          "REAR-12",
+          "REAR-13"
+        ]
+      },
+      "confidence": "low",
+      "visible": "Right lower band is visible only in generated views; no original right-side photo.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "033",
+      "name": "Linker dorpel",
+      "primary_features": [
+        "SILL-L"
+      ],
+      "candidate_features": [],
+      "context_features": [
+        "SHOULDER-L",
+        "DOOR-F-L",
+        "DOOR-R-L",
+        "ARCH-F-L",
+        "ARCH-R-L"
+      ],
+      "original_photo_annotation_ids": {
+        "side": [
+          "SIDE-03",
+          "SIDE-14"
+        ],
+        "quarter": [
+          "QUARTER-16"
+        ]
+      },
+      "confidence": "medium projected line; low volume",
+      "visible": "Long left sill trace; cross-section, depth, return and attachment unknown.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "034",
+      "name": "Rechter dorpel",
+      "primary_features": [
+        "SILL-R"
+      ],
+      "candidate_features": [],
+      "context_features": [
+        "SHOULDER-R",
+        "DOOR-F-R",
+        "DOOR-R-R",
+        "ARCH-F-R",
+        "ARCH-R-R"
+      ],
+      "original_photo_annotation_ids": {
+        "side": [
+          "SIDE-03",
+          "SIDE-14"
+        ],
+        "quarter": [
+          "QUARTER-16"
+        ]
+      },
+      "confidence": "medium-low",
+      "visible": "Right sill is generated-view evidence; original left side is comparative only.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "035",
+      "name": "Linker deurnaad",
+      "primary_features": [],
+      "candidate_features": [
+        "DOOR-F-L",
+        "DOOR-R-L"
+      ],
+      "context_features": [
+        "SHOULDER-L",
+        "SILL-L"
+      ],
+      "original_photo_annotation_ids": {
+        "side": [
+          "SIDE-12"
+        ],
+        "quarter": [
+          "QUARTER-07"
+        ],
+        "doors": [
+          "DOORS-09",
+          "DOORS-13",
+          "DOORS-15"
+        ]
+      },
+      "confidence": "low",
+      "visible": "Possible left front/rear seam traces; V3 explicitly marks them low confidence.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "036",
+      "name": "Rechter deurnaad",
+      "primary_features": [],
+      "candidate_features": [
+        "DOOR-F-R",
+        "DOOR-R-R"
+      ],
+      "context_features": [
+        "SHOULDER-R",
+        "SILL-R"
+      ],
+      "original_photo_annotation_ids": {
+        "doors": [
+          "DOORS-10",
+          "DOORS-14",
+          "DOORS-15"
+        ]
+      },
+      "confidence": "low",
+      "visible": "Possible right door seams from generated views only.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "037",
+      "name": "Linker deurgreep",
+      "primary_features": [],
+      "candidate_features": [],
+      "context_features": [],
+      "original_photo_annotation_ids": {
+        "side": [
+          "SIDE-11"
+        ],
+        "quarter": [
+          "QUARTER-07"
+        ],
+        "doors": [
+          "DOORS-09",
+          "DOORS-13"
+        ]
+      },
+      "confidence": "not observed",
+      "visible": "No handle feature or handle contour is traced.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "038",
+      "name": "Rechter deurgreep",
+      "primary_features": [],
+      "candidate_features": [],
+      "context_features": [],
+      "original_photo_annotation_ids": {
+        "doors": [
+          "DOORS-10",
+          "DOORS-14"
+        ]
+      },
+      "confidence": "not observed",
+      "visible": "No right handle feature or contour is traced.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "039",
+      "name": "Linker zijmarker",
+      "primary_features": [],
+      "candidate_features": [],
+      "context_features": [],
+      "original_photo_annotation_ids": {
+        "side": [
+          "SIDE-23"
+        ],
+        "front": [
+          "FRONT-19"
+        ]
+      },
+      "confidence": "low / ambiguous",
+      "visible": "SIDE-23 is a bright nose/side zone, not proof of a separate marker.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "040",
+      "name": "Rechter zijmarker",
+      "primary_features": [],
+      "candidate_features": [],
+      "context_features": [],
+      "original_photo_annotation_ids": {
+        "side": [
+          "SIDE-23"
+        ]
+      },
+      "confidence": "not observed",
+      "visible": "No separately identified right-side marker.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "041",
+      "name": "Linker deurscharnier",
+      "primary_features": [],
+      "candidate_features": [],
+      "context_features": [],
+      "original_photo_annotation_ids": {
+        "doors": [
+          "DOORS-15"
+        ],
+        "side": [
+          "SIDE-12"
+        ]
+      },
+      "confidence": "very low / hypothesis",
+      "visible": "DOORS-15 indicates a possible pivot zone; hinge hardware itself is not visible.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    },
+    {
+      "id": "042",
+      "name": "Rechter deurscharnier",
+      "primary_features": [],
+      "candidate_features": [],
+      "context_features": [],
+      "original_photo_annotation_ids": {
+        "doors": [
+          "DOORS-15"
+        ]
+      },
+      "confidence": "very low / hypothesis",
+      "visible": "Possible right pivot zone only; no hardware or axis visible.",
+      "hidden": "Physical depth, thickness, closed perimeter, attachment, hidden surfaces and factory dimensions are not established.",
+      "physical_length_mm": null,
+      "physical_angle_deg": null,
+      "physical_radius_mm": null
+    }
+  ]
+}

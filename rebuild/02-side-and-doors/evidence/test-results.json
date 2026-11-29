@@ -1,0 +1,15 @@
+{
+  "status": "PASS_IN_SESSION",
+  "runtime": "JavaScript V8 Code Mode isolate; not local Node CLI",
+  "assertions": 1882,
+  "checkedGitBlobPins": 210,
+  "originalPhotos": 6,
+  "selectedCrops": 101,
+  "instances": 101,
+  "segments": 365,
+  "corners": 264,
+  "featureIDs": 18,
+  "selectedFrames": 15,
+  "physicalAnglesOrRadiiInferred": 0,
+  "localNodeCliExecuted": false
+}
