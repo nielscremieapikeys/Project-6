@@ -1,3 +1,15 @@
+
+
+## 0. Visual review website
+
+Use the shared visual browser at:
+
+https://bayside-open-world.higgsfield.app/roadster-front-test
+
+The page retains the six original annotated photographs and the right-hand 150-part inventory. Its V3 section provides 16 enlarged neutral-background views, 16 component sheets, 247 searchable detail crops and cross-angle feature comparison. It is a viewing aid only. The canonical evidence and measurement data remain the files committed in `shared/references/component-visibility-v3/` on Project-6 `main`; do not treat the website's optimized WebP display copies as source files or as approval/status records.
+
+When the updated page is deployed, use it to visually inspect the views and detail crops. If the page is unavailable, read the same canonical image and data files directly from GitHub.
+
 # Project-6 — P0 Reference Visibility Update — required by all ten departments
 
 The Component Visibility Atlas V3 is now committed directly to the `main` branch. Do not rely on the external ZIP as the primary source and do not wait for a separate download.
