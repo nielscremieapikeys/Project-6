@@ -1,0 +1,5501 @@
+{
+  "schema": "project6-shared-p0-original-photo-evidence-v1",
+  "source_commit": "7fe56c1bda525d03f32168c9ea7682710415125d",
+  "coordinate_system": "native source pixel coordinates, x right, y down",
+  "photo_count": 6,
+  "annotation_count": 113,
+  "parsed_anchor_point_count": 619,
+  "images": [
+    {
+      "photo_key": "front",
+      "title": "01 · Vooraanzicht",
+      "source_path": "shared/references/original/roadster-front-photo.webp",
+      "source_git_blob": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "width_px": 275,
+      "height_px": 169,
+      "coordinate_system": "origin top-left; x right; y down; native source pixels",
+      "source_blob_in_atlas": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "measurements": [
+        [
+          "Zichtbare frontbreedte",
+          213,
+          "px"
+        ],
+        [
+          "Centrale motorkaprand",
+          144,
+          "px"
+        ],
+        [
+          "Kaprand / frontbreedte",
+          67.6,
+          "%"
+        ]
+      ],
+      "annotation_count": 19,
+      "annotations": [
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-01",
+          "category": "silhouette",
+          "label": "Buitencontour neus",
+          "path_d": "M29 139 Q26 107 29 91 L40 76 L49 76 M228 76 Q240 98 241 139 M29 139 L31 155 Q37 163 64 164 L211 164 Q238 161 240 142",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 29,
+              "y_px": 139
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 26,
+              "y_px": 107
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 29,
+              "y_px": 91
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 40,
+              "y_px": 76
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 49,
+              "y_px": 76
+            },
+            {
+              "index": 6,
+              "kind": "M",
+              "x_px": 228,
+              "y_px": 76
+            },
+            {
+              "index": 7,
+              "kind": "Q-control",
+              "x_px": 240,
+              "y_px": 98
+            },
+            {
+              "index": 8,
+              "kind": "Q-end",
+              "x_px": 241,
+              "y_px": 139
+            },
+            {
+              "index": 9,
+              "kind": "M",
+              "x_px": 29,
+              "y_px": 139
+            },
+            {
+              "index": 10,
+              "kind": "L",
+              "x_px": 31,
+              "y_px": 155
+            },
+            {
+              "index": 11,
+              "kind": "Q-control",
+              "x_px": 37,
+              "y_px": 163
+            },
+            {
+              "index": 12,
+              "kind": "Q-end",
+              "x_px": 64,
+              "y_px": 164
+            },
+            {
+              "index": 13,
+              "kind": "L",
+              "x_px": 211,
+              "y_px": 164
+            },
+            {
+              "index": 14,
+              "kind": "Q-control",
+              "x_px": 238,
+              "y_px": 161
+            },
+            {
+              "index": 15,
+              "kind": "Q-end",
+              "x_px": 240,
+              "y_px": 142
+            }
+          ],
+          "anchor_count": 15,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-02",
+          "category": "glass",
+          "label": "Dak en bovenrand voorruit",
+          "path_d": "M48 76 Q61 55 80 40 Q127 34 181 39 Q207 53 220 77",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 48,
+              "y_px": 76
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 61,
+              "y_px": 55
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 80,
+              "y_px": 40
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 127,
+              "y_px": 34
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 181,
+              "y_px": 39
+            },
+            {
+              "index": 6,
+              "kind": "Q-control",
+              "x_px": 207,
+              "y_px": 53
+            },
+            {
+              "index": 7,
+              "kind": "Q-end",
+              "x_px": 220,
+              "y_px": 77
+            }
+          ],
+          "anchor_count": 7,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-03",
+          "category": "glass",
+          "label": "Ondergrens donkere voorruit",
+          "path_d": "M49 76 L83 83 L188 83 L220 77",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 49,
+              "y_px": 76
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 83,
+              "y_px": 83
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 188,
+              "y_px": 83
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 220,
+              "y_px": 77
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-04",
+          "category": "panel",
+          "label": "Centrale motorkap: bovenrand",
+          "path_d": "M82 83 L188 83",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 82,
+              "y_px": 83
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 188,
+              "y_px": 83
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-05",
+          "category": "panel",
+          "label": "Linker diagonale kaprand",
+          "path_d": "M82 83 L63 119",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 82,
+              "y_px": 83
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 63,
+              "y_px": 119
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-06",
+          "category": "panel",
+          "label": "Rechter diagonale kaprand",
+          "path_d": "M188 83 L207 119",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 188,
+              "y_px": 83
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 207,
+              "y_px": 119
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-07",
+          "category": "panel",
+          "label": "Centrale onderrand motorkap",
+          "path_d": "M63 119 L207 119",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 63,
+              "y_px": 119
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 207,
+              "y_px": 119
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-08",
+          "category": "panel",
+          "label": "Linker verhoogde buitenplaat",
+          "path_d": "M40 76 L82 83 L63 119 L58 139 L29 139",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 40,
+              "y_px": 76
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 82,
+              "y_px": 83
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 63,
+              "y_px": 119
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 58,
+              "y_px": 139
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 29,
+              "y_px": 139
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-09",
+          "category": "panel",
+          "label": "Rechter verhoogde buitenplaat",
+          "path_d": "M228 76 L188 83 L207 119 L213 139 L241 139",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 228,
+              "y_px": 76
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 188,
+              "y_px": 83
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 207,
+              "y_px": 119
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 213,
+              "y_px": 139
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 241,
+              "y_px": 139
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-10",
+          "category": "panel",
+          "label": "Linker driehoekig overgangsvlak",
+          "path_d": "M40 76 L54 99 L71 99 L63 119",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 40,
+              "y_px": 76
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 54,
+              "y_px": 99
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 71,
+              "y_px": 99
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 63,
+              "y_px": 119
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-11",
+          "category": "panel",
+          "label": "Rechter driehoekig overgangsvlak",
+          "path_d": "M228 76 L215 99 L198 99 L207 119",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 228,
+              "y_px": 76
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 215,
+              "y_px": 99
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 198,
+              "y_px": 99
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 207,
+              "y_px": 119
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-12",
+          "category": "light",
+          "label": "Dunne horizontale lichte neusrand",
+          "path_d": "M63 119 L207 119",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 63,
+              "y_px": 119
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 207,
+              "y_px": 119
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-13",
+          "category": "light",
+          "label": "Linker helder driehoekig lichtvlak (functie niet bewezen)",
+          "path_d": "M54 99 L71 99 L62 110 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 54,
+              "y_px": 99
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 71,
+              "y_px": 99
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 62,
+              "y_px": 110
+            },
+            {
+              "index": 4,
+              "kind": "Z",
+              "x_px": 54,
+              "y_px": 99
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-14",
+          "category": "light",
+          "label": "Rechter helder driehoekig lichtvlak (functie niet bewezen)",
+          "path_d": "M198 99 L215 99 L207 110 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 198,
+              "y_px": 99
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 215,
+              "y_px": 99
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 207,
+              "y_px": 110
+            },
+            {
+              "index": 4,
+              "kind": "Z",
+              "x_px": 198,
+              "y_px": 99
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-15",
+          "category": "aero",
+          "label": "Centrale zwarte frontzone",
+          "path_d": "M63 121 L207 121 L214 146 L57 146 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 63,
+              "y_px": 121
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 207,
+              "y_px": 121
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 214,
+              "y_px": 146
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 57,
+              "y_px": 146
+            },
+            {
+              "index": 5,
+              "kind": "Z",
+              "x_px": 63,
+              "y_px": 121
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-16",
+          "category": "aero",
+          "label": "Onderste donkere bumper en splitter",
+          "path_d": "M32 141 L58 141 L57 146 L214 146 L240 141 M31 155 Q135 164 240 155",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 32,
+              "y_px": 141
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 58,
+              "y_px": 141
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 57,
+              "y_px": 146
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 214,
+              "y_px": 146
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 240,
+              "y_px": 141
+            },
+            {
+              "index": 6,
+              "kind": "M",
+              "x_px": 31,
+              "y_px": 155
+            },
+            {
+              "index": 7,
+              "kind": "Q-control",
+              "x_px": 135,
+              "y_px": 164
+            },
+            {
+              "index": 8,
+              "kind": "Q-end",
+              "x_px": 240,
+              "y_px": 155
+            }
+          ],
+          "anchor_count": 8,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-17",
+          "category": "datum",
+          "label": "Verticale beeldmiddenas",
+          "path_d": "M135 25 L135 164",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 135,
+              "y_px": 25
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 135,
+              "y_px": 164
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-18",
+          "category": "datum",
+          "label": "Zichtbare maximale neusbreedte (ongeveer 213 px)",
+          "path_d": "M28 145 L241 145",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 28,
+              "y_px": 145
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 241,
+              "y_px": 145
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "front",
+          "source_path": "shared/references/original/roadster-front-photo.webp",
+          "annotation_id": "FRONT-19",
+          "category": "uncertain",
+          "label": "Donkere zijranden: band/bumperdetails niet betrouwbaar scheidbaar",
+          "path_d": "M28 139 L30 161 M241 139 L239 161",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 28,
+              "y_px": 139
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 30,
+              "y_px": 161
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 241,
+              "y_px": 139
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 239,
+              "y_px": 161
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "low",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        }
+      ]
+    },
+    {
+      "photo_key": "side",
+      "title": "02 · Linkerzijaanzicht",
+      "source_path": "shared/references/original/01-side.webp",
+      "source_git_blob": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "width_px": 342,
+      "height_px": 130,
+      "coordinate_system": "origin top-left; x right; y down; native source pixels",
+      "source_blob_in_atlas": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "measurements": [
+        [
+          "Wielbasis in beeld",
+          220,
+          "px"
+        ],
+        [
+          "Zichtbare lengtespan",
+          339,
+          "px"
+        ],
+        [
+          "Wielbasis / zichtbare lengte",
+          64.9,
+          "%"
+        ],
+        [
+          "Voorste wiel diameter (schatting)",
+          54,
+          "px"
+        ],
+        [
+          "Achterste wiel diameter (schatting)",
+          56,
+          "px"
+        ],
+        [
+          "Zichtbare dakhoogte boven grond",
+          90,
+          "px"
+        ]
+      ],
+      "annotation_count": 23,
+      "annotations": [
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-01",
+          "category": "silhouette",
+          "label": "Bovenste carrosserie- en dakcontour",
+          "path_d": "M0 80 Q19 67 43 59 L91 40 Q127 24 154 25 Q213 23 264 34 L306 40 L337 44",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 0,
+              "y_px": 80
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 19,
+              "y_px": 67
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 43,
+              "y_px": 59
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 91,
+              "y_px": 40
+            },
+            {
+              "index": 5,
+              "kind": "Q-control",
+              "x_px": 127,
+              "y_px": 24
+            },
+            {
+              "index": 6,
+              "kind": "Q-end",
+              "x_px": 154,
+              "y_px": 25
+            },
+            {
+              "index": 7,
+              "kind": "Q-control",
+              "x_px": 213,
+              "y_px": 23
+            },
+            {
+              "index": 8,
+              "kind": "Q-end",
+              "x_px": 264,
+              "y_px": 34
+            },
+            {
+              "index": 9,
+              "kind": "L",
+              "x_px": 306,
+              "y_px": 40
+            },
+            {
+              "index": 10,
+              "kind": "L",
+              "x_px": 337,
+              "y_px": 44
+            }
+          ],
+          "anchor_count": 10,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-02",
+          "category": "silhouette",
+          "label": "Achterste afsluiting",
+          "path_d": "M337 44 L339 67 L335 94 L308 101",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 337,
+              "y_px": 44
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 339,
+              "y_px": 67
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 335,
+              "y_px": 94
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 308,
+              "y_px": 101
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-03",
+          "category": "silhouette",
+          "label": "Onderste zichtbare contour",
+          "path_d": "M0 99 L36 107 M89 113 L254 112 M307 108 L337 97",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 0,
+              "y_px": 99
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 36,
+              "y_px": 107
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 89,
+              "y_px": 113
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 254,
+              "y_px": 112
+            },
+            {
+              "index": 5,
+              "kind": "M",
+              "x_px": 307,
+              "y_px": 108
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 337,
+              "y_px": 97
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-04",
+          "category": "glass",
+          "label": "Sterk hellende voorruit/cockpitstart",
+          "path_d": "M91 40 L130 29 L116 52",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 91,
+              "y_px": 40
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 130,
+              "y_px": 29
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 116,
+              "y_px": 52
+            }
+          ],
+          "anchor_count": 3,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-05",
+          "category": "glass",
+          "label": "Bovenste glazen daklijn",
+          "path_d": "M130 29 Q178 24 215 29 L249 34",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 130,
+              "y_px": 29
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 178,
+              "y_px": 24
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 215,
+              "y_px": 29
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 249,
+              "y_px": 34
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-06",
+          "category": "glass",
+          "label": "Onderste zijruitlijn",
+          "path_d": "M116 52 Q168 48 211 44 L238 40 L249 34",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 116,
+              "y_px": 52
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 168,
+              "y_px": 48
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 211,
+              "y_px": 44
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 238,
+              "y_px": 40
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 249,
+              "y_px": 34
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-07",
+          "category": "glass",
+          "label": "A-stijl / voorste raamrand",
+          "path_d": "M130 29 L116 52",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 130,
+              "y_px": 29
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 116,
+              "y_px": 52
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-08",
+          "category": "glass",
+          "label": "Achterste scherpe raampunt",
+          "path_d": "M249 34 L238 40 L224 44",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 249,
+              "y_px": 34
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 238,
+              "y_px": 40
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 224,
+              "y_px": 44
+            }
+          ],
+          "anchor_count": 3,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-09",
+          "category": "panel",
+          "label": "Doorlopende schouderlijn",
+          "path_d": "M87 64 Q145 54 211 51 Q274 43 337 45",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 87,
+              "y_px": 64
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 145,
+              "y_px": 54
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 211,
+              "y_px": 51
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 274,
+              "y_px": 43
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 337,
+              "y_px": 45
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-10",
+          "category": "panel",
+          "label": "Voorste spatbord / kapovergang",
+          "path_d": "M0 80 Q21 64 43 59 Q66 56 87 64",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 0,
+              "y_px": 80
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 21,
+              "y_px": 64
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 43,
+              "y_px": 59
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 66,
+              "y_px": 56
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 87,
+              "y_px": 64
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-11",
+          "category": "panel",
+          "label": "Grote centrale deurhuid",
+          "path_d": "M92 65 Q153 56 211 52 L243 51 Q250 67 241 93 L101 98 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 92,
+              "y_px": 65
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 153,
+              "y_px": 56
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 211,
+              "y_px": 52
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 243,
+              "y_px": 51
+            },
+            {
+              "index": 5,
+              "kind": "Q-control",
+              "x_px": 250,
+              "y_px": 67
+            },
+            {
+              "index": 6,
+              "kind": "Q-end",
+              "x_px": 241,
+              "y_px": 93
+            },
+            {
+              "index": 7,
+              "kind": "L",
+              "x_px": 101,
+              "y_px": 98
+            },
+            {
+              "index": 8,
+              "kind": "Z",
+              "x_px": 92,
+              "y_px": 65
+            }
+          ],
+          "anchor_count": 8,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-12",
+          "category": "uncertain",
+          "label": "Voorste en achterste deurnaad: slechts voorlopige zichtbare begrenzingen",
+          "path_d": "M99 64 L100 97 M243 52 Q250 71 241 93",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 99,
+              "y_px": 64
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 100,
+              "y_px": 97
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 243,
+              "y_px": 52
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 250,
+              "y_px": 71
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 241,
+              "y_px": 93
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "low",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-13",
+          "category": "panel",
+          "label": "Achterste schouder boven wiel",
+          "path_d": "M211 51 Q255 38 278 43 Q306 44 337 45",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 211,
+              "y_px": 51
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 255,
+              "y_px": 38
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 278,
+              "y_px": 43
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 306,
+              "y_px": 44
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 337,
+              "y_px": 45
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-14",
+          "category": "aero",
+          "label": "Zwarte verzonken dorpel",
+          "path_d": "M91 99 Q162 101 239 94 L255 107 L251 112 L91 113 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 91,
+              "y_px": 99
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 162,
+              "y_px": 101
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 239,
+              "y_px": 94
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 255,
+              "y_px": 107
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 251,
+              "y_px": 112
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 91,
+              "y_px": 113
+            },
+            {
+              "index": 7,
+              "kind": "Z",
+              "x_px": 91,
+              "y_px": 99
+            }
+          ],
+          "anchor_count": 7,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-15",
+          "category": "wheel",
+          "label": "Voorste wielkastboog",
+          "path_d": "M34 90 Q35 61 62 59 Q87 59 93 89",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 34,
+              "y_px": 90
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 35,
+              "y_px": 61
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 62,
+              "y_px": 59
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 87,
+              "y_px": 59
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 93,
+              "y_px": 89
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-16",
+          "category": "wheel",
+          "label": "Achterste wielkastboog",
+          "path_d": "M252 85 Q253 56 282 55 Q311 57 314 84",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 252,
+              "y_px": 85
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 253,
+              "y_px": 56
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 282,
+              "y_px": 55
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 311,
+              "y_px": 57
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 314,
+              "y_px": 84
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-17",
+          "category": "wheel",
+          "label": "Voorband zichtbare omtrek",
+          "path_d": "M62 61 A27 27 0 1 1 61.9 115 A27 27 0 0 1 62 61",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 62,
+              "y_px": 61
+            },
+            {
+              "index": 2,
+              "kind": "A-end",
+              "x_px": 61.9,
+              "y_px": 115
+            },
+            {
+              "index": 3,
+              "kind": "A-end",
+              "x_px": 62,
+              "y_px": 61
+            }
+          ],
+          "anchor_count": 3,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-18",
+          "category": "wheel",
+          "label": "Achterband zichtbare omtrek",
+          "path_d": "M282 58 A28 28 0 1 1 281.9 114 A28 28 0 0 1 282 58",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 282,
+              "y_px": 58
+            },
+            {
+              "index": 2,
+              "kind": "A-end",
+              "x_px": 281.9,
+              "y_px": 114
+            },
+            {
+              "index": 3,
+              "kind": "A-end",
+              "x_px": 282,
+              "y_px": 58
+            }
+          ],
+          "anchor_count": 3,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-19",
+          "category": "wheel",
+          "label": "Voorvelg geometrische spaken (zichtbaar patroon)",
+          "path_d": "M62 88 L57 66 M62 88 L82 75 M62 88 L82 101 M62 88 L55 109 M62 88 L39 89",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 62,
+              "y_px": 88
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 57,
+              "y_px": 66
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 62,
+              "y_px": 88
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 82,
+              "y_px": 75
+            },
+            {
+              "index": 5,
+              "kind": "M",
+              "x_px": 62,
+              "y_px": 88
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 82,
+              "y_px": 101
+            },
+            {
+              "index": 7,
+              "kind": "M",
+              "x_px": 62,
+              "y_px": 88
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 55,
+              "y_px": 109
+            },
+            {
+              "index": 9,
+              "kind": "M",
+              "x_px": 62,
+              "y_px": 88
+            },
+            {
+              "index": 10,
+              "kind": "L",
+              "x_px": 39,
+              "y_px": 89
+            }
+          ],
+          "anchor_count": 10,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-20",
+          "category": "wheel",
+          "label": "Achtervelg geometrische spaken (zichtbaar patroon)",
+          "path_d": "M282 86 L278 62 M282 86 L303 74 M282 86 L304 99 M282 86 L274 109 M282 86 L259 87",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 282,
+              "y_px": 86
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 278,
+              "y_px": 62
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 282,
+              "y_px": 86
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 303,
+              "y_px": 74
+            },
+            {
+              "index": 5,
+              "kind": "M",
+              "x_px": 282,
+              "y_px": 86
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 304,
+              "y_px": 99
+            },
+            {
+              "index": 7,
+              "kind": "M",
+              "x_px": 282,
+              "y_px": 86
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 274,
+              "y_px": 109
+            },
+            {
+              "index": 9,
+              "kind": "M",
+              "x_px": 282,
+              "y_px": 86
+            },
+            {
+              "index": 10,
+              "kind": "L",
+              "x_px": 259,
+              "y_px": 87
+            }
+          ],
+          "anchor_count": 10,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-21",
+          "category": "datum",
+          "label": "Wielcentra en geprojecteerde wielbasis",
+          "path_d": "M62 88 L282 86",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 62,
+              "y_px": 88
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 282,
+              "y_px": 86
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-22",
+          "category": "datum",
+          "label": "Zichtbare dakhoogte en grondlijn",
+          "path_d": "M151 25 L151 115 M0 115 L341 115",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 151,
+              "y_px": 25
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 151,
+              "y_px": 115
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 0,
+              "y_px": 115
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 341,
+              "y_px": 115
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "side",
+          "source_path": "shared/references/original/01-side.webp",
+          "annotation_id": "SIDE-23",
+          "category": "light",
+          "label": "Kleine zijmarkering/heldere neuszone",
+          "path_d": "M0 79 L18 75 M98 65 L109 64",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 0,
+              "y_px": 79
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 18,
+              "y_px": 75
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 98,
+              "y_px": 65
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 109,
+              "y_px": 64
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        }
+      ]
+    },
+    {
+      "photo_key": "quarter",
+      "title": "03 · Driekwart linksachter",
+      "source_path": "shared/references/original/02-rear-quarter.webp",
+      "source_git_blob": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "width_px": 342,
+      "height_px": 123,
+      "coordinate_system": "origin top-left; x right; y down; native source pixels",
+      "source_blob_in_atlas": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "measurements": [
+        [
+          "Zichtbare achterlichtlijn",
+          96,
+          "px"
+        ],
+        [
+          "Geprojecteerde afstand wielcentra",
+          162,
+          "px"
+        ]
+      ],
+      "annotation_count": 21,
+      "annotations": [
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-01",
+          "category": "silhouette",
+          "label": "Bovencontour van neus naar dak",
+          "path_d": "M1 66 Q17 43 46 32 L103 9 Q137 4 162 7 L210 13 L258 23 L339 30",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 1,
+              "y_px": 66
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 17,
+              "y_px": 43
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 46,
+              "y_px": 32
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 103,
+              "y_px": 9
+            },
+            {
+              "index": 5,
+              "kind": "Q-control",
+              "x_px": 137,
+              "y_px": 4
+            },
+            {
+              "index": 6,
+              "kind": "Q-end",
+              "x_px": 162,
+              "y_px": 7
+            },
+            {
+              "index": 7,
+              "kind": "L",
+              "x_px": 210,
+              "y_px": 13
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 258,
+              "y_px": 23
+            },
+            {
+              "index": 9,
+              "kind": "L",
+              "x_px": 339,
+              "y_px": 30
+            }
+          ],
+          "anchor_count": 9,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-02",
+          "category": "silhouette",
+          "label": "Achterste verticale buitenrand",
+          "path_d": "M339 30 L340 53 L332 76 L315 90",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 339,
+              "y_px": 30
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 340,
+              "y_px": 53
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 332,
+              "y_px": 76
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 315,
+              "y_px": 90
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-03",
+          "category": "glass",
+          "label": "Zijruit bovenrand",
+          "path_d": "M46 32 Q82 14 109 10 Q133 7 159 10",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 46,
+              "y_px": 32
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 82,
+              "y_px": 14
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 109,
+              "y_px": 10
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 133,
+              "y_px": 7
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 159,
+              "y_px": 10
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-04",
+          "category": "glass",
+          "label": "Zijruit onderrand en taps uiteinde",
+          "path_d": "M46 32 L36 39 Q99 40 139 29 L159 10",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 46,
+              "y_px": 32
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 36,
+              "y_px": 39
+            },
+            {
+              "index": 3,
+              "kind": "Q-control",
+              "x_px": 99,
+              "y_px": 40
+            },
+            {
+              "index": 4,
+              "kind": "Q-end",
+              "x_px": 139,
+              "y_px": 29
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 159,
+              "y_px": 10
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-05",
+          "category": "glass",
+          "label": "Dak/achterruit overgang",
+          "path_d": "M159 10 L210 13 L258 24 L194 26",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 159,
+              "y_px": 10
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 210,
+              "y_px": 13
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 258,
+              "y_px": 24
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 194,
+              "y_px": 26
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-06",
+          "category": "panel",
+          "label": "Schouderlijn van deur tot achterzijde",
+          "path_d": "M32 48 Q106 39 166 37 Q202 32 241 30 L338 30",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 32,
+              "y_px": 48
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 106,
+              "y_px": 39
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 166,
+              "y_px": 37
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 202,
+              "y_px": 32
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 241,
+              "y_px": 30
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 338,
+              "y_px": 30
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-07",
+          "category": "panel",
+          "label": "Groot linker deurvlak",
+          "path_d": "M43 48 Q98 43 151 37 L170 39 L164 80 L48 85",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 43,
+              "y_px": 48
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 98,
+              "y_px": 43
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 151,
+              "y_px": 37
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 170,
+              "y_px": 39
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 164,
+              "y_px": 80
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 48,
+              "y_px": 85
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-08",
+          "category": "panel",
+          "label": "Achterste schoudervolume",
+          "path_d": "M156 37 Q184 25 210 20 L258 24 L338 30 L242 35",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 156,
+              "y_px": 37
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 184,
+              "y_px": 25
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 210,
+              "y_px": 20
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 258,
+              "y_px": 24
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 338,
+              "y_px": 30
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 242,
+              "y_px": 35
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-09",
+          "category": "panel",
+          "label": "Achterste zilveren bovenpaneel",
+          "path_d": "M242 35 L338 30 L339 39 L243 44",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 242,
+              "y_px": 35
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 338,
+              "y_px": 30
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 339,
+              "y_px": 39
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 243,
+              "y_px": 44
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-10",
+          "category": "light",
+          "label": "Doorlopende rode achterlichtstrip",
+          "path_d": "M243 42 L339 38",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 243,
+              "y_px": 42
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 339,
+              "y_px": 38
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-11",
+          "category": "panel",
+          "label": "Kentekenplaatzone",
+          "path_d": "M287 49 L312 48 L310 65 L289 64 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 287,
+              "y_px": 49
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 312,
+              "y_px": 48
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 310,
+              "y_px": 65
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 289,
+              "y_px": 64
+            },
+            {
+              "index": 5,
+              "kind": "Z",
+              "x_px": 287,
+              "y_px": 49
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-12",
+          "category": "aero",
+          "label": "Diagonale overgang naar zwarte bumper",
+          "path_d": "M243 44 L233 61 L249 78 L332 72 L340 49",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 243,
+              "y_px": 44
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 233,
+              "y_px": 61
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 249,
+              "y_px": 78
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 332,
+              "y_px": 72
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 340,
+              "y_px": 49
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-13",
+          "category": "aero",
+          "label": "Centrale zwarte onderzone",
+          "path_d": "M249 69 L329 61 L324 83 L248 91",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 249,
+              "y_px": 69
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 329,
+              "y_px": 61
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 324,
+              "y_px": 83
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 248,
+              "y_px": 91
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-14",
+          "category": "aero",
+          "label": "Vier zichtbare ronde openingen (decoratief, functie onbekend)",
+          "path_d": "M266 72 a4 4 0 1 0 .1 0 M282 70 a4 4 0 1 0 .1 0 M298 68 a4 4 0 1 0 .1 0 M314 66 a4 4 0 1 0 .1 0",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 266,
+              "y_px": 72
+            },
+            {
+              "index": 2,
+              "kind": "A-end",
+              "x_px": 266.1,
+              "y_px": 72
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 282,
+              "y_px": 70
+            },
+            {
+              "index": 4,
+              "kind": "A-end",
+              "x_px": 282.1,
+              "y_px": 70
+            },
+            {
+              "index": 5,
+              "kind": "M",
+              "x_px": 298,
+              "y_px": 68
+            },
+            {
+              "index": 6,
+              "kind": "A-end",
+              "x_px": 298.1,
+              "y_px": 68
+            },
+            {
+              "index": 7,
+              "kind": "M",
+              "x_px": 314,
+              "y_px": 66
+            },
+            {
+              "index": 8,
+              "kind": "A-end",
+              "x_px": 314.1,
+              "y_px": 66
+            }
+          ],
+          "anchor_count": 8,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-15",
+          "category": "aero",
+          "label": "Diffuser en onderste rand",
+          "path_d": "M248 90 L272 88 L288 86 L304 83 L318 80",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 248,
+              "y_px": 90
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 272,
+              "y_px": 88
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 288,
+              "y_px": 86
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 304,
+              "y_px": 83
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 318,
+              "y_px": 80
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-16",
+          "category": "aero",
+          "label": "Zwarte dorpel onder deur",
+          "path_d": "M41 86 Q99 90 157 83 L163 103 L45 99",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 41,
+              "y_px": 86
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 99,
+              "y_px": 90
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 157,
+              "y_px": 83
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 163,
+              "y_px": 103
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 45,
+              "y_px": 99
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-17",
+          "category": "wheel",
+          "label": "Voorwiel en wielkast",
+          "path_d": "M20 44 Q40 43 43 68 Q42 94 23 99 Q2 96 2 71 Q2 53 20 44",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 20,
+              "y_px": 44
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 40,
+              "y_px": 43
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 43,
+              "y_px": 68
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 42,
+              "y_px": 94
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 23,
+              "y_px": 99
+            },
+            {
+              "index": 6,
+              "kind": "Q-control",
+              "x_px": 2,
+              "y_px": 96
+            },
+            {
+              "index": 7,
+              "kind": "Q-end",
+              "x_px": 2,
+              "y_px": 71
+            },
+            {
+              "index": 8,
+              "kind": "Q-control",
+              "x_px": 2,
+              "y_px": 53
+            },
+            {
+              "index": 9,
+              "kind": "Q-end",
+              "x_px": 20,
+              "y_px": 44
+            }
+          ],
+          "anchor_count": 9,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-18",
+          "category": "wheel",
+          "label": "Achterwiel en wielkast",
+          "path_d": "M180 57 Q204 54 207 82 Q207 113 185 116 Q159 112 159 86 Q159 64 180 57",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 180,
+              "y_px": 57
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 204,
+              "y_px": 54
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 207,
+              "y_px": 82
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 207,
+              "y_px": 113
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 185,
+              "y_px": 116
+            },
+            {
+              "index": 6,
+              "kind": "Q-control",
+              "x_px": 159,
+              "y_px": 112
+            },
+            {
+              "index": 7,
+              "kind": "Q-end",
+              "x_px": 159,
+              "y_px": 86
+            },
+            {
+              "index": 8,
+              "kind": "Q-control",
+              "x_px": 159,
+              "y_px": 64
+            },
+            {
+              "index": 9,
+              "kind": "Q-end",
+              "x_px": 180,
+              "y_px": 57
+            }
+          ],
+          "anchor_count": 9,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-19",
+          "category": "wheel",
+          "label": "Achtervelg: zichtbare spaakrichtingen",
+          "path_d": "M183 86 L179 60 M183 86 L201 72 M183 86 L200 103 M183 86 L177 113 M183 86 L162 86",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 183,
+              "y_px": 86
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 179,
+              "y_px": 60
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 183,
+              "y_px": 86
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 201,
+              "y_px": 72
+            },
+            {
+              "index": 5,
+              "kind": "M",
+              "x_px": 183,
+              "y_px": 86
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 200,
+              "y_px": 103
+            },
+            {
+              "index": 7,
+              "kind": "M",
+              "x_px": 183,
+              "y_px": 86
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 177,
+              "y_px": 113
+            },
+            {
+              "index": 9,
+              "kind": "M",
+              "x_px": 183,
+              "y_px": 86
+            },
+            {
+              "index": 10,
+              "kind": "L",
+              "x_px": 162,
+              "y_px": 86
+            }
+          ],
+          "anchor_count": 10,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-20",
+          "category": "datum",
+          "label": "Geprojecteerde wielcentra, niet echte wielbasis",
+          "path_d": "M22 72 L183 86",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 22,
+              "y_px": 72
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 183,
+              "y_px": 86
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "quarter",
+          "source_path": "shared/references/original/02-rear-quarter.webp",
+          "annotation_id": "QUARTER-21",
+          "category": "uncertain",
+          "label": "Zwarte achteronderzijde: afzonderlijke vinnen niet volledig zichtbaar",
+          "path_d": "M252 80 L327 74 L315 90",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 252,
+              "y_px": 80
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 327,
+              "y_px": 74
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 315,
+              "y_px": 90
+            }
+          ],
+          "anchor_count": 3,
+          "confidence": "low",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        }
+      ]
+    },
+    {
+      "photo_key": "doors",
+      "title": "04 · Voorkant met geopende deuren",
+      "source_path": "shared/references/original/03-doors-open.webp",
+      "source_git_blob": "2bb59552362194251c5258706001e6d870f13a9b",
+      "width_px": 658,
+      "height_px": 465,
+      "coordinate_system": "origin top-left; x right; y down; native source pixels",
+      "source_blob_in_atlas": "2bb59552362194251c5258706001e6d870f13a9b",
+      "measurements": [
+        [
+          "Zichtbare neusbreedte",
+          426,
+          "px"
+        ],
+        [
+          "Zichtbare lichtstripspan",
+          328,
+          "px"
+        ]
+      ],
+      "annotation_count": 18,
+      "annotations": [
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-01",
+          "category": "silhouette",
+          "label": "Zichtbare voorkant carrosserie",
+          "path_d": "M160 212 Q119 252 117 315 Q118 389 164 420 L495 419 Q543 392 543 320 Q542 260 504 217",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 160,
+              "y_px": 212
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 119,
+              "y_px": 252
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 117,
+              "y_px": 315
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 118,
+              "y_px": 389
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 164,
+              "y_px": 420
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 495,
+              "y_px": 419
+            },
+            {
+              "index": 7,
+              "kind": "Q-control",
+              "x_px": 543,
+              "y_px": 392
+            },
+            {
+              "index": 8,
+              "kind": "Q-end",
+              "x_px": 543,
+              "y_px": 320
+            },
+            {
+              "index": 9,
+              "kind": "Q-control",
+              "x_px": 542,
+              "y_px": 260
+            },
+            {
+              "index": 10,
+              "kind": "Q-end",
+              "x_px": 504,
+              "y_px": 217
+            }
+          ],
+          "anchor_count": 10,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-02",
+          "category": "panel",
+          "label": "Centrale motorkap / donkere bovenrand",
+          "path_d": "M180 252 L476 252 L492 358 L164 358 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 180,
+              "y_px": 252
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 476,
+              "y_px": 252
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 492,
+              "y_px": 358
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 164,
+              "y_px": 358
+            },
+            {
+              "index": 5,
+              "kind": "Z",
+              "x_px": 180,
+              "y_px": 252
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-03",
+          "category": "panel",
+          "label": "Linker diagonale neuszone",
+          "path_d": "M160 212 Q121 263 126 319 L164 358 L180 252",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 160,
+              "y_px": 212
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 121,
+              "y_px": 263
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 126,
+              "y_px": 319
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 164,
+              "y_px": 358
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 180,
+              "y_px": 252
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-04",
+          "category": "panel",
+          "label": "Rechter diagonale neuszone",
+          "path_d": "M504 217 Q537 268 537 320 L492 358 L476 252",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 504,
+              "y_px": 217
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 537,
+              "y_px": 268
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 537,
+              "y_px": 320
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 492,
+              "y_px": 358
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 476,
+              "y_px": 252
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-05",
+          "category": "light",
+          "label": "Heldere doorlopende frontstrip",
+          "path_d": "M164 360 Q328 381 492 359",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 164,
+              "y_px": 360
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 328,
+              "y_px": 381
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 492,
+              "y_px": 359
+            }
+          ],
+          "anchor_count": 3,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-06",
+          "category": "aero",
+          "label": "Donkere frontzone onder lichtstrip",
+          "path_d": "M164 371 Q328 388 492 370 L494 417 L166 420 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 164,
+              "y_px": 371
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 328,
+              "y_px": 388
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 492,
+              "y_px": 370
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 494,
+              "y_px": 417
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 166,
+              "y_px": 420
+            },
+            {
+              "index": 6,
+              "kind": "Z",
+              "x_px": 164,
+              "y_px": 371
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-07",
+          "category": "glass",
+          "label": "Donkere voorruit / cabineopening",
+          "path_d": "M179 252 Q150 243 171 215 L219 157 Q331 124 440 157 L488 215 Q510 244 476 252 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 179,
+              "y_px": 252
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 150,
+              "y_px": 243
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 171,
+              "y_px": 215
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 219,
+              "y_px": 157
+            },
+            {
+              "index": 5,
+              "kind": "Q-control",
+              "x_px": 331,
+              "y_px": 124
+            },
+            {
+              "index": 6,
+              "kind": "Q-end",
+              "x_px": 440,
+              "y_px": 157
+            },
+            {
+              "index": 7,
+              "kind": "L",
+              "x_px": 488,
+              "y_px": 215
+            },
+            {
+              "index": 8,
+              "kind": "Q-control",
+              "x_px": 510,
+              "y_px": 244
+            },
+            {
+              "index": 9,
+              "kind": "Q-end",
+              "x_px": 476,
+              "y_px": 252
+            },
+            {
+              "index": 10,
+              "kind": "Z",
+              "x_px": 179,
+              "y_px": 252
+            }
+          ],
+          "anchor_count": 10,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-08",
+          "category": "glass",
+          "label": "Bovenrand voorruit / middenverbinding",
+          "path_d": "M219 157 Q330 130 440 157",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 219,
+              "y_px": 157
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 330,
+              "y_px": 130
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 440,
+              "y_px": 157
+            }
+          ],
+          "anchor_count": 3,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-09",
+          "category": "panel",
+          "label": "Geopende linker deur: buitencontour",
+          "path_d": "M126 99 L158 61 L234 28 L296 56 L293 137 L250 174 L160 244 L128 241 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 126,
+              "y_px": 99
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 158,
+              "y_px": 61
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 234,
+              "y_px": 28
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 296,
+              "y_px": 56
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 293,
+              "y_px": 137
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 250,
+              "y_px": 174
+            },
+            {
+              "index": 7,
+              "kind": "L",
+              "x_px": 160,
+              "y_px": 244
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 128,
+              "y_px": 241
+            },
+            {
+              "index": 9,
+              "kind": "Z",
+              "x_px": 126,
+              "y_px": 99
+            }
+          ],
+          "anchor_count": 9,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-10",
+          "category": "panel",
+          "label": "Geopende rechter deur: buitencontour",
+          "path_d": "M362 56 L424 27 L494 55 L531 98 L532 240 L504 242 L406 174 L366 138 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 362,
+              "y_px": 56
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 424,
+              "y_px": 27
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 494,
+              "y_px": 55
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 531,
+              "y_px": 98
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 532,
+              "y_px": 240
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 504,
+              "y_px": 242
+            },
+            {
+              "index": 7,
+              "kind": "L",
+              "x_px": 406,
+              "y_px": 174
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 366,
+              "y_px": 138
+            },
+            {
+              "index": 9,
+              "kind": "Z",
+              "x_px": 362,
+              "y_px": 56
+            }
+          ],
+          "anchor_count": 9,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-11",
+          "category": "glass",
+          "label": "Linker deurglas/donkere binnenzone",
+          "path_d": "M160 62 L234 31 L271 47 L274 130 L248 158 L164 205 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 160,
+              "y_px": 62
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 234,
+              "y_px": 31
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 271,
+              "y_px": 47
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 274,
+              "y_px": 130
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 248,
+              "y_px": 158
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 164,
+              "y_px": 205
+            },
+            {
+              "index": 7,
+              "kind": "Z",
+              "x_px": 160,
+              "y_px": 62
+            }
+          ],
+          "anchor_count": 7,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-12",
+          "category": "glass",
+          "label": "Rechter deurglas/donkere binnenzone",
+          "path_d": "M424 30 L487 56 L491 203 L408 158 L382 130 L385 47 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 424,
+              "y_px": 30
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 487,
+              "y_px": 56
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 491,
+              "y_px": 203
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 408,
+              "y_px": 158
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 382,
+              "y_px": 130
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 385,
+              "y_px": 47
+            },
+            {
+              "index": 7,
+              "kind": "Z",
+              "x_px": 424,
+              "y_px": 30
+            }
+          ],
+          "anchor_count": 7,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-13",
+          "category": "panel",
+          "label": "Linker zilveren buitenrand geopende deur",
+          "path_d": "M126 99 L158 61 L164 205 L160 244 L128 241 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 126,
+              "y_px": 99
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 158,
+              "y_px": 61
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 164,
+              "y_px": 205
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 160,
+              "y_px": 244
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 128,
+              "y_px": 241
+            },
+            {
+              "index": 6,
+              "kind": "Z",
+              "x_px": 126,
+              "y_px": 99
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-14",
+          "category": "panel",
+          "label": "Rechter zilveren buitenrand geopende deur",
+          "path_d": "M494 55 L531 98 L532 240 L504 242 L491 203 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 494,
+              "y_px": 55
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 531,
+              "y_px": 98
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 532,
+              "y_px": 240
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 504,
+              "y_px": 242
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 491,
+              "y_px": 203
+            },
+            {
+              "index": 6,
+              "kind": "Z",
+              "x_px": 494,
+              "y_px": 55
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-15",
+          "category": "uncertain",
+          "label": "Mogelijke draaizones deur; scharnier zelf niet zichtbaar",
+          "path_d": "M250 151 L293 137 M366 138 L408 151",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 250,
+              "y_px": 151
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 293,
+              "y_px": 137
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 366,
+              "y_px": 138
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 408,
+              "y_px": 151
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "low",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-16",
+          "category": "uncertain",
+          "label": "Cabine en stoelen sterk in schaduw; geen betrouwbare contouren",
+          "path_d": "M223 180 L435 180 L476 247 L180 247 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 223,
+              "y_px": 180
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 435,
+              "y_px": 180
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 476,
+              "y_px": 247
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 180,
+              "y_px": 247
+            },
+            {
+              "index": 5,
+              "kind": "Z",
+              "x_px": 223,
+              "y_px": 180
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "low",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-17",
+          "category": "datum",
+          "label": "Beeldmiddenas",
+          "path_d": "M329 20 L329 434",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 329,
+              "y_px": 20
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 329,
+              "y_px": 434
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "doors",
+          "source_path": "shared/references/original/03-doors-open.webp",
+          "annotation_id": "DOORS-18",
+          "category": "datum",
+          "label": "Zichtbare voorste carrosseriebreedte (ongeveer 426 px)",
+          "path_d": "M117 326 L543 326",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 117,
+              "y_px": 326
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 543,
+              "y_px": 326
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        }
+      ]
+    },
+    {
+      "photo_key": "top",
+      "title": "05 · Bovenaanzicht",
+      "source_path": "shared/references/original/05-top.webp",
+      "source_git_blob": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "width_px": 288,
+      "height_px": 127,
+      "coordinate_system": "origin top-left; x right; y down; native source pixels",
+      "source_blob_in_atlas": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "measurements": [
+        [
+          "Zichtbare lengte",
+          235,
+          "px"
+        ],
+        [
+          "Zichtbare breedte",
+          105,
+          "px"
+        ],
+        [
+          "Lengte / breedte in beeld",
+          2.24,
+          "ratio"
+        ],
+        [
+          "Voorste glasbreedte",
+          81,
+          "px"
+        ],
+        [
+          "Achterste glasbreedte",
+          26,
+          "px"
+        ]
+      ],
+      "annotation_count": 16,
+      "annotations": [
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-01",
+          "category": "silhouette",
+          "label": "Volledige zichtbare bovencontour",
+          "path_d": "M26 42 Q28 23 45 19 L79 13 L202 10 L250 14 Q260 22 260 38 L260 90 Q259 106 247 112 L77 115 Q44 114 32 101 Q24 88 25 63 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 26,
+              "y_px": 42
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 28,
+              "y_px": 23
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 45,
+              "y_px": 19
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 79,
+              "y_px": 13
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 202,
+              "y_px": 10
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 250,
+              "y_px": 14
+            },
+            {
+              "index": 7,
+              "kind": "Q-control",
+              "x_px": 260,
+              "y_px": 22
+            },
+            {
+              "index": 8,
+              "kind": "Q-end",
+              "x_px": 260,
+              "y_px": 38
+            },
+            {
+              "index": 9,
+              "kind": "L",
+              "x_px": 260,
+              "y_px": 90
+            },
+            {
+              "index": 10,
+              "kind": "Q-control",
+              "x_px": 259,
+              "y_px": 106
+            },
+            {
+              "index": 11,
+              "kind": "Q-end",
+              "x_px": 247,
+              "y_px": 112
+            },
+            {
+              "index": 12,
+              "kind": "L",
+              "x_px": 77,
+              "y_px": 115
+            },
+            {
+              "index": 13,
+              "kind": "Q-control",
+              "x_px": 44,
+              "y_px": 114
+            },
+            {
+              "index": 14,
+              "kind": "Q-end",
+              "x_px": 32,
+              "y_px": 101
+            },
+            {
+              "index": 15,
+              "kind": "Q-control",
+              "x_px": 24,
+              "y_px": 88
+            },
+            {
+              "index": 16,
+              "kind": "Q-end",
+              "x_px": 25,
+              "y_px": 63
+            },
+            {
+              "index": 17,
+              "kind": "Z",
+              "x_px": 26,
+              "y_px": 42
+            }
+          ],
+          "anchor_count": 17,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-02",
+          "category": "panel",
+          "label": "Voorste neusvlak en hoekovergangen",
+          "path_d": "M26 42 L46 31 L63 40 L60 91 L44 104 L32 101",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 26,
+              "y_px": 42
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 46,
+              "y_px": 31
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 63,
+              "y_px": 40
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 60,
+              "y_px": 91
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 44,
+              "y_px": 104
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 32,
+              "y_px": 101
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-03",
+          "category": "panel",
+          "label": "Centraal motorkapvlak voor glas",
+          "path_d": "M45 19 L79 13 L74 23 L62 42 L60 89 L74 104 L77 115 L44 104 L32 101 L26 42 L46 31 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 45,
+              "y_px": 19
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 79,
+              "y_px": 13
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 74,
+              "y_px": 23
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 62,
+              "y_px": 42
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 60,
+              "y_px": 89
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 74,
+              "y_px": 104
+            },
+            {
+              "index": 7,
+              "kind": "L",
+              "x_px": 77,
+              "y_px": 115
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 44,
+              "y_px": 104
+            },
+            {
+              "index": 9,
+              "kind": "L",
+              "x_px": 32,
+              "y_px": 101
+            },
+            {
+              "index": 10,
+              "kind": "L",
+              "x_px": 26,
+              "y_px": 42
+            },
+            {
+              "index": 11,
+              "kind": "L",
+              "x_px": 46,
+              "y_px": 31
+            },
+            {
+              "index": 12,
+              "kind": "Z",
+              "x_px": 45,
+              "y_px": 19
+            }
+          ],
+          "anchor_count": 12,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-04",
+          "category": "glass",
+          "label": "Glazen cockpit volledige omtrek",
+          "path_d": "M74 23 Q118 20 166 28 L238 49 L241 75 L169 95 Q119 106 74 104 Q59 90 60 64 Q60 38 74 23 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 74,
+              "y_px": 23
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 118,
+              "y_px": 20
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 166,
+              "y_px": 28
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 238,
+              "y_px": 49
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 241,
+              "y_px": 75
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 169,
+              "y_px": 95
+            },
+            {
+              "index": 7,
+              "kind": "Q-control",
+              "x_px": 119,
+              "y_px": 106
+            },
+            {
+              "index": 8,
+              "kind": "Q-end",
+              "x_px": 74,
+              "y_px": 104
+            },
+            {
+              "index": 9,
+              "kind": "Q-control",
+              "x_px": 59,
+              "y_px": 90
+            },
+            {
+              "index": 10,
+              "kind": "Q-end",
+              "x_px": 60,
+              "y_px": 64
+            },
+            {
+              "index": 11,
+              "kind": "Q-control",
+              "x_px": 60,
+              "y_px": 38
+            },
+            {
+              "index": 12,
+              "kind": "Q-end",
+              "x_px": 74,
+              "y_px": 23
+            },
+            {
+              "index": 13,
+              "kind": "Z",
+              "x_px": 74,
+              "y_px": 23
+            }
+          ],
+          "anchor_count": 13,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-05",
+          "category": "glass",
+          "label": "Brede voorruit: voorste en achterste grens",
+          "path_d": "M74 23 Q59 39 60 64 Q59 90 74 104 M130 31 L127 91",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 74,
+              "y_px": 23
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 59,
+              "y_px": 39
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 60,
+              "y_px": 64
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 59,
+              "y_px": 90
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 74,
+              "y_px": 104
+            },
+            {
+              "index": 6,
+              "kind": "M",
+              "x_px": 130,
+              "y_px": 31
+            },
+            {
+              "index": 7,
+              "kind": "L",
+              "x_px": 127,
+              "y_px": 91
+            }
+          ],
+          "anchor_count": 7,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-06",
+          "category": "glass",
+          "label": "Dakzone / donkere centrale glaszone",
+          "path_d": "M130 31 L171 37 L171 89 L127 91",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 130,
+              "y_px": 31
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 171,
+              "y_px": 37
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 171,
+              "y_px": 89
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 127,
+              "y_px": 91
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-07",
+          "category": "glass",
+          "label": "Versmallende achterruit / achterste glascontour",
+          "path_d": "M171 37 L238 49 L241 75 L171 89",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 171,
+              "y_px": 37
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 238,
+              "y_px": 49
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 241,
+              "y_px": 75
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 171,
+              "y_px": 89
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-08",
+          "category": "panel",
+          "label": "Linker smalle carrosserieschouder boven glas",
+          "path_d": "M79 13 L202 10 L250 14 L238 49 L166 28 Q118 20 74 23",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 79,
+              "y_px": 13
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 202,
+              "y_px": 10
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 250,
+              "y_px": 14
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 238,
+              "y_px": 49
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 166,
+              "y_px": 28
+            },
+            {
+              "index": 6,
+              "kind": "Q-control",
+              "x_px": 118,
+              "y_px": 20
+            },
+            {
+              "index": 7,
+              "kind": "Q-end",
+              "x_px": 74,
+              "y_px": 23
+            }
+          ],
+          "anchor_count": 7,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-09",
+          "category": "panel",
+          "label": "Rechter carrosserieschouder onder glas",
+          "path_d": "M74 104 Q119 106 169 95 L241 75 L247 112 L77 115",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 74,
+              "y_px": 104
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 119,
+              "y_px": 106
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 169,
+              "y_px": 95
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 241,
+              "y_px": 75
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 247,
+              "y_px": 112
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 77,
+              "y_px": 115
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-10",
+          "category": "panel",
+          "label": "Achterste zilveren afsluitingszone",
+          "path_d": "M250 14 L260 38 L260 90 L247 112 L241 75 L238 49 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 250,
+              "y_px": 14
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 260,
+              "y_px": 38
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 260,
+              "y_px": 90
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 247,
+              "y_px": 112
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 241,
+              "y_px": 75
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 238,
+              "y_px": 49
+            },
+            {
+              "index": 7,
+              "kind": "Z",
+              "x_px": 250,
+              "y_px": 14
+            }
+          ],
+          "anchor_count": 7,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-11",
+          "category": "panel",
+          "label": "Achterste diagonale ontwerpgrenzen",
+          "path_d": "M202 10 L238 49 M202 113 L241 75",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 202,
+              "y_px": 10
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 238,
+              "y_px": 49
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 202,
+              "y_px": 113
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 241,
+              "y_px": 75
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-12",
+          "category": "uncertain",
+          "label": "Middenlijn over glas, donker: exacte paneelnaad niet bevestigd",
+          "path_d": "M60 64 L241 64",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 60,
+              "y_px": 64
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 241,
+              "y_px": 64
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "low",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-13",
+          "category": "datum",
+          "label": "Longitudinale beeldmiddenas",
+          "path_d": "M25 64 L260 64",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 25,
+              "y_px": 64
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 260,
+              "y_px": 64
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-14",
+          "category": "datum",
+          "label": "Zichtbare lengte 235 px en breedte 105 px",
+          "path_d": "M25 64 L260 64 M150 10 L150 115",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 25,
+              "y_px": 64
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 260,
+              "y_px": 64
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 150,
+              "y_px": 10
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 150,
+              "y_px": 115
+            }
+          ],
+          "anchor_count": 4,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-15",
+          "category": "datum",
+          "label": "Cockpitbreedte bij voorste glaszone",
+          "path_d": "M74 23 L74 104",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 74,
+              "y_px": 23
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 74,
+              "y_px": 104
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "top",
+          "source_path": "shared/references/original/05-top.webp",
+          "annotation_id": "TOP-16",
+          "category": "datum",
+          "label": "Achterste glasbreedte",
+          "path_d": "M240 49 L240 75",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 240,
+              "y_px": 49
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 240,
+              "y_px": 75
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        }
+      ]
+    },
+    {
+      "photo_key": "rear",
+      "title": "06 · Achteraanzicht (verhoogd)",
+      "source_path": "shared/references/original/06-rear.webp",
+      "source_git_blob": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "width_px": 179,
+      "height_px": 159,
+      "coordinate_system": "origin top-left; x right; y down; native source pixels",
+      "source_blob_in_atlas": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "measurements": [
+        [
+          "Zichtbare achterlichtspan",
+          145,
+          "px"
+        ],
+        [
+          "Glasbreedte aan onderrand",
+          41,
+          "px"
+        ],
+        [
+          "Achterruit onderrand / lichtstripspan",
+          28.3,
+          "%"
+        ]
+      ],
+      "annotation_count": 16,
+      "annotations": [
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-01",
+          "category": "silhouette",
+          "label": "Zichtbare achter- en dakcontour",
+          "path_d": "M18 113 Q16 95 26 76 L46 38 Q56 24 89 25 Q120 23 131 38 L155 75 Q167 96 165 114 L155 133 L25 133 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 18,
+              "y_px": 113
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 16,
+              "y_px": 95
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 26,
+              "y_px": 76
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 46,
+              "y_px": 38
+            },
+            {
+              "index": 5,
+              "kind": "Q-control",
+              "x_px": 56,
+              "y_px": 24
+            },
+            {
+              "index": 6,
+              "kind": "Q-end",
+              "x_px": 89,
+              "y_px": 25
+            },
+            {
+              "index": 7,
+              "kind": "Q-control",
+              "x_px": 120,
+              "y_px": 23
+            },
+            {
+              "index": 8,
+              "kind": "Q-end",
+              "x_px": 131,
+              "y_px": 38
+            },
+            {
+              "index": 9,
+              "kind": "L",
+              "x_px": 155,
+              "y_px": 75
+            },
+            {
+              "index": 10,
+              "kind": "Q-control",
+              "x_px": 167,
+              "y_px": 96
+            },
+            {
+              "index": 11,
+              "kind": "Q-end",
+              "x_px": 165,
+              "y_px": 114
+            },
+            {
+              "index": 12,
+              "kind": "L",
+              "x_px": 155,
+              "y_px": 133
+            },
+            {
+              "index": 13,
+              "kind": "L",
+              "x_px": 25,
+              "y_px": 133
+            },
+            {
+              "index": 14,
+              "kind": "Z",
+              "x_px": 18,
+              "y_px": 113
+            }
+          ],
+          "anchor_count": 14,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-02",
+          "category": "glass",
+          "label": "Achterruit en donkere cockpit",
+          "path_d": "M58 29 Q89 22 119 29 L128 68 L111 90 L70 90 L51 68 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 58,
+              "y_px": 29
+            },
+            {
+              "index": 2,
+              "kind": "Q-control",
+              "x_px": 89,
+              "y_px": 22
+            },
+            {
+              "index": 3,
+              "kind": "Q-end",
+              "x_px": 119,
+              "y_px": 29
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 128,
+              "y_px": 68
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 111,
+              "y_px": 90
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 70,
+              "y_px": 90
+            },
+            {
+              "index": 7,
+              "kind": "L",
+              "x_px": 51,
+              "y_px": 68
+            },
+            {
+              "index": 8,
+              "kind": "Z",
+              "x_px": 58,
+              "y_px": 29
+            }
+          ],
+          "anchor_count": 8,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-03",
+          "category": "panel",
+          "label": "Linker brede achterste schouder",
+          "path_d": "M46 38 L58 29 L51 68 L70 90 L55 103 L19 106 Q20 90 26 76 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 46,
+              "y_px": 38
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 58,
+              "y_px": 29
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 51,
+              "y_px": 68
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 70,
+              "y_px": 90
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 55,
+              "y_px": 103
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 19,
+              "y_px": 106
+            },
+            {
+              "index": 7,
+              "kind": "Q-control",
+              "x_px": 20,
+              "y_px": 90
+            },
+            {
+              "index": 8,
+              "kind": "Q-end",
+              "x_px": 26,
+              "y_px": 76
+            },
+            {
+              "index": 9,
+              "kind": "Z",
+              "x_px": 46,
+              "y_px": 38
+            }
+          ],
+          "anchor_count": 9,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-04",
+          "category": "panel",
+          "label": "Rechter brede achterste schouder",
+          "path_d": "M119 29 L131 38 L155 75 Q165 90 164 106 L125 103 L111 90 L128 68 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 119,
+              "y_px": 29
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 131,
+              "y_px": 38
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 155,
+              "y_px": 75
+            },
+            {
+              "index": 4,
+              "kind": "Q-control",
+              "x_px": 165,
+              "y_px": 90
+            },
+            {
+              "index": 5,
+              "kind": "Q-end",
+              "x_px": 164,
+              "y_px": 106
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 125,
+              "y_px": 103
+            },
+            {
+              "index": 7,
+              "kind": "L",
+              "x_px": 111,
+              "y_px": 90
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 128,
+              "y_px": 68
+            },
+            {
+              "index": 9,
+              "kind": "Z",
+              "x_px": 119,
+              "y_px": 29
+            }
+          ],
+          "anchor_count": 9,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-05",
+          "category": "panel",
+          "label": "Diagonale karakterlijnen naast achterruit",
+          "path_d": "M51 68 L70 90 L55 103 M128 68 L111 90 L125 103",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 51,
+              "y_px": 68
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 70,
+              "y_px": 90
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 55,
+              "y_px": 103
+            },
+            {
+              "index": 4,
+              "kind": "M",
+              "x_px": 128,
+              "y_px": 68
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 111,
+              "y_px": 90
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 125,
+              "y_px": 103
+            }
+          ],
+          "anchor_count": 6,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-06",
+          "category": "panel",
+          "label": "Horizontale bovenste achterrand",
+          "path_d": "M19 106 L164 106",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 19,
+              "y_px": 106
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 164,
+              "y_px": 106
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-07",
+          "category": "light",
+          "label": "Doorlopende rode achterlichtstrip",
+          "path_d": "M19 110 L164 110",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 19,
+              "y_px": 110
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 164,
+              "y_px": 110
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-08",
+          "category": "panel",
+          "label": "Zilveren achterpaneel onder lichtstrip",
+          "path_d": "M20 113 L163 113 L149 126 L32 126 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 20,
+              "y_px": 113
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 163,
+              "y_px": 113
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 149,
+              "y_px": 126
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 32,
+              "y_px": 126
+            },
+            {
+              "index": 5,
+              "kind": "Z",
+              "x_px": 20,
+              "y_px": 113
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-09",
+          "category": "panel",
+          "label": "Centrale kentekenplaat",
+          "path_d": "M76 116 L102 116 L102 130 L76 130 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 76,
+              "y_px": 116
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 102,
+              "y_px": 116
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 102,
+              "y_px": 130
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 76,
+              "y_px": 130
+            },
+            {
+              "index": 5,
+              "kind": "Z",
+              "x_px": 76,
+              "y_px": 116
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-10",
+          "category": "aero",
+          "label": "Zwarte buitenhoeken achterbumper",
+          "path_d": "M20 115 L32 126 L51 132 L43 141 L25 133 Z M163 115 L149 126 L130 132 L139 141 L155 133 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 20,
+              "y_px": 115
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 32,
+              "y_px": 126
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 51,
+              "y_px": 132
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 43,
+              "y_px": 141
+            },
+            {
+              "index": 5,
+              "kind": "L",
+              "x_px": 25,
+              "y_px": 133
+            },
+            {
+              "index": 6,
+              "kind": "Z",
+              "x_px": 20,
+              "y_px": 115
+            },
+            {
+              "index": 7,
+              "kind": "M",
+              "x_px": 163,
+              "y_px": 115
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 149,
+              "y_px": 126
+            },
+            {
+              "index": 9,
+              "kind": "L",
+              "x_px": 130,
+              "y_px": 132
+            },
+            {
+              "index": 10,
+              "kind": "L",
+              "x_px": 139,
+              "y_px": 141
+            },
+            {
+              "index": 11,
+              "kind": "L",
+              "x_px": 155,
+              "y_px": 133
+            },
+            {
+              "index": 12,
+              "kind": "Z",
+              "x_px": 163,
+              "y_px": 115
+            }
+          ],
+          "anchor_count": 12,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-11",
+          "category": "aero",
+          "label": "Vier ronde metaalomrande openingen (functie onbekend)",
+          "path_d": "M60 140 a4 4 0 1 0 .1 0 M79 140 a4 4 0 1 0 .1 0 M99 140 a4 4 0 1 0 .1 0 M118 140 a4 4 0 1 0 .1 0",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 60,
+              "y_px": 140
+            },
+            {
+              "index": 2,
+              "kind": "A-end",
+              "x_px": 60.1,
+              "y_px": 140
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 79,
+              "y_px": 140
+            },
+            {
+              "index": 4,
+              "kind": "A-end",
+              "x_px": 79.1,
+              "y_px": 140
+            },
+            {
+              "index": 5,
+              "kind": "M",
+              "x_px": 99,
+              "y_px": 140
+            },
+            {
+              "index": 6,
+              "kind": "A-end",
+              "x_px": 99.1,
+              "y_px": 140
+            },
+            {
+              "index": 7,
+              "kind": "M",
+              "x_px": 118,
+              "y_px": 140
+            },
+            {
+              "index": 8,
+              "kind": "A-end",
+              "x_px": 118.1,
+              "y_px": 140
+            }
+          ],
+          "anchor_count": 8,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-12",
+          "category": "aero",
+          "label": "Onderste zwarte diffuser",
+          "path_d": "M43 132 L139 132 L132 148 L48 148 Z",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 43,
+              "y_px": 132
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 139,
+              "y_px": 132
+            },
+            {
+              "index": 3,
+              "kind": "L",
+              "x_px": 132,
+              "y_px": 148
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 48,
+              "y_px": 148
+            },
+            {
+              "index": 5,
+              "kind": "Z",
+              "x_px": 43,
+              "y_px": 132
+            }
+          ],
+          "anchor_count": 5,
+          "confidence": "visible visual estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-13",
+          "category": "uncertain",
+          "label": "Onderste vinnen/compartimenten: beperkte zichtbaarheid",
+          "path_d": "M55 145 L55 150 M73 145 L73 150 M107 145 L107 150 M125 145 L125 150",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 55,
+              "y_px": 145
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 55,
+              "y_px": 150
+            },
+            {
+              "index": 3,
+              "kind": "M",
+              "x_px": 73,
+              "y_px": 145
+            },
+            {
+              "index": 4,
+              "kind": "L",
+              "x_px": 73,
+              "y_px": 150
+            },
+            {
+              "index": 5,
+              "kind": "M",
+              "x_px": 107,
+              "y_px": 145
+            },
+            {
+              "index": 6,
+              "kind": "L",
+              "x_px": 107,
+              "y_px": 150
+            },
+            {
+              "index": 7,
+              "kind": "M",
+              "x_px": 125,
+              "y_px": 145
+            },
+            {
+              "index": 8,
+              "kind": "L",
+              "x_px": 125,
+              "y_px": 150
+            }
+          ],
+          "anchor_count": 8,
+          "confidence": "low",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-14",
+          "category": "datum",
+          "label": "Verticale middenas",
+          "path_d": "M90 20 L90 151",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 90,
+              "y_px": 20
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 90,
+              "y_px": 151
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-15",
+          "category": "datum",
+          "label": "Zichtbare achterlichtbreedte",
+          "path_d": "M19 110 L164 110",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 19,
+              "y_px": 110
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 164,
+              "y_px": 110
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        },
+        {
+          "photo_key": "rear",
+          "source_path": "shared/references/original/06-rear.webp",
+          "annotation_id": "REAR-16",
+          "category": "datum",
+          "label": "Achterruitbreedte bij onderste glasrand",
+          "path_d": "M70 90 L111 90",
+          "anchor_points_px": [
+            {
+              "index": 1,
+              "kind": "M",
+              "x_px": 70,
+              "y_px": 90
+            },
+            {
+              "index": 2,
+              "kind": "L",
+              "x_px": 111,
+              "y_px": 90
+            }
+          ],
+          "anchor_count": 2,
+          "confidence": "approximate pixel estimate",
+          "physical_angle_deg": null,
+          "physical_radius_mm": null
+        }
+      ]
+    }
+  ]
+}
