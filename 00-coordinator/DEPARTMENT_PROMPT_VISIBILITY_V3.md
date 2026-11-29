@@ -1,41 +1,82 @@
 # Project-6 — P0 Reference Visibility Update — required by all ten departments
 
-The coordinator has published the Component Visibility Atlas V3 download guide in the central repository:
+The Component Visibility Atlas V3 is now committed directly to the `main` branch. Do not rely on the external ZIP as the primary source and do not wait for a separate download.
 
-shared/references/component-visibility-v3/README.md
+## 1. Fetch the shared reference assets
 
-Before doing any further reference analysis, fetch the latest main branch, read the guide, download the ZIP from its verified CloudFront URL, and extract it locally or in your working environment. Then read:
-- AGENTS.md
-- 00-coordinator/WORK_RELEASE_P0.md
-- the extracted README.md
-- component_visibility_index.json
-- the relevant frame_XX_component_visibility.png sheets
-- every individual feature crop listed for your assigned feature IDs
+Fetch the latest `main` branch according to the current concurrency protocol. The canonical atlas is located at:
 
-## What V3 contains
-- 16 enlarged full-car views on a uniform neutral background.
-- 16 per-angle component visibility sheets.
-- 247 individual feature crops covering 45 distinct visible feature IDs.
-- Original source frames and neutral-background cut-outs.
-- A searchable JSON/CSV index mapping feature IDs to every available view.
-- The original V2 measurement JSON/CSV registers.
+`shared/references/component-visibility-v3/`
 
-The 263 existing traces include 16 overall silhouettes; the 247 crops cover the remaining visible feature instances.
+Read:
+- `README.md`
+- `IMPORT_MANIFEST.md`
+- `component_visibility_index.json`
+- `component_visibility_index.csv`
+- `measurements.json`
+- `features.csv`
+- `segments.csv`
+- `corners.csv`
+- `SHA256SUMS.txt`
 
-## Required work for your department
-1. Map every one of your assigned part IDs to the relevant visible feature IDs and source frames. Do not assume a feature ID equals a production part ID.
-2. Open all crops for each relevant feature across all 16 angles. Compare the same feature across views.
-3. Identify which part surfaces, edges, seams, corners, curves, slopes and transitions are actually visible.
-4. Record pixel-space coordinates, widths/heights, projected segment slopes, turns and ratios from the existing measurement register. Keep the original coordinate system and feature IDs unchanged.
-5. For each assigned part, explicitly record: visible evidence, occluded/hidden zones, confidence, cross-view matches, required interfaces, and missing references.
-6. Do not invent hidden geometry, unobserved panel boundaries, physical 3D angles, CAD radii, or factory dimensions. The source cut-outs are 354×257 px; upscaling improves framing only and does not add detail.
-7. Keep projected image-space measurements separate from physical 3D dimensions. Physical angles/radii remain unknown unless independently calibrated.
-8. The six original user photographs remain the primary evidence and override generated 360-degree frames if they conflict.
-9. Work only in your own department folder and branch. Do not edit main, other departments, the shared atlas, approval registers, or the website.
-10. Do not start 3D production modelling unless a separate coordinator release explicitly permits it. Do not select between unresolved design variants.
-11. Add your evidence matrix, annotated views, missing-reference list, tests and a concise report to your branch. Open or update your own pull request and notify the coordinator through your assigned issue.
+Images are committed directly in these folders:
+- `overview/` — 16 enlarged neutral-background full-car views.
+- `component_sheets/` — 16 per-angle component visibility sheets.
+- `feature_crops/frame_XX/` — 247 individual feature crops across the 16 views.
+- `source/` — 16 source 360-degree frames.
+- `clean_source/` — 16 neutral-background cut-outs.
+- `OVERVIEW_360_contact_sheet.jpg` — contact sheet.
 
-## Important status rule
-V3 is a visual reference aid, not user approval. It does not approve, activate, lock, or replace any of the 150 parts. Preserve every existing approval and revision record.
+Use the exact paths from the JSON/CSV index. All assets are accessible from the private GitHub repository to collaborators with repository access.
 
-Report concrete files, source IDs, tests actually run, uncertainties, and blockers. Never claim that an unseen part is fully documented.
+## 2. Map your assigned parts to visual evidence
+
+For every assigned part ID:
+1. Map the production part ID to relevant feature IDs and source frames. A feature ID is not automatically a production part ID.
+2. Open every relevant crop across all available views.
+3. Compare the same feature across different azimuths.
+4. Identify visible surfaces, edges, seams, corners, curves, slopes and transitions.
+5. Record pixel-space coordinates, projected segment slopes, turns, lengths and ratios using the measurement register.
+6. Record visible evidence, occluded zones, confidence, cross-view matches, required interfaces and missing references.
+7. Link every conclusion to exact image paths and feature IDs.
+
+## 3. Measurement and evidence rules
+
+Keep these categories separate:
+- Directly observed image-space measurements.
+- Estimated image-space measurements.
+- Calibrated physical 3D dimensions.
+- Unknown or occluded geometry.
+
+Do not invent hidden geometry, physical 3D angles, CAD radii, panel boundaries or factory dimensions. Upscaling and cropping improve framing only; they do not add source detail.
+
+The six original user-supplied reference photographs remain primary evidence and override generated 360-degree frames if they conflict.
+
+## 4. GitHub and approval rules
+
+- Work only in your own department folder and branch.
+- Do not edit `main`, other departments, the shared atlas, approval registers or the website.
+- Preserve all existing revisions and user approvals.
+- Do not select between unresolved design variants.
+- Do not start production modelling unless a separate coordinator release explicitly permits it.
+- Do not modify, rename or regenerate the shared reference images.
+
+## 5. Required deliverables
+
+Add to your own branch:
+- Part-to-feature evidence matrix.
+- Annotated reference views with exact source paths.
+- Cross-view comparisons.
+- Measured pixel coordinates, projected angles/slopes and ratios.
+- Explicit uncertainty and occlusion notes.
+- Missing-reference/interface list.
+- Tests actually run and results.
+- Updated progress report.
+
+Open or update your department pull request and notify the coordinator through your assigned GitHub issue.
+
+## 6. Status rule
+
+The atlas is a reference aid only. It does not approve, activate, lock, replace or modify any of the 150 parts. Preserve every existing approval and revision record.
+
+Report concrete files, exact source IDs, tests actually run, uncertainties and blockers. Never claim that an unseen part is fully documented.
