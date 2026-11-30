@@ -1,0 +1,50 @@
+{
+  "sourceRef": "06e18bc2c78bdec1dccfc8718215bead20688539",
+  "sourceImages": [
+    {
+      "file": "roadster-front-photo.webp",
+      "sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+      "gitBlob": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04"
+    },
+    {
+      "file": "01-side.webp",
+      "sha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+      "gitBlob": "47d52e29a16a982a98ca6f1d8db69130808a2994"
+    },
+    {
+      "file": "02-rear-quarter.webp",
+      "sha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+      "gitBlob": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df"
+    },
+    {
+      "file": "03-doors-open.webp",
+      "sha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+      "gitBlob": "2bb59552362194251c5258706001e6d870f13a9b"
+    },
+    {
+      "file": "05-top.webp",
+      "sha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+      "gitBlob": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7"
+    },
+    {
+      "file": "06-rear.webp",
+      "sha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+      "gitBlob": "d3b7e76ecb5d43886705db719d1090a3e8a64920"
+    }
+  ],
+  "atlasBlob": "505749d7935ec857604ff4a94ae7f647d0d8265a",
+  "manifestBlob": "ff4748404d8ad96e521b05e2dd363370d61acccc",
+  "p0PartMapBlob": "fa60346e6ffc6ab7fa493e479d914107ef33029c",
+  "p0ObservationsBlob": "f705f52439edee4cc00461568115c60246b2ad7e",
+  "datumBlob": "6549a3ab012275c00b6ecc5306e2348233f0b9c1",
+  "checks": {
+    "originalSha256": 6,
+    "atlasBlobMatches": 6,
+    "parts": 26,
+    "frames": 16,
+    "selectedInstances": 150,
+    "partFeatureBindings": 54,
+    "failures": 0
+  },
+  "limits": "Six originals independently rehashed in JS isolate; V3 images not rehashed in P1; P0 records retained; no physical calibration."
+}
