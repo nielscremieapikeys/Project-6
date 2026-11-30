@@ -1,0 +1,40 @@
+{
+  "method": "actual full mesh software rasterization, orthographic uncalibrated cameras, z-buffer, smooth interpolated normals, illustrative shading; no PBR ray tracing",
+  "stats": [
+    {
+      "path": "rebuild/05-wheels/p1/r02/renders/front.png",
+      "blob": "2517bf3ac5474ad238a6d6b90bd7e3673007a548",
+      "bytes": 691678
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/renders/side.png",
+      "blob": "45767d496b27c4643c3c231dcc755051e054799b",
+      "bytes": 691678
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/renders/rear.png",
+      "blob": "068b0b81245119bae660bfcd2f9a1a5b6db032b7",
+      "bytes": 691678
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/renders/top.png",
+      "blob": "5ca9fbca941a28fd4d837bddb7cebe62baf011b1",
+      "bytes": 691678
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/renders/quarter.png",
+      "blob": "8c1f7eff23635331230f60fb777bd60cfc0d16bb",
+      "bytes": 691678
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/renders/close-front.png",
+      "blob": "82e787cefd8b1d345cd4ae12419bc25e67322218",
+      "bytes": 691678
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/renders/close-rear.png",
+      "blob": "a89f92b496af2c3d4b744cc8d49de7be9a605bbb",
+      "bytes": 691678
+    }
+  ]
+}
