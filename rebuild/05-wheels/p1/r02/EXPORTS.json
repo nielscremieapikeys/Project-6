@@ -1,0 +1,37 @@
+{
+  "stats": [
+    {
+      "path": "rebuild/05-wheels/p1/r02/models/wheel_front_left_r02.glb",
+      "blob": "3775505746365edf697444f57baae32948bb892e",
+      "bytes": 911820,
+      "objects": 7,
+      "triangles": 49408,
+      "format": "GLB 2.0, indexed Float32 POSITION/NORMAL, uint16 indices, canonical local coordinates plus node translation"
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/models/wheel_front_right_r02.glb",
+      "blob": "8a7c1b19d29ad82a8619cc126298139c27f33098",
+      "bytes": 911816,
+      "objects": 7,
+      "triangles": 49408,
+      "format": "GLB 2.0, indexed Float32 POSITION/NORMAL, uint16 indices, canonical local coordinates plus node translation"
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/models/wheel_rear_left_r02.glb",
+      "blob": "0c7d78e1207a6e9ff4cc4a73ef5e32ae9e00d5ad",
+      "bytes": 911792,
+      "objects": 7,
+      "triangles": 49408,
+      "format": "GLB 2.0, indexed Float32 POSITION/NORMAL, uint16 indices, canonical local coordinates plus node translation"
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/models/wheel_rear_right_r02.glb",
+      "blob": "bc40d35cf555679c5d34fea09fe41d6034d3e33c",
+      "bytes": 911788,
+      "objects": 7,
+      "triangles": 49408,
+      "format": "GLB 2.0, indexed Float32 POSITION/NORMAL, uint16 indices, canonical local coordinates plus node translation"
+    }
+  ],
+  "validation": "generated GLB header, chunk lengths, node count and datum translation checked in V8; external Blender/glTF validator not run"
+}
