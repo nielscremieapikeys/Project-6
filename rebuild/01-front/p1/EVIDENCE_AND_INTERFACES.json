@@ -1,0 +1,1099 @@
+{
+  "sourceMain": "020b778daa29d3f2c558ef4de007220ae9c34a2e",
+  "datumBlob": "6549a3ab012275c00b6ecc5306e2348233f0b9c1",
+  "p0Blob": "fa60346e6ffc6ab7fa493e479d914107ef33029c",
+  "stationColumns": [
+    "u",
+    "outerHalfWidth",
+    "innerHoodHalfWidth",
+    "shoulderHalfWidth",
+    "centralEdgeY",
+    "shoulderY",
+    "outerY"
+  ],
+  "stations": [
+    [
+      0,
+      0.91,
+      0.665,
+      0.831,
+      0.515,
+      0.648,
+      0.62
+    ],
+    [
+      0.17,
+      0.955,
+      0.646,
+      0.872,
+      0.576,
+      0.704,
+      0.679
+    ],
+    [
+      0.34,
+      0.985,
+      0.623,
+      0.919,
+      0.631,
+      0.755,
+      0.739
+    ],
+    [
+      0.55,
+      0.992,
+      0.599,
+      0.928,
+      0.69,
+      0.807,
+      0.797
+    ],
+    [
+      0.67,
+      0.992,
+      0.582,
+      0.928,
+      0.724,
+      0.828,
+      0.817
+    ],
+    [
+      0.83,
+      0.981,
+      0.557,
+      0.914,
+      0.765,
+      0.826,
+      0.804
+    ],
+    [
+      1,
+      0.966,
+      0.537,
+      0.889,
+      0.799,
+      0.813,
+      0.775
+    ]
+  ],
+  "status": "visual modelling hypotheses only",
+  "parts": [
+    {
+      "id": "001",
+      "name": "Centrale neusrand",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-12",
+            "FRONT-17",
+            "FRONT-18"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05",
+            "DOORS-17",
+            "DOORS-18"
+          ]
+        }
+      ],
+      "v3Features": [
+        "LIGHT-F"
+      ],
+      "hidden": "De stripdiffuser, paneeldiepte en de exacte grens achter de heldere lijn zijn verborgen.",
+      "missing": "Geen gekalibreerde frontcamera, doorsnede of middennaadmaat.",
+      "interfaces": [
+        "011",
+        "005",
+        "006",
+        "012",
+        "014"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "002",
+      "name": "Centrale motorkapplaat",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-04",
+            "FRONT-07",
+            "FRONT-17"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-02"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03",
+            "TOP-13"
+          ]
+        }
+      ],
+      "v3Features": [
+        "COWL",
+        "HOOD-L",
+        "HOOD-R"
+      ],
+      "hidden": "De volledige kapomtrek, paneelnaad met spatborden en oppervlaktekromming zijn niet volledig getraceerd.",
+      "missing": "Geen gesloten kapcontour, dieptekaart of fysieke doorsnede.",
+      "interfaces": [
+        "001",
+        "003",
+        "004",
+        "023",
+        "024",
+        "043",
+        "044"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "003",
+      "name": "Linker diagonale motorkapplaat",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-05",
+            "FRONT-10"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-03"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03"
+          ]
+        }
+      ],
+      "v3Features": [
+        "HOOD-L"
+      ],
+      "hidden": "De onderliggende plaatrand en exacte aansluiting onder de reflectie zijn onzeker.",
+      "missing": "Geen fysieke dihedraalhoek, dikte of volledige oppervlaktegrens.",
+      "interfaces": [
+        "002",
+        "005",
+        "007",
+        "023"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "004",
+      "name": "Rechter diagonale motorkapplaat",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-06",
+            "FRONT-11"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-04"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03"
+          ]
+        }
+      ],
+      "v3Features": [
+        "HOOD-R"
+      ],
+      "hidden": "De lijn is perspectiefgevoelig; geen gekalibreerde symmetrie of exacte spiegeling bewezen.",
+      "missing": "Geen fysieke dihedraalhoek, dikte of volledige oppervlaktegrens.",
+      "interfaces": [
+        "002",
+        "006",
+        "008",
+        "024"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "005",
+      "name": "Linker buitenste neusplaat",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-08",
+            "FRONT-10",
+            "FRONT-13"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-03"
+          ]
+        }
+      ],
+      "v3Features": [
+        "FASCIA-L",
+        "HOOD-L",
+        "LIGHT-F"
+      ],
+      "hidden": "Vlakgrens kan samenvallen met reflectie; volledige plaatranden en achterzijde niet zichtbaar.",
+      "missing": "Geen diepte, materiaaldikte of bevestigingsrand.",
+      "interfaces": [
+        "003",
+        "007",
+        "015",
+        "011"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "006",
+      "name": "Rechter buitenste neusplaat",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-09",
+            "FRONT-11",
+            "FRONT-14"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-04"
+          ]
+        }
+      ],
+      "v3Features": [
+        "FASCIA-R",
+        "HOOD-R",
+        "LIGHT-F"
+      ],
+      "hidden": "Geen originele rechterzijfoto; afhankelijk van V3 voor de rechterzijde.",
+      "missing": "Geen fysieke diepte, dikte of bevestigingsrand.",
+      "interfaces": [
+        "004",
+        "008",
+        "016",
+        "011"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "007",
+      "name": "Linker koplampuitsparing",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-08",
+            "FRONT-10",
+            "FRONT-13"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3Features": [
+        "LIGHT-F",
+        "FASCIA-L"
+      ],
+      "hidden": "V3 LIGHT-F traceert de strip, niet een aparte recessomtrek; recessdiepte en interne behuizing verborgen.",
+      "missing": "Geen dedicated feature-ID, diepte, lensgrens of bevestiging.",
+      "interfaces": [
+        "005",
+        "009",
+        "011"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "008",
+      "name": "Rechter koplampuitsparing",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-09",
+            "FRONT-11",
+            "FRONT-14"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3Features": [
+        "LIGHT-F",
+        "FASCIA-R"
+      ],
+      "hidden": "Geen afzonderlijke recess-trace; geen originele rechterzijfoto; spiegeling niet bewezen.",
+      "missing": "Geen dedicated feature-ID, diepte, lensgrens of bevestiging.",
+      "interfaces": [
+        "006",
+        "010",
+        "011"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "009",
+      "name": "Linker koplamp",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-13"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3Features": [
+        "LIGHT-F"
+      ],
+      "hidden": "Afzonderlijke emitter, optiek en grens van de koplampunit zijn niet zichtbaar.",
+      "missing": "Geen lampmodule, emittergrens, optische diepte of fysieke maat.",
+      "interfaces": [
+        "007",
+        "011"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "010",
+      "name": "Rechter koplamp",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-14"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3Features": [
+        "LIGHT-F"
+      ],
+      "hidden": "Afzonderlijke emitter en behuizing niet te onderscheiden van de strip/recess.",
+      "missing": "Geen lampmodule, emittergrens, optische diepte of fysieke maat.",
+      "interfaces": [
+        "008",
+        "011"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "011",
+      "name": "Horizontale lichtstrip",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-12",
+            "FRONT-13",
+            "FRONT-14"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-05"
+          ]
+        }
+      ],
+      "v3Features": [
+        "LIGHT-F"
+      ],
+      "hidden": "Dikte, lensprofiel, LED-pitch, achterliggende diffuser en exacte eindstukken zijn niet zichtbaar.",
+      "missing": "Geen doorsnede, emitterdata, stripdiepte of gekalibreerde breedte.",
+      "interfaces": [
+        "001",
+        "007",
+        "008",
+        "009",
+        "010",
+        "012"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "012",
+      "name": "Zwarte centrale frontplaat",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-15"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3Features": [
+        "INTAKE"
+      ],
+      "hidden": "Of dit één plaat, grille of samengestelde zone is, is niet bewezen; interne steun en achtervlak verborgen.",
+      "missing": "Geen afzonderlijke paneelnaad, materiaaldoorsnede of achterconstructie.",
+      "interfaces": [
+        "011",
+        "013",
+        "015",
+        "016"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "013",
+      "name": "Onderste luchtopening",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-15",
+            "FRONT-16"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3Features": [
+        "INTAKE"
+      ],
+      "hidden": "Binnenste duct, diepte, afsluiters en functie niet zichtbaar; INTAKE-trace omsluit een bredere zone.",
+      "missing": "Geen diepte, binnenwand, doorsnede of functionele bevestiging.",
+      "interfaces": [
+        "012",
+        "014",
+        "015",
+        "016"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "014",
+      "name": "Onderste splitter",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-16"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3Features": [
+        "SPLITTER"
+      ],
+      "hidden": "Onderzijde, dikte, montagepunten en exacte aansluiting op bumper ontbreken.",
+      "missing": "Geen underside, dikte, bevestiging of fysieke grondspeling.",
+      "interfaces": [
+        "013",
+        "015",
+        "016"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "015",
+      "name": "Linker bumperhoek",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-08",
+            "FRONT-10",
+            "FRONT-16",
+            "FRONT-19"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-03",
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3Features": [
+        "FASCIA-L",
+        "INTAKE",
+        "SPLITTER"
+      ],
+      "hidden": "FASCIA-L wordt in achteraanzichten ook voor achterzijde gebruikt; alleen frontgerichte frames zijn geldig.",
+      "missing": "Geen bumperwanddikte, binnenstructuur of bevestigingspunten.",
+      "interfaces": [
+        "005",
+        "007",
+        "012",
+        "013",
+        "014",
+        "017",
+        "019",
+        "021"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "016",
+      "name": "Rechter bumperhoek",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-09",
+            "FRONT-11",
+            "FRONT-16",
+            "FRONT-19"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-04",
+            "DOORS-06"
+          ]
+        }
+      ],
+      "v3Features": [
+        "FASCIA-R",
+        "INTAKE",
+        "SPLITTER"
+      ],
+      "hidden": "FASCIA-R wordt in achteraanzichten ook voor achterzijde gebruikt; alleen frontgerichte frames zijn geldig.",
+      "missing": "Geen bumperwanddikte, binnenstructuur of bevestigingspunten.",
+      "interfaces": [
+        "006",
+        "008",
+        "012",
+        "013",
+        "014",
+        "018",
+        "020",
+        "022"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "017",
+      "name": "Linker spatbord bovenoppervlak",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-10",
+            "SIDE-15",
+            "SIDE-17",
+            "SIDE-23"
+          ]
+        },
+        {
+          "imageKey": "quarter",
+          "file": "shared/references/original/02-rear-quarter.webp",
+          "annotationIds": [
+            "QUARTER-17"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-02"
+          ]
+        }
+      ],
+      "v3Features": [
+        "ARCH-F-L",
+        "SHOULDER-L",
+        "HOOD-L"
+      ],
+      "hidden": "Het volledige spatbordoppervlak en de 3D-kromming zijn niet als oppervlak gemeten.",
+      "missing": "Geen depth map, binnenscherm, echte wielkastdiepte of oppervlaktesampling.",
+      "interfaces": [
+        "015",
+        "019",
+        "021",
+        "023",
+        "025",
+        "095",
+        "103"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "018",
+      "name": "Rechter spatbord bovenoppervlak",
+      "status": "provisional visible skin",
+      "sourcePhotos": [
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-02"
+          ]
+        }
+      ],
+      "v3Features": [
+        "ARCH-F-R",
+        "SHOULDER-R",
+        "HOOD-R"
+      ],
+      "hidden": "Geen originele rechterzijfoto; oppervlak is slechts door contourlijnen begrensd.",
+      "missing": "Rechterzijfoto, 3D-oppervlak en gekalibreerde wielkastmaat ontbreken.",
+      "interfaces": [
+        "016",
+        "020",
+        "022",
+        "024",
+        "026",
+        "095",
+        "103"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "019",
+      "name": "Linker wielkastopening",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-15",
+            "SIDE-17"
+          ]
+        },
+        {
+          "imageKey": "quarter",
+          "file": "shared/references/original/02-rear-quarter.webp",
+          "annotationIds": [
+            "QUARTER-17"
+          ]
+        }
+      ],
+      "v3Features": [
+        "ARCH-F-L"
+      ],
+      "hidden": "Binnenste wielkastliner, verborgen bovenboog en bandvrijloop niet zichtbaar.",
+      "missing": "Geen echte wielkastdiepte, liner, veerweg of stuurhoek.",
+      "interfaces": [
+        "017",
+        "021",
+        "095",
+        "103",
+        "111",
+        "142"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "020",
+      "name": "Rechter wielkastopening",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-02"
+          ]
+        }
+      ],
+      "v3Features": [
+        "ARCH-F-R"
+      ],
+      "hidden": "Geen originele rechterzijfoto; perspectief en occlusie beïnvloeden boogvorm.",
+      "missing": "Rechter zijreferentie, liner, veerweg, stuurhoek en fysieke diameter.",
+      "interfaces": [
+        "018",
+        "022",
+        "095",
+        "103",
+        "111",
+        "142"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "021",
+      "name": "Linker wielkastrand",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-15"
+          ]
+        },
+        {
+          "imageKey": "quarter",
+          "file": "shared/references/original/02-rear-quarter.webp",
+          "annotationIds": [
+            "QUARTER-17"
+          ]
+        }
+      ],
+      "v3Features": [
+        "ARCH-F-L"
+      ],
+      "hidden": "Openinggrens en buitenste lip zijn niet afzonderlijk getraceerd; randdikte verborgen.",
+      "missing": "Geen afzonderlijke lipfeature, randdoorsnede of dikte.",
+      "interfaces": [
+        "017",
+        "019",
+        "095",
+        "103"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "022",
+      "name": "Rechter wielkastrand",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-02"
+          ]
+        }
+      ],
+      "v3Features": [
+        "ARCH-F-R"
+      ],
+      "hidden": "Opening en lip zijn in dezelfde trace samengevoegd; rechter originele side view ontbreekt.",
+      "missing": "Geen afzonderlijke lipfeature, randdoorsnede of dikte.",
+      "interfaces": [
+        "018",
+        "020",
+        "095",
+        "103"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "023",
+      "name": "Linker overgang naar motorkap",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-04",
+            "FRONT-05",
+            "FRONT-07",
+            "FRONT-10"
+          ]
+        },
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-10"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03"
+          ]
+        }
+      ],
+      "v3Features": [
+        "COWL",
+        "HOOD-L",
+        "WINDSHIELD"
+      ],
+      "hidden": "De exacte paneelnaad onder de voorruit en reflectiegrens zijn niet betrouwbaar scheidbaar.",
+      "missing": "Geen fysieke naadpositie, hoogte of hoek.",
+      "interfaces": [
+        "002",
+        "003",
+        "005",
+        "017",
+        "043",
+        "044",
+        "045"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "024",
+      "name": "Rechter overgang naar motorkap",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "front",
+          "file": "shared/references/original/roadster-front-photo.webp",
+          "annotationIds": [
+            "FRONT-04",
+            "FRONT-06",
+            "FRONT-07",
+            "FRONT-11"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-03"
+          ]
+        }
+      ],
+      "v3Features": [
+        "COWL",
+        "HOOD-R",
+        "WINDSHIELD"
+      ],
+      "hidden": "Geen originele rechterzijfoto; cowl en kapvlakgrens deels overlappend.",
+      "missing": "Geen fysieke naadpositie, hoogte of hoek.",
+      "interfaces": [
+        "002",
+        "004",
+        "006",
+        "018",
+        "043",
+        "044",
+        "046"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "025",
+      "name": "Linker overgang naar deur",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "side",
+          "file": "shared/references/original/01-side.webp",
+          "annotationIds": [
+            "SIDE-09",
+            "SIDE-10",
+            "SIDE-11",
+            "SIDE-12"
+          ]
+        },
+        {
+          "imageKey": "quarter",
+          "file": "shared/references/original/02-rear-quarter.webp",
+          "annotationIds": [
+            "QUARTER-06",
+            "QUARTER-07"
+          ]
+        },
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-09",
+            "DOORS-13",
+            "DOORS-15"
+          ]
+        }
+      ],
+      "v3Features": [
+        "SHOULDER-L",
+        "DOOR-F-L",
+        "SILL-L",
+        "GLASS-SIDE-L",
+        "PILLAR-L"
+      ],
+      "hidden": "De deurenfoto toont geopende deuren; gesloten naad, flushness en scharnierpositie zijn niet zichtbaar.",
+      "missing": "Gesloten deurbeeld, echte naad, scharnier/draaipunt en paneelspeling.",
+      "interfaces": [
+        "017",
+        "027",
+        "029",
+        "033",
+        "035",
+        "041",
+        "144"
+      ],
+      "approved": false,
+      "active": false
+    },
+    {
+      "id": "026",
+      "name": "Rechter overgang naar deur",
+      "status": "guide only; physical part unresolved",
+      "sourcePhotos": [
+        {
+          "imageKey": "doors",
+          "file": "shared/references/original/03-doors-open.webp",
+          "annotationIds": [
+            "DOORS-10",
+            "DOORS-14",
+            "DOORS-15"
+          ]
+        },
+        {
+          "imageKey": "top",
+          "file": "shared/references/original/05-top.webp",
+          "annotationIds": [
+            "TOP-08",
+            "TOP-09"
+          ]
+        }
+      ],
+      "v3Features": [
+        "SHOULDER-R",
+        "DOOR-F-R",
+        "SILL-R",
+        "GLASS-SIDE-R",
+        "PILLAR-R"
+      ],
+      "hidden": "Geen originele rechterzijfoto; open deurbeeld en feature-traces bewijzen geen gesloten paneelnaad.",
+      "missing": "Gesloten rechterzijfoto, echte naad, scharnier/draaipunt en paneelspeling.",
+      "interfaces": [
+        "018",
+        "028",
+        "030",
+        "034",
+        "036",
+        "042",
+        "145"
+      ],
+      "approved": false,
+      "active": false
+    }
+  ],
+  "externalInterfaces": {
+    "side": "02 017/018 rear edge; 025/026 guide",
+    "roof": "03 002/003/004 rear edge, 023/024 guides",
+    "wheels": "05/08 019/020 static nominal envelope only",
+    "rear": "04 not needed for independent front reconstruction",
+    "assembly": "09 use metres and (x,-z,y); all interfaces unlocked"
+  },
+  "physicalCalibration": null
+}

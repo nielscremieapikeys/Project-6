@@ -1,0 +1,203 @@
+{
+  "meshPatches": 18,
+  "candidatePartIds": [
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "011",
+    "012",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018"
+  ],
+  "guideIds": [
+    "001",
+    "007",
+    "008",
+    "009",
+    "010",
+    "013",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026"
+  ],
+  "vertices": 17113,
+  "triangles": 31976,
+  "minAreaM2": 0.000004756465050346767,
+  "boundsM": [
+    [
+      -0.992,
+      0.14500000000000002,
+      -2.25
+    ],
+    [
+      0.992,
+      0.8295513176738153,
+      -0.98
+    ]
+  ],
+  "invalid": 0,
+  "orientationErrors": 0,
+  "invalidNormals": 0,
+  "globalNonmanifold": 0,
+  "globalBoundaryEdges": 446,
+  "tireSamples": 447664,
+  "tireInside": 0,
+  "detail": [
+    {
+      "name": "002_p1a_r1_hood",
+      "vertices": 3283,
+      "triangles": 6336,
+      "minAreaM2": 0.0002156968383568653,
+      "boundaryEdges": 228,
+      "nonmanifold": 0
+    },
+    {
+      "name": "003_p1a_r1_diagonal",
+      "vertices": 1675,
+      "triangles": 3168,
+      "minAreaM2": 0.00006865532448482543,
+      "boundaryEdges": 180,
+      "nonmanifold": 0
+    },
+    {
+      "name": "005_p1a_r1_nose_upper",
+      "vertices": 391,
+      "triangles": 704,
+      "minAreaM2": 0.000039194453379557114,
+      "boundaryEdges": 76,
+      "nonmanifold": 0
+    },
+    {
+      "name": "005_p1a_r1_nose_flank",
+      "vertices": 690,
+      "triangles": 1276,
+      "minAreaM2": 0.00003228756741467721,
+      "boundaryEdges": 102,
+      "nonmanifold": 0
+    },
+    {
+      "name": "017_p1a_r1_fender_upper",
+      "vertices": 765,
+      "triangles": 1408,
+      "minAreaM2": 0.00003756461633619787,
+      "boundaryEdges": 120,
+      "nonmanifold": 0
+    },
+    {
+      "name": "017_p1a_r1_fender_flank",
+      "vertices": 1350,
+      "triangles": 2552,
+      "minAreaM2": 0.000004756465050346767,
+      "boundaryEdges": 146,
+      "nonmanifold": 0
+    },
+    {
+      "name": "015_p1a_r1_bumper_inner",
+      "vertices": 750,
+      "triangles": 1392,
+      "minAreaM2": 0.000010560867445076476,
+      "boundaryEdges": 106,
+      "nonmanifold": 0
+    },
+    {
+      "name": "015_p1a_r1_bumper_outer",
+      "vertices": 510,
+      "triangles": 928,
+      "minAreaM2": 0.00001028296862173987,
+      "boundaryEdges": 90,
+      "nonmanifold": 0
+    },
+    {
+      "name": "004_p1a_r1_diagonal",
+      "vertices": 1675,
+      "triangles": 3168,
+      "minAreaM2": 0.00006865532448482543,
+      "boundaryEdges": 180,
+      "nonmanifold": 0
+    },
+    {
+      "name": "006_p1a_r1_nose_upper",
+      "vertices": 391,
+      "triangles": 704,
+      "minAreaM2": 0.000039194453379557114,
+      "boundaryEdges": 76,
+      "nonmanifold": 0
+    },
+    {
+      "name": "006_p1a_r1_nose_flank",
+      "vertices": 690,
+      "triangles": 1276,
+      "minAreaM2": 0.00003228756741467721,
+      "boundaryEdges": 102,
+      "nonmanifold": 0
+    },
+    {
+      "name": "018_p1a_r1_fender_upper",
+      "vertices": 765,
+      "triangles": 1408,
+      "minAreaM2": 0.00003756461633619787,
+      "boundaryEdges": 120,
+      "nonmanifold": 0
+    },
+    {
+      "name": "018_p1a_r1_fender_flank",
+      "vertices": 1350,
+      "triangles": 2552,
+      "minAreaM2": 0.000004756465050346767,
+      "boundaryEdges": 146,
+      "nonmanifold": 0
+    },
+    {
+      "name": "016_p1a_r1_bumper_inner",
+      "vertices": 750,
+      "triangles": 1392,
+      "minAreaM2": 0.000010560867445076476,
+      "boundaryEdges": 106,
+      "nonmanifold": 0
+    },
+    {
+      "name": "016_p1a_r1_bumper_outer",
+      "vertices": 510,
+      "triangles": 928,
+      "minAreaM2": 0.00001028296862173987,
+      "boundaryEdges": 90,
+      "nonmanifold": 0
+    },
+    {
+      "name": "011_p1a_r1_visible_strip",
+      "vertices": 196,
+      "triangles": 288,
+      "minAreaM2": 0.00004346320946990506,
+      "boundaryEdges": 102,
+      "nonmanifold": 0
+    },
+    {
+      "name": "012_p1a_r1_dark_front_region",
+      "vertices": 1029,
+      "triangles": 1920,
+      "minAreaM2": 0.0002005516749354046,
+      "boundaryEdges": 136,
+      "nonmanifold": 0
+    },
+    {
+      "name": "014_p1a_r1_lower_visible_edge",
+      "vertices": 343,
+      "triangles": 576,
+      "minAreaM2": 0.0001309436543464686,
+      "boundaryEdges": 108,
+      "nonmanifold": 0
+    }
+  ],
+  "exactSolidIntersections": "not run; open skins",
+  "physicalCalibration": null
+}
