@@ -1,0 +1,661 @@
+{
+  "runtime": "connector V8 actual mesh generation",
+  "checks": 593074,
+  "totals": {
+    "objects": 28,
+    "vertices": 101492,
+    "quads": 98816
+  },
+  "seams": [
+    {
+      "wheel": "front_left",
+      "tyreLipVertices": 192,
+      "tyreLipMaxM": 0,
+      "faceLipVertices": 85,
+      "faceLipMaxM": 0,
+      "physicalJoint": false
+    },
+    {
+      "wheel": "front_right",
+      "tyreLipVertices": 192,
+      "tyreLipMaxM": 0,
+      "faceLipVertices": 85,
+      "faceLipMaxM": 0,
+      "physicalJoint": false
+    },
+    {
+      "wheel": "rear_left",
+      "tyreLipVertices": 192,
+      "tyreLipMaxM": 0,
+      "faceLipVertices": 85,
+      "faceLipMaxM": 0,
+      "physicalJoint": false
+    },
+    {
+      "wheel": "rear_right",
+      "tyreLipVertices": 192,
+      "tyreLipMaxM": 0,
+      "faceLipVertices": 85,
+      "faceLipMaxM": 0,
+      "physicalJoint": false
+    }
+  ],
+  "rows": [
+    {
+      "name": "103_p1a_r02_front_left",
+      "vertices": 18624,
+      "quads": 18432,
+      "boundaryEdges": 384,
+      "minAreaM2": 0.000014070744884790304,
+      "minRubberAlignment": 0.9999999977598174,
+      "bounds": [
+        [
+          -0.9424999999999999,
+          -0.6875
+        ],
+        [
+          0,
+          0.718
+        ],
+        [
+          -1.77,
+          -1.052
+        ]
+      ]
+    },
+    {
+      "name": "095_p1a_r02_front_left",
+      "vertices": 3264,
+      "quads": 3072,
+      "boundaryEdges": 384,
+      "minAreaM2": 0.000003017345687565382,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.92975,
+          -0.9259249999999999
+        ],
+        [
+          0.05743999999999999,
+          0.66056
+        ],
+        [
+          -1.71256,
+          -1.10944
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_left_region1",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000005197980517034804,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9265468890038325,
+          -0.9017
+        ],
+        [
+          0.3889007025594059,
+          0.5789770500712366
+        ],
+        [
+          -1.3614529277783405,
+          -1.1339424480616747
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_left_region2",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000005197980517034788,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9265468890038325,
+          -0.9017
+        ],
+        [
+          0.41759536449214063,
+          0.6509585530557668
+        ],
+        [
+          -1.5735515166280403,
+          -1.4250551381206953
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_left_region3",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.00000519798051703471,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9265468890038325,
+          -0.9017
+        ],
+        [
+          0.283049713553325,
+          0.4347265703113211
+        ],
+        [
+          -1.703585,
+          -1.4752435563268282
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_left_region4",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000005197980517035044,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9265468890038325,
+          -0.9017
+        ],
+        [
+          0.06657165367322754,
+          0.29954455419029846
+        ],
+        [
+          -1.565504732082538,
+          -1.4107425551916615
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_left_region5",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.0000051979805170350235,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9265468890038325,
+          -0.9017
+        ],
+        [
+          0.13902294992876346,
+          0.3290992974405941
+        ],
+        [
+          -1.3614529277783405,
+          -1.1339424480616747
+        ]
+      ]
+    },
+    {
+      "name": "103_p1a_r02_front_right",
+      "vertices": 18624,
+      "quads": 18432,
+      "boundaryEdges": 384,
+      "minAreaM2": 0.000014070744884790304,
+      "minRubberAlignment": 0.9999999977598174,
+      "bounds": [
+        [
+          0.6875,
+          0.9424999999999999
+        ],
+        [
+          0,
+          0.718
+        ],
+        [
+          -1.77,
+          -1.052
+        ]
+      ]
+    },
+    {
+      "name": "095_p1a_r02_front_right",
+      "vertices": 3264,
+      "quads": 3072,
+      "boundaryEdges": 384,
+      "minAreaM2": 0.000003017345687565382,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9259249999999999,
+          0.92975
+        ],
+        [
+          0.05743999999999999,
+          0.66056
+        ],
+        [
+          -1.71256,
+          -1.10944
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_right_region1",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000005197980517034804,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9017,
+          0.9265468890038325
+        ],
+        [
+          0.3889007025594059,
+          0.5789770500712366
+        ],
+        [
+          -1.3614529277783405,
+          -1.1339424480616747
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_right_region2",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000005197980517034788,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9017,
+          0.9265468890038325
+        ],
+        [
+          0.41759536449214063,
+          0.6509585530557668
+        ],
+        [
+          -1.5735515166280403,
+          -1.4250551381206953
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_right_region3",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.00000519798051703471,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9017,
+          0.9265468890038325
+        ],
+        [
+          0.283049713553325,
+          0.4347265703113211
+        ],
+        [
+          -1.703585,
+          -1.4752435563268282
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_right_region4",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000005197980517035044,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9017,
+          0.9265468890038325
+        ],
+        [
+          0.06657165367322754,
+          0.29954455419029846
+        ],
+        [
+          -1.565504732082538,
+          -1.4107425551916615
+        ]
+      ]
+    },
+    {
+      "name": "097_p1a_r02_front_right_region5",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.0000051979805170350235,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9017,
+          0.9265468890038325
+        ],
+        [
+          0.13902294992876346,
+          0.3290992974405941
+        ],
+        [
+          -1.3614529277783405,
+          -1.1339424480616747
+        ]
+      ]
+    },
+    {
+      "name": "105_p1a_r02_rear_left",
+      "vertices": 18624,
+      "quads": 18432,
+      "boundaryEdges": 384,
+      "minAreaM2": 0.000016931897838710315,
+      "minRubberAlignment": 0.9999999977637722,
+      "bounds": [
+        [
+          -0.96,
+          -0.6699999999999999
+        ],
+        [
+          0,
+          0.772
+        ],
+        [
+          1.092,
+          1.8639999999999999
+        ]
+      ]
+    },
+    {
+      "name": "099_p1a_r02_rear_left",
+      "vertices": 3264,
+      "quads": 3072,
+      "boundaryEdges": 384,
+      "minAreaM2": 0.00000362729196898011,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9455,
+          -0.9411499999999999
+        ],
+        [
+          0.06176000000000004,
+          0.71024
+        ],
+        [
+          1.1537600000000001,
+          1.8022399999999998
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_left_region1",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000006009310020004759,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9418572463180841,
+          -0.9136
+        ],
+        [
+          0.41611697378840884,
+          0.6156079386300122
+        ],
+        [
+          1.5327042930441017,
+          1.7790438602179957
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_left_region2",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000006009310020004638,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9418572463180841,
+          -0.9136
+        ],
+        [
+          0.450783337738784,
+          0.70059
+        ],
+        [
+          1.320705,
+          1.478
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_left_region3",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000006009310020004708,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9418572463180841,
+          -0.9136
+        ],
+        [
+          0.3139118243000262,
+          0.47732065661748146
+        ],
+        [
+          1.16341,
+          1.4092067635747276
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_left_region4",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.00000600931002000482,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9418572463180841,
+          -0.9136
+        ],
+        [
+          0.07208356133836774,
+          0.3229977417995369
+        ],
+        [
+          1.3032231603943634,
+          1.4701707269954212
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_left_region5",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000006009310020005005,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          -0.9418572463180841,
+          -0.9136
+        ],
+        [
+          0.14281864147661646,
+          0.35185239644783506
+        ],
+        [
+          1.5297855678032046,
+          1.772426645498587
+        ]
+      ]
+    },
+    {
+      "name": "105_p1a_r02_rear_right",
+      "vertices": 18624,
+      "quads": 18432,
+      "boundaryEdges": 384,
+      "minAreaM2": 0.000016931897838710315,
+      "minRubberAlignment": 0.9999999977637725,
+      "bounds": [
+        [
+          0.6699999999999999,
+          0.96
+        ],
+        [
+          0,
+          0.772
+        ],
+        [
+          1.092,
+          1.8639999999999999
+        ]
+      ]
+    },
+    {
+      "name": "099_p1a_r02_rear_right",
+      "vertices": 3264,
+      "quads": 3072,
+      "boundaryEdges": 384,
+      "minAreaM2": 0.00000362729196898011,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9411499999999999,
+          0.9455
+        ],
+        [
+          0.06176000000000004,
+          0.71024
+        ],
+        [
+          1.1537600000000001,
+          1.8022399999999998
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_right_region1",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000006009310020004759,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9136,
+          0.9418572463180841
+        ],
+        [
+          0.41611697378840884,
+          0.6156079386300122
+        ],
+        [
+          1.5327042930441017,
+          1.7790438602179957
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_right_region2",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000006009310020004638,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9136,
+          0.9418572463180841
+        ],
+        [
+          0.450783337738784,
+          0.70059
+        ],
+        [
+          1.320705,
+          1.478
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_right_region3",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000006009310020004708,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9136,
+          0.9418572463180841
+        ],
+        [
+          0.3139118243000262,
+          0.47732065661748146
+        ],
+        [
+          1.16341,
+          1.4092067635747276
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_right_region4",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.00000600931002000482,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9136,
+          0.9418572463180841
+        ],
+        [
+          0.07208356133836774,
+          0.3229977417995369
+        ],
+        [
+          1.3032231603943634,
+          1.4701707269954212
+        ]
+      ]
+    },
+    {
+      "name": "101_p1a_r02_rear_right_region5",
+      "vertices": 697,
+      "quads": 640,
+      "boundaryEdges": 112,
+      "minAreaM2": 0.000006009310020005005,
+      "minRubberAlignment": 1,
+      "bounds": [
+        [
+          0.9136,
+          0.9418572463180841
+        ],
+        [
+          0.14281864147661646,
+          0.35185239644783506
+        ],
+        [
+          1.5297855678032046,
+          1.772426645498587
+        ]
+      ]
+    }
+  ]
+}

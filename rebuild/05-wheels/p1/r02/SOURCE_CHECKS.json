@@ -1,0 +1,215 @@
+{
+  "method": "actual main Git tree blob matching P0 previously verified source list",
+  "checks": [
+    {
+      "path": "shared/references/original/roadster-front-photo.webp",
+      "expected": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "actual": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04"
+    },
+    {
+      "path": "shared/references/original/01-side.webp",
+      "expected": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "actual": "47d52e29a16a982a98ca6f1d8db69130808a2994"
+    },
+    {
+      "path": "shared/references/original/02-rear-quarter.webp",
+      "expected": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "actual": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df"
+    },
+    {
+      "path": "shared/references/original/03-doors-open.webp",
+      "expected": "2bb59552362194251c5258706001e6d870f13a9b",
+      "actual": "2bb59552362194251c5258706001e6d870f13a9b"
+    },
+    {
+      "path": "shared/references/original/05-top.webp",
+      "expected": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "actual": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7"
+    },
+    {
+      "path": "shared/references/original/06-rear.webp",
+      "expected": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "actual": "d3b7e76ecb5d43886705db719d1090a3e8a64920"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/16_ARCH-F-L.jpg",
+      "expected": "3c6df73dde212f13b14340dd19e43ac2303140ad",
+      "actual": "3c6df73dde212f13b14340dd19e43ac2303140ad"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_03/17_ARCH-R-L.jpg",
+      "expected": "bab07dde6ae6936071fe758e2344e58cb9304a84",
+      "actual": "bab07dde6ae6936071fe758e2344e58cb9304a84"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/16_ARCH-F-L.jpg",
+      "expected": "845ccae1832be0b6782befd6280fcfc1a1484b81",
+      "actual": "845ccae1832be0b6782befd6280fcfc1a1484b81"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_04/17_ARCH-R-L.jpg",
+      "expected": "8adf1192d297fef5ae006aca911734980f206abf",
+      "actual": "8adf1192d297fef5ae006aca911734980f206abf"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/14_ARCH-F-L.jpg",
+      "expected": "c6180b0fab7214628fdde0c5215c514751ddd166",
+      "actual": "c6180b0fab7214628fdde0c5215c514751ddd166"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/15_ARCH-R-L.jpg",
+      "expected": "628b5151665ad0651d7aedff80001b0b82f02d44",
+      "actual": "628b5151665ad0651d7aedff80001b0b82f02d44"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/17_WHEEL-F-L.jpg",
+      "expected": "e2164bc64e601ef29063deae81d58b7076700d75",
+      "actual": "e2164bc64e601ef29063deae81d58b7076700d75"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/18_WHEEL-R-L.jpg",
+      "expected": "d57a4f7480335c1690cccf6b774168e2e34a01f8",
+      "actual": "d57a4f7480335c1690cccf6b774168e2e34a01f8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/19_WB-L.jpg",
+      "expected": "e695db6333121d9547933838cfa810253d02d18c",
+      "actual": "e695db6333121d9547933838cfa810253d02d18c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/12_ARCH-F-L.jpg",
+      "expected": "723a0fa7ea83ace716224692b006620a1c1de53f",
+      "actual": "723a0fa7ea83ace716224692b006620a1c1de53f"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/13_ARCH-R-L.jpg",
+      "expected": "98db319bf97fbf9af2443c2ed4a6c2904c1cd8d8",
+      "actual": "98db319bf97fbf9af2443c2ed4a6c2904c1cd8d8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_06/17_WB-L.jpg",
+      "expected": "5d6f5eb1485d609cf43b7c7002fafbe676e4d7a4",
+      "actual": "5d6f5eb1485d609cf43b7c7002fafbe676e4d7a4"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/09_ARCH-F-L.jpg",
+      "expected": "61e9f9c7a1e7644231cafeff50266fcfcf726a92",
+      "actual": "61e9f9c7a1e7644231cafeff50266fcfcf726a92"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/10_ARCH-R-L.jpg",
+      "expected": "59475562ba1120a1cc1c6750e5e86b751bf5cd4b",
+      "actual": "59475562ba1120a1cc1c6750e5e86b751bf5cd4b"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_07/17_WB-L.jpg",
+      "expected": "334416aff5f4b48351a56e65e14a7dcd78594749",
+      "actual": "334416aff5f4b48351a56e65e14a7dcd78594749"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_08/14_ARCH-R-L.jpg",
+      "expected": "b76b8ffd1af131f017210015f479d5d90f4a9c0c",
+      "actual": "b76b8ffd1af131f017210015f479d5d90f4a9c0c"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/15_ARCH-R-R.jpg",
+      "expected": "9faf868ea317d00a0db98c2993a195ba84e46fee",
+      "actual": "9faf868ea317d00a0db98c2993a195ba84e46fee"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_10/16_ARCH-F-R.jpg",
+      "expected": "3960ebe1b686d9dd80e4dab0e8613875bab71d9e",
+      "actual": "3960ebe1b686d9dd80e4dab0e8613875bab71d9e"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/13_ARCH-R-R.jpg",
+      "expected": "4309776dcaa429b158a33d32e04eae408dc491e8",
+      "actual": "4309776dcaa429b158a33d32e04eae408dc491e8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/14_ARCH-F-R.jpg",
+      "expected": "26c93c1334005a26cca51c400b384457602c3a91",
+      "actual": "26c93c1334005a26cca51c400b384457602c3a91"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_11/15_WB-R.jpg",
+      "expected": "7d51dec0cdd3ce6805ba1c195accebe562784f2f",
+      "actual": "7d51dec0cdd3ce6805ba1c195accebe562784f2f"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/12_ARCH-R-R.jpg",
+      "expected": "1882a857d0713d6e72e258ff3131f3451ccb1e95",
+      "actual": "1882a857d0713d6e72e258ff3131f3451ccb1e95"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/13_ARCH-F-R.jpg",
+      "expected": "1dcf901bb781c60fc63bd94beaac7567f27e0341",
+      "actual": "1dcf901bb781c60fc63bd94beaac7567f27e0341"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_12/17_WB-R.jpg",
+      "expected": "6cfb8ca3041cc2a82ab23752569a2d3eb3a177bf",
+      "actual": "6cfb8ca3041cc2a82ab23752569a2d3eb3a177bf"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/13_ARCH-R-R.jpg",
+      "expected": "0051ed5bda7c9fef406a02085d97e61bd1be166d",
+      "actual": "0051ed5bda7c9fef406a02085d97e61bd1be166d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/14_ARCH-F-R.jpg",
+      "expected": "e97bb776078964f02304cc0d7ec913a15595fbd6",
+      "actual": "e97bb776078964f02304cc0d7ec913a15595fbd6"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/15_WHEEL-R-R.jpg",
+      "expected": "26e434e58886f6b4c466ef7f80536a3eca617ebc",
+      "actual": "26e434e58886f6b4c466ef7f80536a3eca617ebc"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/16_WHEEL-F-R.jpg",
+      "expected": "4a341fd31ebdde307028c1006b1269c2605b196d",
+      "actual": "4a341fd31ebdde307028c1006b1269c2605b196d"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/17_WB-R.jpg",
+      "expected": "4b52e543eabc523789199e5490b684d7f5901455",
+      "actual": "4b52e543eabc523789199e5490b684d7f5901455"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/12_ARCH-R-R.jpg",
+      "expected": "fb4e80636ad540c28a6f41151ed15a5499739dc8",
+      "actual": "fb4e80636ad540c28a6f41151ed15a5499739dc8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/13_ARCH-F-R.jpg",
+      "expected": "1f0875f85e6bef9b42f4659c783dd288831932fd",
+      "actual": "1f0875f85e6bef9b42f4659c783dd288831932fd"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_14/18_WB-R.jpg",
+      "expected": "a7bd169d314f0c5c6a4a69ccb6d65514db78f41e",
+      "actual": "a7bd169d314f0c5c6a4a69ccb6d65514db78f41e"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/12_ARCH-R-R.jpg",
+      "expected": "04b6eeeecc4973611c32834aff5816efd242cc95",
+      "actual": "04b6eeeecc4973611c32834aff5816efd242cc95"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/13_ARCH-F-R.jpg",
+      "expected": "c78a2642c1683aee695b94a147c902785fa299e8",
+      "actual": "c78a2642c1683aee695b94a147c902785fa299e8"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_15/19_WB-R.jpg",
+      "expected": "129e2f667394050866c4decee0e1796781753b05",
+      "actual": "129e2f667394050866c4decee0e1796781753b05"
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_16/14_ARCH-F-R.jpg",
+      "expected": "f81e700d43cb81b35789a2260d0a06de7ad4c96e",
+      "actual": "f81e700d43cb81b35789a2260d0a06de7ad4c96e"
+    }
+  ]
+}

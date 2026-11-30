@@ -1,0 +1,55 @@
+{
+  "revision": "r02",
+  "status": "provisional alternative",
+  "main": "020b778daa29d3f2c558ef4de007220ae9c34a2e",
+  "datumBlob": "6549a3ab012275c00b6ecc5306e2348233f0b9c1",
+  "sourceP0": "rebuild/05-wheels/EVIDENCE_MATRIX.json",
+  "sources": [
+    "SIDE-17",
+    "SIDE-18",
+    "SIDE-19",
+    "SIDE-20",
+    "QUARTER-17",
+    "QUARTER-18",
+    "QUARTER-19",
+    "WHEEL-F-L",
+    "WHEEL-F-R",
+    "WHEEL-R-L",
+    "WHEEL-R-R"
+  ],
+  "allowed": [
+    "095",
+    "097",
+    "099",
+    "101",
+    "103",
+    "105"
+  ],
+  "partialGroups": [
+    "098",
+    "102",
+    "111",
+    "112"
+  ],
+  "blocked": [
+    "096",
+    "100",
+    "104",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110"
+  ],
+  "physicalCalibration": null,
+  "variantSelected": null,
+  "approved": false,
+  "active": false,
+  "interfaceDependencies": [
+    "01 front arches 019–022",
+    "04 rear arches 061–064",
+    "08 animation 139–142",
+    "09 assembly"
+  ],
+  "noPhysicalJoin": true
+}
