@@ -1,0 +1,104 @@
+{
+  "runtime": "connector V8, version unavailable; SHA256 abc self-test passed",
+  "exports": [
+    {
+      "path": "rebuild/05-wheels/p1/r02/models/wheel_front_left_r02.glb",
+      "blob": "3775505746365edf697444f57baae32948bb892e",
+      "sha256": "0cf6e4e62d2bfee62839478b10215e6a034f663a920005c029693d96ff00de5e",
+      "bytes": 911820,
+      "vertices": 25373,
+      "triangles": 49408,
+      "normalMax": 4.056047631095794e-8
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/models/wheel_front_right_r02.glb",
+      "blob": "8a7c1b19d29ad82a8619cc126298139c27f33098",
+      "sha256": "eb8c5d4356e2447105365916c63515e3f0c6c593ea72ca42b2263817eb6efcfe",
+      "bytes": 911816,
+      "vertices": 25373,
+      "triangles": 49408,
+      "normalMax": 4.056047631095794e-8
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/models/wheel_rear_left_r02.glb",
+      "blob": "0c7d78e1207a6e9ff4cc4a73ef5e32ae9e00d5ad",
+      "sha256": "7fc9716a171a70e353bcaafbdda27ac1ed53875e0866e4b17c381ff2e0a4c8d8",
+      "bytes": 911792,
+      "vertices": 25373,
+      "triangles": 49408,
+      "normalMax": 4.2177322079339774e-8
+    },
+    {
+      "path": "rebuild/05-wheels/p1/r02/models/wheel_rear_right_r02.glb",
+      "blob": "bc40d35cf555679c5d34fea09fe41d6034d3e33c",
+      "sha256": "4ed10ea222102bc98d2c9fb8fcb735d8382e5df1440949b96ef2ce7b6f2c9969",
+      "bytes": 911788,
+      "vertices": 25373,
+      "triangles": 49408,
+      "normalMax": 4.2177322079339774e-8
+    }
+  ],
+  "sourceByteHashes": [
+    {
+      "path": "shared/references/original/roadster-front-photo.webp",
+      "blob": "26bcd2d0b70c630b1b91f1b93ca58e6149445f04",
+      "sha256": "7c779199e507dc19d1ce5c5e3c0e20e5ac2a446f2237a851c93f95b27ba3e32c",
+      "match": true
+    },
+    {
+      "path": "shared/references/original/01-side.webp",
+      "blob": "47d52e29a16a982a98ca6f1d8db69130808a2994",
+      "sha256": "35a2c5a9b17dfb822127912dbd4634a47d60f1eaafff70978c183a38b098392d",
+      "match": true
+    },
+    {
+      "path": "shared/references/original/02-rear-quarter.webp",
+      "blob": "7bbd82199ddfa0d6f3d45e3715075db02e8ac1df",
+      "sha256": "fa5f99214058a0f0caef42b83422f5eab740691b74b6349d198d383a5686efbe",
+      "match": true
+    },
+    {
+      "path": "shared/references/original/03-doors-open.webp",
+      "blob": "2bb59552362194251c5258706001e6d870f13a9b",
+      "sha256": "4fada0a4c0bc6df3a5607494478f6f0c5009e07be574b7cee3c80f63b557e08f",
+      "match": true
+    },
+    {
+      "path": "shared/references/original/05-top.webp",
+      "blob": "17b8f22c860e734688faaa25766bfcc2b6d5d5d7",
+      "sha256": "06d3fe11927fe1788885e04cb0a206547085fd3893ab86cfb555e40853311e37",
+      "match": true
+    },
+    {
+      "path": "shared/references/original/06-rear.webp",
+      "blob": "d3b7e76ecb5d43886705db719d1090a3e8a64920",
+      "sha256": "4000795d0b0fc8958c3da1ae3b8a4b4e5fad5f0b3b48b5596ba32707eed4616a",
+      "match": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/17_WHEEL-F-L.jpg",
+      "blob": "e2164bc64e601ef29063deae81d58b7076700d75",
+      "sha256": "31e6cc682ec936cc69dbff7034e60019110c4ae9ca9ed6eaf54c365c68f230c8",
+      "match": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_05/18_WHEEL-R-L.jpg",
+      "blob": "d57a4f7480335c1690cccf6b774168e2e34a01f8",
+      "sha256": "65622a5cad692c0a94b80e347cfeccceac0e57371f54e518bed446791c2360a5",
+      "match": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/15_WHEEL-R-R.jpg",
+      "blob": "26e434e58886f6b4c466ef7f80536a3eca617ebc",
+      "sha256": "edb518003cfb25d56ec76148c2f5565c003ea2a0074378e7df4e316946dad3b6",
+      "match": true
+    },
+    {
+      "path": "shared/references/component-visibility-v3/feature_crops/frame_13/16_WHEEL-F-R.jpg",
+      "blob": "4a341fd31ebdde307028c1006b1269c2605b196d",
+      "sha256": "991a2e7f1101782d8513e09fad6c181084d988d5baa3973cc59a196a359d273f",
+      "match": true
+    }
+  ],
+  "limits": "Four committed GLBs re-read and independently parsed; all indices and normals checked. 6 originals and 4 wheel crops fresh SHA256 against P0 manifest; remaining 32 crop blobs matched Git tree only. No external glTF validator, native Blender, fitted camera or general collision test."
+}
