@@ -1,0 +1,51 @@
+// Fresh P1-A visible front skins. No historical meshes.
+const lerp=(a,b,t)=>a+(b-a)*t, lin=(a,b,n)=>Array.from({length:n+1},(_,i)=>lerp(a,b,i/n));
+const sub=(a,b)=>a.map((x,i)=>x-b[i]), cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]], dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),unit=a=>a.map(x=>x/Math.hypot(...a));
+const stations=[[0,.910,.665,.831,.515,.648,.620],[.17,.955,.646,.872,.576,.704,.679],[.34,.985,.623,.919,.631,.755,.739],[.55,.992,.599,.928,.690,.807,.797],[.67,.992,.582,.928,.724,.828,.817],[.83,.981,.557,.914,.765,.826,.804],[1,.966,.537,.889,.799,.813,.775]];
+function build(d){
+ if(d.units!=="m"||d.envelope.z[0]!==-2.25||d.envelope.x[1]!==1||d.axles.front.z!==-1.411)throw Error("datum mismatch");
+ function field(u,k){let i=stations.findIndex((s,j)=>j<stations.length-1&&u<=stations[j+1][0]+1e-12);if(i<0)i=stations.length-2;const s=stations[i],q=stations[i+1],h=q[0]-s[0],t=Math.max(0,Math.min(1,(u-s[0])/h));const slope=j=>(stations[j+1][k]-stations[j][k])/(stations[j+1][0]-stations[j][0]);function tangent(j){if(j===0)return slope(0);if(j===stations.length-1)return slope(j-1);const a=slope(j-1),b=slope(j);return a*b<=0?0:2*a*b/(a+b);}return (2*t*t*t-3*t*t+1)*s[k]+(t*t*t-2*t*t+t)*h*tangent(i)+(-2*t*t*t+3*t*t)*q[k]+(t*t*t-t*t)*h*tangent(i+1);}
+ function top(u,band,v,sign=1){const w=field(u,1),a=field(u,2),b=field(u,3),h=field(u,4),s=field(u,5),o=field(u,6);let x,y;if(band==="center"){x=a*(2*v-1);y=h+.010*(1-(x/a)**2);}else if(band==="diag"){x=sign*lerp(a,b,v);y=lerp(h,s,v)+.008*Math.sin(Math.PI*v);}else{x=sign*lerp(b,w,v);y=lerp(s,o,v)+.006*Math.sin(Math.PI*v);}return [x,y,-2.25+1.27*u+.065*(1-u)**3*(Math.abs(x)/w)**4];}
+ function bottom(u){const z=top(u,"outer",1)[2],q=(z-d.axles.front.z)/.405;return .165+.595*Math.sqrt(Math.max(0,1-q*q));}
+ function side(u,v,sign){const p=top(u,"outer",1,sign);return [p[0]-sign*.018*v,lerp(p[1],bottom(u),v),p[2]+.019*(1-u)**5*v];}
+ function front(band,v,t,sign=1){const p=top(0,band,v,sign),q=Math.abs(p[0])/.910;return [p[0]*(1-.018/.910*t),lerp(p[1],.145+.020*q*q,t),p[2]+.019*t];}
+ const fwd=lin(0,.34,22),aft=lin(.34,1,44),us=[...fwd,...aft.slice(1)],center=lin(0,1,48),diag=lin(0,1,24),outer=lin(0,1,16);
+ const bands=[lin(0,.026,3),lin(.026,.84,20),lin(.84,1,6)],depth=[...bands[0],...bands[1].slice(1),...bands[2].slice(1)];
+ const meshes=[],guides=[];
+ function patch(id,name,U,V,fn,flip=false,mat="silver",mark=null){const vertices=[],faces=[],materials=[];for(const u of U)for(const v of V)vertices.push(fn(u,v));for(let i=0;i<U.length-1;i++)for(let j=0;j<V.length-1;j++){const a=i*V.length+j,b=a+V.length,c=b+1,e=a+1;for(const f of [[a,b,c],[a,c,e]]){faces.push(flip?[f[0],f[2],f[1]]:f);materials.push(mark?mark((U[i]+U[i+1])/2,(V[j]+V[j+1])/2):mat);}}meshes.push({id,name:id+"_p1a_r1_"+name,vertices,faces,materials,U:U.length,V:V.length});}
+ const guide=(id,name,points)=>guides.push({id,name:id+"_p1a_r1_GUIDE_"+name,points});
+ patch("002","hood",us,center,(u,v)=>top(u,"center",v));
+ guide("001","unresolved_nose_edge",center.map(v=>top(0,"center",v)));
+ for(const sign of [-1,1]){const l=sign<0,mark=(u,v)=>u>=.045&&u<=.17&&Math.abs(v-.54)<=.24*(u-.045)/.125?"light_region":"silver";
+ patch(l?"003":"004","diagonal",us,diag,(u,v)=>top(u,"diag",v,sign),l,"silver",mark);
+ patch(l?"005":"006","nose_upper",fwd,outer,(u,v)=>top(u,"outer",v,sign),l);
+ patch(l?"005":"006","nose_flank",fwd,depth,(u,v)=>side(u,v,sign),l);
+ patch(l?"017":"018","fender_upper",aft,outer,(u,v)=>top(u,"outer",v,sign),l);
+ patch(l?"017":"018","fender_flank",aft,depth,(u,v)=>side(u,v,sign),l);
+ patch(l?"015":"016","bumper_inner",diag,depth,(v,t)=>front("diag",v,t,sign),l,"silver",(v,t)=>t>.84?"dark":"silver");
+ patch(l?"015":"016","bumper_outer",outer,depth,(v,t)=>front("outer",v,t,sign),l,"silver",(v,t)=>t>.84?"dark":"silver");
+ const tri=[[.045,.54],[.17,.30],[.17,.78],[.045,.54]].map(([u,v])=>top(u,"diag",v,sign));guide(l?"007":"008","bright_region_boundary",tri);guide(l?"009":"010","emitter_unresolved",tri.slice(0,3));
+ const arch=us.filter(u=>Math.abs(top(u,"outer",1,sign)[2]-d.axles.front.z)<.405).map(u=>side(u,1,sign));guide(l?"019":"020","arch_envelope",arch);guide(l?"021":"022","lip_not_separated",arch);
+ guide(l?"023":"024","cowl_transition",diag.map(v=>top(1,"diag",v,sign)));guide(l?"025":"026","door_interface",depth.map(v=>side(1,v,sign)));
+ }
+ patch("011","visible_strip",center,bands[0],(v,t)=>front("center",v,t),false,"light_region");
+ patch("012","dark_front_region",center,bands[1],(v,t)=>front("center",v,t),false,"dark");
+ patch("014","lower_visible_edge",center,bands[2],(v,t)=>front("center",v,t),false,"splitter");
+ guide("013","dark_zone_context_not_duct",center.map(v=>front("center",v,.60)));
+ return {stations,meshes,guides};}
+function validate(m,d){const key=p=>p.map(x=>Math.round(x*1e8)).join(","),triSet=new Set(),edgeMap=new Map(),bounds=[[Infinity,Infinity,Infinity],[-Infinity,-Infinity,-Infinity]],detail=[];let count=0,verts=0,minArea=Infinity,tireSamples=0,tireInside=0,invalid=0,orientationErrors=0,invalidNormals=0;
+ for(const q of m.meshes){let minimum=Infinity;verts+=q.vertices.length;const edges=new Map(),norm=q.vertices.map(()=>[0,0,0]);for(const p of q.vertices){if(!p.every(Number.isFinite))invalid++;for(let k=0;k<3;k++){bounds[0][k]=Math.min(bounds[0][k],p[k]);bounds[1][k]=Math.max(bounds[1][k],p[k]);if(p[k]<[d.envelope.x[0],d.envelope.y[0],d.envelope.z[0]][k]-1e-9||p[k]>[d.envelope.x[1],d.envelope.y[1],d.envelope.z[1]][k]+1e-9)invalid++;}}
+ for(const f of q.faces){if(f.some(i=>!Number.isInteger(i)||i<0||i>=q.vertices.length))throw Error("bad index");const p=f.map(i=>q.vertices[i]),n=cross(sub(p[1],p[0]),sub(p[2],p[0])),area=Math.hypot(...n)/2;minimum=Math.min(minimum,area);minArea=Math.min(minArea,area);if(!(area>1e-10))invalid++;const k=p.map(key).sort().join("|");if(triSet.has(k))invalid++;triSet.add(k);count++;
+ const expected=q.name.includes("flank")?[q.id==="005"||q.id==="017"?-1:1,0,0]:q.name.includes("bumper")||["011","012","014"].includes(q.id)?[0,0,-1]:[0,1,0];if(dot(n,expected)<=0)orientationErrors++;for(const i of f)for(let k=0;k<3;k++)norm[i][k]+=n[k];
+ for(let i=0;i<3;i++){const a=key(p[i]),b=key(p[(i+1)%3]),e=[a,b].sort().join("|");for(const map of [edges,edgeMap]){const s=map.get(e)||[0,0];s[0]++;s[1]+=a<b?1:-1;map.set(e,s);}}
+ for(const w of [[1,0,0],[0,1,0],[0,0,1],[1/3,1/3,1/3],[.5,.5,0],[.5,0,.5],[0,.5,.5]]){const x=p[0].map((_,i)=>p.reduce((s,a,j)=>s+a[i]*w[j],0));for(const sign of [-1,1]){tireSamples++;if(Math.abs(x[0]-sign*d.axles.front.track/2)<d.axles.front.tire_width/2-1e-8&&Math.hypot(x[1]-d.axles.front.radius,x[2]-d.axles.front.z)<d.axles.front.radius-1e-8)tireInside++;}}
+ }for(const n of norm){const u=unit(n);if(!u.every(Number.isFinite)||Math.abs(Math.hypot(...u)-1)>1e-12)invalidNormals++;}
+ const boundary=[...edges.values()].filter(a=>a[0]===1).length,nonmanifold=[...edges.values()].filter(a=>a[0]>2||a[0]===2&&a[1]!==0).length;if(nonmanifold)invalid++;detail.push({name:q.name,vertices:q.vertices.length,triangles:q.faces.length,minAreaM2:minimum,boundaryEdges:boundary,nonmanifold});}
+ const globalNonmanifold=[...edgeMap.values()].filter(a=>a[0]>2||a[0]===2&&a[1]!==0).length;
+ return {meshPatches:m.meshes.length,candidatePartIds:[...new Set(m.meshes.map(x=>x.id))].sort(),guideIds:m.guides.map(x=>x.id).sort(),vertices:verts,triangles:count,minAreaM2:minArea,boundsM:bounds,invalid,orientationErrors,invalidNormals,globalNonmanifold,globalBoundaryEdges:[...edgeMap.values()].filter(a=>a[0]===1).length,tireSamples,tireInside,detail,exactSolidIntersections:"not run; open skins",physicalCalibration:null};}
+function exportOBJ(meshes){let out="# Project-6 P1-A open exterior; +X right, +Y up, -Z front; metres\nmtllib preview.mtl\n",offset=1;for(const m of meshes){out+="o "+m.name+"\n";for(const p of m.vertices)out+="v "+p.map(x=>x.toFixed(9)).join(" ")+"\n";const normals=m.vertices.map(()=>[0,0,0]);for(const f of m.faces){const [a,b,c]=f.map(i=>m.vertices[i]),n=cross(sub(b,a),sub(c,a));for(const i of f)for(let k=0;k<3;k++)normals[i][k]+=n[k];}for(const n of normals)out+="vn "+unit(n).map(x=>x.toFixed(9)).join(" ")+"\n";out+="s 1\n";let last="";for(let i=0;i<m.faces.length;i++){if(m.materials[i]!==last){last=m.materials[i];out+="usemtl "+last+"\n";}out+="f "+m.faces[i].map(j=>String(j+offset)+"//"+String(j+offset)).join(" ")+"\n";}offset+=m.vertices.length;}return out;}
+function render(m,view,label){const v=unit(view),r=unit(cross(v,Math.abs(v[1])>.99?[0,0,1]:[0,1,0])),up=cross(r,v),center=[0,.47,-1.61],proj=p=>{const a=sub(p,center);return [360+265*dot(a,r),230-265*dot(a,up),dot(a,v)]},light=unit([-.35,.8,-.5]),faces=[];
+ for(const q of m.meshes){const aStep=Math.max(1,Math.floor((q.U-1)/16)),bStep=Math.max(1,Math.floor((q.V-1)/9)),is=[],js=[];for(let i=0;i<q.U-1;i+=aStep)is.push(i);is.push(q.U-1);for(let j=0;j<q.V-1;j+=bStep)js.push(j);js.push(q.V-1);
+ for(let i=0;i<is.length-1;i++)for(let j=0;j<js.length-1;j++){const a=is[i]*q.V+js[j],b=is[i+1]*q.V+js[j],c=is[i+1]*q.V+js[j+1],e=is[i]*q.V+js[j+1],p=[a,b,c,e].map(k=>q.vertices[k]),p2=p.map(proj),n=unit(cross(sub(p[1],p[0]),sub(p[3],p[0])));if(dot(n,v)<0)for(let k=0;k<3;k++)n[k]*=-1;const mat=q.materials[2*(is[i]*(q.V-1)+js[j])],shade=.30+.48*Math.max(0,dot(n,light))+.18*Math.max(0,n[1]),base=mat==="light_region"?[235,242,250]:mat==="dark"?[31,36,43]:mat==="splitter"?[48,51,57]:[190,197,207],rgb=base.map(x=>Math.min(255,Math.round(x*(mat==="light_region"?1:shade)))).join(",");faces.push({z:p2.reduce((s,p)=>s+p[2],0)/4,path:'<path d="M'+p2.map(p=>p.slice(0,2).map(x=>x.toFixed(1)).join(",")).join("L")+'Z" fill="rgb('+rgb+')" stroke="rgb('+rgb+')" stroke-width=".5"/>'});}}
+ faces.sort((a,b)=>a.z-b.z);return '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460"><rect width="720" height="460" fill="#171c24"/><text x="20" y="29" font-family="sans-serif" font-size="19" fill="#eee">01-front P1-A | '+label+'</text><text x="20" y="48" font-family="sans-serif" font-size="11" fill="#b8c4d0">Visible skins only; orthographic hypothesis; no wheels, cabin or rear</text>'+faces.map(x=>x.path).join("")+'<text x="20" y="443" font-family="sans-serif" font-size="11" fill="#b8c4d0">Sampled mesh grid; open surfaces; illustrative appearance</text></svg>';}
+export {build,validate,exportOBJ,render};

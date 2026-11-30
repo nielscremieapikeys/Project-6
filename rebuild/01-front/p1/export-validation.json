@@ -1,0 +1,124 @@
+{
+  "sourceRef": "21dd801a7bc8a1813ac2cb641a886a00198afd75",
+  "coreBlob": "88d0659c2bc99fd02ea29dfc4271e0d1f42c4e4d",
+  "datumBlob": "6549a3ab012275c00b6ecc5306e2348233f0b9c1",
+  "runtime": "V8 JavaScript isolate (version not exposed)",
+  "exactExportReadback": 12,
+  "results": [
+    {
+      "id": "002",
+      "blob": "d37d11065eddd5c26fed9a0b1e844a3c8bdcb220",
+      "exactRegeneration": true,
+      "vertices": 3283,
+      "triangles": 6336,
+      "maxNormalLengthError": 5.98716409783151e-10,
+      "minFaceVertexNormalDot": 0.9999905088410261
+    },
+    {
+      "id": "003",
+      "blob": "e456a8dd59867978b5ac2976fdbada576fba9542",
+      "exactRegeneration": true,
+      "vertices": 1675,
+      "triangles": 3168,
+      "maxNormalLengthError": 6.900242599527928e-10,
+      "minFaceVertexNormalDot": 0.9993309722733603
+    },
+    {
+      "id": "004",
+      "blob": "f4666745969fa3ee106a09fb6fcfdd7bb7dff033",
+      "exactRegeneration": true,
+      "vertices": 1675,
+      "triangles": 3168,
+      "maxNormalLengthError": 6.900242599527928e-10,
+      "minFaceVertexNormalDot": 0.9993309722733603
+    },
+    {
+      "id": "005",
+      "blob": "9d6d3858ff791033229e6bc4e0abdc0481276b48",
+      "exactRegeneration": true,
+      "vertices": 1081,
+      "triangles": 1980,
+      "maxNormalLengthError": 7.333873508486022e-10,
+      "minFaceVertexNormalDot": 0.9715420775145028
+    },
+    {
+      "id": "006",
+      "blob": "a2c1557b3e6cd253c80ea2c5d33ad138d0404b57",
+      "exactRegeneration": true,
+      "vertices": 1081,
+      "triangles": 1980,
+      "maxNormalLengthError": 7.333873508486022e-10,
+      "minFaceVertexNormalDot": 0.9715420775145028
+    },
+    {
+      "id": "011",
+      "blob": "92f6c44d7265195f520cf53489620af49eed86e0",
+      "exactRegeneration": true,
+      "vertices": 196,
+      "triangles": 288,
+      "maxNormalLengthError": 5.303213423957231e-10,
+      "minFaceVertexNormalDot": 0.9999645649714014
+    },
+    {
+      "id": "012",
+      "blob": "7ddb4419a108817d3b664120ec6afc5538af4ef9",
+      "exactRegeneration": true,
+      "vertices": 1029,
+      "triangles": 1920,
+      "maxNormalLengthError": 5.343796516399379e-10,
+      "minFaceVertexNormalDot": 0.9999621076985526
+    },
+    {
+      "id": "014",
+      "blob": "8fb5138304b519a66368a4632bef656b2ddbc687",
+      "exactRegeneration": true,
+      "vertices": 343,
+      "triangles": 576,
+      "maxNormalLengthError": 5.203555364374779e-10,
+      "minFaceVertexNormalDot": 0.9999619154232563
+    },
+    {
+      "id": "015",
+      "blob": "89f3557fdb9a5acd1eaaf7d7ba6d58b3a749c00a",
+      "exactRegeneration": true,
+      "vertices": 1260,
+      "triangles": 2320,
+      "maxNormalLengthError": 5.91886317735657e-10,
+      "minFaceVertexNormalDot": 0.9999935009141838
+    },
+    {
+      "id": "016",
+      "blob": "6ebdcca773e55a63a9af19367383051b2b1e486b",
+      "exactRegeneration": true,
+      "vertices": 1260,
+      "triangles": 2320,
+      "maxNormalLengthError": 5.91886317735657e-10,
+      "minFaceVertexNormalDot": 0.9999935009141838
+    },
+    {
+      "id": "017",
+      "blob": "542a080b9d55a72fc86f1bdaf8742cd7e19df0de",
+      "exactRegeneration": true,
+      "vertices": 2115,
+      "triangles": 3960,
+      "maxNormalLengthError": 6.719024225887438e-10,
+      "minFaceVertexNormalDot": 0.9861575186165624
+    },
+    {
+      "id": "018",
+      "blob": "40e8a471223a023b2506a6cbb6be24297fc6754b",
+      "exactRegeneration": true,
+      "vertices": 2115,
+      "triangles": 3960,
+      "maxNormalLengthError": 6.719024225887438e-10,
+      "minFaceVertexNormalDot": 0.9861575186165624
+    }
+  ],
+  "boundaries": {
+    "rear": 186,
+    "lowerFlank": 132,
+    "lowerFront": 128,
+    "unexpected": 0
+  },
+  "notes": "Boundary classification uses rounded 1e-8 m edge keys. No unexpected unpaired edges; not a general triangle-intersection proof. Native Node script supplied but not executed in this environment."
+}

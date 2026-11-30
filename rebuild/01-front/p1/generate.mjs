@@ -1,0 +1,14 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {dirname,resolve} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {build,validate,exportOBJ,render} from './front-core.mjs';
+const here=dirname(fileURLToPath(import.meta.url)),root=resolve(here,'../../..'),out=resolve(process.argv[2]||here);
+const datum=JSON.parse(readFileSync(resolve(root,'shared/p1/DATUM_CONTRACT.json'),'utf8')),m=build(datum),r=validate(m,datum);
+if(r.invalid||r.orientationErrors||r.invalidNormals||r.globalNonmanifold||r.tireInside)throw Error(JSON.stringify(r));
+for(const dir of ['models','renders'])mkdirSync(resolve(out,dir),{recursive:true});
+for(const id of r.candidatePartIds)writeFileSync(resolve(out,'models',id+'_p1a_r1.obj'),exportOBJ(m.meshes.filter(x=>x.id===id)));
+writeFileSync(resolve(out,'models/preview.mtl'),"newmtl silver\nKd 0.66 0.69 0.74\nKs 0.8 0.8 0.8\nNs 160\nillum 2\nnewmtl light_region\nKd 0.96 0.97 1\nKe 0.7 0.75 0.8\nillum 2\nnewmtl dark\nKd 0.035 0.04 0.05\nNs 55\nillum 2\nnewmtl splitter\nKd 0.075 0.08 0.09\nillum 2\n");
+writeFileSync(resolve(out,'guides.json'),JSON.stringify(m.guides,null,2)+'\n');
+writeFileSync(resolve(out,'validation.json'),JSON.stringify(r,null,2)+'\n');
+for(const [name,v] of Object.entries({front:[0,0,-1],side:[-1,0,0],rear:[0,0,1],top:[0,1,0],quarter:[-.65,.4,-1]}))writeFileSync(resolve(out,'renders',name+'.svg'),render(m,v,name));
+console.log(JSON.stringify(r,null,2));
